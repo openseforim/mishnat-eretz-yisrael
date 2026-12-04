@@ -1,9 +1,9 @@
 # Run log: Mishnat Eretz Yisrael introductions
 
-Built 04-Dec-2026 12:56. Script: `intros.py` (prompt = `SYSTEM` + `PROMPT` constants).
+Built 04-Dec-2026 13:08. Script: `intros.py` (prompt = `SYSTEM` + `PROMPT` constants).
 
-- API calls: 340; total cost reported by OpenRouter: $26.7220
-- Prompt tokens 1,624,522; completion tokens 1,012,834 (reasoning 0)
+- API calls: 343; total cost reported by OpenRouter: $26.9499
+- Prompt tokens 1,639,548; completion tokens 1,021,226 (reasoning 0)
 - Models: ['google/gemini-4-argon']
 
 ## Coverage per unit
@@ -22,7 +22,7 @@ Built 04-Dec-2026 12:56. Script: `intros.py` (prompt = `SYSTEM` + `PROMPT` const
 | general-preface-10-the-development-of-the-oral-torah-law | Alon Shevut, 2023 | CC-BY | 79,733 | 201/201 | google/gemini-4-argon |
 | general-preface-11-the-mishnah-as-a-halakhic-legal-document | Alon Shevut, 2023 | CC-BY | 7,708 | 11/11 | google/gemini-4-argon |
 | general-preface-12-the-study-of-the-mishnah-in-the-jewish-tradition-and-mishnah-commentaries | Alon Shevut, 2023 | CC-BY | 8,622 | 16/16 | google/gemini-4-argon |
-| general-preface-13-the-method-of-mishnat-eretz-yisrael-commentary | Alon Shevut, 2023 | CC-BY | 27,204 | 17/61 | google/gemini-4-argon |
+| general-preface-13-the-method-of-mishnat-eretz-yisrael-commentary | Alon Shevut, 2023 | CC-BY | 27,204 | 61/61 | google/gemini-4-argon |
 | berakhot-foreword | Mishnat Eretz Yisrael, Seder Zeraim, Tel Aviv, 2008-2016 | CC-BY | 6,563 | 14/14 | google/gemini-4-argon |
 | berakhot-introduction | Mishnat Eretz Yisrael, Seder Zeraim, Tel Aviv, 2008-2016 | CC-BY | 75,692 | 164/164 | google/gemini-4-argon |
 | peah-foreword | Mishnat Eretz Yisrael, Seder Zeraim, Tel Aviv, 2008-2016 | CC-BY | 3,745 | 10/10 | google/gemini-4-argon |
@@ -415,6 +415,9 @@ Built 04-Dec-2026 12:56. Script: `intros.py` (prompt = `SYSTEM` + `PROMPT` const
 | 2026-12-04T12:56:20 | general-preface-11-the-mishnah-as-a-halakhic-legal-document | 1 | 1 | google/gemini-4-argon | 6285 | 49.9 | 4849 | 2890 | 0.0772 |  |
 | 2026-12-04T12:56:23 | general-preface-13-the-method-of-mishnat-eretz-yisrael-commentary | 1 | 1 | google/gemini-4-argon | 6891 | 44.2 | 5040 | 2796 | 0.0761 |  |
 | 2026-12-04T12:56:27 | general-preface-12-the-study-of-the-mishnah-in-the-jewish-tradition-and-mishnah-commentaries | 1 | 1 | google/gemini-4-argon | 6794 | 56.0 | 5015 | 3431 | 0.0887 |  |
+| 2026-12-04T13:07:55 | general-preface-13-the-method-of-mishnat-eretz-yisrael-commentary | 2 | 1 | google/gemini-4-argon | 6594 | 40.2 | 4915 | 2576 | 0.0712 |  |
+| 2026-12-04T13:08:03 | general-preface-13-the-method-of-mishnat-eretz-yisrael-commentary | 4 | 1 | google/gemini-4-argon | 6783 | 48.5 | 5065 | 2887 | 0.0780 |  |
+| 2026-12-04T13:08:08 | general-preface-13-the-method-of-mishnat-eretz-yisrael-commentary | 3 | 1 | google/gemini-4-argon | 6936 | 53.3 | 5046 | 2929 | 0.0788 |  |
 
 ## Prompt
 

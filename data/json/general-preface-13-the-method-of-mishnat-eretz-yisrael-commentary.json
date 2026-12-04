@@ -13,7 +13,7 @@
  "translation_models": [
   "google/gemini-4-argon"
  ],
- "segments_translated": 17,
+ "segments_translated": 61,
  "segments_total": 61,
  "translation_note": "Machine translation (OpenRouter), not reviewed. Source CC-BY (Sefaria).",
  "segments": [
@@ -142,265 +142,290 @@
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 18",
    "he": "נפתח בפרשנות של טקסטים קדומים, משפטיים או חצי משפטיים, כמו המשנה. לכאורה לפרשנות טקסט יש כללי פרשנות מקובלים. ברם, פרשנות הטקסט היא כמו פרשנות המציאות, הלומד מפרש את הטקסט בהתאם לתפיסת עולמו. עם זאת, הגדרה כזאת היא תאורטית ומופרזת מאוד. בפועל יש לדעתי לכל טקסט \"כללי פרשנות\" מקובלים בהתאם לאופיו. את התנ\"ך למשל יש לפרש על יסוד השפה העברית והדקדוק של התקופה, אם כי תהיינה מחלוקות נקודתיות רבות. כך גם את המשנה יש לפרש על יסוד העברית (ולעיתים הארמית) של תקופתה, לא כטקסט של ראשי תיבות למשל. לכאורה העמדה שיש כללי פרשנות \"אובייקטיביים\" תמוהה. אם מוות איננו נתפס תמיד כמוות, האם ייתכן שכללי פרשנות יהיו באמת אובייקטיביים? אין בידינו תשובה תאורטית, אך לדעתנו קיימת ברית סמויה בין כותבי המשנה (כותבי הטקסט הקדום) לבין הפרשנים לדורותיהם. מי שכתב (ערך) את הטקסט (או ניסח אותו בעל פה) עשה זאת כדי שהוא יובן.{fn 469: כמובן יש שכתבו טקסטים על מנת שלא יובנו, ואכן הם בלתי מובנים. הפרשנות שלהם תהיה תמיד בלתי ברורה לשליש ולרביע. סוגה זאת רווחת בתיאורים עתידיים (אסכטולוגיים או נבואיים). מכיוון שאנו עוסקים בפרשנות המשנה אנו משוחררים מדיון בחיבורים כאלה.} הוא ידע שהוא יובן אם ישתמש בכללי הכתיבה המקובלים בזמנו. הכותב (העורך) כרת מעין ברית עם הפרשן, שהפרשן ישתמש בכללי הפרשנות המקובלים של זמנו (של הכותב, שכן הוא לא הכיר כללים אחרים) – ואזי כוונת הכותב של הטקסט תהיה מובנת. הנחת העבודה של הכותבים הייתה שכללי כתיבה מקובלים ופרשנות מקובלת יניבו הבנה זהה לתפיסה המקורית של המחבר (וזו כוונת המחבר). כלומר, פרשנות הוגנת בהתאם ל\"כללי הפרשנות\" תאפשר לשחזר את הכוונה המקורית ולהעביר את כוונת הכותב לדורות הבאים.",
-   "en": null,
+   "en": "Let us begin with the interpretation of ancient texts, legal or semi-legal, such as the Mishnah. On the face of it, the interpretation of a text has accepted rules of interpretation. However, the interpretation of a text is like the interpretation of reality: the student interprets the text in accordance with his worldview. Nevertheless, such a definition is theoretical and very exaggerated. In practice, in my opinion, every text has accepted “rules of interpretation” suited to its character. The Bible, for example, must be interpreted on the basis of the Hebrew language and grammar of the period, even though there will be many disagreements on specific points. Similarly, the Mishnah too must be interpreted on the basis of the Hebrew (and at times the Aramaic) of its period, not as a text of acronyms, for example. On the face of it, the position that there are “objective” rules of interpretation is puzzling. If death is not always perceived as death, is it possible for rules of interpretation to be truly objective? We do not have a theoretical answer, but in our opinion there exists an unspoken covenant between the writers of the Mishnah (the writers of the ancient text) and the commentators throughout the generations. Whoever wrote (edited) the text (or formulated it orally) did so in order that it be understood.{fn 469: Of course, there are those who wrote texts so that they would not be understood, and indeed they are incomprehensible. Their interpretation will always be unclear threefold and fourfold. This genre is common in descriptions of the future (eschatological or prophetic). Since we are dealing with the interpretation of the Mishnah, we are exempt from discussing such works.} He knew that he would be understood if he used the rules of writing accepted in his time. The writer (the editor) made a sort of covenant with the commentator, that the commentator would use the accepted rules of interpretation of his (the writer’s) time, since he knew no other rules—and then the intention of the writer of the text would be understood. The working assumption of the writers was that accepted rules of writing and accepted interpretation would yield an understanding identical to the original conception of the author (and this is the author’s intention). That is to say, a fair interpretation in accordance with the “rules of interpretation” will make it possible to reconstruct the original intention and to transmit the writer’s intention to future generations.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 19",
    "he": "לפיכך, מי שמציע לקרוא טקסט שלא בסדר האותיות (כגון משנה־נשמה) פורץ את כללי ההסכם ומעוות את המשמעות שהכותב רצה להעניק לטקסט. כמו כן, מי שמציע לקרוא למשל כל אות תשיעית בטקסט חורג מגדר ה\"פשט\" האובייקטיבי, זאת גם אם דרך קריאה זו תניב \"סודות\" מרשימים. או דוגמה אחרת: מי שיציע לקרוא את המשנה כאקרוסטיכון חורג מכללי הפשט, אך אם ירצה לקרוא פיוט בשיטה זו, תהיה זו דרך מחקר לגיטימית. היכן טמון ההבדל? בהגדרה של \"כללי זמנו\". לאחר שהוכח במחקר שיטתי אמפירי שאכן פיוטים נכתבו בשיטת האקרוסטיכון – מותר להניח שגם פיוט נוסף נכתב באותה שיטה. השיטתיות מוכיחה את הטיעון שדרך כתיבה זו הייתה מוכרת. זה תפקידו של המחקר הפילולוגי להסביר מה משמעותה של כל מילה, בדרך שיטתית ואחידה, וכן מה תפקידו של כל מונח.",
-   "en": null,
+   "en": "Accordingly, one who proposes to read a text not in the order of its letters (such as *mishnah*–*neshamah* [soul]) breaches the rules of the agreement and distorts the meaning that the writer wished to give the text. Likewise, one who proposes to read, for example, every ninth letter in the text departs from the category of objective *peshat* [plain meaning], even if this way of reading yields impressive “secrets.” Or another example: one who proposes to read the Mishnah as an acrostic departs from the rules of *peshat*, whereas if he wishes to read a *piyyut* [liturgical poem] by this method, that would be a legitimate method of research. Where does the difference lie? In the definition of “the rules of its time.” Once it has been proven through systematic empirical research that *piyyutim* were indeed written using the acrostic method, it is permissible to assume that another *piyyut* too was written by the same method. The systematic nature [of the phenomenon] proves the claim that this way of writing was familiar. It is the role of philological research to explain the meaning of every word, in a systematic and uniform manner, as well as the function of every term.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 20",
    "he": "כך, למשל, הטענה שהמילית \"אף\" איננה משמעותית. היא עולה ויורדת ללא סיבה ותפקוד משפטי.{fn 470: אפשטיין, מבוא, עמ' 1032-1007, וכן הסברנו למונחים \"דאורייתא\", \"דברי סופרים\" (בעקבות גילת ודה פריס), \"הלכה למשה מסיני\", \"זכיתי\" ועוד (כולם נזכרו לעיל במהלך המבוא).} מסקנה כזאת אפשרית משום שהחוקר בדק מאות מקרים, בדק את חילופי הנוסח והגיע למסקנה. כמובן ניתן להתווכח עימו, אך רק על בסיס מאגר נתונים שיטתי.",
-   "en": null,
+   "en": "Thus, for example, the claim that the particle *af* [“also”] is not significant: it appears and disappears without reason or legal function.{fn 470: Epstein, *Mavo* [Introduction to the Text of the Mishnah], pp. 1007–1032, as well as our explanation of the terms *de-oraita* [by Torah law], *divrei soferim* [words of the scribes] (following Gilat and De Vries), “a halakhah [given] to Moses at Sinai,” *zakhiti* [“I merited / had the privilege”], and others (all mentioned above in the course of the introduction).} Such a conclusion is possible because the scholar examined hundreds of cases, examined the textual variants, and arrived at a conclusion. One can, of course, argue with him, but only on the basis of a systematic database.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 21",
    "he": "כמובן יכולים להיות (ויש) ויכוחים רבים על כללי הפרשנות. כך למשל השאלה \"היש סדר למשנה?\"– האם סדר המשנה מרמז מה ההלכה. לדעת חוקרים אחדים סדר הדעות במשנה מבטא מה \"ההלכה\" לפי דעת העורך, ואילו אחרים סבורים שסדר הדעות נובע מסיבות אחרות. במהלך המבוא הצגנו את השאלה והצגנו את דעתנו על כך. לדעתנו \"אין סדר למשנה\", וזאת משום שבדקנו את השאלה בצורה שיטתית וראינו שהמשנה מורכבת מליקוטי מקורות מעורבים, ולפיכך גם אם היה בליקוט המקורי סדר הרי שעריכת המשנה לא נעשתה על בסיס זה של רצון לשקף את פסק ההלכה.",
-   "en": null,
+   "en": "There can, of course, be (and there are) many debates over the rules of interpretation. Thus, for example, the question “Is there an order to the Mishnah?”—whether the order of the Mishnah hints at what the halakhah is. According to some scholars, the order of the opinions in the Mishnah expresses what “the halakhah” is according to the view of the editor, whereas others hold that the order of the opinions stems from other reasons. In the course of the introduction we presented the question and presented our opinion on it. In our opinion “there is no order to the Mishnah,” and this is because we examined the question systematically and saw that the Mishnah is composed of compilations of mixed sources, and therefore even if there was an order in the original compilation, the editing of the Mishnah was not done on this basis of a desire to reflect the halakhic ruling.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 22",
    "he": "או דוגמה אחרת של שאלה של \"כללי פרשנות\": מה עושים כאשר יש במשנה סתירות. האם צריך לעמול לתרץ את הסתירה (גישה הרמוניסטית), או להפך, יש לשמוע את קולם השונה של המקורות? כמובן אם המשנה חותרת לפסק הלכה התירוץ הכרחי, שכן שתי המסורות נועדו להיות הלכה סופית. לדעתנו אין לפרש משנה שלא כפשוטה והסתירה מלמדת על מחלוקת, אך כמובן צריך גם לבחון כל מקרה לגופו. במקרה זה חיפשנו את הכלל הפרשני המתאים לכתיבת המשנה. סתירה בדברי רמב\"ם מחייבת הסבר, שכן הוא אסף ובירר את מקורותיו וסבר שהם פסקי ההלכה, והוא לא היה משאיר מדעתו סתירה.{fn 471: עם זאת יש להעיר שמפרשי רמב\"ם אינם מותירים אפשרות של טעות בדבריו. לעניות דעתנו, כמי שלא התעמקו מעולם בדברי רמב\"ם, הרי שלמרות חוכמתו האדירה, הניכרת ברוחב דעתו ועושר מקורותיו, אין אדם שאיננו טועה. במיוחד לנוכח העובדה שרמב\"ם הרבה לצטט, והציטוטים (ממשניות) מכילים מקורות סותרים.} המשנה לא נועדה, לדעתנו, לפסוק הלכה, ולכן לא חששה לשמר קולות שונים, והא ראיה שהיא מציגה לעיתים קרובות מחלוקת בין חכמים בשמותיהם. במיוחד איננו חוששים למצב של סתירה בדברים המיוחסים לאותו חכם, שכן לא רק שייתכן שינוי בדעתו, אלא גם ייתכן ששני חכמים ייחסו לו אמירות סותרות (תרי תנאי אליבא דפלוני), או שחל שיבוש בשם המוסר.",
-   "en": null,
+   "en": "Or another example of a question of “rules of interpretation”: what does one do when there are contradictions in the Mishnah? Must one labor to resolve the contradiction (a harmonistic approach), or on the contrary, should one listen to the distinct voice of the sources? Of course, if the Mishnah strives for a halakhic ruling, the resolution is necessary, since both traditions were meant to be final halakhah. In our opinion, one should not interpret a mishnah contrary to its plain meaning, and the contradiction indicates a dispute, though of course one must also examine each case on its own merits. In this case we sought the interpretive rule suited to the writing of the Mishnah. A contradiction in the words of Maimonides requires an explanation, since he gathered and clarified his sources and held that they were the halakhic rulings, and he would not knowingly have left a contradiction.{fn 471: Nevertheless, it should be noted that the commentators on Maimonides do not leave room for the possibility of an error in his words. In our humble opinion, as ones who have never delved deeply into the words of Maimonides, despite his tremendous wisdom, which is evident in the breadth of his knowledge and the richness of his sources, there is no person who does not err. Especially in light of the fact that Maimonides quoted extensively, and the quotations (from mishnayot) contain contradictory sources.} The Mishnah was not intended, in our opinion, to decide halakhah, and therefore it did not hesitate to preserve different voices, and the proof is that it frequently presents a dispute between sages by their names. In particular, we are not troubled by a situation of contradiction in statements attributed to the same sage, since not only is a change in his opinion possible, but it is also possible that two sages attributed contradictory statements to him (*terei Tanna'ei aliba de-feloni* [two Tannaim according to so-and-so]), or that a corruption occurred in the name of the transmitter.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 23",
    "he": "כאמור, כלי הפרשנות צריכים להיבדק במשקפיים של חכמי המשנה, כלומר יש לבדוק האם כללים אלו היו מקובלים בזמנם. לשם כך נדרשת בדיקה שיטתית אמיצה ללא מורא פנים והנחות יסוד הבאות מתחומים חוץ־משנאיים.",
-   "en": null,
+   "en": "As stated, the tools of interpretation must be examined through the lens of the sages of the Mishnah; that is, one must examine whether these rules were accepted in their time. For this purpose, a bold, systematic examination is required, without partiality or basic assumptions coming from extra-Mishnaic fields.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 24",
    "he": "הכתיבה של המשנה מותירה חללים פעורים התובעים השלמה. אישה באה מן השדה ואומרת \"מת בעלי\" (יבמות פט\"ו מ\"א). מה הסיפור? מה ניתן לדעת על חייה בשדה, למה לא נדרשת הבאת גוויית הבעל כעדות מינימלית? כל אלה פרטים שבלעדיהם ההלכה איננה מובנת. את הפרטים הללו השתדלנו להשלים מתוך היכרותנו העמוקה את התקופה, את הכפר בכלל ואת הכפר הקדום בפרט. נעזרנו במה שאנו מכירים מ\"הכפר המסורתי\". גם אבא וגם אנוכי נחשפנו לכפר המסורתי, וכמובן קראנו גם על חברות מסורתיות דומות. אנו מכירים בכך שבכפר המסורתי הערבי היינו בבחינת זרים חשודים (ורק לעיתים גם עוינים). למדנו את אשר יכולנו ללמוד, ולוואי וידענו יותר.",
-   "en": null,
+   "en": "The writing of the Mishnah leaves gaping voids that demand completion. A woman comes from the field and says, “My husband died” (Yevamot 15:1). What is the story? What can be known about her life in the field, and why is bringing the husband’s corpse not required as minimal testimony? All these are details without which the halakhah cannot be understood. These details we have endeavored to fill in out of our deep familiarity with the period, with the village in general, and with the ancient village in particular. We were aided by what we know from “the traditional village.” Both Father and I were exposed to the traditional village, and of course we also read about similar traditional societies. We recognize that in the traditional Arab village we were in the category of suspected (and only at times also hostile) strangers. We learned what we were able to learn, and would that we knew more.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 25",
    "he": "האם ייתכן פרשן אובייקטיבי? ודאי שלא. אבל ממורנו המשותף גדליהו אלון (שלא זכיתי להכירו אישית) שמענו שהיסטוריון אינו יכול היות אובייקטיבי, אך הוא צריך להשתדל להיות כזה. בשלב ראשון הפרשן האמיתי צריך להיות נטול כוונות והגון. בשלב שני עליו שלא להיות שיפוטי, לא להעריץ את ההחלטות (הן לא טובות או רעות, מוצדקות או הכרחיות), לא להתנגד להן, ולא לחלק להן ציונים. תפקידו איננו להגן על חז\"ל, הם לא זקוקים להגנה, והוא (הפרשן) צריך להימנע מפרשנויות אפולוגטיות. בין החוקרות הפמיניסטיות, למשל, רווחת הגישה השיפוטית. גישה שיפוטית כזאת מתבטאת לעיתים במטרה להחריף את העמדות האנטי־פמיניסטיות שבמשנה (בבחינת \"ראו כמה עוולה מצויה במשנה\"), ולעיתים הביטוי למגמה השיפוטית הוא הפוך, הגנה על המשנה (פירוש של המשנה בצורה אפולוגטית), בבחינת: \"ראו כמה המשנה מתקדמת ומתאימה לעמדות הפמיניסטיות בנות זמננו\". פרשן אמיתי מציג רק את מה שלפניו; מנסה בעזרת כלים מודרניים לחלץ מאמירותיהם של חז\"ל את דעותיהם בנושא הנדון. אך זה גבול השימוש בכלים המודרניים; אל לא לכפות על דברי חז\"ל את תפיסותיו בנושא, כחוקר מודרני.",
-   "en": null,
-   "notes": {}
+   "en": "Is an objective commentator possible? Certainly not. But from our shared teacher Gedalyahu Alon (whom I did not have the privilege of knowing personally) we heard that a historian cannot be objective, yet he must strive to be so. At the first stage, the true commentator must be free of ulterior motives and fair. At the second stage, he must not be judgmental, must not admire the decisions (they are neither good nor bad, justified nor necessary), must not oppose them, and must not hand out grades to them. His role is not to defend the sages; they do not need defense, and he (the commentator) must avoid apologetic interpretations. Among feminist scholars, for example, the judgmental approach is widespread. Such a judgmental approach is sometimes expressed in an aim to sharpen the anti-feminist positions in the Mishnah (along the lines of “see how much injustice is found in the Mishnah”), and sometimes the expression of the judgmental tendency is the opposite, defending the Mishnah (interpreting the Mishnah in an apologetic manner), along the lines of “see how progressive the Mishnah is and how well it fits contemporary feminist positions.” A true commentator presents only what is before him; he tries, with the help of modern tools, to extract from the statements of the sages their opinions on the subject under discussion. But this is the limit of the use of modern tools; he must not⚠1 impose upon the words of the sages his own conceptions on the subject, as a modern scholar.",
+   "notes": {
+    "1": {
+     "he": "אל לא לכפות",
+     "note": "Typo in source for אל לו לכפות ('he must not impose')."
+    }
+   }
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 26",
    "he": "באחת הביקורות על פירושנו למשנה טען המבקר שאנחנו מדגישים את עמדתם הסוציאלית־שוויונית של חלק מהחכמים (\"כל ישראל בני מלכים הם\"), ורמז שבכך אנו מבטאים את האידאולוגיה הפרטית שלנו (על הרקע הקיבוצי שהיה גם לאבא ז\"ל, ולי עד היום). אכן אינני מתכחש לרקע הקיבוצי ולדעותיי, אך במקרה זה הצגתי מחלוקת שזו אחת הדעות בה. הדברים נשענו על דברי גדליהו אלון (שגם הוא עצמו היה סוציאליסט, \"אף על פי\" שגר בירושלים), אך בעיקר לא הוספנו לדברי חכמים מאומה. ביצענו את תפקידו העיקרי של פרשן נאמן: לחלץ מדברי חכמים מסקנות סמויות יותר או סמויות פחות, להציגן בחזית החשיבה, ולנסחן בניסוח מודרני. המינוח \"סוציאליסטי\" הוא מינוח מודרני לגישה מודרנית כוללת, אבל \"גישה שוויונית\" היא רעיון קדום במינוח מודרני. זה בעינינו תפקידו המזוקק של הפרשן.",
-   "en": null,
+   "en": "In one of the reviews of our commentary on the Mishnah, the reviewer claimed that we emphasize the social-egalitarian position of some of the sages (“All Israel are the children of kings” [Shabbat 14:4]), and hinted that in doing so we express our private ideology (against the kibbutz background that both my late father had and I have to this day). Indeed, I do not deny my kibbutz background or my opinions, but in this case I presented a dispute in which this is one of the opinions. The matters rested on the words of Gedalyahu Alon (who was himself also a socialist, “even though” he lived in Jerusalem), but chiefly we did not add anything at all to the words of the sages. We carried out the main role of a faithful commentator: to extract from the words of the sages more implicit or less implicit conclusions, to place them at the forefront of thought, and to formulate them in modern phrasing. The term “socialist” is a modern term for a comprehensive modern approach, whereas an “egalitarian approach” is an ancient idea in modern terminology. This, in our eyes, is the distilled role of the commentator.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 27",
    "he": "דוגמה אחרת ל\"כלל פרשני\" היא היחס ל\"מעשה\", כפי שהצגנו את הדברים לעיל. לעיתים קרובות בספרות חז\"ל מעשים באים לאחר כלל הלכתי. הנחת היסוד של התלמוד הבבלי ושל המפרשים המסורתיים הייתה שהמעשים מתארים את העשייה אליבא דהלכתא. במקרים רבים המעשה סותר את ההלכה, ובחלק מהמקרים הסוגיה המאוחרת (הסתמא של הגמרא, או אולי אף תוספת סבוראית) שאלה על כך וענתה בסגנון \"חיסורי מחסרא..\", כלומר יש להשלים את המשנה. אנו בדקנו בצורה שיטתית את כל המקרים וראינו שכשיטה המעשה סותר את ההלכה הכתובה קודם במשנה, אם במישרין ובשלמות ואם בחלקה. מכאן הגענו למסקנה הכללית שהמעשה נועד להביא את המורכבות של ההלכה, אך העובדה ש\"ההלכה\", לעיתים קרובות מאוד, איננה צו ביצועי אלא רעיון מופשט, והיא נבחנת ומשתנה בתנאי המעשה. זהו מעתה כלל פרשני המבוסס לא על רצוננו ועל פרשנותנו להלכה המודרנית, אלא על המשנה בשפתה ומתוכה.",
-   "en": null,
-   "notes": {}
+   "en": "Another example of an \"exegetical rule\" is the attitude toward the \"incident\" (*ma'aseh*), as we presented the matter above. Frequently in rabbinic literature, incidents follow a halakhic rule. The basic assumption of the Babylonian Talmud and the traditional commentators was that the incidents describe actual practice in accordance with the halakhah. In many cases the incident contradicts the halakhah, and in some of the cases the later *sugya* (the anonymous stratum [*stama*] of the Gemara, or perhaps even a Saboraic addition) asked about this and answered in the style of \"There is an omission here [and this is how it should read]...\" (*ḥisurei meḥasra...*), meaning that the Mishnah must be supplemented. We examined all the cases systematically and saw that, as a rule, the incident contradicts the halakhah written previously in the Mishnah, whether directly and completely or in part. From here we arrived at the general conclusion that the incident is intended to present the complexity of the halakhah, and⚠1 the fact that \"the halakhah,\" very frequently, is not an operative command but an abstract idea, which is tested and changes under the conditions of actual practice. Henceforth this is an exegetical rule based not on our own wishes and our interpretation of modern halakhah, but on the Mishnah in its own language and from within itself.",
+   "notes": {
+    "1": {
+     "he": "אך העובדה",
+     "note": "Literal Hebrew 'אך העובדה' ('but the fact') appears to be a typographical error for 'את העובדה' ('[and] the fact', parallel to 'את המורכבות')."
+    }
+   }
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 28",
    "he": "דוגמה אחרת היא היחס בין המשנה לתוספתא. בפרשנות המסורתית כמעט לא נעשה שימוש בתוספתא. רק חריגים מעטים מצויים לכלל זה, כך למשל רמב\"ם ור\"ש בפירושם לסדרי זרעים וטהרות השתמשו בתוספתא. מכיוון שהם הרבו לצטט ממנה, גם מפרשים אחרים הכירו את הציטוטים הללו. אך בסדרים שבהם היה תלמוד בבלי, השימוש בתוספתא מועט ביותר. הכלל הפרשני המסורתי (שלא נכתב במפורש) היה שהתוספתא בלתי רלוונטית לפירוש המשנה. לדעתנו ברור שהתוספתא נכתבה בערך בזמן המשנה (אולי מעט אחריה) והיא רלוונטית להבנת המשנה יותר מהבבלי ויותר מהתלמוד הירושלמי, אם כי גם הם רלוונטיים, בתור שלב כרונולוגי מאוחר למשנה. זה כלל פרשני שמי שמתכחש לו מחמיץ מידע רלוונטי.",
-   "en": null,
+   "en": "Another example is the relationship between the Mishnah and the Tosefta. In traditional commentary, almost no use was made of the Tosefta. Only a few exceptions to this rule are found; thus, for example, Maimonides and R. Samson of Sens in their commentaries on the Orders of Zera'im and Tohorot used the Tosefta. Since they quoted from it extensively, other commentators also knew these quotations. However, in the Orders for which there was a Babylonian Talmud, the use of the Tosefta is minimal. The traditional exegetical rule (which was not written explicitly) was that the Tosefta is irrelevant for explaining the Mishnah. In our opinion, it is clear that the Tosefta was written at approximately the time of the Mishnah (perhaps slightly after it), and it is more relevant for understanding the Mishnah than the Bavli and more than the Jerusalem Talmud, even though they too are relevant as a chronological stage later than the Mishnah. This is an exegetical rule, and whoever denies it misses relevant information.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 29",
    "he": "עם זאת עדיין יש מקום לשאול: האם התוספתא מציעה את אותו חומר כמו המשנה, או מקור המסביר את המשנה, ואפשר שהוא מתרץ את המשנה, כלומר שהתוספתא איננה זהה למשנה אלא היא שלב מאוחר פרשני וכרונולוגי (ומותר לנו לפרש את המשנה בניגוד לתוספתא)? או אולי לפעמים מצוי בתוספתא גם חומר הקדום למשנה? בשאלה זו עסקנו, וסיכמנו את המחקר בנושא. כאן כבר הכלל הפרשני איננו פשוט. החוקר (הלומד) צריך לברר כמיטב יכולתו מה יחס המשנה לתוספתא (והתוספתא למשנה) במסכת הנלמדת, או בפרק הנלמד, ולעצב את הכלל הפרשני. פרשנות נקודתית לפי המקרה הנדון היא שימוש לא מלא בכלל הפרשני.",
-   "en": null,
+   "en": "Nevertheless, there is still room to ask: Does the Tosefta offer the same material as the Mishnah, or a source that explains the Mishnah, and perhaps resolves difficulties in the Mishnah—meaning that the Tosefta is not identical to the Mishnah, but is a later exegetical and chronological stage (and we are permitted to interpret the Mishnah contrary to the Tosefta)? Or perhaps at times material that predates the Mishnah is also found in the Tosefta? We have dealt with this question and summarized the scholarship on the subject. Here the exegetical rule is no longer simple. The scholar (the student) must clarify to the best of his ability what the relationship of the Mishnah to the Tosefta (and of the Tosefta to the Mishnah) is in the tractate being studied, or in the chapter being studied, and formulate the exegetical rule. Ad hoc interpretation according to the specific case under discussion is an incomplete use of the exegetical rule.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 30",
    "he": "בדרכנו אנו משתדלים מאוד לרדת לעומק הבנתם ורגשותיהם של חז\"ל. הניסיון הרב המצטבר של אבא ז\"ל ושלי (80 שנה של לימוד ופרשנות) הוא כלי רב ערך. לא תמיד ניתן להציגו, חלקו \"בלתי שקוף\", אך הוא עומד מאחורי הפרשנות. כפי שהוצג לעיל, הניסיון האישי מסייע ומשפיע במידה רבה על עיצוב תפיסת המציאות. גם הניסיון הלימודי דומה לכך, וכמובן אנו מנסים בכל מאודנו להפריד בין הפרשנות שלנו למציאות שלנו לבין הפרשנות שלנו לכתיבה של חז\"ל.",
-   "en": null,
+   "en": "In our method, we try very hard to plumb the depths of the understanding and feelings of the Sages. The extensive cumulative experience of my late father and myself (80 years of study and interpretation) is a tool of great value. It cannot always be presented; part of it is \"non-transparent,\" yet it stands behind the commentary. As presented above, personal experience assists and influences to a great extent the shaping of one's perception of reality. Study experience is similar to this, and of course we try with all our might to separate our interpretation of our own reality from our interpretation of the writing of the Sages.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 31",
    "he": "עד עכשיו עסקנו בטקסט כתוב כלשהו בכלל, ובטקסט היסטורי בפרט. עיקר הדברים מכוון לטקסט המשפטי וטקסט של סיפור קדום. טקסט של שירה מודרנית או של סיפור מודרני מחייב כלים שונים לחלוטין. במקרים אלו הברית בין הכותב לפרשניו העתידיים ברורה פחות וחופשית יותר, ולא בכך עסקנו.",
-   "en": null,
+   "en": "Until now we have dealt with any written text in general, and with a historical text in particular. The main thrust of our remarks is directed at the legal text and the text of an ancient story. A text of modern poetry or of a modern story requires completely different tools. In these cases, the covenant between the writer and his future interpreters is less clear and freer, and we have not dealt with this.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 32",
    "he": "האם טקסט מקודש מחייב כללי פרשנות שונים? טיעון זה נזרק רבות, ללא מחשבה רבה, בפולמוס בין הלימוד הישיבתי והלימוד המדעי של טקסטים יהודיים. כיהודים דתיים אנו מאמינים שיש טקסטים שנמסרו אלינו מבורא עולם. ייתכן שעל טקסטים אלו (התורה בעיקר) חלים כללי פרשנות שונים במקצת. אם הפרשנות הטקסטולית מבוססת על הברית הבלתי כתובה בין הכותב לפרשן הרי שבספר שמיוחס לבורא עולם ספק אם פרשנות זו חלה. אם הספר נכתב בידי בן אדם אך מושפע או מיוחס לבורא עולם הרי שהברית כבר הופרה. ניתן אפוא גם להניח שיהיו לאותו חיבור חד פעמי כללי פרשנות אחרים, אולי כללי פרשנות שטרם התוודענו להם.",
-   "en": null,
+   "en": "Does a sacred text require different rules of interpretation? This argument is often thrown about, without much thought, in the polemic between yeshiva study and the academic study of Jewish texts. As religious Jews, we believe that there are texts that were handed down to us from the Creator of the world. It is possible that slightly different rules of interpretation apply to these texts (primarily the Torah). If textual interpretation is based on the unwritten covenant between the writer and the interpreter, then in a book attributed to the Creator of the world it is doubtful whether this interpretation applies. If the book was written by a human being but is influenced by or attributed to the Creator of the world, then the covenant has already been broken. One may therefore also assume that this unique work would have other rules of interpretation, perhaps rules of interpretation with which we have not yet become acquainted.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 33",
    "he": "איננו עוסקים בלימוד התורה, אך נעיר שגם אם הספר נכתב ונמסר על ידי בורא עולם הרי שהוא נכתב, התגלגל ונמסר על ידי בני אדם. אנו מכירים את המניפולציות שמבצעים בני אנוש לטקסטים קדומים מקודשים יותר או פחות. ספר כזה חשוף לכל אותן מניפולציות כגון הוספות, תיקונים וכו' וכו', גם אם מקורו באמת אלוקי.",
-   "en": null,
+   "en": "We are not dealing with the study of the Torah, but we will note that even if the book was written and handed down by the Creator of the world, it was written, transmitted, and handed down by human beings. We are familiar with the manipulations that human beings perform on ancient texts that are more or less sacred. Such a book is exposed to all those manipulations, such as additions, corrections, etc., etc., even if its origin is truly divine.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 34",
    "he": "המשנה היא טקסט מקודש ליהודים שומרי מצוות, אבל אין מי שטוען שהטקסט חובר בידי כוח עליון. יש בו תכנים ורעיונות ואולי גם הלכות שניתנו מסיני, אך ברור שאת המשנה ערך (כתב) אדם, ולכן מידת הקדושה והיחס לשמירת מצוות אינם צריכים להשפיע על טיב הפרשנות. הפרשנות צריכה להתעלם מהיחס שלנו למצוות. על הפרשן להטמיע את יחסם של חכמים למצוות, זה הנתון החשוב. באופן אולי מתמיה דווקא חכמים, שבוודאי היו חרדים לדבר ה', מגלים נכונות עקרונית להקלות יותר מאשר הפסיקה בת זמננו. אי אפשר למצוא בדבריהם קו מתמיד של יראת הכרעה, מה שכינינו \"חרדת מצוות\". יחסם למצוות ולהלכות הוא בדרך כלל ענייני. הדברים אמורים כנגד טענות פרשניות הנשמעות בדורנו שלפיהן החוקרים אינם יראי שמיים. כאילו יש הבדל בין פרשנותם של מי שמתעתדים לשמור על הלכות המשנה, לבין מי ששמירת המצוות וההלכות איננה חשובה להם. לדעתנו גורמים אלו משפיעים אולי על המוטיבציה לעסוק בלימוד המשנה, אך אסור שישפיעו על פרשנותה.",
-   "en": null,
+   "en": "The Mishnah is a sacred text for observant Jews, but no one claims that the text was composed by a supreme power. It contains contents and ideas, and perhaps also halakhot given at Sinai, but it is clear that a human being edited (wrote) the Mishnah, and therefore the degree of sanctity and the attitude toward the observance of mitzvot should not influence the nature of the interpretation. The interpretation must ignore our own attitude toward the mitzvot. The interpreter must internalize the Sages' attitude toward the mitzvot; this is the important datum. In a perhaps surprising manner, precisely the Sages, who certainly trembled at the word of the Lord, reveal a principled willingness for leniencies more than contemporary halakhic ruling does. One cannot find in their words a constant line of fear of deciding, what we have termed \"mitzvah anxiety.\" Their attitude toward mitzvot and halakhot is generally matter-of-fact. These words are stated against interpretive claims heard in our generation according to which academic scholars are not God-fearing—as if there were a difference between the interpretation of those who intend to observe the halakhot of the Mishnah and those for whom the observance of the mitzvot and the halakhot is not important. In our opinion, these factors perhaps influence the motivation to engage in the study of the Mishnah, but they must not influence its interpretation.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 35",
    "he": "**הרובד השני – חז\"ל כפרשנים**",
-   "en": null,
+   "en": "**The Second Layer – The Sages as Interpreters**",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 36",
    "he": "הרובד השני הוא חז\"ל עצמם כפרשנים. חז\"ל עצמם היו פרשנים. בניגוד לפרשן מודרני של טקסט קדום הם היו צריכים, כחלק מתפקידם הציבורי, לעסוק גם בפרשנות של טקסטים מקראיים. דנו בכך אגב הדיון במדרשי ההלכה. בספרות חז\"ל עצמה יש דגש רב על תפקידם כפרשני המקרא, כלומר לימוד ההלכה על ידי דרשות. אנו טענו שמדרש ההלכה לא יצר את ההלכות אלא רק עיגן אותן בכתוב, הווה אומר שאותן הלכות לא נלמדו מכללי פרשנות לתורה אלא נבעו משיקול דעתם של חז\"ל. שיקול דעתם הוא צירוף מוסכל של כללים פרשניים ושל תפיסת המציאות כפי שהם הבינו אותה.",
-   "en": null,
-   "notes": {}
+   "en": "The second layer is the Sages themselves as interpreters. The Sages themselves were interpreters. Unlike a modern interpreter of an ancient text, they had to engage, as part of their public role, also in the interpretation of biblical texts. We discussed this in the course of the discussion of the halakhic midrashim. In rabbinic literature itself there is great emphasis on their role as interpreters of Scripture, that is, the derivation of halakhah by means of exegetical derivations (*derashot*). We argued that halakhic midrash did not create the halakhot, but only anchored them in the biblical text; which is to say that those halakhot were not learned from rules of interpretation of the Torah, but stemmed from the discretion of the Sages. Their discretion is an intelligent⚠1 combination of exegetical rules and the perception of reality as they understood it.",
+   "notes": {
+    "1": {
+     "he": "מוסכל",
+     "note": "Spelled מוסכל in the source for מושכל ('intelligent, reasoned')."
+    }
+   }
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 37",
    "he": "הווה אומר שבתהליך עיצוב ההלכה משתתפים א. הטקסט המקראי (על כללי הפרשנות כפי שחז\"ל הבינום), ב. שיקול הדעת המשפטי והחברתי של חכמים, ג. תפיסת המציאות כפי שחז\"ל הבינו אותה.",
-   "en": null,
+   "en": "That is to say, participating in the process of shaping the halakhah are: (a) the biblical text (with the rules of interpretation as the Sages understood them); (b) the legal and social discretion of the Sages; (c) the perception of reality as the Sages understood it.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 38",
    "he": "בבואנו לפרש את החלטות חז\"ל אנו צריכים לפרש גם כיצד הם פירשו את הטקסט הקדום (לפי כללי הפרשנות שלהם), וגם כיצד תפסו את המציאות, ושוב עלינו לנסות להעריך מה הייתה תפיסת המציאות שלהם, ולהשתדל לנטרל את תפיסת המציאות שלנו, עד כמה שאפשר.",
-   "en": null,
+   "en": "When we come to interpret the decisions of the Sages, we must interpret both how they interpreted the ancient text (according to their rules of interpretation) and how they perceived reality; and again we must try to assess what their perception of reality was, and strive to neutralize our own perception of reality as much as possible.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 39",
    "he": "לפי דרכנו, פרשנותם של חז\"ל את דרכי הטקסט המקראי חשובה פחות מאשר הגורמים האחרים, שכן הם לא העזו לסטות מפשט הכתוב אלא כאשר ההלכה כבר הייתה ידועה להם, מאחת הדרכים האחרות. לעיל ניסינו למנות את הגורמים לעיצוב ההלכה של חכמים, זו הפרשנות שלהם למציאות.",
-   "en": null,
+   "en": "According to our approach, the Sages' interpretation of the ways of the biblical text is less important than the other factors, for they did not dare to deviate from the plain meaning of the text unless the halakhah was already known to them from one of the other ways. Above we tried to enumerate the factors in the shaping of the halakhah of the Sages; this is their interpretation of reality.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 40",
    "he": "**פרשנות המשנה כפי שאנו מבינים אותה**",
-   "en": null,
+   "en": "**The Interpretation of the Mishnah as We Understand It**",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 41",
    "he": "הבעיה של הבנת דברי חז\"ל מסתבכת לאור העבודה שהכתיבה שלהם כוללת, באופן מבני, לקונות. דווקא הגורם המעניין אותנו (מדוע הוחלטו והוכרעו מצוות מסוימות) חסר ברוב המסורות והעניינים, וחז\"ל הותירו לנו (אולי הטילו עלינו), פרשני העתיד, להשלים את החסר. מעט מחוסרים אלו הצענו אנו להשלים, ורק ההיסטוריה תשפוט אם ההשלמות שלנו תתקבלנה.",
-   "en": null,
-   "notes": {}
+   "en": "The problem of understanding the words of the Sages becomes more complicated in light of the fact⚠1 that their writing structurally includes lacunae. Precisely the factor that interests us (why certain mitzvot were decided and determined) is missing in most traditions and matters, and the Sages left it to us (perhaps imposed it upon us), the interpreters of the future, to fill in what is missing. A few of these omissions we ourselves have proposed to fill in, and only history will judge whether our completions will be accepted.",
+   "notes": {
+    "1": {
+     "he": "העבודה",
+     "note": "The source reads 'העבודה' ('the work'), a clear typographical error for 'העובדה' ('the fact')."
+    }
+   }
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 42",
    "he": "מרכיב חשוב בפרשנותנו הוא \"כללי הפרשנות\" שבהם השתמשנו. רובם אינם חידוש \"שלנו\", אך חשוב יהיה להגדיר ולהציג אותם לטובת הקוראים.",
-   "en": null,
+   "en": "An important component in our commentary is the \"rules of interpretation\" that we have used. Most of them are not \"our\" innovation, but it will be important to define and present them for the benefit of the readers.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 43",
    "he": "**עצמאות**",
-   "en": null,
+   "en": "**Independence**",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 44",
    "he": "דרך הפרשנות שלנו נשענת ישירות על הטקסט. בפועל אנו מכירים את המשנה דרך מתווכים: התלמוד הבבלי והפרשנות המסורתית. כמובן שאלו הנחו אותנו בחוכמתם, אך אנו רואים עצמנו כרשאים לפרש את המשנה ואת נימוקיהם של חכמים (אלו שני מרכיבים שונים) גם בדרך עצמאית. העובדה שהתלמודים מפרשים בדרך מסוימת משפיעה עלינו, אך איננה מגבילה אותנו. עם זאת, כאשר פירשנו נגד המסורת התלמודית עלינו להסביר מדוע סטו התלמודים מההסבר הנראה בעינינו \"פשוט\" יותר.",
-   "en": null,
+   "en": "Our method of interpretation rests directly on the text. In practice, we know the Mishnah through mediators: the Babylonian Talmud and traditional commentary. Of course these have guided us with their wisdom, but we view ourselves as entitled to interpret the Mishnah and the reasoning of the Sages (these are two different components) in an independent manner as well. The fact that the Talmuds interpret in a certain way influences us, but does not restrict us. Nevertheless, when we have interpreted against the talmudic tradition, we must explain why the Talmuds deviated from the explanation that appears \"simpler\" in our eyes.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 45",
    "he": "רשימת המקבילות או ה\"מתווכים\" שבהם אנו משתמשים רחבה יותר מזו המשמשת בפרשנות המסורתית: תוספתא, ירושלמי ומדרשי ההלכה. בכך כמובן אין חדש, זו דרכו של המחקר התלמודי זה מכבר. ככלל, אם הפרשנות המסורתית היא \"מוטת בבלי\", כלומר מושפעת בעיקר מהתלמוד הבבלי, הרי שהפירוש שלנו \"מוטה ירושלמי\". זאת מתוך ההרגשה הצומחת מהניסיון שהפרשנות שבתלמוד הירושלמי למשנה היא ההמשך הישיר של המשנה, ואילו הפרשנות של המשנה בתלמוד הבבלי כבר משקפת תנאים אחרים ותפיסת מציאות שונה.",
-   "en": null,
+   "en": "The list of parallels or \"mediators\" that we use is broader than that used in traditional commentary: the Tosefta, the Yerushalmi, and the halakhic midrashim. In this, of course, there is nothing new; this has long been the way of talmudic scholarship. As a rule, if traditional commentary is \"Bavli-oriented,\" meaning influenced mainly by the Babylonian Talmud, our commentary is \"Yerushalmi-oriented.\" This stems from the feeling, growing out of experience, that the commentary on the Mishnah in the Jerusalem Talmud is the direct continuation of the Mishnah, whereas the commentary on the Mishnah in the Babylonian Talmud already reflects other conditions and a different perception of reality.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 46",
    "he": "גם הטקסט עצמו עצמאי. אם הוא עולה בקנה אחד עם מסורות מקבילות מה טוב, ואם לא – אין להסס מלראות בו קול חריג המחייב הסבר עצמאי, גם אם חולק על כלל המקבילות.",
-   "en": null,
+   "en": "The text itself is also independent. If it accords with parallel traditions, well and good; and if not—one should not hesitate to see in it an exceptional voice requiring an independent explanation, even if it disagrees with all the parallels.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 47",
    "he": "את הטקסט יש להסביר, ככל האפשר, מתוכו. אין להסבירו כעוסק במקרה בודד ומיוחד, ולא בהכרח על בסיס משפטי מקובל. כך למשל לגבי המרכיב המשפטי של ה\"ייאוש\". בתלמוד הבבלי, ומעט גם בירושלמי, דיני אבדה, גנב וגזלן מבוססים על עקרון הייאוש. הבעל המקורי התייאש מהחפץ, ובכך הוא עבר לרשות המוצא. לא שהוא התייאש בפועל, אלא שאדם נורמטיבי היה מתייאש במקרה כזה (גם אם במקרה הנוכחי הבעל המקורי ממשיך לחפש וצווח שאיננו מתייאש – בבא מציעא פ\"ב, בבא קמא פ\"ט-פ\"י). עקרון הייאוש אכן נזכר במשניות אך רק במקרה מסוים ובודד, ולדעת התלמוד הבבלי הוא המעצב את ההלכה בכל המקרים האחרים. אנו הסברנו את כל המקרים ללא עקרון ייאוש, והסברנו שהייאוש ממלא תפקיד משפטי רק במשניות שבהן הוא נזכר, וממילא משמעו מצומצם. ייאוש הוא רק כשהבעלים הידועים התייאשו בפועל וגילו דעתם זו (בבא קמא פ\"י מ\"ב).",
-   "en": null,
+   "en": "The text must be explained, as far as possible, from within itself. It should not be explained as dealing with an isolated and special case, and not necessarily on an accepted legal basis. Thus, for example, regarding the legal element of *ye'ush* [despair of recovery]. In the Babylonian Talmud, and to a small extent also in the Yerushalmi, the laws of a lost object, a thief, and a robber are based on the principle of *ye'ush*. The original owner despaired of the object, and thereby it passed into the domain of the finder. Not that he despaired in practice, but that a normative person would despair in such a case (even if in the present case the original owner continues to search and cries out that he does not despair – Bava Metzia ch. 2, Bava Kamma chs. 9–10). The principle of *ye'ush* is indeed mentioned in the mishnayot, but only in a specific and isolated case, while according to the Babylonian Talmud it is what shapes the halakhah in all the other cases. We have explained all the cases without the principle of *ye'ush*, and we have explained that *ye'ush* fulfills a legal role only in the mishnayot in which it is mentioned, and consequently its meaning is limited. *Ye'ush* is only when the known owners despaired in practice and revealed this intention of theirs (Bava Kamma 10:2).",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 48",
    "he": "ההלכה של חז\"ל \"קזואיסטית\", כלומר היא זורמת מהמקרה הספציפי לעבר יצירת הכלל. כך מבחינה היסטורית־כרונולוגית, וכך מבחינת הצגתה במשנה. הזרימה מהפרטים אל הכלל איננה חופשית; לא תמיד אכן צעדה המשנה את הצעד המשפטי של ניסוח הכלל, ולעיתים קרובות הכלל הוא רק אוסף הפרטים ומכיל את רוב הפרטים ואיננו כלל משפטי היוצר את ההלכה. כלומר הוא כלל \"דדוקטיבי\" המוסק מאוסף המקרים, ולא כלל אינדוקטיבי. לעיתים יש במקורות הסבר משפטי לכלל, אך הוא מכיל רק חלק קטן מהמקרים. כך לגבי הייאוש שציינו, וכן הכלל שבשבת אין להטמין במה שיוצר חום. כלל זה מובא בתלמוד, אך אין הכלל מסביר את ההלכה בכל המקרים האחרים הנזכרים במשנה. כלל זה הוא רק הסבר לאחד הפרטים, ורשימת החפצים שבהם אסור להטמין גדולה יותר. לכן איננו תמהים מדוע אסרו לטמון במלח, הרי הוא איננו יוצר חום.{fn 472: אנו מודים לפרופ' שפרכר ז\"ל שהציג בפנינו את הקושי.} בשני הסעיפים האחרונים עסקנו לעיל.",
-   "en": null,
-   "notes": {}
+   "en": "The halakhah of the Sages is \"casuistic,\" meaning that it flows from the specific case toward the creation of the rule. This is so from a historical-chronological standpoint, and so too in terms of its presentation in the Mishnah. The flow from the particulars to the rule is not free; the Mishnah did not always take the legal step of formulating the rule, and often the rule is merely a collection of the particulars and contains most of the particulars, and is not a legal rule that creates the halakhah. That is to say, it is a \"deductive\" rule inferred from the collection of cases, and not an inductive rule.⚠1 Sometimes there is in the sources a legal explanation for a rule, but it encompasses only a small part of the cases. So it is regarding the *ye'ush* that we noted, and likewise the rule that on Shabbat one may not insulate [food] in something that generates heat. This rule is cited in the Talmud, but the rule does not explain the halakhah in all the other cases mentioned in the Mishnah. This rule is only an explanation for one of the particulars, and the list of substances in which it is forbidden to insulate is larger. Therefore we do not wonder why they forbade insulating in salt, seeing that it does not generate heat.{fn 472: We thank the late Prof. Sprecher, who presented this difficulty to us.} With the last two points we have dealt above.",
+   "notes": {
+    "1": {
+     "he": "כלומר הוא כלל \"דדוקטיבי\" המוסק מאוסף המקרים, ולא כלל אינדוקטיבי.",
+     "note": "In standard philosophical usage, inferring a general rule from a collection of particular cases is \"inductive\" and deriving particulars from a general rule is \"deductive\"; the authors have the two terms reversed."
+    }
+   }
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 49",
    "he": "נמצאנו למדים שהיו שתי גישות בדבר היכולת לעבור מהמקרה הקזואיסטי לכלל. ברוב ההלכות ננקטה דרך אחת (היסק הכלל מהדוגמאות התקדימיות), והייתה גישה אחרת שהסקת כללים כזאת איננה ניתנת לביצוע.",
-   "en": null,
+   "en": "We thus learn that there were two approaches regarding the ability to move from the casuistic case to the rule. In most halakhot one way was taken (inferring the rule from the precedential examples), while there was another approach that such an inference of rules cannot be carried out.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 50",
    "he": "כלל פרשני נוסף הוא הריבוד הכרונולוגי. יש להיזהר מלהסביר את המשנה על סמך מונחים ותפיסות שצמחו מאוחר יותר. לפיכך כל רעיון משפטי מחייב בירור מתי ובאיזו סביבה נוצר.",
-   "en": null,
+   "en": "Anotherexegetical rule is chronological stratification. One must beware of explaining the Mishnah on the basis of terms and conceptions that grew later. Therefore every legal idea requires clarification of when and in what environment it was created.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 51",
    "he": "התפתחות ההלכה – התפתחות ההלכה היא רעיון נפיץ ומטריד, אך אי הנוחות היא דמיונית בלבד. ברור שהייתה התפתחות בהלכה, והא ראיה אותם מקומות שבהם נקבע \"חזרו ונמנו\", \"חזרו ואמרו\", \"זו משנה ראשונה\" וכן הלאה. דוגמה יפה היא תוספתא, שבת פי\"ד ה\"א העוסקת בדיני מוקצה ומסבירה כיצד עוצב הכלל:",
-   "en": null,
+   "en": "The development of the halakhah – The development of the halakhah is an explosive and troubling idea, but the discomfort is merely imaginary. It is clear that there was development in the halakhah, and the proof of this is those places where it is stated \"they went back and voted,\" \"they went back and said,\" \"this is the first mishnah,\" and so forth. A fine example is Tosefta Shabbat 14:1, which deals with the laws of *muktzeh* and explains how the rule was shaped:",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 52",
    "he": "א. בראשונה היו אומרים שלשה כלים ניטלין בשבת, מקצוע של דבילה, וזומא לסטרון של קדירה, וסכין קטנה שעל גבי שלחן. ב. חזרו להיות מוסיפין והולכין, עד שאמרו כל הכלים ניטלין בשבת חוץ מן המסר הגדול, ויתד של מחרישה. רבן שמעון בן גמליאל אומר, אף האיגן של ספינה. רבי יוסה אומר אף צפורן גדולה. רבי נחמיה אומר אפילו טלית, אפילו תרוד, ג. אין ניטלין אלא לצורך. רבי לעזר אומר בית שמיי אומרים אין ניטלין אלא לצורך, ובית הלל אומרים לצורך ושלא לצורך.",
-   "en": null,
+   "en": "\"a. At first they used to say: Three utensils may be handled on Shabbat: a fig-cake knife, and a pot ladle (*zoma listron*), and a small knife that is on the table. b. They went back and kept adding more and more, until they said: All utensils may be handled on Shabbat except for the large saw and the plowshare. Rabban Simeon ben Gamaliel says: Also the anchor of a ship. R. Yose says: Also a large stylus [or: nail]. R. Nehemiah says: Even a cloak, even a spoon, c. may not be handled except for a need. R. Lazar says: Beit Shammai say: They may not be handled except for a need, and Beit Hillel say: Both for a need and not for a need.\"",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 53",
    "he": "המחלוקת הרעיונית היא לא האם הייתה התפתחות אלא עד כמה חלו בהלכה התפתחויות, ומי רשאי להמשיך את אותה התפתחות. אנו איננו עוסקים כמובן בשאלה האם אנשי דורנו (חכמי דורנו) רשאים להמשיך לפתח את ההלכה. די לנו בכך שבתקופת המשנה ההלכה הייתה בשלבי עיצוב, היו מסורות רבות אך הן היו במצב נזיל יותר. אנו מניחים שבדרך כלל חלה התפתחות, ומנסים לחפש אותה. אם אנו מוצאים עדויות לה נציג אותן, ואם אין עדויות ברורות לכך (וכך ברוב המקרים) נמנע מלדון בהתפתחות התאורטית. אפשטיין, גולדברג וחוקרים רבים בעקבותיהם חיפשו ומצאו את התפתחות ההלכה מתוך משפטי המשנה, בסדר הכתיבה. כבר רמזנו לכך לעיל. אנו תרים אחרי ראיות טובות וברורות יותר. מובן שתפיסתנו הפרשנית־היסטורית בדבר התפתחות ההלכה אסור לה לעצב את הבנת המשנה, אם אין במקורות ראיות לכך, אחרת נימצא מפרשים את המשנה על סמך תפיסות מוקדמות שלנו (פרשנות שלנו את המציאות המוקדמת). השתדלנו להיות הוגנים ולהציג את הראיות, והקורא ישפוט.",
-   "en": null,
+   "en": "The ideological dispute is not whether there was development, but to what extent developments occurred in the halakhah, and who is entitled to continue that development. We, of course, do not deal with the question whether the people of our generation (the sages of our generation) are entitled to continue developing the halakhah. It suffices for us that in the period of the Mishnah the halakhah was in stages of formation; there were many traditions, but they were in a more fluid state. We assume that as a rule development occurred, and we try to look for it. If we find evidence for it we will present it, and if there is no clear evidence for this (as is the case in most instances) we will refrain from discussing theoretical development. Epstein, Goldberg, and many scholars following them sought and found the development of the halakhah from within the sentences of the Mishnah, in the order of writing. We have already alluded to this above. We search for better and clearer proofs. Naturally, our exegetical-historical conception regarding the development of the halakhah must not shape our understanding of the Mishnah if there is no evidence for this in the sources; otherwise we will find ourselves interpreting the Mishnah on the basis of our preconceptions (our interpretation of the early reality). We have endeavored to be fair and to present the evidence, and the reader will judge.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 54",
    "he": "**הטקסט**",
-   "en": null,
+   "en": "**The Text**",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 55",
    "he": "בחרנו בכתב יד קופמן, שהוא עד הנוסח הטוב ביותר שיש בידינו למשנה. כתב היד הוא ארץ־ישראלי, ושימר רבות ממסורת הכתיב הארץ־ישראלית. לצידו העמדנו את דפוס נפולי, שהוא הדפוס הראשון של המשנה, כמייצג את מסורת הלימוד המסורתית. דפוס זה משובח מדפוס וילנא הנפוץ. במהדורת וילנא נפלו שגיאות ויש בה תיקוני נוסח, שכן מעתיק דפוס זה הרשה לעצמו לתקן את הכתיב ולעיתים שינה במשנה מדעתו. התלבטנו רבות אם להכין ולהציג טקסט מדעי הכולל חילופי נוסח של המשנה. היעדרו של טקסט ביקורתי של המשנה הוא בבחינת הזנחה ופשע שעולם המדע ועולם הישיבות מתחלקים בו בשווה. שני מוסדות חשובים הציבו לעצמם מטרה להכין טקסט של המשנה מלווה בחילופי הנוסחאות: מכון המשנה באוניברסיטה העברית שוקד כבר **שלושה דורות** על המפעל! נאספו אלפי קטעים, אך טרם פורסמה אף לא משנה אחת. חוקרים השתמשו, כמובן, באוצר שנאסף, ונסתפק בהזכרת ששה עבודות דוקטור ועבודות לתואר שני: משנת עבודה זרה של רוזנטל, רוזנברג הציע את טקסט מסכת יומא, פינצ'ובר את מסכת שקלים, מסכת סוכה שבה עסק פוקס.{fn 473: ראו פוקס, סוכה; רוזנטל, עבודה זרה.} פורסטנברג פירסם טקסט של טהרות ושל מסכת ידים.{fn 474: פורסטנברג, טהרות, פורסטנברג, נטילת ידים.} מיטשם את מסכת נידה. במקביל, מכון הש\"ס השלם מכין מהדורה של התלמוד כולל משנה.{fn 475: אין זה מקרה שהאקדמיה חותרת למהדורה של המשנה כיצירה עצמאית, ועולם הישיבות המסורתי רואה במשנה חלק מהתלמוד. זה המשך יוצא דופן של השוני שבין מסורת הלימוד הארץ־ישראלית ודרך הלימוד המסורתית שמקורה ביהדות בבל.} מכון זה הסתפק במספר מצומצם של כתבי יד והשקיע פחות מאמץ באיתור קטעי גניזה, אך הספיק להוציא עד עתה שלושה עשר כרכים ולהכין טיוטה של כל הש\"ס. הפולמוס על טיב העבודה של שני המכונים הוא חלק מקנאת הסופרים, שהיא כידוע גם \"מרבה חכמה\".",
-   "en": null,
+   "en": "We have chosen MS Kaufmann, which is the best textual witness that we possess for the Mishnah. The manuscript is from Eretz Yisrael, and it preserved much of the Eretz Yisrael orthographic tradition. Alongside it we have placed the Naples edition, which is the first printed edition of the Mishnah, as representing the traditional tradition of study. This printed edition is superior to the common Vilna edition. In the Vilna edition errors crept in and there are textual emendations in it, for the copyist of this edition allowed himself to correct the spelling and at times altered the Mishnah on his own initiative. We deliberated greatly whether to prepare and present a scientific text that includes variant readings of the Mishnah. The absence of a critical text of the Mishnah amounts to neglect and a crime in which the academic world and the yeshiva world share equally. Two important institutions set themselves the goal of preparing a text of the Mishnah accompanied by the variant readings: the Mishnah Institute at the Hebrew University has been laboring now for **three generations** on the project! Thousands of fragments have been collected, yet not even a single mishnah has been published so far. Scholars have, of course, made use of the treasure that was gathered, and we will suffice with mentioning six doctoral dissertations and master's theses: the Mishnah of Avodah Zarah by Rosenthal; Rosenberg proposed the text of Tractate Yoma; Pinchover, Tractate Shekalim; Tractate Sukkah, with which Fox dealt.{fn 473: See Fox, *Sukkah*; Rosenthal, *Avodah Zarah*.} Furstenberg published a text of Taharot and of Tractate Yadayim;{fn 474: Furstenberg, *Taharot*; Furstenberg, *Netilat Yadayim*.} Meacham, Tractate Niddah. In parallel, the Institute for the Complete Israeli Talmud [Makhon ha-Shas ha-Shalem] is preparing an edition of the Talmud including the Mishnah.{fn 475: It is no coincidence that academia strives for an edition of the Mishnah as an independent work, while the traditional yeshiva world sees the Mishnah as part of the Talmud. This is an extraordinary continuation of the difference between the Eretz Yisrael tradition of study and the traditional way of study whose origin is in Babylonian Jewry.} This institute sufficed with a limited number of manuscripts and invested less effort in locating Genizah fragments, but it has managed to publish thirteen volumes thus far and to prepare a draft of the entire Talmud. The polemic over the quality of the work of the two institutes is part of the \"jealousy of scholars,\" which, as is well known, also \"increases wisdom\" [Bava Batra 21a].",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 56",
    "he": "מתחילה תכננו להציג טקסט מדעי של המשנה לפי טיוטות מכון הש\"ס השלם על בסיס כתב יד קופמן.{fn 476: טקסט היסוד במכון הש\"ס הוא דפוס וילנא.} הכנו טקסט של מסכת מגילה, והתלבטנו אם להמשיך בדרך זו. המאמץ הנדרש רב, והוא בבחינת בזבוז זמן, שכן שני המוסדות אמורים להוציא, בסופו של התהליך, מהדורות שלמות של טקסט ביקורתי. יתר על כן, למדנו שהתועלת של טקסט מדעי לבירור תוכן המשנה מועט. אנו הצבנו לעצמנו, כמטרה עיקרית, להבין את המשנה ורקעה, והטקסט הביקורתי המלא תורם לכך רק מעט. על כן הסתפקנו בלימוד המשנה עם כל כתבי היד שבמכון הש\"ס השלם, ובמהלך הדיון הצגנו רק חילופי נוסח שהם לדעתנו חשובים לבירור תוכן המשנה, אך לא עסקנו בבירור הטקסט לגופו. אנו משוכנעים שיש חשיבות לבירור מלא של הטקסט, חשיבות ללימוד הלשון והכתיב, ובעקיפין כמובן גם לבירור התוכן. אך אנו צמצמנו את מטרתנו וויתרנו על פן זה, והותרנו אותו לאנשי מקצוע בתחום חילופי הנוסח.",
-   "en": null,
+   "en": "Initially we planned to present a scientific text of the Mishnah according to the drafts of the Institute for the Complete Israeli Talmud on the basis of MS Kaufmann.{fn 476: The base text at the Institute for the Complete Israeli Talmud is the Vilna edition.} We prepared a text of Tractate Megillah, and we deliberated whether to continue in this way. The required effort is great, and it amounts to a waste of time, since both institutions are supposed to publish, at the end of the process, complete editions of a critical text. Moreover, we learned that the benefit of a scientific text for clarifying the content of the Mishnah is small. We set for ourselves, as a primary goal, to understand the Mishnah and its background, and the full critical text contributes only little to this. Therefore we sufficed with studying the Mishnah with all the manuscripts at the Institute for the Complete Israeli Talmud, and in the course of the discussion we presented only variant readings that in our opinion are important for clarifying the content of the Mishnah, without dealing with establishing the text for its own sake. We are convinced that there is importance to a full clarification of the text, importance for the study of the language and the orthography, and indirectly, of course, also for clarifying the content. However, we narrowed our goal and relinquished this aspect, leaving it to professionals in the field of variant readings.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 57",
    "he": "באדיבותו הרבה של הרב יהושע הוטנר, מנהל מכון הש\"ס השלם, השתמשנו בטיוטות שהכינו חוקרי המכון. אין בפינו מילים להודות לרב הוטנר ולצוות המכון על עזרתם שניתנה לשם שמיים ולהאדרת התורה. את הידיעות החשובות לנו הצגנו, כאמור, בגוף הדיון.",
-   "en": null,
+   "en": "Through the great kindness of Rabbi Joshua Hutner, director of the Institute for the Complete Israeli Talmud, we made use of the drafts prepared by the researchers of the institute. We have no words to thank Rabbi Hutner and the staff of the institute for their help, which was given for the sake of Heaven and for the glorification of the Torah. The information important to us we have presented, as stated, in the body of the discussion.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 58",
    "he": "**הערות טכניות**",
-   "en": null,
+   "en": "**Technical Notes**",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 59",
    "he": "על הדף הוצגו צילום של כתב יד קופמן ותעתיק של דפוס נפולי, הדפוס הראשון של המשנה שיצא לאור בשנת רנ\"ב עם פירושו המופלא של רמב\"ם. דרך הצגה זו היא בעקבותיו של מורנו אברהם גולדברג, שכך הציג את פירושיו למסכתות עירובין ושבת.",
-   "en": null,
+   "en": "On the page we have presented a photograph of MS Kaufmann and a transcription of the Naples edition, the first printed edition of the Mishnah, which was published in the year 5252 [1492] with the marvelous commentary of Maimonides. This manner of presentation follows our teacher Abraham Goldberg, who thus presented his commentaries on Tractates Eruvin and Shabbat.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 60",
    "he": "בבואנו לפרש ציטטנו את משנתנו כפי שהיא בכתב יד קופמן; בבואנו לצטט משנה אחרת ציטטנו מכתב יד קופמן או מדפוס וילנא המקובל, ואם היו לנו הערות טקסטואליות אלו סומנו במקומן.",
-   "en": null,
+   "en": "When coming to comment, we quoted our mishnah as it appears in MS Kaufmann; when coming to quote another mishnah, we quoted from MS Kaufmann or from the standard Vilna edition, and if we had textual notes, these were marked in their place.",
    "notes": {}
   },
   {
    "ref": "Mishnat Eretz Yisrael, Preface, The Method of Mishnat Eretz Yisrael Commentary 61",
    "he": "תוספתא צוטטה לפי דפוס ליברמן (כתב יד וינה). לסדרים קודשים, טהרות וחלק מסדר נזיקין אין מהדורה של ליברמן, לכן ציטטנו לפי כתב יד ערפורט והוספנו את מספרי העמודים. הירושלמי צוטט לפי מהדורת ירושלים המכונה \"מהדורת זוסמן\" (ירושלים תשס\"א). יתר הספרות המדרשית צוטטה לפי המהדורות המקובלות, ובמקום שיש מהדורה מדעית נוספו מספרי העמודים.",
-   "en": null,
+   "en": "The Tosefta was quoted according to the Lieberman edition (MS Vienna). For the Orders of Kodashim, Taharot, and part of the Order of Nezikin there is no Lieberman edition; therefore we quoted according to MS Erfurt [in the Zuckermandel edition] and added the page numbers. The Yerushalmi was quoted according to the Jerusalem edition known as the \"Sussmann edition\" (Jerusalem 5761 [2001]). The rest of the midrashic literature was quoted according to the standard editions, and where there is a scientific edition the page numbers were added.",
    "notes": {}
   }
  ]

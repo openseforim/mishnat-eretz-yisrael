@@ -7,10 +7,10 @@
   "short_title": "*Mishnat Eretz Yisrael*",
   "title_he": "משנת ארץ ישראל",
   "author": "Shmuel Safrai and Ze'ev Safrai, with Chana Safrai",
-  "status_label": "In progress · 24 tractate introductions and most of the general Preface",
+  "status_label": "Complete · 24 tractate introductions and the general Preface",
   "start": "berakhot.html",
   "start_label": "the introduction to Berakhot",
-  "summary": "The introductions of a modern commentary that reads the Mishnah against the history and realia of the Land of Israel, with an English translation paragraph by paragraph.",
+  "summary": "The tractate introductions and the general Preface of a modern commentary that reads the Mishnah against the history and realia of the Land of Israel, with an English translation paragraph by paragraph.",
   "base_edition": {
     "label": "Mishnat Eretz Yisrael (2008–2020), CC BY versions, via Sefaria",
     "scan_url": "https://www.sefaria.org/texts/Mishnah/Modern%20Commentary%20on%20Mishnah/Mishnat%20Eretz%20Yisrael"

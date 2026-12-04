@@ -387,7 +387,7 @@ def index_page(pages, stats, nrows, nnotes, plist, pstats):
     page = HEAD.format(title="Mishnat Eretz Yisrael, the tractate introductions: Hebrew and English") + f"""<header class="home">
 <p class="title-he" lang="he" dir="rtl">משנת ארץ ישראל · מבואות למסכתות</p>
 <h1><i>Mishnat Eretz Yisrael</i>: The Tractate Introductions</h1>
-<p class="sub">Shmuel Safrai and Ze'ev Safrai, with Chana Safrai: the introductions to their commentary on the Mishnah, with an English translation</p>
+<p class="sub">Shmuel Safrai and Ze'ev Safrai, with Chana Safrai: the introductions to their commentary on the Mishnah and its general Preface, with an English translation</p>
 </header>
 <article>
 {contents}
@@ -400,7 +400,8 @@ against the textual witnesses of the Mishnah. Each volume opens with the authors
 the tractate: its subject, its place in the history of halakhah, the sages named in it, its order and its manuscripts.
 This edition gives those introductions in Hebrew and English. Most forewords give only thanks and the history of the
 project, and are left out; the forewords of Demai, Ma'aserot, Ketubot and Niddah, which also discuss the tractate, are
-given in full.</p>
+given in full. The general Preface (Alon Shevut, 2023), by Ze'ev Safrai, is a book-length essay on how the Mishnah
+was formed, edited and studied, and on the method of the commentary; it is given in its 13 sections.</p>
 
 <h2>Method</h2>
 <ul>
@@ -432,12 +433,13 @@ def work_json(pages, stats, plist, pstats):
          "short_title": "*Mishnat Eretz Yisrael*",
          "title_he": "משנת ארץ ישראל",
          "author": "Shmuel Safrai and Ze'ev Safrai, with Chana Safrai",
-         "status_label": (f"In progress · {nfull} tractate introductions" +
-                          (" and the general Preface" if len(plist) == len(PREFACE) and
-                           all(d == t for d, t in pstats.values()) else
-                           " and most of the general Preface" if plist else "")),
+         "status_label": (f"Complete · {nfull} tractate introductions and the general Preface"
+                          if nfull == len(pages) and len(plist) == len(PREFACE) and
+                          all(d == t for d, t in pstats.values()) else
+                          f"In progress · {nfull} tractate introductions" +
+                          (" and most of the general Preface" if plist else "")),
          "start": f"{pages[0][0]}.html", "start_label": f"the introduction to {pages[0][1]}",
-         "summary": "The introductions of a modern commentary that reads the Mishnah against the history and realia of the Land of Israel, with an English translation paragraph by paragraph.",
+         "summary": "The tractate introductions and the general Preface of a modern commentary that reads the Mishnah against the history and realia of the Land of Israel, with an English translation paragraph by paragraph.",
          "base_edition": {"label": "Mishnat Eretz Yisrael (2008–2020), CC BY versions, via Sefaria",
                           "scan_url": "https://www.sefaria.org/texts/Mishnah/Modern%20Commentary%20on%20Mishnah/Mishnat%20Eretz%20Yisrael"},
          "method": "Paragraph-aligned Hebrew and English; the authors' footnotes kept; doubtful references marked.",
