@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "slug": "mishnat-eretz-yisrael",
+  "order": 38,
+  "kind": "translation",
+  "title": "*Mishnat Eretz Yisrael*, the Tractate Introductions",
+  "short_title": "*Mishnat Eretz Yisrael*",
+  "title_he": "משנת ארץ ישראל",
+  "author": "Shmuel Safrai and Ze'ev Safrai, with Chana Safrai",
+  "status_label": "In progress · 18 tractate introductions",
+  "start": "berakhot.html",
+  "start_label": "the introduction to Berakhot",
+  "summary": "The introductions of a modern commentary that reads the Mishnah against the history and realia of the Land of Israel, with an English translation paragraph by paragraph.",
+  "base_edition": {
+    "label": "Mishnat Eretz Yisrael (2008–2020), CC BY versions, via Sefaria",
+    "scan_url": "https://www.sefaria.org/texts/Mishnah/Modern%20Commentary%20on%20Mishnah/Mishnat%20Eretz%20Yisrael"
+  },
+  "method": "Paragraph-aligned Hebrew and English; the authors' footnotes kept; doubtful references marked.",
+  "cite": "Shmuel Safrai and Ze'ev Safrai, *Mishnat Eretz Yisrael*: the tractate introductions, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
+  "url": "https://openseforim.org/mishnat-eretz-yisrael/",
+  "repo": "https://github.com/openseforim/mishnat-eretz-yisrael",
+  "source_lang": "he",
+  "licence": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

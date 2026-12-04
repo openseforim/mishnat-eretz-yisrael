@@ -1,0 +1,362 @@
+{
+ "unit": "challah-introduction",
+ "kind": "tractate-introduction",
+ "tractate": "Challah",
+ "section_en": "Preface",
+ "section_he": "מבוא",
+ "title": "Mishnat Eretz Yisrael on Mishnah Challah",
+ "heTitle": "משנת ארץ ישראל על משנה חלה",
+ "versionTitle": "Mishnat Eretz Yisrael, Seder Zeraim, Tel Aviv, 2008-2016",
+ "license": "CC-BY",
+ "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002609942/NLI",
+ "gs_path": "gs://sefaria-export/json/Mishnah/Modern Commentary on Mishnah/Mishnat Eretz Yisrael/Seder Zeraim/Mishnat Eretz Yisrael on Mishnah Challah/Hebrew/Mishnat Eretz Yisrael, Seder Zeraim, Tel Aviv, 2008-2016.json",
+ "translation_models": [
+  "google/gemini-4-argon"
+ ],
+ "segments_translated": 52,
+ "segments_total": 52,
+ "translation_note": "Machine translation (OpenRouter), not reviewed. Source CC-BY (Sefaria).",
+ "segments": [
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:1",
+   "he": "**מקראות**",
+   "en": "**Scriptural Verses**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:2",
+   "he": "במדבר טו יז-כא",
+   "en": "Num 15:17–21",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:3",
+   "he": "(יז) וידבר ה' אל משה לאמר:",
+   "en": "(17) And the Lord spoke to Moses, saying:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:4",
+   "he": "(יח) דבר אל בני ישראל ואמרת אלהם בבאכם אל הארץ אשר אני מביא אתכם שמה:",
+   "en": "(18) Speak to the children of Israel, and say to them: When you come into the land to which I bring you,",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:5",
+   "he": "(יט) והיה באכלכם מלחם הארץ תרימו תרומה לה':",
+   "en": "(19) it shall be, when you eat of the bread of the land, you shall set apart a gift (terumah) to the Lord:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:6",
+   "he": "(כ) ראשית ערִסֹתֵכם חלה תרימו תרומה כתרומת גֹרן כן תרימו אתה:",
+   "en": "(20) Of the first of your dough you shall set apart a loaf (ḥallah) for a gift; as the gift of the threshing-floor, so shall you set it apart.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:7",
+   "he": "(כא) מראשית ערִסֹתיכם תתנו לה' תרומה לדֹרֹתיכם:",
+   "en": "(21) Of the first of your dough you shall give to the Lord a gift throughout your generations.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:8",
+   "he": "יחזקאל כ מ",
+   "en": "Ezek 20:40",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:9",
+   "he": "כי בהר קדשי בהר מרום ישראל נאם אדני ה' שם יעבדֻני כל בית ישראל כֻלֹה בארץ שם ארצם ושם אדרוש את תרומתיכם ואת ראשית משאותיכם בכל קדשיכם:",
+   "en": "For on My holy mountain, on the mountain height of Israel, declares the Lord God, there shall all the house of Israel, all of them, serve Me in the land; there will I accept them, and there will I require your contributions (terumoteikhem), and the first of your gifts, with all your holy things.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:10",
+   "he": "יחזקאל מד ל",
+   "en": "Ezek 44:30",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:11",
+   "he": "וראשית כל בכורי כל וכל תרומת כל מכל תרומֹתיכם לכהנים יהיה וראשית עריסותיכם תתנו לכהן להניח ברכה אל ביתך:",
+   "en": "And the first of all the firstfruits of all things, and every contribution of all, of all your contributions, shall be for the priests; you shall also give to the priest the first of your dough, to cause a blessing to rest on your house.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:12",
+   "he": "נחמיה י לה-מ",
+   "en": "Neh 10:35–40",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:13",
+   "he": "(לה) והגורלות הפלנו על קרבן העצים הכהנים הלוים והעם להביא לבית אלהינו לבית אבתינו לעתים מזֻמנים שנה בשנה לבער על מזבח ה' אלהינו ככתוב בתורה:",
+   "en": "(35) And we cast lots, the priests, the Levites, and the people, for the wood-offering, to bring it into the house of our God, according to our fathers' houses, at appointed times year by year, to burn upon the altar of the Lord our God, as it is written in the Torah;",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:14",
+   "he": "(לו) ולהביא את בכורי אדמתנו ובכורי כל פרי כל עץ שנה בשנה לבית ה':",
+   "en": "(36) and to bring the firstfruits of our ground, and the firstfruits of all fruit of every tree, year by year, to the house of the Lord;",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:15",
+   "he": "(לז) ואת בכֹרות בנינו ובהמתינו ככתוב בתורה ואת בכורי בקרינו וצאנינו להביא לבית אלהינו לכהנים המשרתים בבית אלהינו:",
+   "en": "(37) also the firstborn of our sons, and of our cattle, as it is written in the Torah, and the firstlings of our herds and of our flocks, to bring to the house of our God, to the priests who minister in the house of our God;",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:16",
+   "he": "(לח) ואת ראשית עריסֹתינו ותרומֹתינו ופרי כל עץ תירוש ויצהר נביא לכהנים אל לשכות בית אלהינו ומעשר אדמתנו ללוים והם הלוים המעשרים בכל ערי עבֹדתנו:",
+   "en": "(38) and that we should bring the first of our dough, and our contributions, and the fruit of every tree, wine and oil, to the priests, to the chambers of the house of our God; and the tithes of our ground to the Levites; for they, the Levites, take the tithes in all the cities of our tillage.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:17",
+   "he": "(לט) והיה הכהן בן אהרן עם הלוים בעשר הלוים והלוים יעלו את מעשר המעשר לבית אלהינו אל הלשכות לבית האוצר:",
+   "en": "(39) And the priest the son of Aaron shall be with the Levites, when the Levites take tithes; and the Levites shall bring up the tithe of the tithes to the house of our God, to the chambers, into the treasure-house.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 1:18",
+   "he": "(מ) כי אל הלשכות יביאו בני ישראל ובני הלוי את תרומת הדגן התירוש והיצהר ושם כלי המקדש והכהנים המשרתים והשוערים והמשֹררים ולא נעזב את בית אלהינו:",
+   "en": "(40) For the children of Israel and the children of Levi shall bring the contribution of the grain, of the wine, and of the oil, to the chambers, where are the vessels of the sanctuary, and the priests who minister, and the gatekeepers, and the singers; and we will not forsake the house of our God.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:1",
+   "he": "**מבוא**",
+   "en": "**Introduction**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:2",
+   "he": "פרשת חלה מנויה בין מצוות הכהונה ומכונה \"ראשית עריסתיכם\". המונח התפרש כחובה להפריש מהבצק המיועד ללחם. בבמדבר טו יט-כ מדובר במפורש על לחם וחלה, ומכאן הסיקו חכמים שהחובה חלה רק על מאפה שהוא לחם וכעין לחם, כלומר כשחומר הגלם הוא דגנים והמאפה הוא לחם רגיל, ולא על לחמים שהם כעין עוגה (פ\"א מ\"ג), ומצד שני נפטרו מיני מאפה שלא נועדו לאכילה כלחם. התורה מצווה לתת את ה\"ראשית\" לכוהנים, וגם בספר יחזקאל מד מודגשת הנתינה לכוהנים, ואפשר להבין שמדובר בכוהנים הפזורים ברחבי הארץ. ברם, ביחזקאל כ מוסבת המצווה לנתינה לבית ה' בירושלים: \"כי בהר קדשי בהר מרום ישראל... ושם אדרוש את תרומתיכם\". גם בספר נחמיה מופיעה מצוות ראשית העריסה בהקשר לתמיכה בכוהני ירושלים. מבחינה מעשית אם מדובר בהפרשה מהבצק או מהלחם האפוי הרי שאי אפשר להגביל את הנתינה לירושלים בלבד, שכן יש לתת את החלה לכוהן סמוך לזמן האפייה, אחרת תאבד את ערכה. נמצאנו למדים שגם בספר יחזקאל וגם ספר נחמיה מדברים לקהל ירושלים, או שמצוות חלה נגררת אגב מצוות הכוהנים האחרות.",
+   "en": "The section of ḥallah is counted among the priestly mitzvot and is termed \"the first of your dough\" [Num 15:20]. The term was interpreted as an obligation to separate [a portion] from the dough intended for bread. In Num 15:19–20 it speaks explicitly of bread and ḥallah, and from here the Sages concluded that the obligation applies only to a baked product that is bread or bread-like, that is, when the raw material is grain and the baked product is regular bread, and not to breads that are cake-like (1:3), and on the other hand, kinds of baked goods that were not intended to be eaten as bread were exempted. The Torah commands giving the \"first\" to the priests, and in the book of Ezekiel 44 giving to the priests is also emphasized, and one can understand that it speaks of priests scattered throughout the land. However, in Ezekiel 20 the mitzvah is referred to giving to the house of the Lord in Jerusalem: \"For on My holy mountain, on the mountain height of Israel... and there will I require your contributions\" [Ezek 20:40]. In the book of Nehemiah too, the mitzvah of the first of the dough appears in the context of supporting the priests of Jerusalem. From a practical standpoint, if it speaks of separation from the dough or from the baked bread, then it is impossible to restrict the giving to Jerusalem alone, since one must give the ḥallah to a priest close to the time of baking, otherwise it will lose its value. Thus we learn that both the book of Ezekiel and the book of Nehemiah are speaking to the community of Jerusalem, or that the mitzvah of ḥallah is drawn along incidentally with the other priestly mitzvot.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:3",
+   "he": "פילון (על החוקים 131) מציג את מצוות חלה (πέμμα – pemma) כמצווה הראשונה מבין מתנות הכוהנים, וגם הוא מדגיש שמדובר בהפרשת חלק מהלחם הפשוט, ומשמע מדבריו שהנתינה היא של אוכל מוכן. לעומת זאת יוספוס (קד', ד 151) מתנסח באופן כללי יותר שהמצווה מוטלת על האופים תבואה.",
+   "en": "Philo (*On the Special Laws* 131) ⚠1 presents the mitzvah of ḥallah (πέμμα – *pemma*) as the first mitzvah among the priestly gifts, and he too emphasizes that it speaks of separating a portion from simple bread, and it is implied from his words that the giving is of prepared food. By contrast, Josephus (*Antiquities* 4.151) ⚠2 formulates more generally that the mitzvah is incumbent upon those who bake grain.",
+   "notes": {
+    "1": {
+     "he": "על החוקים 131",
+     "note": "Book number omitted; the reference is to Philo, De Specialibus Legibus (On the Special Laws) 1.131–134."
+    },
+    "2": {
+     "he": "קד', ד 151",
+     "note": "In Josephus, Antiquities 4.151 deals with the Midianite women; the law of ḥallah (for those who bake grain) is in Antiquities 4.71."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:4",
+   "he": "מספר במדבר אפשר היה להסיק שהמצווה חלה רק על תבואות הארץ, והיא מצטרפת, אפוא, למצוות התלויות בארץ. אפשר היה ללמוד זאת מכך שנאמר \"בבאכם אל הארץ אשר אני מביא אתכם שמה, והיה באכלכם מלחם הארץ...\", אלא שכפי שראינו בנספח למסכת שביעית הגדרה זו \"בבֹאכם אל הארץ\" פורשה או נדרשה בדרכים שונות, ולא רק כהגדרה של חלות המצווה. בספרות החיצונית איננו שומעים שהמצווה חלה דווקא בארץ, וגם בכך עסקנו בנספח למסכת שביעית. מספרות חז\"ל משתמע בפשטות שגם במצוות חלה חייבים רק בארץ, ועם זאת שונה מצווה זו מיתר המצוות התלויות בארץ.",
+   "en": "From the book of Numbers one could have concluded that the mitzvah applies only to the produce of the Land [of Israel], and that it therefore joins the mitzvot dependent on the Land. One could have learned this from the fact that it is said, \"When you come into the land to which I bring you, it shall be, when you eat of the bread of the land...\" [Num 15:18–19]; however, as we saw in the appendix to tractate Shevi'it, this definition \"When you come into the land\" was interpreted or expounded in various ways, and not only as a definition of the applicability of the mitzvah. In the apocryphal literature we do not hear that the mitzvah applies specifically in the Land, and we dealt with this too in the appendix to tractate Shevi'it. From rabbinic literature it is simply implied that in the mitzvah of ḥallah too one is obligated only in the Land, and yet this mitzvah differs from the rest of the mitzvot dependent on the Land.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:5",
+   "he": "בפ\"ב מ\"א יש מחלוקת בין תנאי דור יבנה, ונסכם אותה בטבלה:",
+   "en": "In 2:1 there is a dispute among the Tannaim of the Yavneh generation, and we shall summarize it in a table: ⚠1",
+   "notes": {
+    "1": {
+     "he": "ונסכם אותה בטבלה:",
+     "note": "The table itself is missing in the digital source text between this segment and the next."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:6",
+   "he": "מחלוקת זו מבטאת את התפיסה שהמרכיב העיקרי הוא מקום האפייה (האכילה), ואם האפייה בארץ חייבים בחלה, ואילו מעמדם של פרות הארץ הנאכלים בחוץ לארץ שנוי במחלוקת. ברם, במקביל אנו שומעים מדור אחד מאוחר יותר על חלוקה אחרת, בין ארץ ישראל לבין סוריה. רבן גמליאל סבור שבסוריה חייבים להפריש פעמיים חלה, ורבי אליעזר מדבר על חלה אחת{fn 1: לאמִתו של דבר, עמדת רבן גמליאל עצמו שנויה במחלוקת: \"וכן היה רבי לעזר בי רבי צדוק אומר לא היה רבן גמליאל מחייב בסוריא אלא חלה אחת בלבד\" (תוס', פ\"ב ה\"ה), ראו פירושנו למשנה פ\"ב מ\"ז.}. אם כן, העיקרון שהרמת חלה היא בארץ בלבד תלוי במחלוקת, אבל גם משתמע שלכל הדעות אפיית חוץ לארץ פטורה מחלה (פ\"ד מ\"ז). במשנה הבאה שם אנו שומעים על הלכה נוספת של רבן גמליאל וממנה משתמע שגם אפיית חוץ לארץ חייבת בחלה, אלא שבגלל חובת הטהרה אי אפשר להרים חלה כהלכה ולכן חייבים להרים חלה פעמיים. שאלה זו עולה עוד בסוף משנת חלה (פ\"ד מ\"י), שם מדובר ב\"ביתר\", אולי בתחום החורן שאסור להרים בו חלה אפילו אם מצאו דרך להתגבר על שאלת הטהרה. מעשים אלו ניתן לפרש כהתנגדות להרמת חלה, או כאישור להרמת חלה בחוץ לארץ (או ב\"סוריה\"), אבל החלה טמאה.",
+   "en": "This dispute expresses the conception that the main component is the place of baking (eating), and if the baking is in the Land one is obligated in ḥallah, whereas the status of produce of the Land eaten outside the Land is subject to dispute. However, in parallel we hear from one generation later of another division, between Eretz Yisrael and Syria. Rabban Gamaliel holds that in Syria one is obligated to separate ḥallah twice, and R. Eliezer speaks of one ḥallah.{fn 1: In truth, the position of Rabban Gamaliel himself is subject to dispute: \"And so R. Eleazar b. R. Ẓadok used to say: Rabban Gamaliel did not obligate in Syria more than one ḥallah alone\" (Tosefta 2:5); see our commentary on Mishnah 2:7. ⚠1} If so, the principle that the setting apart of ḥallah is in the Land alone depends on a dispute, but it is also implied that according to all views baking outside the Land is exempt from ḥallah (4:7). In the next mishnah there [4:8] we hear of an additional halakhah of Rabban Gamaliel, and from it it is implied that baking outside the Land is also obligated in ḥallah, except that because of the obligation of purity it is impossible to set apart ḥallah according to the halakhah, and therefore one is obligated to set apart ḥallah twice. This question arises again at the end of Mishnah Challah (4:10), where it speaks of \"Beitar,\" perhaps in the region of the Ḥauran, where it is forbidden to set apart ḥallah even if they found a way to overcome the question of purity. These incidents can be interpreted as opposition to setting apart ḥallah, or as approval for setting apart ḥallah outside the Land (or in \"Syria\"), though the ḥallah is impure.",
+   "notes": {
+    "1": {
+     "he": "משנה פ\"ב מ\"ז",
+     "note": "In the printed text this is 2:7, though the dispute of Rabban Gamaliel and R. Eliezer regarding Syria just mentioned in the main text is in Challah 4:7."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:7",
+   "he": "בספרי זוטא חוזרת העמדה ה\"קלאסית\" שאין חובת הרמת חלה בחוץ לארץ: \"יכול כיון שבאו לארץ יהו חייבין להפריש חלה שבחוצה לארץ אמרת לא אמרתי אלא אשר אני מביא אתכם שמה אתם חייבין להפריש חלה ולא בחוצה לארץ\" (ספרי זוטא, טו יז, עמ' 283).",
+   "en": "In Sifre Zuta the \"classical\" position returns, that there is no obligation of setting apart ḥallah outside the Land: \"One might think that once they entered the Land they would be obligated to separate ḥallah outside the Land; you must say: I spoke only of 'to which I bring you'—there you are obligated to separate ḥallah, and not outside the Land\" (Sifre Zuta 15:17, p. 283).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:8",
+   "he": "ניתן, אפוא, לנסח את העמדות התנאיות כמעין מחלוקת על תחולת המצווה בחוץ לארץ כשם שמצינו מחלוקות על ערלה, כלאיים, חדש ומצוות דומות. ברם, הרמת חלה חריגה, שכן אין אח ורע להרמת חלה פעמיים. לא שמענו על הרמת תרומה פעמיים או מעשר פעמיים. האם לפנינו מחלוקת? נראה שלא, אלא שהפער הוא בין ההלכה העקרונית (המשפטית) לבין הנוהג המעשי. במקביל מצינו סדרת עמדות כיצד צריך אדם לנהוג כאשר הוא בטומאה ואינו יכול להרים חלה בטהרה. הפתרונות השונים משתלבים בפתרון זה של הרמת שתי חלות, שגם היא הצעת פתרון למצב של טומאה.",
+   "en": "One can, therefore, formulate the Tannaitic positions as a kind of dispute over the applicability of the mitzvah outside the Land, just as we find disputes over orlah, kilayim, ḥadash [new grain], and similar mitzvot. However, setting apart ḥallah is exceptional, for there is no parallel to setting apart ḥallah twice. We have not heard of setting apart terumah twice or ma'aser twice. Is there a dispute before us? It appears not; rather, the gap is between the principled (legal) halakhah and the practical custom. In parallel, we find a series of positions on how a person must act when he is in a state of impurity and cannot set apart ḥallah in purity. The various solutions integrate with this solution of setting apart two ḥallot, which is also a proposed solution for a state of impurity.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:9",
+   "he": "במקורות האמוראיים הארץ-ישראליים חוזרת חובת הרמת חלה פעמיים, וציטטנו את האמירות השונות. במקורות בבל מצינו צמצום של חובה זו, בניגוד מה למשנה (פ\"ד מ\"ח). ברם, גם שמענו על הפרשת חלה בטהרה ואכילתה בטהרה חלקית (בכורות כז ע\"א). גישה דומה עולה גם מהירושלמי: \"רבי זעירא רב יהודה בשם שמואל, חלת חוץ לארץ, ותרומת חוץ לארץ, אוכל ואחר כך מפריש...\" (פ\"ד ה\"י, ס ע\"א). אם כן יש להרים חלה, אך ניתן לבצע זאת בסיום האכילה.",
+   "en": "In the Eretz Yisrael Amoraic sources the obligation of setting apart ḥallah twice recurs, and we have cited the various statements. In the Babylonian sources we find a restriction of this obligation, in some contrast to the Mishnah (4:8). However, we have also heard of separating ḥallah in purity and eating it in partial purity (Bekhorot 27a). A similar approach also emerges from the Yerushalmi: \"R. Ze'ira, Rav Judah in the name of Samuel: The ḥallah of outside the Land, and the terumah of outside the Land—one eats and afterward separates...\" (4:10, 60a). ⚠1 If so, one must set apart ḥallah, but one may perform this at the conclusion of eating.",
+   "notes": {
+    "1": {
+     "he": "פ\"ד ה\"י, ס ע\"א",
+     "note": "In standard editions of the Yerushalmi, this passage appears in Challah 4:8 (or 4:4 in the Venice numbering), 60a."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:10",
+   "he": "הבבלי מגדיר את הרמת החלה בזמן הזה (כלומר בחוץ לארץ) כמצווה מדבריהם. ספק אם זו הגדרה מודעת. הפתרון עולה במהלך סוגיה בעלת אופי מאוחר, אגב ברייתא שבכל המקבילות מצוות חלה לא נזכרת בה כלל (בבלי, כתובות כה ע\"א){fn 2: אותה הגדרה גם בבבלי, נידה מז ע\"א, אבל הבדל ניכר בין שתי הסוגיות, ולמעשה הן מסורות מוחלפות. המשותף לשתי הסוגיות הוא האיחור והאופי הדיאלקטי.}. הגאונים פתרו את הבעיה בכך שהגדירו את הרמת חלה בחוץ לארץ כמצווה מדבריהם{fn 3: תשובות רב נטרונאי, יורה דעה רכז; תשובות גאונים חדשות (עמנואל), קיג.}. עם זאת, אין הם מזכירים את הסוגיות שהן כאילו עדות ברורה לשיטתם. באירופה היו מנהגים שונים{fn 4: ראו המבוא למסכת תרומות.} ששימרו את מצוות חלה, בצורה סמלית אך לא כמשנָה{fn 5: תשובות הגאונים החדשות (עמנואל, ו). התשובה מלמדת על נוהג מיוחד של הרמת חלה בערב פסח. הפוסק מתנגד לכך, שהרי אין הבדל בין פסח ליום רגיל. ברם, הנוהג משמר נוהגים קדומים בימי מועד רגיל, ומלמד על ימי עבר שבהם נהגה מצווה זו. ראו עוד בבלי, פסחים מח ע\"ב על נוהגי האפייה של נשות בבל ערב פסח שהידרו שלא להתחייב בהפרשת חלה.}.",
+   "en": "The Bavli defines the setting apart of ḥallah at the present time (that is, outside the Land) as a rabbinic mitzvah (mi-divreihem). It is doubtful whether this is a conscious definition. The solution comes up in the course of a sugya of a late character, in connection with a baraita in all the parallels to which the mitzvah of ḥallah is not mentioned at all (Bavli Ketubot 25a).{fn 2: The same definition is also in Bavli Niddah 47a, but there is a noticeable difference between the two sugyot, and in fact they are interchanged traditions. What is common to the two sugyot is their lateness and dialectical character.} The Geonim solved the problem by defining the setting apart of ḥallah outside the Land as a rabbinic mitzvah.{fn 3: *Teshuvot Rav Natronai* [Responsa of Rav Natronai], Yoreh De'ah 227; *Teshuvot Geonim Ḥadashot* [New Geonic Responsa] (Emanuel), 113.} Nevertheless, they do not mention the sugyot that are, as it were, clear evidence for their view. In Europe there were various customs{fn 4: See the introduction to tractate Terumot.} that preserved the mitzvah of ḥallah, in a symbolic form, though not according to the Mishnah.{fn 5: *Teshuvot ha-Geonim ha-Ḥadashot* (Emanuel, 6). The responsum teaches of a special custom of setting apart ḥallah on the eve of Passover. The decisor opposes this, since there is no difference between Passover and a regular day. However, the custom preserves ancient practices on a regular festival day, and teaches of bygone days in which this mitzvah was practiced. See further Bavli Pesaḥim 48b on the baking practices of the women of Babylonia on the eve of Passover, who were meticulous not to become obligated in the separation of ḥallah.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:11",
+   "he": "אם כן, מצוות חלה שונה מיתר המצוות התלויות בארץ. גם במצוות אחרות מצינו דעות מחמירות שהרחיבו את המצווה לחוץ לארץ (או התנגדו לצמצומה לארץ ישראל), אבל ההסדר של שתי חלות הוא חריג. מעבר לכך, דומה שעולה ממנו הכרה שמצווה זו חלה בחוץ לארץ בהיקף מלא, ואינה שייכת כלל למצוות התלויות בארץ. מי שהגדיר שהחובה חלה על החיטים המצויות בארץ בזמן האפייה, גם הוא ראה בחלה מצווה שאינה שייכת לכלל המצוות התלויות בארץ.",
+   "en": "If so, the mitzvah of ḥallah differs from the rest of the mitzvot dependent on the Land. In other mitzvot too we find stringent opinions that extended the mitzvah to outside the Land (or opposed restricting it to Eretz Yisrael), but the arrangement of two ḥallot is exceptional. Beyond this, it seems that there emerges from it a recognition that this mitzvah applies outside the Land in its full scope, and does not belong at all to the mitzvot dependent on the Land. Whoever defined that the obligation applies to wheat found in the Land at the time of baking also saw in ḥallah a mitzvah that does not belong to the general category of mitzvot dependent on the Land.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:12",
+   "he": "היבט אחר לייחודה של הרמת חלה הוא המאמץ לקיים את המצווה בתנאי טומאה. לא מצינו מאמצים דומים לגבי הרמת תרומה. אמנם נעשו מאמצים להרמת תרומה בטהרה, והיו שהפקידו את הדבר בידי הכוהנים. איסוף התרומה על הגורן אִפשר להקל בדבר. את החלה, לעומת זאת, הרימו בבית, בדרך כלל בתנאי טומאה, ואף על פי כן אנו שומעים על הסדרים שונים להרמת חלה בטהרה (פ\"ב מ\"ג ומ\"ה, וראו פירושנו להן; פ\"ד מ\"ו). בפירוש אף הבאנו סיפורי אמוראים על דרישות הלכה למעשה לשמירה על הקפדות אלו.",
+   "en": "Another aspect of the uniqueness of setting apart ḥallah is the effort to fulfill the mitzvah under conditions of impurity. We have not found similar efforts with regard to setting apart terumah. Indeed, efforts were made to set apart terumah in purity, and there were those who entrusted the matter to the hands of the priests. Gathering the terumah at the threshing-floor made it possible to be lenient in the matter. Ḥallah, by contrast, was set apart at home, usually under conditions of impurity, and nevertheless we hear of various arrangements for setting apart ḥallah in purity (2:3 and 2:5, and see our commentary on them; 4:6). In the commentary we have even brought stories of Amoraim about practical halakhic demands to maintain these strictures.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:13",
+   "he": "כמו בתרומות גם בהרמת חלה מצינו פתרון נוסף, והוא הפקדה של הרמת החלה בידי כוהנות: \"אמר רבי יוחנן, ממה שלימדו את הכהנות. הדא אמרה אין הלכה כרבי לעזר בן ערך. מה למדו את הכהונות? הרי זה חלה על העיסה הזאת, ועל שאור המתערב בה, ועל הקמח שנשתייר בה, ועל הקרץ שניתן תחתיה, לכשתעלה כולה גוש אחד, הוקדש זה שבידי לשם חלה חוץ מן הטמא שבה\" (ירו', פ\"ג ה\"א, נט ע\"א). מכאן שהכוהנות הרימו חלה לאחרות או שהקפידו הקפדת יתר על מצווה זו. כן מספר הירושלמי על נוסחה מיוחדת וטובה להפרשת חלה שלימדו את הכוהנות{fn 6: הכוהנות כאן מופיעות כמקפידות על הרמת חלה, או כמומחיות שאותן הזמינו לבתי עמי הארץ כדי שיפרישו עבורם חלה בטהרה.} לומר. הנוסחה כוללת את המשפט: \"הרי זה חלה על העיסה הזאת... ועל הקמח שנשתייר בה...\" (שם).",
+   "en": "As with terumot, in the separation of ḥallah too we find an additional solution, namely entrusting the separation of ḥallah to priestly women: \"R. Yoḥanan said: From what they taught the priestly women. This says that the halakhah is not like R. Eleazar ben Arakh. What did they teach the priestly women? Behold, this is ḥallah for this dough, and for the leaven mixed into it, and for the flour that remained in it, and for the piece of dough placed beneath it; when all of it comes up as one mass, this that is in my hand shall be consecrated as ḥallah, except for that in it which is impure\" (Yerushalmi 3:1, 59a). From here [we learn] that the priestly women separated ḥallah for other women, or that they were exceptionally scrupulous regarding this mitzvah. The Yerushalmi likewise relates a special and effective formula for separating ḥallah that they taught the priestly women{fn 6: The priestly women appear here as being scrupulous in separating ḥallah, or as experts who were invited to the homes of *amei ha-aretz* [the unlearned] so that they might separate ḥallah for them in purity.} to recite. The formula includes the sentence: \"Behold, this is ḥallah for this dough... and for the flour that remained in it...\" (ibid.).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:14",
+   "he": "עוד אנו שומעים על הכנת מעין \"בנק\" של חלה טהורה שהיא מופרשת על אפיות אחרות שנעשו בטומאה (ראו תוס', פ\"א ה\"י; משנה, פ\"ג מ\"ח). הסדר דומה לגבי תרומה שנוי במחלוקת; בית שמאי מתירים ובית הלל אוסרים (תרומות פרקים א-ב, כפי שפירשנום להלן פ\"ב מ\"ח). לגבי חלה דעת בית שמאי נזכרת בסתם (פ\"ד מ\"ו), במשנה אחרת היא מיוחסת לרבי אליעזר (פ\"ב מ\"ח), אבל במשנה נוספת (פ\"א מ\"ט) שנויה דעת בית הלל בסתם. מדברי רבי ישמעאל בתוספתא משמע שזה חידוש של אחד מחכמי הדרום{fn 7: על הקשר בין חכמי בית שמאי וחכמי אדום עמדו אפשטיין ובן שלום, וראו הסברנו לפ\"א מ\"ט.}.",
+   "en": "We also hear of the preparation of a sort of \"bank\" of pure ḥallah which is separated on behalf of other bakings that were done in impurity (see Tosefta 1:10; Mishnah 3:8). A similar arrangement regarding terumah is subject to dispute; Beit Shammai permit it and Beit Hillel forbid it (Terumot Chapters 1–2, as we explained them below, 2:8). Regarding ḥallah, the view of Beit Shammai is stated anonymously (4:6), in another mishnah it is attributed to R. Eliezer (2:8), while in yet another mishnah (1:9) the view of Beit Hillel is taught anonymously. From the words of R. Ishmael in the Tosefta it is implied that this is an innovation of one of the sages of the South{fn 7: On the connection between the sages of Beit Shammai and the sages of Edom [the South]⚠1, Epstein and Ben-Shalom have noted this, and see our explanation to 1:9.}.",
+   "notes": {
+    "1": {
+     "he": "וחכמי אדום",
+     "note": "Read 'וחכמי הדרום' (and the sages of the South), matching the main text; 'אדום' is a typo for 'הדרום'."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:15",
+   "he": "לכאורה הייתה מצוות הרמת חלה צפויה להיעלם בקלות רבה יותר מאשר הרמת תרומה. הרמת תרומה נעשית בפומבי, בשעת הגורן, חשופה ללחץ חברתי ובשעה שנדיבות הלב מאפיינת אותה. לא כן הרמת חלה שהיא נעשית בבית האדם ותמיד ניתן להיפטר ממנה על ידי אפייה בכמות מועטת (להלן). אף על פי כן ראינו שהקפידו על הרמת חלה יותר ממצוות דומות. הלכה למעשה אנו שומעים גם על הרמת חלה, והמעשים להלן (פ\"ד מ\"י) הם עדות לכך. מדוע היה גורלה של מצוות חלה שונה מזה של מצוות אחרות בתחום מתנות הכהונה? על דרך ההשערה ניתן להציע שהדבר נובע מכך שהייתה זו מצוות נשים. הנשים הן שאפו, ועליהן הוטלה בפועל חובה זו. בכל רחבי העולם מקובל שנשים מתאפיינות ב\"צדיקות\" רבה יותר מגברים. ברם, בחברה היהודית הודרו נשים מחלקים מרכזיים של העולם הדתי; מה שנמסר להן, נשמר אפוא בקפדנות יתר.",
+   "en": "Seemingly, the mitzvah of separating ḥallah would have been expected to disappear much more easily than the separation of terumah. The separation of terumah is done in public, at the threshing floor, exposed to social pressure and at a time characterized by generosity of spirit. Not so the separation of ḥallah, which is done in a person's home, and one can always exempt oneself from it by baking in a small quantity (below). Nevertheless, we have seen that they were more scrupulous about separating ḥallah than about similar mitzvot. In practical halakhah, too, we hear of the separation of ḥallah, and the incidents below (4:10) are evidence of this. Why was the fate of the mitzvah of ḥallah different from that of other mitzvot in the realm of the priestly gifts? By way of hypothesis, one may suggest that this stems from the fact that it was a women's mitzvah. It was the women who baked, and upon them this obligation was imposed in practice. Throughout the world it is accepted that women are characterized by greater \"piety\" than men. However, in Jewish society women were excluded from central parts of the religious world; what was entrusted to them was therefore observed with extra scrupulousness.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:16",
+   "he": "ראינו שבתחום חלה שררה יותר הלכת בית שמאי שאין בה אבחנות משפטיות מדוקדקות. גם לגבי זמן הרמת חלה מצינו דעות שונות. האם ייתכן שבתחום זה נטתה ההלכה לפשטות יתר, בעקבות העובדה שהמצווה הזאת הייתה למעשה בידי נשים{fn 8: בעל אור זרוע חש באופי השונה של הלכות חלה, ומתמקד בהסבר אחר: \"שהחמירו בחלה יותר משום דחלה שייכא בכל אדם המגלגל עיסתו... אבל תרומה אין רגילה אלא בבעלי קרקעות וממרים תבואתם\" (אור זרוע, רנ). הסבר זה מתאים לזמנו שרק מעטים היו בו חקלאים, אך איננו מתאים לחברה היהודית בארץ ישראל הקדומה.}? מצד שני מצינו החמרות שחכמים התנגדו להן (פ\"ב מ\"ה). אפשר שגם החמרת היתר היא תוצאה של מעורבות הנשים במצווה.",
+   "en": "We have seen that in the realm of ḥallah the halakhah of Beit Shammai, which lacks precise legal distinctions, prevailed more. Regarding the time of separating ḥallah as well, we found different opinions. Is it possible that in this realm the halakhah tended toward greater simplicity, following from the fact that this mitzvah was in practice in the hands of women{fn 8: The author of *Or Zaru'a* sensed the different character of the laws of ḥallah, and focuses on another explanation: \"that they were more stringent with ḥallah because ḥallah applies to every person who rolls his dough... whereas terumah is customary only among landowners who pile up their grain\" (*Or Zaru'a*, 250). This explanation suits his own time, in which only a few were farmers, but does not suit Jewish society in ancient Eretz Yisrael.}? On the other hand, we found stringencies to which the sages objected (2:5). It is possible that excessive stringency is also a result of the involvement of women in the mitzvah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:17",
+   "he": "מכל מקום, מצוות חלה אכן נקשרה בנשים: \"על שלש עבירות נשים מתות בשעת לידתן: על שאינן זהירות לא בנדה ולא בחלה ולא בהדלקת הנר. מפני מה מסרו מצות נדה לאשה ולא מסרו אותה לאיש? אלא שהיה אדם הראשון דמו של הקב\"ה באת חוה ושפכתו, לפיכך מסרו [לה] מצות נדה כדי שיתכפר על הדם ששפכה. מפני מה מסרו מצות חלה לאשה ולא לאיש. אלא שהיה (הקב\"ה) [אדה\"ר] חלתו של הקב\"ה טהורה וטמאתו לפיכך מסרו לה מצות חלה כדי שיתכפר על החלה שטמאתו. מפני מה מסרו מצות הנר לאשה ולא לאיש. אלא שהיה אדה\"ר נרו של הקב\"ה היה מאיר בו לכל באי עולם וכיבתו לפיכך מסרו לה מצות הנר ונתחייבה [בנר] כדי שיתכפר על הנר שכיבתה: אדם דמו של עולם היה בשביל שגרמה לו (לישראל) לשפך לפיכך נתחייבה בנדה. אדם חלתו של עולם היה בשביל שגרמה [לו] שיטמא לפיכך נתחייבה בחלה. אדם נרו של עולם היה בשביל שגרמה לו שיכבה לפיכך נתחייבה בהדלקת הנר. מכאן אמרו חכמים על שלש עבירות נשים מתות בשעת לידתן על שאינן זהירות לא בנדה לא בחלה ולא בהדלקת הנר\" (אבות דרבי נתן, נו\"ב פ\"ט, עמ' יג). ואכן, בכל הקשר של קיום המצווה למעשה נזכרות דווקא הנשים: \"האשה יושבת וקוצה חלתה\" (פ\"ב מ\"ג), \"נשים שנתנו לנחתום\" (פ\"א מ\"ז), ועוד הרבה.",
+   "en": "In any case, the mitzvah of ḥallah was indeed linked to women: \"For three transgressions women die at the time of their childbirth: because they are not careful with *niddah* [menstrual purity], nor with ḥallah, nor with the kindling of the [Sabbath] lamp. Why did they entrust the mitzvah of *niddah* to woman and did not entrust it to man? Because the first man [Adam] was the blood of the Holy One, blessed be He; Eve came and spilled it, therefore they entrusted [to her] the mitzvah of *niddah* so that atonement might be made for the blood that she spilled. Why did they entrust the mitzvah of ḥallah to woman and not to man? Because (the Holy One, blessed be He) [the first man] was the pure ḥallah of the Holy One, blessed be He, and she defiled him; therefore they entrusted to her the mitzvah of ḥallah so that atonement might be made for the ḥallah that she defiled. Why did they entrust the mitzvah of the lamp to woman and not to man? Because the first man was the lamp of the Holy One, blessed be He, with which He gave light to all who come into the world, and she extinguished it; therefore they entrusted to her the mitzvah of the lamp and she was obligated [in the lamp] so that atonement might be made for the lamp that she extinguished. Adam was the blood of the world; because she caused him (for Israel) to be spilled, therefore she was obligated in *niddah*. Adam was the ḥallah of the world; because she caused [him] to be defiled, therefore she was obligated in ḥallah. Adam was the lamp of the world; because she caused him to be extinguished, therefore she was obligated in the kindling of the lamp. From here the sages said: For three transgressions women die at the time of their childbirth: because they are not careful with *niddah*, nor with ḥallah, nor with the kindling of the lamp\" (*Avot de-Rabbi Natan*, Version B, Chapter 9, p. 13a). And indeed, in every context of the fulfillment of the mitzvah in practice, it is specifically women who are mentioned: \"A woman may sit and separate her ḥallah\" (2:3), \"Women who gave to a baker\" (1:7), and many more.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:18",
+   "he": "בכך חש כבר בעל אור זרוע: \"וברוב המקומות מזכיר ושונה נשים אצל מצוות חלה כגון...\" (הלכות חלה, רכה). הוא מזכיר משניות הנאמרות בלשון זכר ומסכם: \"מיהו מצות הפרשת חלה על האשה רמיא. הלכך אף על פי שהעסה של בעלה היא משויא שליח להפריש חלה\".",
+   "en": "The author of *Or Zaru'a* already sensed this: \"And in most places it mentions and teaches women in connection with the mitzvah of ḥallah, such as...\" (*Hilkhot Ḥallah*, 225). He mentions mishnayot that are stated in the masculine gender and concludes: \"Nevertheless, the mitzvah of separating ḥallah lies upon the woman. Therefore, even though the dough belongs to her husband, she may appoint an agent to separate ḥallah.\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:19",
+   "he": "באופן טבעי האישה היא שעסקה באפייה, וממילא היא גם שהרימה את החלה. הבישול והאפייה היו כמובן באחריותה הבלעדית של האישה, כפי שיוצא מרשימת מלאכות המוטלות עליה (משנה, כתובות פ\"ה מ\"ה) וממקורות רבים נוספים. כך, למשל, כאשר הירושלמי מברר את דיני בישול בשבת הוא מדגים זאת במינוח: \"הדא איתתא...\" (ירו', שבת פ\"ז ה\"ב, י ע\"א), ופרט מסוים בהלכות אלו מנומק: \"זריזות הן הנשים בפת יותר מן התבשיל\" (ירו', שבת פ\"א ה\"י, ד ע\"ב), וכן: \"לא תמלא אשה קדרה ותרמוסין ועססיות ותתן לתוך התנור\" (תוס', שבת פ\"ג [ד] ה\"א); \"האשה שלשה בעריבה...\" (תוס', אהלות פ\"ה הי\"א, עמ' 602), וכמוהן עדויות רבות נוספות{fn 9: כגון אבות דרבי נתן, נו\"א פכ\"ג, עמ' 76; משנה, דמאי פ\"ג מ\"ו; ויקרא רבה, יז ב, עמ' שעג; תוס', נדה פ\"ז ה\"ג; תנא דבי אליהו, פט, עמ' 51: \"נתנן אדם לאשה...\", ועוד.}. במדרש מתואר כיצד הבעל, השולט כמובן בביתו, איננו יכול לקבוע את התפריט שכן האישה היא המבשלת: \"מנהג שבעולם אדם מבקש לאכול עדשים ואשתו מבקשת לאכול אפונים. יכול הוא לכופה? לא מה דהיא בעיא היא עבדה?\" (לא מה שהיא רוצה היא עושה?!){fn 10: אסתר רבה, ד יב, והשוו שיר השירים רבה, א מד.}. מקור אחרון זה מעיד כי מקובל היה שהאישה היא המנהלת של מגזר פעילות זה, ולא רק עובדת נטולת סמכויות.",
+   "en": "Naturally, it was the woman who engaged in baking, and consequently it was she who separated the ḥallah. Cooking and baking were of course under the exclusive responsibility of the woman, as emerges from the list of tasks imposed upon her (Mishnah Ketubot 5:5) and from many additional sources. Thus, for example, when the Yerushalmi clarifies the laws of cooking on the Sabbath, it illustrates this with the phrasing: \"That woman...\" (Yerushalmi Shabbat 7:2, 10a), and a certain detail in these laws is explained: \"Women are more diligent with bread than with a cooked dish\" (Yerushalmi Shabbat 1:10, 4b), and similarly: \"A woman shall not fill a pot with lupines and cracked grain and place it into the oven\" (Tosefta Shabbat 3[4]:1); \"A woman who kneads in a kneading trough...\" (Tosefta Ohalot 5:11, p. 602), and like them many additional testimonies{fn 9: Such as *Avot de-Rabbi Natan*, Version A, Chapter 23, p. 76; Mishnah Demai 3:6; *Vayikra Rabbah* 17:2, p. 373; Tosefta Niddah 7:3; *Tanna Devei Eliyahu*, [Eliyahu Zuta] Chapter 9, p. 51: \"A man gave them to a woman...\", and more.}. In the midrash it is described how the husband, who of course rules in his house, cannot determine the menu because the woman is the one who cooks: \"In the custom of the world, a man wishes to eat lentils and his wife wishes to eat peas. Can he compel her? Does she not do what she wants?!\" (Does she not do what she wants?!){fn 10: *Esther Rabbah* 4:12, and compare *Shir ha-Shirim Rabbah* 1:44.}. This last source attests that it was accepted that the woman was the manager of this sector of activity, and not merely a worker devoid of authority.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:20",
+   "he": "את החלה הפרישו בזמן האפייה (איור 1). מחלוקת תנאים היא מתי הזמן הקובע, לישת העיסה במים או הקרימה בתנור (ראו פירושנו לפ\"ב מ\"ח; פ\"ג מ\"א ומ\"ו-מ\"ז). ראינו שיש בנושא מחלוקת רבי עקיבא ורבי יוחנן בן נורי, ולרבי אליעזר דעה עצמאית שאפשר להרים בזמן שרוצים. בפירושנו לפ\"ג מ\"א עוד שתי דעות. עמדת בית שמאי (רבי אליעזר) איננה מפתיעה, שכן הם מצדדים בביצוע פשוט של המצוות ללא הגבלות יתר על דרכי הביצוע (ראו פירושנו לתרומות פ\"ב).",
+   "en": "They separated the ḥallah at the time of baking (Figure 1). There is a dispute of Tannaim as to when the determining time is: the kneading of the dough with water or the forming of a crust in the oven (see our commentary to 2:8; 3:1 and 3:6–7). We have seen that on this subject there is a dispute between R. Akiva and R. Yoḥanan ben Nuri, and R. Eliezer has an independent opinion that one may separate it whenever one wishes. In our commentary to 3:1 there are two further opinions. The position of Beit Shammai (R. Eliezer) is not surprising, since they favor a simple performance of the mitzvot without excessive restrictions on the ways of performance (see our commentary to Terumot Chapter 2).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:21",
+   "he": "על הכמות של החיטים החייבות בחלה שנינו מחלוקת תנאים: \"שמאי אומר מקב לחלה והלל אומר מקביים, וחכמים אומרים לא כדברי זה ולא כדברי זה אלא קב ומחצה חייבים בחלה. ומשהגדילו המדות אמרו חמשת רבעים חייבין, רבי יוסי אומר חמשה פטורין חמשה ועוד חייבין\" (משנה, עדיות פ\"א מ\"ב). הלכה למעשה המשנה משתמשת בדרך כלל בשיעור של חמישה רבעים, אם כי ניתן לפרשה לעתים גם כדעת בית הלל (פ\"ב מ\"ו; פ\"ד מ\"א).",
+   "en": "Concerning the quantity of wheat obligated in ḥallah we have learned a dispute of Tannaim: \"Shammai says: From one *kav* for ḥallah, and Hillel says: From two *kavs*, and the sages say: Neither like the words of this one nor like the words of that one, rather a *kav* and a half are obligated in ḥallah. And after they enlarged the measures they said: Five *reva'im* [quarters of a *kav*] are obligated. R. Yose says: Five are exempt; five and more are obligated\" (Mishnah Eduyot 1:2). In practical halakhah the Mishnah generally uses the measure of five *reva'im*, although it can sometimes be interpreted also according to the view of Beit Hillel (2:6; 4:1).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 2:22",
+   "he": "עמי הארץ הקלו בכל המצוות התלויות בארץ. כך בטהרה, בהרמת מעשרות וכיוצא באלו. לא מצינו שעמי הארץ הקלו בהרמת חלה, ופשוט להסביר שדין חלה כתרומה. העובדה שהתרומה נאסרה לאכילה, והאוכלה חייב מיתה, הרתיעה מלעבור על המצווה. העובדה שעלותן של שתי המצוות שולית חיזקה מגמה זו.",
+   "en": "The *amei ha-aretz* were lenient in all the mitzvot dependent on the Land. Thus in purity, in the separation of tithes, and the like. We have not found that the *amei ha-aretz* were lenient in the separation of ḥallah, and it is simple to explain that the law of ḥallah is like that of terumah. The fact that terumah was forbidden for consumption [by a non-priest], and one who eats it is liable to death [at the hands of Heaven], deterred people from transgressing the mitzvah. The fact that the cost of both mitzvot is marginal reinforced this trend.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 3:1",
+   "he": "**חכמי המסכת**",
+   "en": "**The Sages of the Tractate**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 3:2",
+   "he": "כמעט כל החכמים הנזכרים במסכת ובתוספתא הם חכמי דור יבנה לכל המאוחר (כולל בית הלל ובית שמאי הקדומים יותר). דומה שהלכות חלה עוצבו כבר בדור זה. עם זאת עריכת המסכת היא מאוחרת, והדבר בולט בפרק א (להלן).",
+   "en": "Almost all the sages mentioned in the tractate and in the Tosefta are sages of the Yavneh generation at the latest (including the earlier Beit Hillel and Beit Shammai). It seems that the laws of ḥallah were shaped already in this generation. Nevertheless, the redaction of the tractate is late, and this is prominent in Chapter 1 (below).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 4:1",
+   "he": "**סדר המסכת**",
+   "en": "**The Order of the Tractate**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 4:2",
+   "he": "פרק א עוסק בסדרת כללים, וכפי שנָראה הוא מאוחר מטיבו. רוב הפרק כולל כללים המופיעים במקבילות, ומשנתנו מלקטת כנראה את החומר ממשניות אחרות (מנחות, פסחים, שביעית וכו'). הפרק עוסק בכללים הבסיסיים: מתי מפרישים חלה, מהי עיסה החייבת ומה דיני החלה שהופרשה. פרק א מגובש; נושאיו אמנם שונים, אבל כל המשניות הן עקרוניות ועוסקות בכללים.",
+   "en": "Chapter 1 deals with a series of general rules, and as we shall see, it is late by its nature. Most of the chapter includes general rules that appear in parallels, and our Mishnah apparently collects the material from other mishnayot (Menahot, Pesahim, Shevi'it, etc.). The chapter deals with the basic rules: when one separates ḥallah, what dough is obligated, and what the laws of the separated ḥallah are. Chapter 1 is cohesive; although its subjects vary, all the mishnayot are matters of principle and deal with general rules.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 4:3",
+   "he": "ליתר המסכת אין סדר הנראה לעין. יש בה רצף של הלכות סביב דיני חלה וכמעט אין בה נושאים אחרים{fn 11: אבל ראו פ\"ג מ\"ד; פ\"ג מ\"ט, ועוד.}, אבל הנושאים השונים פזורים. כך, למשל, הלכות חוץ לארץ מצויות בפ\"ב מ\"א-מ\"ב ובפ\"ד מ\"ז-מי\"א; הלכות הרמת חלה ממין על שאינו מינו מצויות בפ\"ב מ\"ח, בפ\"ג מ\"ז-מ\"י ובפ\"ד מ\"ו. עם זאת, ניכרים כמה גושי הלכות:",
+   "en": "The rest of the tractate has no apparent order. It contains a sequence of laws around the laws of ḥallah and has almost no other subjects{fn 11: But see 3:4; 3:9, and more.}, yet the various subjects are scattered. Thus, for example, the laws of outside the Land [of Israel] are found in 2:1–2 and in 4:7–11; the laws of separating ḥallah from one kind on behalf of what is not of its kind are found in 2:8, in 3:7–10, and in 4:6. Nevertheless, several blocks of laws are discernible:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 4:4",
+   "he": "פ\"ב מ\"ד עד מ\"ז – הלכות הקשורות לשיעורים שונים של חלה;",
+   "en": "2:4 to 2:7 – laws connected to various measures of ḥallah;",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 4:5",
+   "he": "פ\"ג מ\"א עד מ\"ט – הרמת חלה לפני התהוות הבצק;",
+   "en": "3:1 to 3:9 – separating ḥallah before the formation of the dough;",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 4:6",
+   "he": "פ\"ג מ\"י עד פ\"ד מ\"ו – דיני עירוב של בצקים שונים.",
+   "en": "3:10 to 4:6 – laws of mixing different doughs.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 4:7",
+   "he": "פ\"ב מ\"ח דומה בתוכנו לפ\"א מ\"ט, אבל הוא מעריכה אחרת.",
+   "en": "2:8 is similar in its content to 1:9, but it is from a different redaction.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 4:8",
+   "he": "סדרת משניות היא כרבי יוחנן בן נורי (פ\"א מ\"א; פ\"ג מ\"א-מ\"ה, ומשניות רבות בפרק ב).",
+   "en": "A series of mishnayot follows R. Yoḥanan ben Nuri (1:1; 3:1–5, and many mishnayot in Chapter 2).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 5:1",
+   "he": "**כתבי היד**",
+   "en": "**The Manuscripts**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Challah, Preface 5:2",
+   "he": "כמו בכל מסכתות זרעים השתמשנו במשנת זרעים מהדורת הש\"ס השלם. רשימת כתבי היד מצויה שם, ובסוף המבוא לביכורים.",
+   "en": "As in all the tractates of Zeraim, we have used the Mishnah of Zeraim in the *Shas ha-Shalem* [Complete Talmud] edition. The list of manuscripts is found there, and at the end of the introduction to Bikkurim.",
+   "notes": {}
+  }
+ ]
+}

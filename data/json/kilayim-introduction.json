@@ -1,0 +1,1119 @@
+{
+ "unit": "kilayim-introduction",
+ "kind": "tractate-introduction",
+ "tractate": "Kilayim",
+ "section_en": "Preface",
+ "section_he": "מבוא",
+ "title": "Mishnat Eretz Yisrael on Mishnah Kilayim",
+ "heTitle": "משנת ארץ ישראל על משנה כלאים",
+ "versionTitle": "Mishnat Eretz Yisrael, Seder Zeraim, Tel Aviv, 2008-2016",
+ "license": "CC-BY",
+ "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002609942/NLI",
+ "gs_path": "gs://sefaria-export/json/Mishnah/Modern Commentary on Mishnah/Mishnat Eretz Yisrael/Seder Zeraim/Mishnat Eretz Yisrael on Mishnah Kilayim/Hebrew/Mishnat Eretz Yisrael, Seder Zeraim, Tel Aviv, 2008-2016.json",
+ "translation_models": [
+  "google/gemini-4-argon"
+ ],
+ "segments_translated": 169,
+ "segments_total": 169,
+ "translation_note": "Machine translation (OpenRouter), not reviewed. Source CC-BY (Sefaria).",
+ "segments": [
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 1:1",
+   "he": "**מקראות**",
+   "en": "**Biblical Verses**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 1:2",
+   "he": "ויקרא יט יט",
+   "en": "Lev 19:19",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 1:3",
+   "he": "את חֻקֹתי תשמֹרו בהמתך לא תרביע כלאים שדך לא תזרע כלאים ובגד כלאים שעטנז לא יעלה עליך.",
+   "en": "You shall keep My statutes: you shall not let your cattle mate with a diverse kind [kilayim]; you shall not sow your field with diverse kinds [kilayim]; nor shall a garment of diverse kinds [kilayim], of *sha'atnez*, come upon you.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 1:4",
+   "he": "דברים כב ט-יא",
+   "en": "Deut 22:9–11",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 1:5",
+   "he": "לא תזרע כרמך כלאים פן תקדש המלאה הזרע אשר תזרע ותבואת הכרם. לא תחרֹש בשור ובחמֹר יחדָו. לא תלבש שעטנז צמר ופשתים יחדָו.",
+   "en": "You shall not sow your vineyard with diverse kinds [kilayim], lest the fullness of the seed which you have sown, and the yield of the vineyard, become forfeited. You shall not plow with an ox and a donkey together. You shall not wear *sha'atnez*, wool and linen together.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 2:1",
+   "he": "**הלכות כלאיים**",
+   "en": "**The Laws of Kilayim**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 2:2",
+   "he": "המסכת עוסקת בהלכות כלאיים, אלא שתחת מונח זה נכללות הלכות שונות שהקשר ביניהן חיצוני בלבד.",
+   "en": "The tractate deals with the laws of kilayim [diverse kinds], except that under this term are included different laws whose connection to one another is merely external.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 2:3",
+   "he": "כלאיים הם:",
+   "en": "Kilayim are:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 2:4",
+   "he": "1. כלאי צמחים – אסור לגדל שדה כלאיים, הווה אומר שאסור לזרוע או לשתול מינים שהם כלאיים זה ליד זה, ואף אסור להרכיבם זה בזה.",
+   "en": "1. Kilayim of plants – it is forbidden to grow a field of kilayim, which is to say that it is forbidden to sow or plant species that are kilayim with one another next to each other, and it is also forbidden to graft them onto one another.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 2:5",
+   "he": "2. כלאי בהמה וחיה – אסור להרביעם זה בזה, ואין לחרוש יחדיו בצמד של כלאיים, או לרכב על צמד כזה.",
+   "en": "2. Kilayim of domesticated and wild animals – it is forbidden to mate them with one another, and one may not plow together with a pair that is kilayim, or ride upon such a pair.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 2:6",
+   "he": "3. כלאי בגדים (שעטנז) – אין ללבוש בגד שבו חוטים מחומרים שהם כלאיים זה בזה.",
+   "en": "3. Kilayim of garments (*sha'atnez*) – one may not wear a garment in which there are threads from materials that are kilayim with one another.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 2:7",
+   "he": "מסכת כלאים עוסקת בכל סוגי הכלאיים: כלאי אילן וירקות, כלאי בעלי חיים וכלאי בגדים.",
+   "en": "Tractate Kilayim deals with all types of kilayim: kilayim of trees and vegetables, kilayim of animals, and kilayim of garments.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 2:8",
+   "he": "לכל אחת מההלכות הללו דינים נפרדים. רוב המסכת עוסקת בכלאי הכרם (כלאי זרעים). לכלאי בהמה מוקדשת משנה אחת בפרק א (מ\"ו) וכמה משניות בפרק ח, ולכלאי בגדים כל פרק ט.",
+   "en": "Each of these laws has separate regulations. Most of the tractate deals with kilayim of the vineyard (kilayim of seeds). One mishnah in chapter 1 (1:6) and several mishnayot in chapter 8 are devoted to kilayim of animals, and all of chapter 9 to kilayim of garments.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 3:1",
+   "he": "**הרקע החקלאי**",
+   "en": "**The Agricultural Background**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 3:2",
+   "he": "אבחנת המינים",
+   "en": "The Differentiation of Species",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 3:3",
+   "he": "מסכת כלאים משקפת את אבחנתם של חכמים מהו \"מין\" (משפחה) בוטני או ביולוגי. מותר להרביע מאותו מין ואסור להרביע ממינים אחרים, וכן אין לזרוע מין אחד ליד מין אחר, או בצלו של האחר, ושוב השאלה היא מה נתפס בעיני חכמים כמין. השאלה קשה לבירור משום שחלק מהשמות הנזכרים במשנה אינם ידועים לנו, וזיהוים אינו מוברר. לעתים הזיהוי תלוי בפרשנות למונח המין. כך, למשל, הצנון והבצל אינם כלאיים זה בזה למרות השוני הבוטני ביניהם (ראו פירושנו לפ\"א מ\"ג), וכן אומר התלמוד שבכלאיים הילכו לעתים אחר העלים ולעתים אחר הפרי: \"אמר רבי יונתן יש מהן שהילכו אחר הפירי, ויש מהן שהילכו אחר העלין. הלפת והצנון הילכו בהן אחר הפירי, הלפת והנפוס הילכו בהן אחר העלין. התיבון הרי צנון ונפוס הרי פרי דומה, והעלין דומין, ותימר כלאים?! אמר רבי יונה בזה הילכו בהן אחר טעם הפרי\" (ירו', פ\"א ה\"ה, כז ע\"א). כלומר, לא היה כלל קבוע מתי פרי הוא כלאיים ומתי אינו כלאיים. אנו נוסיף שלא רק קרבת הטעם השפיעה (כמו בירושלמי), אלא לעתים דווקא קרבת השם השפיעה, כגון בצל עם בצלצול (הוא הצנון) (פ\"א מ\"ג), אף על פי שטעמם וצורתם שונים. כך גם צמר גפן וגפן שוודאי אין ביניהם דמיון בוטני או אפילו צורני (כלאים פ\"ז מ\"ב).",
+   "en": "Tractate Kilayim reflects the sages' differentiation of what constitutes a botanical or biological \"species\" (*min*, family). It is permitted to crossbreed from the same species and forbidden to crossbreed from different species, and likewise one may not sow one species next to another species, or in the shade of the other; and again the question is what was perceived in the eyes of the sages as a species. The question is difficult to clarify because some of the names mentioned in the Mishnah are not known to us, and their identification is not clear. Sometimes the identification depends on the interpretation of the term \"species.\" Thus, for example, the radish and the onion are not kilayim with one another despite the botanical difference between them (see our commentary on 1:3), and likewise the Talmud says that with regard to kilayim they sometimes went according to the leaves and sometimes according to the fruit: \"R. Jonathan said: There are some of them in which they went according to the fruit, and there are some of them in which they went according to the leaves. With the turnip and the radish they went according to the fruit; with the turnip and the *nefos* [rapeseed/wild turnip] they went according to the leaves. They objected: Behold, the radish and the *nefos* – the fruit is similar, and the leaves are similar, and yet you say they are kilayim?! R. Yonah said: In this case they went according to the taste of the fruit\" (Yerushalmi 1:5, 27a). That is to say, there was no fixed rule as to when a fruit is kilayim and when it is not kilayim. We would add that not only closeness of taste had an influence (as in the Yerushalmi), but sometimes precisely closeness of name had an influence, such as *baẓal* [onion] with *baẓalẓul* (which is the radish) (1:3), even though their taste and shape are different. So too *ẓemer gefen* [cotton] and *gefen* [vine], between which there is certainly no botanical or even morphological similarity (Kilayim 7:2).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 3:4",
+   "he": "ואכן, קשה למצוא קו מנחה להחלטות של חכמים מתי פירות הם כלאיים ומתי אינם כלאיים אלא נחשבים למין אחד.",
+   "en": "Indeed, it is difficult to find a guiding principle for the decisions of the sages as to when fruits are kilayim and when they are not kilayim but are considered a single species.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 3:5",
+   "he": "המחקר הביולוגי והבוטני בספרות המקרא והתלמוד השקיע מאמצים רבים להגדרת המין והמשפחה, ועוצבו כלים מדויקים המבוססים על הדמיון הפנימי שבין הצמחים או החיות. פליקס, שהוא הנציג המובהק של המחקר הבוטני והביולוגי בדורנו, מניח בפשטות שחז\"ל היו מודעים לחלוקה כפי שעוצבה בדורות של תצפיות ומחקר, והשתמש בהנחה זו כבסיס להצעות זיהוי רבות, בין אלו שהוא הציע ובין אלו שהוצעו בעבר.",
+   "en": "Biological and botanical research on biblical and talmudic literature has invested great efforts in defining species and family, and precise tools have been fashioned based on the internal similarity between plants or animals. Feliks, who is the preeminent representative of botanical and biological research in our generation, simply assumes that the sages were aware of the classification as it was fashioned through generations of observations and research, and he used this assumption as a basis for many identification proposals, both those that he proposed and those that were proposed in the past.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 3:6",
+   "he": "ברם, ההנחה שחז\"ל היו מודעים לכללי החלוקה בני זמננו אין לה על מה שתסמוך. נכון שמספרות חז\"ל בכלל, וממסכת כלאים בפרט, עולה תמונה של תרבות חקלאית מפותחת המבוססת על התבוננות מעמיקה וחכמת הדורות, עם זאת רווחו גם הערכות שהמחקר בן זמננו דוחה אותן מכול וכול. כך, למשל, חלק מכלאי הבהמה המוצעים במסכת (פ\"א מ\"ו: זאב-כלב; עזים-צבאים; סוס-פרד; פרד-חמור) אינם אפשריים. בפירושנו למשנה זו נביא מסורות אמוראיות על הכלאות נוספות אשר בתנאים נורמליים אי אפשר שתתרחשנה. כך גם נחלקו חכמים מהו ה\"כוי\", בעל חיים שהוא ספק חיה וספק בהמה. נראה שהם הכירו בעל חיים כזה, אך היו הערכות שונות כיצד נוצר, וחלק מהן בלתי אפשרי{fn 1: ראו פירושנו לביכורים פ\"ב מ\"ח.}. במהלך הפירוש של מסכת כלאים יש לקחת בחשבון מרכיב זה של \"פולקלור חקלאי\". פולקלור דומה מצוי גם בספרות הרומית, ואין צריך לומר שבימי הביניים רווחו אמונות מעין אלו שהמדע המודרני מסתייג מהן. בספרות חז\"ל עולה דמותה של חברה חקלאית בעלת תרבות מפותחת, אך לעתים ניתן לזהות מרכיבים שאינם עומדים במבחן המדע בן זמננו. ספרות חז\"ל אינה נופלת בערכה המדעי מהספרות הרומית, וזהו הישג מרשים ביותר, שהרי ספרות חז\"ל מייצגת עם קטן ודל בהשוואה לתרבות הרומית. עם זאת, אין לקבל כפשוטה כל אבחנה ואבחנה.",
+   "en": "However, the assumption that the sages were aware of contemporary rules of classification has nothing to rely upon. It is true that from rabbinic literature in general, and from tractate Kilayim in particular, there emerges a picture of a developed agricultural culture based on deep observation and the wisdom of generations; nevertheless, there were also widespread assessments that contemporary research utterly rejects. Thus, for example, some of the animal crossbreeds suggested in the tractate (1:6: wolf–dog; goats–gazelles; horse–mule; mule–donkey) are impossible. In our commentary on this mishnah we will cite Amoraic traditions about additional crossbreeds which under normal conditions could not occur. Similarly, the sages differed as to what the *koy* is, an animal regarding which there is a doubt whether it is a wild animal (*ḥayah*) or a domesticated animal (*behemah*). It appears that they knew of such an animal, but there were different assessments as to how it was created, and some of them are impossible.{fn 1: See our commentary on Bikkurim 2:8.} In the course of the commentary on tractate Kilayim, one must take into account this element of \"agricultural folklore.\" Similar folklore is also found in Roman literature, and needless to say, in the Middle Ages beliefs of this sort, from which modern science distances itself, were widespread. In rabbinic literature there emerges the image of an agricultural society with a developed culture, yet at times one can identify elements that do not stand the test of contemporary science. Rabbinic literature does not fall short in its scientific value compared to Roman literature, and this is a most impressive achievement, considering that rabbinic literature represents a small and poor people in comparison to Roman culture. Even so, one should not accept every single differentiation at face value.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 3:7",
+   "he": "כך, למשל, אומר התלמוד: \"אמר רבי יודן בר מנשה, דברי חכמים: אדם נוטל מעה אחת מפיטמה של קישות ונוטעה והיא נעשית אבטיח. אדם נוטל מעה אחת מפיטמה של אבטיח ונוטעה והיא נעשית מלפפון. רבי יודה אומר עיקרו כלאים. אדם נוטל מעה אחת מפיטמה של אבטיח ומעה אחת מפיטמא של תפוח ונותנן בתוך גומא אחת והן נתאחין ונעשין כלאים. לפום כן צווחין ליה בלישנא יוונא מולפפון\" (על כן קוראים לו בלשון היוונים תפוח מתוק – ירו', פ\"א ה\"ב, כז ע\"א). אין צריך לומר שהמחקר המודרני שולל כל אפשרות של שינוי מין, ולכל היותר ניתן לדבר על השבחה גנטית או הטמעת גנים שונים.",
+   "en": "Thus, for example, the Talmud says: \"R. Yudan bar Menasheh said, the words of the sages: A person takes one seed (*me'ah*) from the blossom-end of a *kishut* [chate melon] and plants it, and it becomes a watermelon (*avati'aḥ*). A person takes one seed from the blossom-end of a watermelon and plants it, and it becomes a *melafefon* [melon]. R. Yudah says: Its very origin is kilayim. A person takes one seed from the blossom-end of a watermelon and one seed from the blossom-end of an apple and places them inside a single pit, and they fuse and become kilayim. Therefore they call it in the Greek language *melafefon*\" (therefore they call it in the language of the Greeks \"sweet apple\" – Yerushalmi 1:2, 27a). Needless to say, modern research rules out any possibility of a change of species, and at most one can speak of genetic improvement or the assimilation of different genes.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 3:8",
+   "he": "הטיפול בכרם",
+   "en": "The Care of the Vineyard",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 3:9",
+   "he": "משנתנו מבוססת על השיטות המקובלות לטיפול בכרם, ולפיכך מן הראוי לסקור בקצרה שיטות אלו{fn 2: לפירוט ראו פליקס, עצי פרי, עמ' 82-67.}. גזע הגפן דק וגמיש, ואינו נושא את העץ. גם הזמורות דקות ואינן נושאות את עצמן, וכל שכן את האשכולות, על כן נהגו שיטות מספר:",
+   "en": "Our Mishnah is based on the accepted methods for caring for a vineyard, and therefore it is proper to briefly survey these methods.{fn 2: For details see Feliks, *Atzei Peri* [Fruit Trees], pp. 67–82.} The trunk of the vine is thin and flexible, and does not support the tree. The branches (*zemorot*, canes) too are thin and do not support themselves, and all the more so the clusters; therefore several methods were practiced:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 3:10",
+   "he": "א. גפן שרועה – בשיטה זו הניחו לגזע להשתרע על הקרקע; כאשר האשכולות גדלו הניחו אבן מתחת לגזע כדי שהאשכולות לא יתפלשו בעפר ויינזקו (איור 1).",
+   "en": "a. A prostrate vine (*gefen sheru'ah*) – in this method they let the trunk sprawl on the ground; when the clusters grew, they placed a stone beneath the trunk so that the clusters would not roll in the dirt and be damaged (illustration 1).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 3:11",
+   "he": "ב. גפן מודלית – ליד הגפן תקעו קנה או מוט ואליו קשרו את גזע הגפן. בין המוטות קשרו חבלים ואליהם קשרו את הזמורות (איור 2). בדרך זו ניתן היה למתוח את הזמורות ולזרז בכך את קצב גידולן. קצב הגידול של הזמורות מרשים, ויש לקחת בחשבון שהזמורה תתארך במהלך העונה (להלן פ\"ו מ\"ד).",
+   "en": "b. A trellised vine (*gefen mudleit*) – next to the vine they drove a reed or a pole into the ground and tied the trunk of the vine to it. Between the poles they tied ropes, and to them they tied the branches (illustration 2). In this way it was possible to stretch the branches and thereby hasten the rate of their growth. The growth rate of the branches is impressive, and one must take into account that the branch will lengthen during the season (below, 6:4).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 3:12",
+   "he": "ג. ניתן היה להדלות את הגפן על עץ מזדמן, על קירות הבית, על סוכה או בדרכים מאולתרות אחרות (ראו להלן פ\"ו מ\"ד).",
+   "en": "c. It was possible to train the vine upon a chance tree, upon the walls of the house, upon a sukkah, or in other improvised ways (see below, 6:4).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 3:13",
+   "he": "ד. הברכה – שיטת טיפול הנוהגת בכל העצים, אך תדירה במיוחד בגפן בזכות גמישותן של הזמורות. המטרה הייתה להחיות את גזע העץ המזדקן. לשם כך נטלו זמורה אחת והניחו אותה בקרקע כך שתציץ מהאדמה במרחק מה מגפן האם. בשלב ראשון ינקה הזמורה מגפן האם, אך במשך הזמן פיתחה שורשים לעצמה, עד שהפכה לעץ עצמאי. בשלב האחרון נותק העץ החדש מהישן על ידי חיתוך זמורת ההברכה (איור 3). פילון מתאר את המלאכה באופן זה: \"וכשהוא רואה גפן משגשגת הוא מטה את הייחורים (זמורות) כלפי הארץ חופר חפירים ולבסוף מחזיר את האדמה למקומה. והזמורות נעשים עד מהרה לא חלקים אלא חטיבות שלמות, אמהות במקום בנות...\"{fn 3: ראו חיבורו \"על שהרע נוהג לארוב לטוב\", 106. תיאורי הברכה מצינו גם בספרות החקלאית הרומית.}.",
+   "en": "d. Layering (*havrakhah*) – a method of cultivation practiced with all trees, but especially frequent with the vine thanks to the flexibility of the branches. The goal was to rejuvenate the aging trunk of the tree. For this purpose they took one branch and laid it in the ground so that it would emerge from the earth at some distance from the mother vine. In the first stage the branch drew nourishment from the mother vine, but over time it developed roots of its own, until it became an independent tree. In the final stage the new tree was severed from the old one by cutting the layered branch (illustration 3). Philo describes the work in this manner: \"And when he sees a thriving vine, he bends the shoots (branches) toward the earth, digs trenches, and finally returns the soil to its place. And the branches soon become not parts, but whole units, mothers instead of daughters...\"{fn 3: See his treatise *Quod Deterius Potiori Insidiari Soleat* [That the Worse is Wont to Attack the Better], 106. Descriptions of layering are also found in Roman agricultural literature.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 3:14",
+   "he": "ה. הרכבה – שיטה זו נועדה לגיוון העץ ולחיזוקו. חותכים ענף מעץ אחר ואותו קושרים אל ענף בעץ הוותיק. כדי שהאיחוי יהיה מהיר מנקים ענף בעץ הוותיק וחותכים אותו כך שההרכבה תהיה אל פנים הענף ולא אל גזעו הקשה{fn 4: פליקס, עצי פרי, עמ' 50-47.}. בדרך כלל מרכיבים ענף מעץ פורה במיוחד, או אף ממין עץ אחר. הרכבה כזאת תופסת בתנאים מיוחדים ובטיפול מסור במיוחד. הענף החדש מכיל 90% מהעץ הוותיק ו- 10% מהעץ החדש. טכניקה חקלאית זו מתוארת בספרות הרומית, ופילון הקדיש לה תיאור מפורט המבטא את התפעלותו מהרמה המקצועית המתבטאת בטכניקת עיבוד זו{fn 5: פילון, שם, 107.}. לפי ההלכה אין להרכיב גפנים ממינים שונים; המשנה מנתה דוגמאות למינים קרובים שניתן לבצע מהם הרכבות (פ\"א מ\"ד). בפירושנו למשנה עמדנו על כך שחכמים סברו שמבחינה חקלאית ניתן להרכיב מינים שכיום מקובל שאינם בני הכלאה, אם כי אולי הדבר ייתכן בנסיבות אגרונומיות מיוחדות, ובטיפול אינטנסיבי. שני מעשים מדור יבנה המצויים בתוספתא מלמדים שהציבור נשמע להלכה, אך גם מעידים כי תושבי הגליל לא הכירו את ההלכות של כלאי הרכבה (תוס', פ\"א ה\"ג-ה\"ד, וראו פירושנו למשנה פ\"א מ\"ד){fn 6: בתוס', פ\"א ה\"י, סדרת הרכבות אפשריות, וראו פליקס, כלאים, עמ' 151.}.",
+   "en": "e. Grafting (*harkavah*) – this method was intended for diversifying the tree and strengthening it. One cuts a branch from another tree and ties it to a branch on the established tree. In order that the fusion be rapid, they clean a branch on the established tree and cut it so that the graft will be into the interior of the branch and not onto its hard trunk.{fn 4: Feliks, *Atzei Peri*, pp. 47–50.} Usually one grafts a branch from an especially fruitful tree, or even from another species of tree. Such a graft takes hold under special conditions and with especially devoted care. The new branch contains 90% from the established tree and 10% from the new tree. This agricultural technique is described in Roman literature, and Philo devoted to it a detailed description expressing his admiration for the professional level manifested in this cultivation technique.{fn 5: Philo, ibid., 107.} According to the halakhah, one may not graft vines of different species; the Mishnah enumerated examples of close species from which grafts can be performed (1:4). In our commentary on the Mishnah we noted that the sages held that from an agricultural standpoint it is possible to graft species that today are accepted as not being capable of hybridization, although perhaps this is possible under special agronomic circumstances and with intensive care. Two incidents from the Yavneh generation found in the Tosefta teach that the public heeded the halakhah, yet they also attest that the residents of the Galilee were not familiar with the laws of kilayim of grafting (Tosefta 1:3–4, and see our commentary on the Mishnah, 1:4).{fn 6: In Tosefta 1:10, there is a series of possible grafts; and see Feliks, *Kilayim*, p. 151.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 3:15",
+   "he": "משנת כלאים משקפת גידול מרשים ביותר בכמות הירקות ובגיוונם. בתנ\"ך נזכרים ירקות מעטים בלבד, וניכר שברובם לא תפסו מקום מרכזי בסל המזונות. לא כן בספרות חכמים; כאן היו הירקות מרכיב משמעותי ביותר על שולחן האוכל. בני התקופה ניצלו עשבים וירקות, אף אלו שהם דלי קלוריות, והשתמשו בהם לטיבול האוכל, ואף כמזון בפני עצמו. בתקופת המשנה והתלמוד הפך גידול הירקות לענף חקלאי משמעותי, והקדישו לכך ערוגות שהשקו אותן וטיפלו בהן באינטנסיביות. קשה לדעת מתי חדר גידול הירקות בקנה מידה גדול לארץ; במצרים נהגו לגדל ירקות כבר באלף השני לפני הספירה.",
+   "en": "Mishnah Kilayim reflects a most impressive increase in the quantity and variety of vegetables. In the Bible only a few vegetables are mentioned, and it is evident that for the most part they did not occupy a central place in the food basket. Not so in rabbinic literature; here vegetables were a most significant component on the dining table. The people of the period utilized herbs and vegetables, even those low in calories, and used them to season food, and even as food in their own right. In the period of the Mishnah and the Talmud the cultivation of vegetables became a significant agricultural branch, and they dedicated to this garden beds which they irrigated and tended intensively. It is difficult to know when the cultivation of vegetables on a large scale penetrated the Land [of Israel]; in Egypt it was customary to grow vegetables already in the second millennium BCE.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:1",
+   "he": "**הכלאיים לסוגיהם**",
+   "en": "**The Types of Kilayim**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:2",
+   "he": "כלאי כרם וזרעים",
+   "en": "Kilayim of the Vineyard and of Seeds",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:3",
+   "he": "התשתית המקראית",
+   "en": "The Biblical Basis",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:4",
+   "he": "פסוקי המקרא מתייחסים למצוות כלאיים פעמיים, והם צוטטו לעיל בפתיחת המבוא. התורה מתייחסת לאיסור לזרוע כלאיים בשדה (ויקרא יט יט), ובמיוחד מזכירה את הכרם: \"לא תזרע כרמך כלאים פן תקדש המלאה הזרע אשר תזרע ותבואת הכרם\" (דברים כב ט). מלשון הכתובים ניתן היה להסיק שאיסור כלאיים חל רק על הכרם ואולי גם על \"שדה\", וסתם שדה הוא שדה תבואה{fn 7: ראו הערתו המחכימה של אלבק, פירוש, עמ' 97. הוא יוצא מההנחה שתרגום השבעים משקף הלכה הנוהגת בחוץ לארץ, וכמובן גם את האבחנה שמצוות התלויות בארץ נוהגות רק בארץ. לשתי אבחנות אלו אין בסיס מתודולוגי, ואנו מטילים בהן ספק. לעניין כלאיים בחוץ לארץ ראו להלן.}. אבל חכמים פירשו שאיסור כלאיים חל על כל גידולי הקרקע. סתם הכתוב מדבר על זריעה צפופה של שדה מעורב, וחז\"ל הרחיבו את האיסור וכללו בו גם הרכבה או הברכה של מינים שונים זה עם זה. איסור זה נלמד, מן הסתם, במעין קל וחומר: אם זריעה זה ליד זה אסורה, קל וחומר הרכבה. הכתוב גם מנמק את האיסור במילים \"פן תקדש המלאה\", וכפשוטה המלאה היא השדה המלא, ואם ייזרע כלאיים יהפוך הזרע ל\"קדוש\", כלומר ייאסר באכילה.",
+   "en": "The biblical verses refer to the mitzvah of kilayim twice, and they were quoted above at the opening of the introduction. The Torah refers to the prohibition against sowing kilayim in a field (Lev 19:19), and specifically mentions the vineyard: \"You shall not sow your vineyard with kilayim, lest the full growth [*ha-mele'ah*] become consecrated [*tikdash*], the seed which you sow and the produce of the vineyard\" (Deut 22:9). From the wording of the verses one could have concluded that the prohibition of kilayim applies only to a vineyard and perhaps also to a \"field,\" and an unspecified field is a field of grain.{fn 7: See the instructive note of Albeck, Commentary, p. 97. He proceeds from the assumption that the Septuagint reflects a halakhah practiced outside the Land [of Israel], and of course also the distinction that mitzvot dependent on the Land apply only in the Land. There is no methodological basis for these two distinctions, and we cast doubt upon them. Regarding kilayim outside the Land, see below.} However, the Sages interpreted that the prohibition of kilayim applies to all things that grow in the ground. The plain sense of Scripture speaks of dense sowing of a mixed field, and the Sages expanded the prohibition and included in it also grafting or layering [*havrakhah*] of different species with one another. This prohibition was derived, presumably, by a kind of *kal va-ḥomer* [a fortiori argument]: if sowing next to one another is forbidden, how much more so grafting. Scripture also gives the reason for the prohibition in the words \"lest *ha-mele'ah* become consecrated [*tikdash*],\" and in its plain sense *ha-mele'ah* is the full field, and if it is sown with kilayim the seed will become \"consecrated,\" meaning it will become forbidden for consumption.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:5",
+   "he": "דיני כלאיים בהלכות חז\"ל",
+   "en": "The Laws of Kilayim in Rabbinic Halakhah",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:6",
+   "he": "ההלכה הבחינה בין כלאי כרם לבין כלאי זרעים, וסוג העומד בפני עצמו הוא ההלכות העוסקות בהרכבה. לכל אחד מסוגי הכלאיים הלכות משלו. אחד ההבדלים הבולטים הוא שכלאי הכרם אסורים בזריעה ובקיום ואסורים בהנאה (פ\"ח מ\"א), ולכן יש לשרפם (משנה, תמורה פ\"ז מ\"ה), ואילו כלאי זרעים אסורים בזריעה ובקיום אבל מותרים באכילה (פ\"ח מ\"א). המשנה ומקבילותיה אומרות במפורש שאת כל הכלאיים אסור לקיים, אבל זו דעת רבי עקיבא, והתנא האנונימי בברייתא חולק על כך. יש להניח שאף הוא אינו רואה בעין יפה קיום כלאיים אבל סבור שאין לוקים על כך, ודנו בכך בפירושנו למשנה (פ\"ח מ\"א).",
+   "en": "The halakhah distinguished between kilayim of the vineyard [*kil'ei kerem*] and kilayim of seeds [*kil'ei zera'im*], and a category that stands on its own is the halakhot dealing with grafting. Each of the types of kilayim has its own halakhot. One of the prominent differences is that kilayim of the vineyard are forbidden as to sowing and maintaining and are forbidden for benefit (8:1), and therefore must be burned (Mishnah Temurah 7:5), whereas kilayim of seeds are forbidden as to sowing and maintaining but are permitted for consumption (8:1). The Mishnah and its parallels say explicitly that it is forbidden to maintain all kilayim, but this is the opinion of R. Akiva, and the anonymous Tanna in the baraita disagrees with this. It is to be assumed that he too does not view maintaining kilayim favorably, but holds that one does not incur lashes for this, and we have discussed this in our commentary on the Mishnah (8:1).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:7",
+   "he": "באופן בסיסי דיני כלאיים מחייבים הרחקה בין צמחים ממינים שונים, ובתנאי ששני המינים הם צמחי מאכל, אבל קוצים וצמחים שהם מזיקים אינם בבחינת כלאיים. הדבר בא לידי ביטוי בהלכה שמותר לזרוע חיטים ליד זונים, משום שהזון הוא צמח מזיק (פ\"א מ\"א), או שמותר לקיים קוצים בכרם (פ\"ה מ\"ח). רבי אליעזר אוסר, ולא ברור האם הוא חולק על העיקרון או שמא הוא סבור שקוצים יוצרים כלאיים (\"מקדשים\") משום שהם מאכל בהמות. בכל מצב, כלאיים נוצרים רק מרצון, כלומר כשהבעל יודע עליהם ומעוניין לקייימם, אבל אם הוא מתעתד לעקור אותם אין הם מקדשים.",
+   "en": "Fundamentally, the laws of kilayim require distancing between plants of different species, provided that both species are food plants, whereas thorns and plants that are noxious weeds do not constitute kilayim. This finds expression in the halakhah that it is permitted to sow wheat next to darnel [*zonin*], because darnel is a noxious plant (1:1), or that it is permitted to maintain thorns in a vineyard (5:8). R. Eliezer forbids this, and it is not clear whether he disagrees with the principle or whether he holds that thorns create kilayim (\"consecrate,\" *mekaddeshim*) because they are animal fodder. In any event, kilayim are created only by intent, meaning when the owner knows about them and is interested in maintaining them, whereas if he intends to uproot them they do not consecrate [and render forbidden].",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:8",
+   "he": "את כלל הגידולים חילקו חכמים לקבוצות מספר: גפנים, יתר המטעים, דגנים, ירקות, דילועים. לכל אחת מהן הלכות משלה. דין כלאיים הוא האיסור לזרוע מינים שונים מאלו שהוזכרו זה ליד זה, או להרכיב אותם זה על זה, להוציא את יתר העצים (חוץ מגפן) שמותר לנטוע אותם ליד מינים אחרים אך אסור להרכיבם עם מינים אחרים.",
+   "en": "The Sages divided all crops into several groups: vines, other orchard trees, grains, vegetables, and gourds. Each of them has its own halakhot. The law of kilayim is the prohibition against sowing different species of those mentioned next to one another, or grafting them onto one another, with the exception of the other trees (besides the vine), which it is permitted to plant next to other species, though it is forbidden to graft them with other species.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:9",
+   "he": "כלאי כרם",
+   "en": "Kilayim of the Vineyard",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:10",
+   "he": "איסור כלאי הכרם משמעו חובה להרחיק ירקות או זרעים מעצי הכרם או המטע. האיסור המסור בידינו הוא לזרוע מתחת לענפי הגפן או לעץ אחר. איסור זה בא למנוע מטע מעורב, כנהוג בכפר הערבי המסורתי. עד היום נהוג בתרבות המסורתית לזרוע דגנים מתחת לעלוות העצים וביניהם, ואיסור כלאיים מונע זאת. כמו כן חייבו חכמים להרחיק זרעים מנוף העץ, והמרחק תלוי בטיב העץ. העיקרון הוא שיש להותיר שטח ריק \"כדי עבודתו\" (פ\"ג מ\"ז; פ\"ד מ\"א-מ\"ב; פ\"ו מ\"א), או \"אורה וסלו\"{fn 8: משנה, שביעית פ\"א מ\"ב; ירו', שם לג ע\"ב; בבא בתרא פ\"ב ה\"ה, טו ע\"א; בבלי, פב ע\"א.}, או \"כמלא בקר וכליו\"{fn 9: בבלי, בבא בתרא פג ע\"א. אבחנה זו מופיעה רק בהקשר לדיני מכירה.}, וכל ההגדרות הללו משמען ארבע אמות סביב עץ הגפן. אבחנה נוספת היא בין גפן בודדת, או עץ אחר בודד, לבין מטע שלם. כרם הוא חמש גפנים נטועות בצורה מיוחדת, ושוב לכל סוג אילן הגדרה אחרת של \"מטע\". האבחנה בין עץ בודד לבין מטע שלם חוזרת גם בהלכות שביעית, לעניין \"תוספת שביעית\". כידוע גזרו חכמים על תוספת \"שני פרקים\" שאסור לעבד בהם את הקרקע עוד לפני השביעית, פרק ראשון למטע ושני לשדה דגן. גם לעניין זה נתעורר הצורך להגדיר מהו מטע (משנה, שביעית פ\"א מ\"ב). התלמודים מסבים את האבחנה גם לדיני ממונות. מי שקונה שני עצים קנה זכות שימוש בהם ובשטח הנדרש לעבודה, ומי שקונה יותר עצים קנה מטע שלם, כולל את הקרקע סביבם. בשני המקרים הגדרת השטח היא \"אורה וסלו\" או \"כמלא בקר וכליו\". ההבדל בין שביעית לכלאיים הוא שלעניין שביעית המשנה מגדירה את הנתון החל על עצים כזיתים או תאנים, ואילו לעניין כלאיים המשנה דנה בכרם. על כן לעניין כלאיים נעשה שימוש במונח \"כדי עבודתו\" או \"כדי עבודתה\", ואילו לגבי שביעית המינוח הוא \"אורה וסלו\", מונח המתאים יותר לעץ גדול.",
+   "en": "The prohibition of kilayim of the vineyard means an obligation to distance vegetables or seeds from the trees of the vineyard or the orchard. The prohibition handed down to us is against sowing beneath the branches of the vine or another tree. This prohibition comes to prevent a mixed orchard, as is customary in the traditional Arab village. To this day it is customary in traditional culture to sow grains beneath the foliage of trees and between them, and the prohibition of kilayim prevents this. Likewise, the Sages obligated distancing seeds from the canopy of the tree, and the distance depends on the nature of the tree. The principle is that one must leave an empty area \"sufficient for its cultivation\" [*kedei avodato*] (3:7; 4:1–2; 6:1), or \"its picker and his basket\" [*orah ve-salo*],{fn 8: Mishnah Shevi'it 1:2; Yerushalmi ibid., 33b; Bava Batra 2:5, 15a ⚠1; Bavli 82a.} or \"the space of a team of oxen and its implements\" [*ki-melo bakar ve-khelav*],{fn 9: Bavli Bava Batra 83a. This distinction appears only in the context of the laws of sale.} and all these definitions mean four cubits around the vine. An additional distinction is between a single vine, or another single tree, and an entire orchard. A vineyard is five vines planted in a special pattern, and again for each type of tree there is a different definition of an \"orchard.\" The distinction between a single tree and an entire orchard recurs also in the halakhot of the sabbatical year [Shevi'it], with regard to the \"addition to the sabbatical year\" [*tosefet shevi'it*]. As is well known, the Sages decreed an addition of \"two periods\" [*shenei perakim*] during which it is forbidden to cultivate the land even before the sabbatical year, a first period for an orchard and a second for a grain field. For this matter too, the need arose to define what an orchard is (Mishnah Shevi'it 1:2). The Talmuds apply the distinction also to monetary laws. One who buys two trees has acquired the right of use in them and in the area required for cultivation, and one who buys more trees has acquired an entire orchard, including the land around them. In both cases the definition of the area is \"its picker and his basket\" or \"the space of a team of oxen and its implements.\" The difference between Shevi'it and kilayim is that regarding Shevi'it the Mishnah defines the datum that applies to trees such as olives or figs, whereas regarding kilayim the Mishnah discusses a vineyard. Therefore, regarding kilayim use is made of the term \"sufficient for its [masc.] cultivation\" [*kedei avodato*] or \"sufficient for its [fem.] cultivation\" [*kedei avodatah*], whereas regarding Shevi'it the terminology is \"its picker and his basket,\" a term more suited to a large tree.",
+   "notes": {
+    "1": {
+     "he": "בבא בתרא פ\"ב ה\"ה, טו ע\"א",
+     "note": "In the Venice edition of Yerushalmi Bava Batra, 15a is in chapter 5 (5:1); the passage on \"its picker and his basket\" is in Bava Batra 5:1, 15a (or 2:12, 13c)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:11",
+   "he": "כאמור, כל המרחקים הללו \"כומתו\" לכדי \"ארבע אמות\"{fn 10: ראו במיוחד להלן, פ\"ג מ\"ז; בבלי, בבא בתרא פג ע\"א.}. יש מקום לשער שמתחילה נקבעו הגדרות ייחודיות לכל עץ ועץ ובהמשך השתלשלות ההלכה התגבשו המידות הקבועות והאחידות; ארבע אמות או שישה טפחים (להלן). ארבע אמות אינן הגדרה כמותית זהה ל\"כדי עבודתו\", אלא הן מידה סטנדרטית החוזרת בהלכות רבות.",
+   "en": "As stated, all these distances were \"quantified\" to \"four cubits.\"{fn 10: See especially below, 3:7; Bavli Bava Batra 83a.} There is room to conjecture that originally unique definitions were established for each individual tree, and in the course of the development of the halakhah the fixed and uniform measures crystallized: four cubits or six handbreadths (below). Four cubits are not a quantitative definition identical to \"sufficient for its cultivation,\" but rather are a standard measure that recurs in many halakhot.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:12",
+   "he": "אין במקורות דיונים מפורטים על דיני כלאיים בעצים אחרים, להוציא את הגפן. הדבר אינו נאמר במפורש אבל משמע שמותר לזרוע מתחת לעצים אחרים, ומותר לנטוע זיתים בסמיכות לגפנים, ואף להדלות את הגפן על עצים אחרים כתאנה או שקמה (פ\"ו מ\"ד). ההלכה מתירה אף לזרוע תחת עצי מאכל. הדבר אינו נאמר במפורש, אבל משתמע מהמשנה. אם הדלה גפן על עץ סרק אסור לזרוע מתחת לעץ הסרק משום שהוא בטל לגבי הגפן וממילא כאילו זרע מתחת לגפן, אבל מותר לזרוע מתחת לעץ מאכל שעליו הדלה גפן, שכן עץ המאכל אינו בטל לגבי הגפן, ובלבד שלא יהיה זורע ישירות מתחת לגפן (ראו פירושנו לפ\"ו מ\"ד-מ\"ה). משנה אחרת אומרת שאין מביאים \"אילן באילן וירק בירק, לא אילן בירק ולא ירק באילן\" (פ\"א מ\"ז), אבל מהמשך המשנה משמע שמדובר בהרכבה הדדית, נטיעת ירקות בגזע של עץ, או תחיבת זמורה של גפן באבטיח. מכל מקום, אף נאמר במפורש: \"תירוש ויצהר שאינן כלאים זה בזה\" (בבלי, בכורות נד ע\"א); או \"כל הנטיעות אינן כלאים בכרם\" (ירו', ערלה פ\"א ה\"ה, סא ע\"ב). על כן פירש הירושלמי את המשפט \"נטיעה... של כלאי הכרם\" בצורה אחרת, וכפי שהעלינו בפירושנו למשנה. כן משמע ממשנה אחרת הדנה במיני עצים שהם כלאיים זה בזה (פ\"א מ\"ד) אך ניתן להעמידה שוב באיסור הרכבה. התמונה נראית שלמה וברורה שאין דין כלאיים בעצים מחוץ לגפן.",
+   "en": "There are no detailed discussions in the sources on the laws of kilayim in other trees, excluding the vine. The matter is not stated explicitly, but it is implied that it is permitted to sow beneath other trees, and it is permitted to plant olives in proximity to vines, and even to train the vine upon other trees such as a fig or a sycamore (6:4). The halakhah permits even sowing beneath fruit trees. The matter is not stated explicitly, but is implied by the Mishnah. If one trained a vine upon a barren tree [*etz sarak*] it is forbidden to sow beneath the barren tree because it is nullified in relation to the vine, and consequently it is as if one sowed beneath the vine; however, it is permitted to sow beneath a fruit tree upon which one trained a vine, since the fruit tree is not nullified in relation to the vine, provided that one is not sowing directly beneath the vine (see our commentary on 6:4–5). Another mishnah says that one may not insert [graft] \"a tree into a tree or a vegetable into a vegetable, nor a tree into a vegetable nor a vegetable into a tree\" (1:7), but from the continuation of the mishnah it is implied that it speaks of mutual grafting, planting vegetables in the trunk of a tree, or inserting a shoot of a vine into a watermelon. In any event, it is even stated explicitly: \"wine [*tirosh*] and oil [*yitzhar*] are not kilayim with one another\" (Bavli Bekhorot 54a); or \"all saplings are not kilayim in a vineyard\" (Yerushalmi Orlah 1:5, 61b). Therefore the Yerushalmi interpreted the phrase \"a sapling... of kilayim of the vineyard\" [Orlah 1:2] in another way, as we have brought up in our commentary on the Mishnah. So too it is implied by another mishnah that discusses species of trees that are kilayim with one another (1:4), though it can again beconstrued as referring to the prohibition of grafting. The picture appears complete and clear that there is no law of kilayim in trees apart from the vine.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:13",
+   "he": "מבחינת פרשנות הכתובים מסתמנת כאן תופעה מעניינת. חכמים הבינו שהפסוק \"לא תזרע כרמך כלאים\" מגביל את ההלכה לשילוב של כרם וזרעים. את המונח \"זרעים\" הרחיבו על כל הצמחים הנמוכים, אבל את המונח \"כרם\" הגבילו לכרם בלבד. לעומת זאת בדין נטע רבעי התורה מדברת על \"ונטעתם כל עץ מאכל\" (ויקרא יט כג), והיו מבין החכמים שפירשו שהדין נוהג בכרם בלבד (ראו פירושנו למעשר שני פ\"ה מ\"א). לעומת זאת בדרך כלל נקטו חכמים בדרך הפרשנות המרחיבה. כך, למשל, בדין שביעית מודגשים הדגן, הגפן והזית (שמות כג י-יא), ואף על פי כן סברו חכמים שדין שביעית חל על יתר המטעים.",
+   "en": "From the perspective of scriptural exegesis an interesting phenomenon emerges here. The Sages understood that the verse \"You shall not sow your vineyard with kilayim\" [Deut 22:9] restricts the halakhah to a combination of a vineyard and seeds. They expanded the term \"seeds\" to all low-growing plants, but restricted the term \"vineyard\" to a vineyard alone. By contrast, in the law of *neta revai* [fourth-year produce] the Torah speaks of \"when you plant any fruit tree\" (Lev 19:23), and there were some among the Sages who interpreted that the law applies to a vineyard alone (see our commentary on Ma'aser Sheni 5:1). On the other hand, the Sages generally took the path of expansive interpretation. Thus, for example, in the law of the sabbatical year grain, the vine, and the olive are emphasized (Exod 23:10–11), and nevertheless the Sages held that the law of the sabbatical year applies to the other orchard trees.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:14",
+   "he": "ההבדל, לעניין כלאיים, בין כל העצים לבין הגפן ברור. גזע הגפן הוא דק ואינו יציב. בתנאי החקלאות הקדומה נהגו לעתים לאפשר לגפן להשתרע על הארץ, על כן גפן שרועה נעלמת בתוך שדה דגן או ירקות. גם אם הגפן זקופה (מודלית על ענפים או קנים) יש חשש שלא תבלוט בשדה המזרע, שכן היא אינה מיתמרת לגובה רב. עם כל זאת, מעניין שחכמים שללו את הפרשנות שלפיה ה\"כרם\" שבמקרא הוא דוגמה לכלל העצים.",
+   "en": "The difference, with regard to kilayim, between all trees and the vine is clear. The trunk of the vine is thin and unstable. Under the conditions of ancient agriculture it was sometimes customary to allow the vine to trail on the ground; therefore a trailing vine disappears within a field of grain or vegetables. Even if the vine is upright (trained upon branches or reeds) there is a concern that it will not stand out in the sown field, since it does not rise to a great height. Even so, it is interesting that the Sages rejected the interpretation according to which the \"vineyard\" in Scripture is an example for all trees.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:15",
+   "he": "כלאי \"זרעים\" (ירקות ודגנים)",
+   "en": "Kilayim of \"Seeds\" (Vegetables and Grains)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:16",
+   "he": "ההלכות של הרחקה בכלאי זרעים סבוכות עד למאוד. המשניות העוסקות בהן אינן נוקטות שפה אחידה, המחלוקות רבות, והלכות רבות נותרו עמומות והפרשנים נחלקו בביאורן. בביאור הפרטים התמקדנו בפירושנו לפרק ג. גם כאן ניכרת האבחנה בין ירק בודד לבין שדה שלם, ולכל סוג של גידול הלכות משלו. סוגי הגידולים, לפי תפיסת חז\"ל, הם דגנים, ירקות ודילועים, או אולי רק דלעות. עוד יש הלכות מיוחדות לכמה גידולים, כגון החרדל (פ\"ב מ\"ט) או דלעת יוונית (פ\"ב מי\"א).",
+   "en": "The laws of distancing in kilayim of seeds are exceedingly complex. The mishnayot that deal with them do not employ uniform language, the disputes are numerous, and many laws remain obscure and the commentators were divided in explaining them. In explaining the details, we have focused in our commentary on Chapter 3. Here too, the distinction between an individual vegetable and an entire field is evident, and each type of crop has its own laws. The types of crops, according to the conception of the Sages, are grains, vegetables, and gourds (*dilu'im*), or perhaps only pumpkins (*dela'ot*). Furthermore, there are special laws for several crops, such as mustard (2:9) or Greek gourd (2:11).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:17",
+   "he": "דומה שאין להבין את המכלול ההלכתי מבלי להבחין ברמתם של האיסורים השונים. התורה מדברת על איסור זריעת כלאיים, וחכמים הם שהרחיבו את האיסור על קיום כלאיים. במונח \"זריעה\" כללו חכמים רק זריעה בערבוביה, זאת בניגוד לזריעה בשורות. שתי צורות הזריעה נהגו בעולם הקדום. באחת עובר הזורע בשדה החרוש ועל כתפו שק זרעים. הוא נוטל בידו שקית זרעים ומפזר אותם בצורה חופשית בשדה. שיטת זריעה שנייה הייתה בצורה מֵכנית. הזריעה מתבצעת עם החריש, ועל המחרשה מותקן כלי הנקרא \"קנקן\" ובו הזרעים. בקנקן פתח צר ביותר ודרכו הזרעים נשפכים, זה אחר זה. בדרך זו הזריעה היא בשורות מדויקות וברווח פחות או יותר אחיד. נראה ששיטה זו כונתה \"מפולת שוורים\" (איור 4){fn 11: לשיטות הזריעה ראו פליקס, החקלאות, עמ' 77-74.}. לדעתו של פליקס זריעה מֵכנית נהגה רק בבבל. אמנם המונח \"מפולת שוורים\" מופיע רק בתלמוד הבבלי (בבא מציעא קה ע\"ב; ערכין כה ע\"א), אבל המונח \"מפולת יד\" מופיע בירושלמי (להלן), ואין לו טעם אלא אם כן יש שיטת זריעה אחרת שאינה ביד. יתר על כן, המדרש מתאר סוחר המציג את עצמו כאילו הוא יוצא לחריש ולזריעה, ובעצם יוצא למסע. הוא מנחה את אשתו כך: \"אמר לאשתו סימן זה בידך, אם אומר לך הביאי לי את העול, את תני לי את האוכף. אם אומר לך תני לי את הקנקן, את תני לי את השק\" (מדרש תהילים, יב, עמ' נג). שק ואוכף הם כלי נסיעה, ועול וקנקן הם כלי חרישה. הקנקן נזכר בהקשר נוסף: \"השוכר את הפרה לחרוש בהר וחרש בבקעה, אם נשבר הקנקן פטור. בבקעה וחרש בהר, אם נשבר הקנקן חייב\" (משנה, בבא מציעא פ\"ו מ\"ד). אם כן, הקנקן הוא חלק מהמחרשה ומושפע מטיב הקרקע. פליקס סבר שקנקן הוא יתד המחרשה{fn 12: פליקס, החקלאות, עמ' 69.}, ברם אין כל היגיון בהסבת שם הכלי \"קנקן\" לחלק ממחרשה. יתר על כן, ה\"קנקן\" אינו נזכר ברשימה של כלי המחרשה (משנה, כלים פכ\"א מ\"ב), על כן עדיף לפרש שהקנקן הוא התקן הזריעה הצמוד למחרשה.",
+   "en": "It seems that one cannot understand the halakhic complex without distinguishing between the levels of the various prohibitions. The Torah speaks of the prohibition of sowing kilayim, and it was the Sages who expanded the prohibition to maintaining kilayim. In the term \"sowing,\" the Sages included only sowing in a mixture [i.e., broadcast], as opposed to sowing in rows. Both forms of sowing were practiced in the ancient world. In one, the sower passes through the plowed field with a sack of seeds on his shoulder. He takes a small bag of seeds in his hand and scatters them freely in the field. A second method of sowing was mechanical. The sowing is performed along with the plowing, and mounted on the plow is a vessel called a *kankan* [jar/hopper] containing the seeds. In the *kankan* there is a very narrow opening through which the seeds pour out, one after another. In this manner, the sowing is in precise rows and at a more or less uniform interval. It seems that this method was termed *mapolet shevarim* [dropping by oxen] (Illustration 4).{fn 11: For the methods of sowing, see Feliks, *Ha-Ḥakla'ut* [Agriculture in Eretz-Israel in the Period of the Mishna and Talmud], pp. 74-77.} In Feliks's opinion, mechanical sowing was practiced only in Babylonia. Indeed, the term *mapolet shevarim* appears only in the Babylonian Talmud (Bava Metzia 105b; Arakhin 25a), but the term *mapolet yad* [dropping by hand] appears in the Yerushalmi (below), and it makes no sense unless there is another method of sowing that is not by hand. Moreover, the midrash describes a merchant who presents himself as though he is going out to plow and sow, while in fact he is setting out on a journey. He instructs his wife thus: \"He said to his wife: Let this sign be in your hand; if I say to you, 'Bring me the yoke,' you give me the saddle. If I say to you, 'Give me the *kankan*,' you give me the sack\" (*Midrash Tehillim* [Midrash on Psalms], 12, p. 53). A sack and a saddle are travel gear, while a yoke and a *kankan* are plowing implements. The *kankan* is mentioned in an additional context: \"One who hires a cow to plow in the mountain and plowed in the valley, if the *kankan* broke he is exempt. [To plow] in the valley and he plowed in the mountain, if the *kankan* broke he is liable\" (Mishnah Bava Metzia 6:4). Thus, the *kankan* is part of the plow and is affected by the nature of the ground. Feliks held that the *kankan* is the plowshare,{fn 12: Feliks, *Ha-Ḥakla'ut*, p. 69.} however, there is no logic in transferring the name of the vessel *kankan* [jar] to a part of a plow. Furthermore, the *kankan* is not mentioned in the list of the parts of the plow (Mishnah Kelim 21:2); therefore, it is preferable to explain that the *kankan* is the sowing device attached to the plow.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:18",
+   "he": "נשוב לעניין כלאיים. נראה שמעיקר הדין פירשו חכמים שאיסור כלאיים חל רק על זריעה בערבוב מלא. רבי יאשיה אף צמצם את האיסור כחל על זריעה במפולת יד בלבד, בניגוד לזריעה המכנית הנעשית בשורות ישרות. התלמודים מדווחים על כך שהעם נהג כדבריו, אם כי אין לנו ציטוט ישיר מדבריו, וכל מה שנאמר הוא שכך נהגו (ירו', פ\"ג ה\"ד, ו ע\"ג; בבלי, ברכות כב ע\"א). קשה להסביר מדוע לא השתמרו דבריו לגופם, ועוד יותר קשה להבין מדוע לא השתמרו דברי החולקים עליו. האם סברו שכל זריעה נאסרה, או שמא סברו שמעיקר הדין גם קיום שדה כלאיים הוא אסור?",
+   "en": "Let us return to the matter of kilayim. It seems that according to the core law, the Sages interpreted the prohibition of kilayim as applying only to sowing in a complete mixture. R. Josiah even restricted the prohibition as applying to sowing by *mapolet yad* [dropping by hand] alone, as opposed to mechanical sowing done in straight rows. The Talmuds report that the people acted in accordance with his words, although we have no direct quotation of his words, and all that is stated is that they acted thus (Yerushalmi [Berakhot] 3:4, 6c⚠1; Bavli Berakhot 22a). It is difficult to explain why his actual words were not preserved, and it is even more difficult to understand why the words of those who disagree with him were not preserved. Did they hold that all sowing was forbidden, or did they perhaps hold that according to the core law, maintaining a field of kilayim is also forbidden?",
+   "notes": {
+    "1": {
+     "he": "ירו', פ\"ג ה\"ד, ו ע\"ג",
+     "note": "The tractate name is omitted in the Hebrew, which normally implies the current tractate (Kilayim), but folio 6c (and the parallel in Bavli Berakhot 22a) is in Yerushalmi Berakhot 3:4."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:19",
+   "he": "אמנם המשנה קבעה שאסור גם לקיים זרעי כלאיים (פ\"ח מ\"א), ואם אסור לקיים הרי שלכאורה שיטת הזריעה מאבדת מחשיבותה, אבל כנראה לדעת רבי יאשיה לאחר שנזרעו הכלאיים במפולת יד, כלומר לאחר שהזרעים התערבבו לחלוטין, אסור לקיימם. אבל אם הזריעה היא בשורות ישרות או בגושים הדבר מותר, או שהאיסור חמור פחות, ועוד נשוב לכך.",
+   "en": "To be sure, the Mishnah established that it is also forbidden to maintain seeds of kilayim (8:1), and if it is forbidden to maintain them, then ostensibly the method of sowing loses its importance; however, it seems that according to R. Josiah, after the kilayim have been sown by *mapolet yad*, meaning after the seeds have been completely mixed together, it is forbidden to maintain them. But if the sowing is in straight rows or in patches, the matter is permitted, or the prohibition is less severe, and we shall return to this further.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:20",
+   "he": "עיקרון זה בולט במיוחד בדיני כלאיים של ירקות. המדרש בתלמוד הבבלי מתאר זאת: \"בשעה שאמר הקב\"ה 'למינהו' באילנות, נשאו דשאים קל וחומר בעצמן. אם רצונו של הקב\"ה בערבוביא, למה אמר למינהו באילנות? ועוד קל וחומר: ומה אילנות שאין דרכן לצאת בערבוביא, אמר הקב\"ה 'למינהו', אנו על אחת כמה וכמה. מיד כל אחד ואחד יצא למינו. פתח שר העולם ואמר: יהי כבוד ה' לעולם ישמח ה' במעשיו. בעי רבינא: הרכיב שני דשאים זה על גב זה לרבי חנינא בר פפא, מהו? כיון דלא כתב בהו למינהו – לא מיחייב, או דילמא: כיון דהסכים אידיהו – כמאן דכתיב בהו למינהו דמיא?\" (כיוון שהסכים הקב\"ה לדעתם [של הדשאים] כאילו כתוב בהם \"למינהו\" – בבלי, חולין ס ע\"א-ע\"ב). אם כן, \"דרך ירקות לצאת בערבוביה\", כלומר דרכו של עולם לזרוע זרעים שונים זה ליד זה. כל ההלכות של חז\"ל נועדו למנוע תדמית זו של \"יציאה בערבוביה\", כלומר זריעת מינים",
+   "en": "This principle is especially prominent in the laws of kilayim of vegetables. The midrash in the Babylonian Talmud describes this: \"At the time when the Holy One, blessed be He, said 'after its kind' [Gen 1:11] regarding trees, the grasses drew an a fortiori (*kal va-ḥomer*) conclusion regarding themselves: If the will of the Holy One, blessed be He, is in a mixture, why did He say 'after its kind' regarding trees? And furthermore, an a fortiori conclusion: If regarding trees, whose way is not to come forth in a mixture, the Holy One, blessed be He, said 'after its kind,' how much more so regarding us! Immediately, each and every one came forth after its kind. The Prince of the World opened and said: 'May the glory of the Lord endure forever; may the Lord rejoice in His works' [Ps 104:31]. Ravina asked: If one grafted two grasses one on top of the other, according to R. Ḥanina bar Pappa, what is the law? Since 'after its kind' is not written regarding them, he is not liable; or perhaps, since He agreed with them, it is as though 'after its kind' were written regarding them?\" (Since the Holy One, blessed be He, agreed with their [the grasses'] opinion, it is as though \"after its kind\" were written regarding them – Bavli Ḥullin 60a-b). Thus, \"the way of vegetables is to come forth in a mixture,\" meaning it is the way of the world to sow different seeds next to one another. All the laws of the Sages were intended to prevent this image of \"coming forth in a mixture,\" that is, sowing different species",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:21",
+   "he": "שונים יחדיו ללא אבחנה. על ההבדלים בין ירקות למטעים בשאלה זו של כלאיים נעמוד במבואנו לפרק ג להלן.",
+   "en": "together without distinction. We shall dwell on the differences between vegetables and orchards regarding this question of kilayim in our introduction to Chapter 3 below.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:22",
+   "he": "מכל מקום, חכמים הבינו שעיקר האיסור הוא על הערבוביה הנראית כאילו רצו הבעלים לזרוע כלאיים. עם זאת גזרו חכמים על זריעה גם בצורות נוספות, והעיקרון המרכזי הוא של מראית עין, שהמסתכל מהצד יבין שאין כאן ערבוביה אלא תכנון של זריעת שני מינים זה בצד זה.",
+   "en": "In any event, the Sages understood that the main prohibition is upon a mixture that looks as though the owners wished to sow kilayim. At the same time, the Sages decreed against sowing in additional forms as well, and the central principle is that of *mar'it ayin* [appearance to the eye], so that an onlooker from the side will understand that there is no mixture here, but rather a planned sowing of two species side by side.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:23",
+   "he": "עקרון מראית העין נזכר בהלכות מספר בתחום זה של דיני כלאיים. אחת ההלכות המאפשרות זריעה צפופה של מינים שונים קובעת: \"נוטע אדם קישות ודלעת בתוך גומא אחת, ובלבד שתהא נוטה לצד זה וזו נוטה לצד זה, ונוטה שער שלזו לכאן ושער שלזו לכאן, שכל מה שאסרו חכמים לא גזרו אלא מפני מראית העין\" (פ\"ג מ\"ה). משנה זו מעמידה אפשרות קיצונית שעל פניה שונה מהמגבלות שבמשניות אחרות (פ\"ב מ\"ו-מ\"ט; פ\"ג מ\"א; פ\"ג מ\"ד). בכך עסקנו בפירושנו ונחזור לכך להלן, אבל מכל מקום המשנה קובעת שכל איסור כלאיים הוא כדי למנוע לזות שפתיים של עוברים ושבים שיאמרו שהבעל זרע במכוון כלאיים, כלומר המינים עורבבו בשק הזרעים. על טיבה של מראית העין מלמדת ברייתא אחרת העוסקת בדין פאה: \"ומפני מראית העין כיצד? שלא יהו עוברין ושבין אומרים ראו היאך פלני שקצר את שדהו ולא הניח ממנו פיאה\" (תוס', פאה פ\"א ה\"ו).",
+   "en": "The principle of *mar'it ha-ayin* is mentioned in a number of laws in this area of the laws of kilayim. One of the laws permitting dense sowing of different species states: \"A man may plant a chate melon and a gourd within a single hollow, provided that this one leans to one side and that one leans to the other side, and the tendrils of this one lean here and the tendrils of that one lean there; for whatever the Sages forbade, they decreed only because of *mar'it ha-ayin*\" (3:5). This mishnah presents an extreme possibility that on the face of it differs from the restrictions in other mishnayot (2:6-9; 3:1; 3:4). We dealt with this in our commentary and we shall return to it below, but in any event the mishnah establishes that the entire prohibition of kilayim is in order to prevent the loose talk of passersby who might say that the owner intentionally sowed kilayim, meaning that the species were mixed in the seed sack. Another baraita, dealing with the law of peah, teaches about the nature of *mar'it ha-ayin*: \"And 'because of *mar'it ha-ayin*,' how so? So that passersby should not say: 'See how so-and-so reaped his field and did not leave peah from it'\" (Tosefta Pe'ah 1:6).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:24",
+   "he": "עקרון מראית העין נזכר אף פעמים רבות יותר בספרות האמוראית (כגון ירו', פ\"ב ה\"א, כז ע\"ג-ע\"ד; פ\"ב ה\"ב, כח ע\"א; פ\"ג ה\"ב, ל ע\"ג. ראו פירושנו לפ\"ב מ\"ז ופ\"א מ\"ט; פ\"ז מ\"ו ועוד). הדבר בולט בדין הזורע שורת פשתן; כל זריעה דומה אסורה אך זריעת פשתן מותרת, שכן הצופה יבחין שאין כאן זריעת ערבוביה אלא בדיקה מתוכננת של טיב השדה (ראו פירושנו לפ\"ב מ\"ב). \"מראית עין\" בדיני כלאיים היא איסור בפני עצמו ולא רק חשש שמא יחשוב הצופה מן הצד שאין כאן התנהגות הולמת. מראית עין בדיני כלאיים היא כלי להבחנה בין זריעה מבולבלת – האסורה, לבין זריעת שורה ליד שורה ממינים שונים – שהיא מותרת. עם זאת המרחק המעשי בין שני ההסברים הללו איננו רב.",
+   "en": "The principle of *mar'it ha-ayin* is mentioned even more times in Amoraic literature (such as Yerushalmi [Kilayim] 2:1, 27c-d; 2:2, 28a; 3:2, 30c. See our commentary on 2:7 and 1:9; 7:6, and more). This is prominent in the law of one who sows a row of flax; any similar sowing is forbidden, yet sowing flax is permitted, since the observer will discern that this is not a mixed sowing, but rather a planned testing of the quality of the field (see our commentary on 2:2). *Mar'it ayin* in the laws of kilayim is a prohibition in its own right, and not merely a concern lest the onlooker from the side think that there is improper conduct here. *Mar'it ayin* in the laws of kilayim is a tool for distinguishing between confused sowing – which is forbidden, and sowing a row next to a row of different species – which is permitted. Even so, the practical distance between these two explanations is not great.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:25",
+   "he": "הבנה זו, שהלכות כלאי זרעים מקורן בדין מראית עין בניגוד לכלאי הכרם שמבוססים על איסורים שהם מעיקר הדין, מאפשרת להכיל את ההבדלים ההלכתיים השונים. השונות נובעת מכך שההחלטות השונות ניתנו כל אחת בתנאים שונים, ומרכיב מראית העין שבמקרים איננו אחיד וקבוע. מלימוד ההלכות עולה שייתכן ש\"מראית העין\" היא תירוץ בדיעבד למגמת החמרה. בבסיסו של דבר איסור כלאיים מבטא רצון למנוע מטע או שדה מעורבים. המינוח \"מעורב\" איננו משפטי, וגם המינוח \"מטע\" או \"שדה\" אינו מוגדר. חכמים פסקו את ההלכות לפי \"תחושת הבטן\" והרושם הכללי מתי השדה נראה כמעורב, ותחושה זו נומקה במערכת המשפטית כמראית עין. ברם אין כאן פרשנות מה הקהל מבין, אלא מה חשים חכמים בבואם לפסוק במקרה הספציפי שלפניהם.",
+   "en": "This understanding, that the laws of kilayim of seeds originate in the law of *mar'it ayin*, in contrast to kilayim of the vineyard which are based on prohibitions that are from the core law, makes it possible to accommodate the various halakhic differences. The variance stems from the fact that the different decisions were each given under different conditions, and the component of *mar'it ha-ayin* in the cases is not uniform and fixed. From a study of the laws, it emerges that *mar'it ha-ayin* may be an ex post facto justification for a tendency toward stringency. At bottom, the prohibition of kilayim expresses a desire to prevent a mixed orchard or field. The term \"mixed\" is not legal, and the term \"orchard\" or \"field\" is likewise undefined. The Sages ruled on the laws according to a \"gut feeling\" and the general impression of when the field appears to be mixed, and this feeling was justified in the legal system as *mar'it ayin*. However, this is not an interpretation of what the public understands, but rather what the Sages feel when they come to rule on the specific case before them.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:26",
+   "he": "בתחום זה של מראית העין מן הראוי להדגיש היבט נוסף. בבבלי רווח הכלל שכל מה שאסור משום מראית עין אסור גם בחדרי חדרים. כלל זה מקובל מאוד בבבל ומופיע רבות בתלמוד הבבלי{fn 13: כגון בבלי, ביצה ט ע\"ב; שבת סד ע\"ב ועוד.}. התלמוד הירושלמי מכיר אותו, אך מזכיר אותו רק כדברי רב (האמורא הבבלי) בניגוד לדברי בר קפרא הארץ-ישראלי. התלמוד הירושלמי אומר: \"הדא פליגא על רב ולית ליה קיום\"{fn 14: ירו', עירובין פ\"ח ה\"ט, כה ע\"ב; גיטין פ\"ז ה\"א, מח ע\"ג; כלאים פ\"ט ה\"ב, לב ע\"א. ראו עוד פירושנו לשבת פכ\"ד מ\"ד.}. בפירוש המונח נחלקו ראשונים ואחרונים. רבי אליעזר בעל הרוקח ואחרים מפרשים שאין קיום לדברי רב שכל מה שאסור משום מראית עין אסור גם בחדרי חדרים{fn 15: ספר העיטור, שער שני הלכות שחיטה, כג א, וכך פירש רטנר באהבת ציון וירושלים, לכלאים עמ' 72.}, או להפך, שאין קיום לדברי בר קפרא{fn 16: ליברמן, ירושלמי, עמ' 349, וכן פיינשטיין, אגרות משה, חלק אבן העזר לו.}. אם כן, הירושלמי מכיר את הכלל ככלל בבלי וספק אם הוא מקבלו. מכל מקום, במקורות התנאיים אין הד לכלל זה והוא אינו מופיע כגורם הלכתי במשניות רלוונטיות{fn 17: כגון שבת פכ\"ד מ\"ד; ביצה פ\"א מ\"ג, ועוד.}. אם כן, לפי המסורת התנאית מראית עין תלויה במקום ובזמן ובאנשים הצופים בה, ומכאן השונות שבפסקי ההלכה.",
+   "en": "In this area of *mar'it ha-ayin* [appearance to the eye], it is worth emphasizing an additional aspect. In the Bavli, the rule is widespread that whatever is forbidden on account of *mar'it ayin* is forbidden even in the innermost chambers. This rule is very accepted in Babylonia and appears frequently in the Babylonian Talmud.{fn 13: Such as Bavli, Beitzah 9b; Shabbat 64b, and more.} The Jerusalem Talmud knows it, but mentions it only as the words of Rav (the Babylonian Amora) in contrast to the words of Bar Kappara of Eretz Yisrael. The Jerusalem Talmud says: \"This disputes Rav, and it cannot be upheld.\"{fn 14: Yerushalmi, Eruvin 8:9, 25b; Gittin 7:1, 48c; Kilayim 9:2, 32a. See further our commentary on Shabbat 24:4.} Early and later authorities [Rishonim and Aḥaronim] differed on the interpretation of this expression. R. Eleazar, author of *Ha-Rokeaḥ*, and others explain that the words of Rav—that whatever is forbidden on account of *mar'it ayin* is forbidden even in the innermost chambers—cannot be upheld,{fn 15: *Sefer ha-Ittur*, Gate Two, Laws of Slaughter, 23a, and so explained Ratner in *Ahavat Ẓiyon vi-Yerushalayim*, on Kilayim, p. 72.} or the opposite, that the words of Bar Kappara cannot be upheld.{fn 16: Lieberman, *Yerushalmi*, p. 349, and likewise Feinstein, *Iggerot Moshe*, Even ha-Ezer part 1, 36.} If so, the Yerushalmi knows the rule as a Babylonian rule, and it is doubtful whether it accepts it. In any case, in the Tannaitic sources there is no echo of this rule, and it does not appear as a halakhic factor in relevant mishnayot.{fn 17: Such as Shabbat 24:4; Beitzah 1:3, and more.} Accordingly, according to the Tannaitic tradition, *mar'it ayin* depends on the place, the time, and the people viewing it, and from this stems the variance in the halakhic rulings.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:27",
+   "he": "אלא שהשונות בפסקי ההלכה מתבטאת לא רק בהלכות אלא גם (ובעיקר) בשפה ההלכתית, וגם ההבדלים בין תבואה לבין ירקות ולבין דילועים קשה להסבירם על רקע רֵאלי (כמות מראית העין). משנה אחת (פ\"ב מ\"ו) מניחה שמותר לזרוע חלקות רבות ממינים שונים ובלבד שכל חלקה תהיה משמעותית, ובית שמאי ובית הלל חולקים בניסוח ההגדרה מה צריך להיות הרוחב המינימלי. מכל מקום, אין במשנה דיון לא באורך החלקות ולא ברוחב הנדרש ביניהן. כן יוצא ממשנה ז שמותר לזרוע זרע אחר ובלבד שיהיה ברור שאין זו זריעה בערבוביה; בפירושנו נראה שראשונים נחלקו במשמעות המונח חלקה שהוא נדיר בספרות חז\"ל. כפי שהראינו (בפירושנו לפ\"ב מ\"ו) קיימת מחלוקת ראשונים האם נדרש רווח בין המינים השונים. הצענו את הפירושים השונים וכיצד כל אחד מהם מתרץ את הסתירות בין המשניות. ברם, מעבר לתירוצים אלו בולטת העובדה שמשנה אחת (מ\"ה) אינה מזכירה את המרחק בין המינים, משנה אחרת אף היא אינה מזכירה מרחק ומדברת רק על מקרה מיוחד (ראש תור – מ\"ו) ובמשניות אחרות המרחק נדרש והוא נושא הדיון (פ\"ב מ\"ט). הקושי הוא ספרותי, מדוע אין מרכיב המרחק נזכר במפורש כרגיל בספרות ההלכה.",
+   "en": "However, the variance in the halakhic rulings is expressed not only in the laws themselves, but also (and primarily) in the halakhic language; and the differences between grain, vegetables, and gourds are also difficult to explain on a realistic basis (the degree of *mar'it ha-ayin*). One mishnah (2:6) assumes that it is permitted to sow many plots of different species provided that each plot is substantial, and Beit Shammai and Beit Hillel differ in formulating the definition of what the minimum width must be. In any event, there is no discussion in the mishnah either of the length of the plots or of the width required between them. Similarly, it emerges from mishnah 7 that it is permitted to sow another seed provided it is clear that this is not sowing in a jumble; in our commentary we will see that the Rishonim differed on the meaning of the term *ḥelkah* [plot], which is rare in rabbinic literature. As we showed (in our commentary on 2:6), there is a dispute among the Rishonim as to whether a space is required between the different species. We presented the various interpretations and how each of them resolves the contradictions between the mishnayot. Yet beyond these resolutions, the fact stands out that one mishnah (mishnah 5) does not mention the distance between the species, another mishnah likewise does not mention distance and speaks only of a special case (*rosh tor* [a triangular V-shaped plot] – mishnah 6 ⚠1), and in other mishnayot the distance is required and is the subject of the discussion (2:9). The difficulty is literary: why is the component of distance not mentioned explicitly, as is usual in halakhic literature?",
+   "notes": {
+    "1": {
+     "he": "ראש תור – מ\"ו",
+     "note": "*Rosh tor* is actually discussed in Kilayim 2:7 (מ\"ז), whereas 2:6 deals with the width of a *ḥelkah* (bed/plot)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:28",
+   "he": "במשניות אחרות מתירים לסמוך מינים ואין דרישה לחלקה ברוחב מינימלי, ושוב קשה להבין מדוע אין השפה ההלכתית אחידה ומדוע מרכיב הרוחב נעדר. במשנה אחרת (מי\"א) העוסקת במינים שאינם תבואה החלקה מוגדרת לפי מידות שטח או אורך, ושוב קשה להבין מדוע השפה ההלכתית כה שונה. במשנה אחרת בפרק הבא (פ\"ג מ\"ג) נדרש שהשורה מהמין השני תהיה ארוכה ואילו רבי יהודה דורש שיהיה לה רוחב מסוים, והקושי הוא",
+   "en": "In other mishnayot they permit placing species adjacent to one another and there is no requirement for a plot of a minimum width, and again it is difficult to understand why the halakhic language is not uniform and why the component of width is absent. In another mishnah (mishnah 11) dealing with species that are not grain, the plot is defined according to measures of area or length, and again it is difficult to understand why the halakhic language is so different. In another mishnah in the next chapter (3:3), it is required that the row of the second species be long, whereas R. Judah requires that it have a certain width, and the difficulty is",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:29",
+   "he": "שתנא אחד אינו מתייחס לדרישות של תנא אחר (לא לחיוב ולא לשלילה), ושוב כאילו טרם עוצבה השפה ההלכתית{fn 18: ראו פירושנו לפ\"ג מ\"ג.}.",
+   "en": "that one Tanna does not relate to the requirements of another Tanna (neither positively nor negatively), and again it is as if the halakhic language had not yet been shaped.{fn 18: See our commentary on 3:3.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:30",
+   "he": "משנה ט באותו פרק מתירה לזרוע במעורבב ובתנאי שיהיה מרחק מסוים בין המינים, ובה אין דרישה לאורך או לרוחב של החלקות של המינים השונים. אגב כך אנו שומעים שלחרדל דין שונה והוא נחשב לצמח \"משתלט\" או \"מתפשט\". אם כן, כאן העיקרון אינו מרחק בין המינים או גבול ברור ביניהם, אלא חשש שהחרדל יתפשט לתוך השדה והשדה כולו ייראה כמעורבב.",
+   "en": "Mishnah 9 in that same chapter [chapter 2] permits sowing in a mixed manner provided that there is a certain distance between the species, and in it there is no requirement for the length or width of the plots of the different species. In passing, we hear that mustard has a different law and is considered an \"invasive\" or \"spreading\" plant. If so, here the principle is not distance between the species or a clear boundary between them, but a concern that the mustard will spread into the field and the entire field will appear mixed.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:31",
+   "he": "דוגמה אחרת היא משנה ד בפרק ג המאפשרת לזרוע מיני ירקות שונים ובתנאי שיהיו בשתי שורות, זו ליד זו. הדרישה לשתי שורות דווקא אינה עולה במשניות האחרות שמנינו לעיל. משנה ו באותו פרק מדברת אף היא על זריעת שורות של בצלים ודילועים, ומעלה תביעות אחרות להרחקה. לפי אותם ראשונים התובעים הרחקה בין מינים שונים המשנה נמצאת במכלול הלכתי רגיל. אבל לפי הפירושים שאין צורך בהרחקה בין מינים קשה להבין מדוע כאן נדרשת הרחקה כה רבה. סתירה נוספת היא בניסוח המשניות א ו- ה בפרק ג. שתיהן מאפשרות זריעה צפופה של מינים אחרים במקרים מיוחדים, אך האחת תובעת מרחק מינימלי והאחרת מתעלמת מכך. גם כאן אפשר (בדוחק) לתרץ את הסתירות, אך קשה יותר ליישב את הסגנון השונה.",
+   "en": "Another example is mishnah 4 in chapter 3, which allows sowing different species of vegetables provided that they are in two rows, one next to the other. The requirement for two rows specifically does not come up in the other mishnayot that we enumerated above. Mishnah 6 in that same chapter also speaks of sowing rows of onions and gourds, and raises other demands for distancing. According to those Rishonim who demand distancing between different species, the mishnah fits into a regular halakhic framework. But according to the interpretations that there is no need for distancing between species, it is difficult to understand why such great distancing is required here. An additional contradiction is in the formulation of mishnayot 1 and 5 in chapter 3. Both allow dense sowing of other species in special cases, but the one demands a minimum distance and the other ignores this. Here too it is possible (with difficulty) to resolve the contradictions, but it is harder to reconcile the different style.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:32",
+   "he": "פרק ג עוסק בכלאי ירקות, ובהקדמה לפרק הצבענו על חלק מהסתירות ומהעקרונות ההלכתיים השונים הבאים לידי ביטוי בפרק. חלק מהם מנינו לעיל, וחלק יידונו להלן. סתירות דומות ועדויות להיעדר לכידות מצאנו בפרקים אחרים{fn 19: כגון פ\"ד מ\"ה עם פ\"ה מ\"ה; פ\"ד מ\"א עם פ\"ד מ\"ח.}.",
+   "en": "Chapter 3 deals with kilayim of vegetables, and in the introduction to the chapter we pointed out some of the contradictions and the different halakhic principles that find expression in the chapter. Some of them we enumerated above, and some will be discussed below. Similar contradictions and evidence of a lack of cohesion we found in other chapters.{fn 19: Such as 4:5 with 5:5; 4:1 with 4:8.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:33",
+   "he": "כל הסתירות והניסוחים השונים מלמדים פרק רב-חשיבות בעיצוב התורה שבעל פה ובעיצוב דיני כלאיים.",
+   "en": "All the contradictions and the different formulations teach a highly important chapter in the shaping of the Oral Torah and in the shaping of the laws of kilayim.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:34",
+   "he": "את דיוננו בנושא במבוא לפרק ג סיימנו בקטע הבא: \"בנספח למסכת נעמוד על מעמדם של הירקות בספרות ההלכה ובתולדות התרבות בארץ ישראל. נראה שהירקות נכנסו ללוח המזון ולמערכת המשק החקלאי רק בתקופה ההלניסטית. זאת כנראה הסיבה למעמדם המעורער בספרות ההלכה. כפי שנראה, בתקופה שהתגבשו בה הלכות התורה שבעל פה טרם הפכו הירקות למרכיב מהותי בסל המזון, ועל כן טרם גובשו ההלכות העוסקות בהם. ההלכות הקדומות התגבשו ועוצבו מבחינה משפטית וספרותית אי שם בסוף ימי בית שני, ובתקופה זו עדיין היה הדיון בירקות בשלבי הבראשית שלו. בדורות יבנה-אושא, כאשר בכל התחומים ההלכתיים נעשתה עבודת העריכה של החומר הקודם, היו עדיין הלכות ירקות בשלב היולי. שלב זה מתבטא במשנה. בכל התחומים ההלכתיים האחרים אנו מכירים את החומר ההלכתי רק לאחר גיבושו. רק פה ושם אנו שומעים על השלבים של 'בראשונה', אבל בכל הנוגע לדיני ירקות בפרקנו אנו עומדים מול השלב הטרום-עריכתי. אנו מניחים ששלב כזה עבר על כל תחום אחר (שבת, יום טוב, טומאה וכיוצא באלו), אך בתחומים האחרים יישרה העריכה המאוחרת את הסתירות הפנימיות ומההלכה הקדומה נותרו רק שרידים מעטים, ואילו בפרקנו אנו פוגשים עיבוד ראשוני של אותו מצב היולי. זו עשויה להיות סיבה לעריכה הבלתי מלאה מחד גיסא, ולסתירות, לכפילויות ולשפה ההלכתית הבלתי אחידה מאידך גיסא\".",
+   "en": "We concluded our discussion of the subject in the introduction to chapter 3 with the following passage: \"In the appendix to the tractate we will examine the status of vegetables in halakhic literature and in the cultural history of Eretz Yisrael. It appears that vegetables entered the diet and the agricultural system only in the Hellenistic period. This is apparently the reason for their unstable status in halakhic literature. As we shall see, in the period when the laws of the Oral Torah were crystallizing, vegetables had not yet become an essential component in the food basket, and therefore the laws dealing with them had not yet been crystallized. The early laws crystallized and were shaped legally and literarily sometime at the end of the Second Temple period, and in that period the discussion of vegetables was still in its incipient stages. In the generations of Yavneh and Usha, when in all the halakhic areas the work of editing the earlier material was carried out, the laws of vegetables were still in a primordial stage. This stage is expressed in the Mishnah. In all the other halakhic areas, we know the halakhic material only after its crystallization. Only here and there do we hear of the stages of 'at first' [*ba-rishonah*], whereas in everything concerning the laws of vegetables in our chapter, we stand before the pre-redactional stage. We assume that every other area (Shabbat, Yom Tov, impurity, and the like) underwent such a stage, but in the other areas the later redaction smoothed out the internal contradictions and only a few remnants remained of the early halakhah, whereas in our chapter we encounter an initial reworking of that primordial state. This may be a reason for the incomplete redaction on the one hand, and for the contradictions, duplications, and non-uniform halakhic language on the other hand.\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:35",
+   "he": "מצאנו לנכון לחזור על הדברים גם במבוא למסכת בגלל חשיבותם העקרונית להבנת דברי חכמים, והשתלשלות התורה שבעל פה.",
+   "en": "We saw fit to repeat these matters in the introduction to the tractate as well, because of their fundamental importance for understanding the words of the Sages and the development of the Oral Torah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:36",
+   "he": "מבחינתם של חכמים כלאיים שבתורה הם כלאי כרם וכלאי תבואה. כלאי ירקות נאסרו רק ברמה שנייה. אמנם לא נאמר במפורש שהם \"מדרבנן\" או ניסוח הלכתי דומה, אבל בפועל מעמדם נחות יותר. לעומת זאת אין דין כלאיים חל על המטעים, כפי שהעלינו לעיל.",
+   "en": "From the perspective of the Sages, kilayim of the Torah are kilayim of the vineyard and kilayim of grain. Kilayim of vegetables were forbidden only on a secondary level. Although it is not stated explicitly that they are \"rabbinic\" [*mi-de-rabbanan*] or in a similar halakhic formulation, in practice their status is lower. By contrast, the law of kilayim does not apply to orchards, as we brought up above.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 4:37",
+   "he": "אחת התופעות המיוחדות בדיני כלאיים היא תופעת ההתלבטות וחכמים שהיו מומחים להלכות כלאיים: \"דאמר ליה רבי יוחנן לריש לקיש: לא כך היה המעשה שהלך רבי יהושע אצל רבי יוחנן בן נורי ללמוד תורה, אף על פי שבקי בהלכות כלאים, ומצאו שיושב בין האילנות ומתח זמורה מאילן לאילן, ואמר לו: רבי, אי גפנים כאן מהו לזרוע כאן? אמר לו: בעשר – מותר, ביותר מעשר – אסור\" (בבלי, עירובין יא ע\"ב). רבי יהושע הוא החכם הוותיק ורבי יוחנן בן נורי היה צעיר ממנו, אך מהסיפור משמע שרבי יהושע שואל את תלמידו. מעשה אחר שנינו במשנה (פ\"ו מ\"ד) ובו שואל רבי יהושע את רבי ישמעאל הצעיר ממנו. שני המעשים מלמדים על כך שההלכות בתחום זה טרם עוצבו, ורבו בהם הפקפוקים וההתלבטויות יותר מבתחומים אחרים. כמו כן: \"מעשה באחד שזרע כרמו של חבירו סמדר, ובא מעשה לפני חכמים, ואסרו את הזרעים והתירו את הגפנים\" (בבלי, מנחות טו ע\"ב).",
+   "en": "One of the special phenomena in the laws of kilayim is the phenomenon of deliberation and of Sages who were experts in the laws of kilayim: \"For R. Yoḥanan said to Resh Lakish: Was not the incident thus, that R. Joshua went to R. Yoḥanan ben Nuri to study Torah, even though he was an expert in the laws of kilayim, and found him sitting among the trees, and he stretched a vine-shoot from tree to tree, and said to him: Master, if there were vines here, what would be the law as to sowing here? He said to him: Within ten – it is permitted; in more than ten – it is forbidden\" (Bavli, Eruvin 11b). R. Joshua is the senior Sage and R. Yoḥanan ben Nuri was younger than he, yet from the story it is implied that R. Joshua asks his student. Another incident we learned in the Mishnah (6:4), in which R. Joshua asks R. Ishmael, who was younger than he. Both incidents teach that the laws in this area had not yet been shaped, and doubts and deliberations were more numerous in them than in other areas. Similarly: \"It once happened that a man sowed his fellow's vineyard while it was in the *semadar* [budding berry] stage, and the case came before the Sages, and they forbade the seeds and permitted the vines\" (Bavli, Menaḥot 15b).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:1",
+   "he": "**שמירת מצוות כלאיים הלכה למעשה**",
+   "en": "**Observance of the Mitzvah of Kilayim in Practice**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:2",
+   "he": "אין לנו עדויות על שמירת דיני כלאיים בימי בית ראשון, וגם המקורות מימי הבית השני מעטים. פילון מתאר את הלכות כלאיים{fn 20: על החוקים, ד 203.} ואינו מוסיף על המצוי במקרא. התוספת היחידה מעבר למצוי במקרא היא הנמקתו להלכות. פילון מדבר בנימה פולמוסית או אפולוגטית על האיסור לערבב מיני טבע שונים, ואולי יצא נגד ניסיונות שרווחו בחברה הרומית לנסות להכליא צמחים שונים, או אולי רומז בכך להסתייגויותיו מנישואי תערובת, דבר שקשה היה לאוזנו של השומע ההלניסטי הרגיל לתפיסה הגלובלית והא-לאומית של ההלניזם.",
+   "en": "We have no evidence for the observance of the laws of kilayim in the First Temple period, and the sources from the Second Temple period are also few. Philo describes the laws of kilayim{fn 20: *On the Special Laws*, 4.203.} and does not add to what is found in Scripture. The only addition beyond what is found in Scripture is his rationale for the laws. Philo speaks in a polemical or apologetic tone about the prohibition of mixing different species of nature, and perhaps he came out against attempts that were widespread in Roman society to try to crossbreed different plants, or perhaps he hints thereby at his reservations regarding intermarriage, a matter that was difficult for the ear of the Hellenistic listener accustomed to the global and non-national outlook of Hellenism.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:3",
+   "he": "בכל האזכורים הללו אין עדות על מידתה של שמירת המצווה הלכה למעשה.",
+   "en": "In all these mentions there is no evidence as to the extent of the observance of the mitzvah in practice.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:4",
+   "he": "העדויות הראשונות בספרות חז\"ל משקפות הקפדה על מצוות כלאיים. המשנה אומרת ששליחי בית הדין יוצאים היו לתקן דרכים ולנכש כלאיים משדותיהם של ישראל (מועד קטן פ\"א מ\"ב; שקלים פ\"א מ\"ב). הגמרא מקשרת את הפעולות הנזכרות במשנה עם העלייה לרגל, ומכאן שזו הלכה קדומה, מימי הבית. ברם, כפי שפירשנו את המשנה, אין לה קשר הכרחי לעלייה לרגל (ולמקדש), ותיקון הדרכים הוא פעולה שגרתית של הנהגת הקהל היהודי, ללא קשר למקדש. אם כן הוא הרי שאין בכך ראיה לקדמותה של ההלכה. עם זאת, ההלכה היא מדור יבנה לכל המאוחר, שכן ההלכה במשנה עברה שני שלבים של שינויים. כבר רבי יהודה מספר על שינוי ועל כך שבהמשך הימים החמירו חכמים את הכפייה התקיפה לקיום מצוות כלאיים, ובשלב שלישי, כנראה בדור אושא, ויתרו על הכפייה ובמקום לעקור את הכלאיים עברו לסנקציה במישור ה\"דתי\", הפקרת השדה (משנה, שקלים פ\"א מ\"ב). אם כן, השלב הראשון (משנה א) הוא מדור יבנה, ואולי אף קודם.",
+   "en": "The earliest testimonies in rabbinic literature reflect strict observance of the mitzvah of kilayim. The Mishnah states that the emissaries of the beit din would go out to repair roads and to weed out kilayim from the fields of Israelites (Moed Katan 1:2; Shekalim 1:2). The Gemara links the actions mentioned in the Mishnah with the pilgrimage, from which it would follow that this is an early halakhah, from the days of the Temple. However, as we have explained the Mishnah, it has no necessary connection to the pilgrimage (or to the Temple), and the repair of the roads is a routine action of the leadership of the Jewish community, unrelated to the Temple. If so, there is no proof in this for the antiquity of the halakhah. Nevertheless, the halakhah is from the Yavneh generation at the latest, since the halakhah in the Mishnah underwent two stages of change. Already R. Judah recounts a change and the fact that in later days the Sages made the forceful coercion for the observance of the mitzvah of kilayim more stringent, and in a third stage, apparently in the Usha generation, they gave up on coercion and instead of uprooting the kilayim they moved to a sanction on the \"religious\" plane, declaring the field ownerless (Mishnah Shekalim 1:2). If so, the first stage (mishnah 1) is from the Yavneh generation, and perhaps even earlier.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:5",
+   "he": "עוד אנו לומדים מהמשנה שהיו קשיים באכיפה של קיום המצווה. עצם הצורך להוציא, מטעמו של בית הדין, שליחים שיעקרו כלאיים מעיד על רפיון בקיום המצווה. כפי שהסברנו את משנה ב שם הרי שהניסיון לאכוף את קיום המצווה נכשל, והמשנה מעידה בעצם על ויתור על אמצעי הכפייה{fn 21: ראו פירושנו לשקלים פ\"א מ\"ב והנספח למסכת שקלים.}. כפי שראינו ניסיון כפייה מעין זה נדיר במקורותינו, והדבר מעיד על תחושתם של חכמים שמצווה זו רופפת בידי העם. במקורות הארץ-ישראליים אנו שומעים על מציאות של שדה זרוע כלאיים שיש לשקול כיצד לנהוג בו. כך, למשל, אנו שומעים שהכוהנים היו נמנעים מלהיכנס לשדה כלאיים וויתרו על התרומות שבו: \"ישראל שקיים כלאים בתוך שדהו אין אחיו הכהנים נכנסין לתוכה אלא רואין אותה כציון בית הקברות\" (תוס', פ\"ב הט\"ז). נראה שהכוונה שהכוהנים אינם מלקטים תרומה משדה של ישראל שעבר על דיני כלאיים, והרי זו החמרה מעבר למה שציפו חכמים מכל אדם. יש בכך הודאה שהמצווה לא קוימה הלכה למעשה כפי שרצו חכמים. כמו כן: \"כלאי הכרם מותרים משום גזל ופטורין מן המעשר\" (תוס', פ\"ה ה\"א), אם כן כלאיים הם מצב קיים, וחכמים נוקטים בסנקציה דתית שהיא נדירה למדי. מדרש אחר מציג את מצוות כלאיים כסימן היכר יהודי מובהק: \"כתיב ויבואו עד כרמי תמנתה אמר רב שמואל בר רב יצחק מלמד שהיו אביו ואמו מראין לו כרמי תמנתה זרועים כלאים ואומרים לו בני כשם שכרמיהן זרועין כלאים כך בנותיהם זרועות כלאים\" (ירו', סוטה פ\"א ה\"ח, יז ע\"א-ע\"ב; במדבר רבה, ט כד). כמו כן: \"מעשה באחד שזרע כרמו של חבירו סמדר, ובא מעשה לפני חכמים ואסרו את הזרעים והתירו את הגפנים\" (בבלי, מנחות טו ע\"ב). איננו יודעים ממתי המעשה, אך יש בו עדות לניסיון לעקוף את המצווה, ניסיון שחכמים אסרו אותו (בהצלחה או שלא בהצלחה).",
+   "en": "We also learn from the Mishnah that there were difficulties in enforcing the observance of the mitzvah. The very need to send out emissaries on behalf of the beit din to uproot kilayim testifies to laxity in the observance of the mitzvah. As we explained mishnah 2 there, the attempt to enforce the observance of the mitzvah failed, and the Mishnah in fact testifies to giving up on the means of coercion.{fn 21: See our commentary to Shekalim 1:2 and the appendix to Tractate Shekalim.} As we have seen, an attempt at coercion of this sort is rare in our sources, and this testifies to the Sages' feeling that this mitzvah was laxly observed among the people. In the Eretz Yisrael sources we hear of a reality of a field sown with kilayim regarding which one must consider how to act. Thus, for example, we hear that the priests would refrain from entering a field of kilayim and would forgo the terumot in it: \"An Israelite who maintained kilayim within his field, his brethren the priests do not enter into it, but rather view it as the marker of a graveyard\" (Tosefta 2:16). It appears that the intention is that the priests do not gather terumah from the field of an Israelite who transgressed the laws of kilayim, and this is a stringency beyond what the Sages expected of every person. In this there is an admission that the mitzvah was not observed in actual practice as the Sages wished. Similarly: \"Kilayim of the vineyard are permitted with respect to robbery and are exempt from ma'aser\" (Tosefta 5:1); if so, kilayim is an existing situation, and the Sages employ a religious sanction that is quite rare. Another midrash presents the mitzvah of kilayim as a distinct Jewish identifying mark: \"It is written: 'And they came as far as the vineyards of Timnah' [Judg 14:5]—Rav Samuel bar Rav Isaac said: This teaches that his father and his mother were showing him the vineyards of Timnah sown with kilayim and saying to him: My son, just as their vineyards are sown with kilayim, so their daughters are sown with kilayim\" (Yerushalmi Sotah 1:8, 17a–b; Bamidbar Rabbah 9:24). Similarly: \"An incident occurred involving one who sowed his fellow's vineyard while it was in the *semadar* [budding] stage, and the incident came before the Sages, and they forbade the seeds and permitted the vines\" (Bavli Menahot 15b). We do not know from when the incident dates, but there is testimony in it to an attempt to circumvent the mitzvah, an attempt that the Sages forbade (successfully or unsuccessfully).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:6",
+   "he": "ניתן, אפוא, לסכם שכנראה בדרך כלל קוימה המצווה, אך החריגות היו רבות וקשה היה לשרשן.",
+   "en": "One may, therefore, sum up that apparently the mitzvah was generally observed, but the exceptions were many and it was difficult to uproot them.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:7",
+   "he": "במהלך פירושנו הסברנו כמה משניות על רקע זה של זלזול מה מצד הציבור במצווה. הסברנו שזו הסיבה לכמה החמרות שהנהיגו האמוראים כדי לבלום את הפִרצה (ראו פירושנו לפ\"ב מ\"א; פ\"ב מ\"ה).",
+   "en": "In the course of our commentary we have explained several mishnayot against this background of a certain disregard on the part of the public for the mitzvah. We explained that this is the reason for several stringencies that the Amoraim instituted in order to stem the breach (see our commentary to 2:1; 2:5).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:8",
+   "he": "מהתקופה הבתר-תלמודית בידינו עדות מרתקת המצויה באחד מפנקסי ההלכות שנתגלו בגניזה ושבהם סוכמו הלכות שנהגו למעשה. שם נתגלה קטע קצר העוסק בכלאיים ומסכם כמה מההלכות הסבוכות שבמסכת{fn 22: מלמד, הלכות ארץ ישראל, עמ' מו-מז.}, ולא כאן המקום לברר את המיוחד שבגישתו ההלכתית.",
+   "en": "From the post-Talmudic period we possess fascinating testimony found in one of the registers of halakhot discovered in the Genizah, in which halakhot practiced in actuality were summarized. There a short fragment was discovered dealing with kilayim and summarizing several of the complex halakhot in the tractate,{fn 22: Melamed, *Halakhot Eretz Yisrael* [The Halakhot of Eretz Yisrael], pp. 46–47.} and this is not the place to clarify what is unique in its halakhic approach.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:9",
+   "he": "כלאי חיות",
+   "en": "Kilayim of Animals",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:10",
+   "he": "איסור כלאיים בחיות כולל שני איסורים, ואין ביניהם קשר ישיר. האחד הוא איסור חרישה \"בשור ובחמֹר יחדָו\", והאחר איסור להכליא מינים שונים. האיסור הראשון ברור ויש בו ביטוי להכרה בקושי של בעל חיים חלש למשוך בעול עם בעל חיים חזק יותר. חז\"ל הרחיבו את האיסור גם על משיכת קרון בשתי בהמות שונות (פ\"ח מ\"ג). אין צריך לומר שבמקרא אין התייחסות למשיכת קרון, שכן בתקופת המקרא היו כרכרות או עגלות נדירות ביותר. גם בתקופה הרומית לא היו עגלות כלי תחבורה רגיל במזרח, אך הצבא הרומי הרבה להשתמש בכלי תחבורה אלו.",
+   "en": "The prohibition of kilayim in animals includes two prohibitions, and there is no direct connection between them. The one is the prohibition of plowing \"with an ox and an ass together\" [Deut 22:10], and the other is the prohibition of crossbreeding different species. The first prohibition is clear, and in it there is an expression of recognition of the difficulty of a weak animal pulling in the yoke with a stronger animal. The Sages expanded the prohibition also to pulling a wagon with two different animals (8:3). Needless to say, in Scripture there is no reference to pulling a wagon, since in the biblical period carriages or carts were extremely rare. In the Roman period as well, carts were not a regular means of transportation in the East, though the Roman army made extensive use of these means of transportation.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:11",
+   "he": "איסור שני הוא להכליא מינים שונים (פ\"א מ\"ו). בפירושנו למשנה ראינו שחכמים לא הכירו את מגבלות השיטה והניחו שניתן להכליא מינים שכיום ברור שאינם בני הכלאה. יש לזכור שבחברה היהודית נמנעו מהכלאות כאלה, וממילא בקיאותם בשיטות השונות ובמגבלות הזאולוגיות הייתה מצומצמת. לפי ההלכה כלאי בהמה מותר לקיים והאיסור הוא רק להרביע את הבהמה. הווה אומר, מותר להשתמש בבהמת כלאיים במשק היהודי. כך, למשל, אנו שומעים על ה\"כוי\" שלפי חלק מהסברות הוא כלאיים (ראו פירושנו לביכורים פ\"ב מ\"ח), או על הפּרֵדה שהיא כלאיים של סוס וחמור. עם זאת גם אלו לא היו תדירים מאוד במשק היהודי, והפּרֵדה שימשה כבהמת רכיבה לעשירים בלבד{fn 23: ראו בר, הסוס.}.",
+   "en": "A second prohibition is to crossbreed different species (1:6). In our commentary to the Mishnah we saw that the Sages were not acquainted with the limitations of the method and assumed that it is possible to crossbreed species that today it is clear cannot be crossbred. One must remember that in Jewish society they refrained from such crossbreedings, and consequently their expertise in the various methods and in the zoological limitations was limited. According to the halakhah, it is permitted to maintain kilayim of animals and the prohibition is only to mate the animal. That is to say, it is permitted to use a hybrid animal in the Jewish economy. Thus, for example, we hear of the *koy*, which according to some opinions is a hybrid (see our commentary to Bikkurim 2:8), or of the mule, which is a hybrid of a horse and an ass. Nevertheless, these too were not very frequent in the Jewish economy, and the mule served as a riding animal for the wealthy alone.{fn 23: See Beer, *Ha-Sus* [The Horse].}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:12",
+   "he": "קשה לדעת עד כמה שמרו על מצווה זו הלכה למעשה. אם מותר לקיים את בהמת הכלאיים, ולהשתמש בה, הרי שיש כאן מרחב פעולה לעבריינים. מצד שני, עצם העובדה שאנו מוצאים בהמות כלאיים אינה מעידה על עברה, וניתן להניח שאלו הורבעו באופן טבעי או בידי נכרים. מכל מקום, בהמות הכלאיים מטבען נדירות. הפּרֵדה הייתה כאמור בהמת רכיבה לעשירים בלבד, וגם ה\"כוי\" מצטייר כבעל חי נדיר שחכמים אפילו חלוקים",
+   "en": "It is difficult to know to what extent they observed this mitzvah in actual practice. If it is permitted to maintain the hybrid animal and to use it, then there is room for maneuver here for transgressors. On the other hand, the very fact that we find hybrid animals does not testify to a transgression, and one may assume that these were bred naturally or by Gentiles. In any event, hybrid animals are by their nature rare. The mule was, as stated, a riding animal for the wealthy alone, and the *koy* as well is depicted as a rare animal regarding which the Sages are even divided",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:13",
+   "he": "בשאלה כיצד נוצר, וממילא מובן שהדבר לא היה ברור להם כל צורכו. על כן יש לראות בכל ההלכות של כלאי בהמה הלכות שבמידה רבה היו עקרוניות ופחות מעשיות.",
+   "en": "on the question of how it was created, and consequently it is understood that the matter was not sufficiently clear to them. Therefore, one should view all the halakhot of kilayim of animals as halakhot that to a large extent were theoretical and less practical.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:14",
+   "he": "כאמור, כלאי כרם וזרעים אסור לקיים, וכן כלאי בגדים אסור ליהנות מהם, אך כלאי בהמה מותר לקיים. מבחינת לשון הכתובים אין סיבה להבדל זה שבין כלאי כרם וזרעים לבין כלאי בהמה. בשניהם האיסור מהתורה הוא על הזריעה (וההרבעה) בלבד, אך חכמים הרחיבו אותו רק בכלאי כרם וזרעים. נראה שהסיבה לכך היא נדירותם של כלאי הבהמה, כפי שאמרנו.",
+   "en": "As stated, kilayim of the vineyard and of seeds are forbidden to maintain, and likewise kilayim of garments are forbidden to derive benefit from, whereas kilayim of animals are permitted to maintain. From the standpoint of the wording of the verses there is no reason for this difference between kilayim of the vineyard and of seeds and kilayim of animals. In both of them the prohibition from the Torah is upon the sowing (and the mating) alone, yet the Sages expanded it only in kilayim of the vineyard and of seeds. It appears that the reason for this is the rarity of kilayim of animals, as we have said.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:15",
+   "he": "כלאי בגדים",
+   "en": "Kilayim of Garments",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:16",
+   "he": "כל פרק ט מוקדש לכלאי בגדים. האיסור הכתוב בתורה הוא ללבוש שעטנז, צמר ופשתים יחדיו. המילה \"שעטנז\" אינה ברורה. כבר במשנה מוצעת דרשה למילה: \"דבר שהוא שווע וטווי ונוז\", או \"נלוז ומליז את אביו שבשמים עליו\" (פ\"ט מ\"ח). בפירושנו למשנה נצביע על המקבילות הרבות לדרשה. ריבוי הדרשות נובע מכך שהמילה אינה מוכרת ודורשת הסבר, אך למעשה אין בכך משום פירוש. התורה דיברה רק על צמר ופשתים. חכמים, לפי דרכם, עשויים היו להרחיב את האיסור או לצמצמו, ובמקרה זה המסורת פסקה שרק צמר ופשתים נאסרו ולא יתר חומרי הביגוד. עם זאת נאסרו עוד מעט צירופים משום שיש בהם \"מראית עין\", כלומר הצופה עלול לחשוד שהם צמר ופשתים. כל זאת חל על אדם רגיל, אבל כוהני המקדש, בזמן העבודה, לבשו דווקא צמר ופשתים, ובכך מובלט ההבדל בינם לבין כל אדם, ומודגש שההלכות החלות על כל אדם אינן חלות על עבודת המקדש (פ\"ט מ\"א). התוצאה היא, כמובן, שברגע שהכוהן אינו עובד עוד עליו לחזור לבגדו הרגיל.",
+   "en": "All of Chapter 9 is devoted to kilayim of garments. The prohibition written in the Torah is to wear *sha'atnez*, wool and linen together [Deut 22:11]. The word *sha'atnez* is not clear. Already in the Mishnah an exposition is suggested for the word: \"A thing that is *shua* [hackled], *tavui* [spun], and *nuz* [twisted],\" or \"is perverted (*naloz*) and causes his Father in heaven to turn away (*maliz*) from him\" (9:8). In our commentary to the Mishnah we will point out the many parallels to the exposition. The multiplicity of expositions stems from the fact that the word is unfamiliar and requires explanation, though in practice this does not constitute an explanation. The Torah spoke only of wool and linen. The Sages, according to their way, might have expanded the prohibition or restricted it, and in this case tradition ruled that only wool and linen were forbidden and not the rest of the clothing materials. Nevertheless, a few more combinations were forbidden because there is in them *mar'it ayin* [the appearance of transgression], meaning that the observer is liable to suspect that they are wool and linen. All this applies to an ordinary person, whereas the priests of the Temple, at the time of the service, wore specifically wool and linen, and thereby the difference between them and every other person is highlighted, and it is emphasized that the halakhot that apply to every person do not apply to the Temple service (9:1). The result is, of course, that the moment the priest is no longer serving he must return to his regular garment.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:17",
+   "he": "איסור כלאיים הוא רק לבישת כלאיים. אבל הותר לארוג את הבגד, ליהנות ממנו שלא בדרך לבוש ואף לשכב עליו (פ\"ח מ\"א), ובכך שונה דינו מיתר הכלאיים, כפי שעולה מהטבלה.",
+   "en": "The prohibition of kilayim is only the wearing of kilayim. However, it was permitted to weave the garment, to derive benefit from it not in the manner of wearing, and even to lie upon it (8:1), and in this its law differs from the rest of kilayim, as emerges from the table.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:18",
+   "he": "איסורי כלאיים (פ\"ח מ\"א)",
+   "en": "Prohibitions of Kilayim (8:1)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:20",
+   "he": "מערכת איסורים זו יצרה מצב מיוחד. האורג כלאיים אינו עובר בלאו, ומותר אף להשתמש באריג כזה לשכיבה, ניגוב או שימושים אחרים (מ\"ג). בפועל נוצר מצב שבו לעתים קשה להבחין בכלאיים שנארגו בבגד, והדבר נכון לגבי אריגים שיצר יהודי ונכון עוד יותר לגבי אריגים תוצרת חוץ. אריגי היבוא עוררו בעיות קשות, ואלו נדונו במשנה ז. כלאי בגדים וכלאי בהמה שונים, אפוא, מיתר ההלכות במשנה, ובספרות חז\"ל באופן כללי. בדרך כלל אם אסור לעשות מעשה מסוים אסור גם לקיימו ואין ליהנות ממנו, בדרך כלל אף אם חלף זמן מן האיסור (מוצאי שבת, מוצאי שביעית), קל וחומר כאן שאין לאיסור זמן קבוע. האיסור על הנאה ברור ומובן, והוא נועד להוות סייג שיהפוך את הכנת האיסור גם ללא כדאית מבחינה כלכלית.",
+   "en": "This system of prohibitions created a special situation. One who weaves kilayim does not transgress a negative commandment, and it is even permitted to use such a fabric for lying upon, wiping, or other uses (mishnah 3).⚠1 In practice, a situation was created in which at times it is difficult to discern kilayim that were woven into a garment, and this is true regarding fabrics produced by a Jew and even more true regarding foreign-made fabrics. Imported fabrics raised difficult problems, and these were discussed in mishnah 7.⚠2 Kilayim of garments and kilayim of animals differ, therefore, from the rest of the halakhot in the Mishnah, and in rabbinic literature in general. Generally, if it is forbidden to perform a certain act, it is also forbidden to maintain it and one may not derive benefit from it, generally even if time has elapsed since the prohibition (the conclusion of the Sabbath, the conclusion of the Seventh Year), all the more so here where the prohibition has no fixed time. The prohibition against deriving benefit is clear and understandable, and it is intended to serve as a fence that will render the preparation of the forbidden item also worthwhile neither from an economic standpoint.",
+   "notes": {
+    "1": {
+     "he": "מ\"ג",
+     "note": "In Kilayim Chapter 9 (discussed here), the permission to use kilayim fabrics for lying upon or as pack-saddles/towels is in 9:2 (and 9:3 deals with handkerchiefs/wrappers)."
+    },
+    "2": {
+     "he": "במשנה ז",
+     "note": "The discussion in Kilayim 9:7 concerns specific garments (such as birrus and bracae), probably what is meant here."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:21",
+   "he": "ממסורות חז\"ל משתמעת ההנחה הכפולה שבני ישראל שומרים על דיני כלאיים (כלאי בגדים) ואינם לובשים אריגים החשודים ככלאיים, מצד שני אנו שומעים לעתים קרובות על מצב שבו קיים אריג כלאיים שיהודי נמנע מללבשו. כלומר, בשוק רווחו אריגי כלאיים ויהודים הקפידו, הלכה למעשה, שלא ללבשם. במדרש אחד מתוארים חטאיו הקשים של המלך יהויקים המצטייר במדרש כרשע מרושע, ואחד מהם הוא שהיה לבוש כלאיים (ויקרא רבה, יט ו, עמ' תלד). אם כן, רק רשע כזה עלול לזלזל במצוות כלאיים. כמו כן: \" 'או הניסה אלהים לבא לקחת לו גוי מקרב גוי' (דברים ד לד), רבי יהושע ב\"ר נחמיה בשם רבי שמואל בן פזי גוי מקרב עם אין כת' כאן, או עם מקרב גוי, אלא גוי מקרב גוי, אילו ערלים ואילו ערלים, אילו מגדלי בלראיות ואילו מגדלי בלאריות, אילו לובשי כלאים ואילו לובשי כלאים\" (ויקרא רבה, כג ב, עמ' תקכח). אם כן ישראל שבמצרים, טרם קבלת מצוות, נראו כגויים ולבשו כלאיים, ומשמע מכך שלא כן נוהגים יהודים מתוקנים. ביתר שאת בא הביטוי לכך במדרש אחר המתאר את המפגש בין בני גד, ראובן וחצי שבט מנשה שעזבו את ילדיהם ויצאו למלחמה לכיבוש ארץ ישראל. המדרש מתאר את המפגש בין ההורים שנטשו את ילדיהם לבין הילדים שגדלו ללא תורה ומצוות. הילדים לובשי כלאיים משום שלא למדו כיצד להתלבש, ומשמע מהמדרש שסתם אדם מתלבש כראוי. עם זאת, במקביל אנו שומעים על אדם שגילה לפתע שהוא לבוש כלאיים (ירו', פ\"ט ה\"א, לב ע\"א), או אדם ששלח לחברו בטעות בגד ובו כלאיים (משנה, ביצה פ\"א מ\"י; עוקצין פ\"ב מ\"ו); בשני המקרים המשנה מניחה שלובש הבגד יתיר את הכלאיים. כן נידון המצב שבו ידוע שיש כלאיים בבגד, אך חוט הכלאיים \"אבד\" וקשה לזהותו{fn 24: תוס', פ\"ה הי\"ט; בבלי, נידה סא ע\"ב; ראו עוד בבלי, ברכות יט ע\"ב; שבת מח ע\"א, ועוד.}. מכל אלו משמע שהלכה למעשה שמרו על דיני כלאיים, אך בשוק רווחו בגדים שארוגים בהם מעט חוטי כלאיים והיהודים נהגו להוציאם.",
+   "en": "From the traditions of the Sages there emerges the twofold assumption that the children of Israel observe the laws of kilayim (kilayim of garments) and do not wear fabrics suspected of being kilayim; on the other hand, we frequently hear of a situation in which there exists a kilayim fabric that a Jew refrains from wearing. That is to say, fabrics of kilayim were common in the market, and Jews were careful, in actual practice, not to wear them. In one midrash the grave sins of King Jehoiakim, who is portrayed in the midrash as thoroughly wicked, are described, and one of them is that he wore kilayim (*Vayikra Rabbah* [Leviticus Rabbah] 19:6, p. 434). Thus, only such a wicked person is liable to treat the mitzvah of kilayim lightly. Similarly: \"'Or has any god ventured to go and take to himself one nation (*goy*) from the midst of another nation (*goy*)' (Deut 4:34): R. Joshua ben R. Nehemiah in the name of R. Samuel ben Pazi: 'a *goy* from the midst of a people (*am*)' is not written here, nor 'an *am* from the midst of a *goy*', but 'a *goy* from the midst of a *goy*' – these were uncircumcised and those were uncircumcised, these grew *בלראיות* [locks of hair] and those grew *בלאריות*, these wore kilayim and those wore kilayim\" (*Vayikra Rabbah* 23:2, p. 528). Thus, Israel in Egypt, prior to receiving the mitzvot, looked like gentiles and wore kilayim, which implies that proper Jews do not act this way. This finds even stronger expression in another midrash that describes the meeting between the children of Gad, Reuben, and half the tribe of Manasseh, who left their children behind and went out to war for the conquest of Eretz Yisrael. The midrash describes the meeting between the parents who abandoned their children and the children who grew up without Torah and mitzvot. The children wear kilayim because they did not learn how to dress, and it is implied by the midrash that an ordinary person dresses properly. At the same time, in parallel, we hear of a person who suddenly discovered that he was wearing kilayim (Yerushalmi [Kilayim] 9:1, 32a), or a person who sent his fellow by mistake a garment containing kilayim (Mishnah Beitzah 1:10; Uktzin 2:6); in both cases the Mishnah assumes that the wearer of the garment will remove the kilayim. Likewise discussed is the situation in which it is known that there is kilayim in a garment, but the thread of kilayim \"was lost\" and is difficult to identify.{fn 24: Tosefta [Kilayim] 5:19; Bavli Niddah 61b; see also Bavli Berakhot 19b; Shabbat 48a, and more.} From all these it is implied that in actual practice they observed the laws of kilayim, yet in the market garments were common in which a few threads of kilayim were woven, and Jews were accustomed to removing them.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:22",
+   "he": "כל המקורות הללו מעידים על מסחר רב בבגדים שיובאו מחוץ לארץ, או שנארגו בידי נכרים בארץ, ואף על בגדי שעטנז שארגו גויים למען יהודים. הירושלמי מעיד במפורש: \"תמן אין דרך בני אדם ליקח יין מן הגוי, ברם הכא דרך בני אדם ליקח בגד מן הגוי\" (ערלה פ\"ג ה\"א, סג ע\"א). פסיקה זו מבוססת, אפוא, על מצב חברתי נתון. הסחר עם הגויים ביין היה שולי, אך הסחר עמם בבגדים היה ער. בפרק התשיעי במסכת כלאים מובאת סדרת הלכות המתייחסות למסחר זה, מה מותר לקנות ומה לא, ובאיזה בגד יש לחשוש שמא הוא כלאיים. ההלכות משקפות את המסחר בבגדים, שהרי האורג עצמו ושכנו היהודי ידעו מאילו חומרים נארג הבגד. חלק מהמסחר עם הגויים היה ייבוא של בגדים שהגיעו ממדינות הים, וקשה היה לברר כיצד נארגו.",
+   "en": "All of these sources attest to extensive trade in garments that were imported from abroad, or that were woven by non-Jews in the Land, and even to garments of *sha'atnez* [wool and linen] that gentiles wove for Jews. The Yerushalmi testifies explicitly: \"There, it is not the way of people to buy wine from a gentile, whereas here, it is the way of people to buy a garment from a gentile\" (Orlah 3:1, 63a). This ruling is based, therefore, on a given social reality. Trade with gentiles in wine was marginal, whereas trade with them in garments was brisk. In the ninth chapter of tractate Kilayim, a series of halakhot is brought addressing this trade: what is permitted to buy and what is not, and in which garment one must suspect lest it be kilayim. The halakhot reflect the trade in garments, for the weaver himself and his Jewish neighbor knew from which materials the garment was woven. Part of the trade with the gentiles was the import of garments that arrived from overseas, and it was difficult to ascertain how they were woven.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:23",
+   "he": "על שמירת הכלאיים בידינו גם עדות ארכאולוגית מובהקת.",
+   "en": "Concerning the observance of kilayim we also possess clear archaeological evidence.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 5:24",
+   "he": "ברחבי המזרח, במצרים, בסוריה ובעבר הירדן נארגו קרוב למחצית האריגים בחוטי צמר ופשתן מעורבים. בארץ ישראל, לעומת זאת, כמעט לא נמצאו אריגי שעטנז, ואריגי השעטנז המועטים באים מאתרים נכריים מובהקים{fn 25: פרקר, ציבענים, עמ' 185-152.}. ההסבר שלפיו העדר אריגי שעטנז נובע מהשפעת ההלכה סביר ביותר. במקרה זה ההלכה השפיעה על הנוהג היום-יומי ברחוב היהודי ובארץ ישראל כולה, אף מעבר לרחוב היהודי במובנו המצומצם. במצדה נתגלה אריג שחוט אחד ממנו הוסר, וכנראה זה המקרה המתואר במשנה בבגד שהיה בו חוט כלאיים והוא הוסר מהבגד{fn 26: שפר, אריגים.}.",
+   "en": "Throughout the East, in Egypt, in Syria, and in Transjordan, close to half of the fabrics were woven with mixed threads of wool and linen. In Eretz Yisrael, by contrast, almost no fabrics of *sha'atnez* have been found, and the few *sha'atnez* fabrics come from distinctly non-Jewish sites.{fn 25: Pfister, *Ẓiv'anim* [Dyers], pp. 152–185.} The explanation according to which the absence of *sha'atnez* fabrics stems from the influence of the halakhah is most reasonable. In this case the halakhah influenced everyday practice in the Jewish street and in Eretz Yisrael as a whole, even beyond the Jewish street in its narrow sense. At Masada a fabric was discovered from which a single thread had been removed, and this is apparently the case described in the Mishnah of a garment in which there was a thread of kilayim and it was removed from the garment.{fn 26: Sheffer, *Arigim* [Textiles].}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 6:1",
+   "he": "**טעם המצווה**",
+   "en": "**The Reason for the Mitzvah**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 6:2",
+   "he": "לעיל הבאנו את דבריו של פילון בגנות הערבוב. פילון מנמק בכך את דיני כלאיים, וכפי שרמזנו ייתכן שדיונו הפולמוסי מוסב כנגד נישואי תערובת. גם בעל מגילת המקדש מזכיר את הלכות כלאיים (כלאי כרם וכלאי בגדים) כדוגמה לאיסור תערובת בכלל (תערובת של נישואי כוהנים וישראלים זה בזה), מכאן משמע שהוא אימץ את ההנמקה של יוספוס בדבר הצורך לשמור על טהרת המינים.",
+   "en": "Above we cited the words of Philo in condemnation of mixing. Philo explains the laws of kilayim in this way, and as we hinted, it is possible that his polemical discussion is directed against intermarriage. The author of the *Temple Scroll* likewise mentions the halakhot of kilayim (kilayim of the vineyard and kilayim of garments) as an example of the prohibition of mixing in general (the mixing of marriages of priests and Israelites with one another); from here it is implied that he adopted the rationale of Josephus⚠1 regarding the need to preserve the purity of the species.",
+   "notes": {
+    "1": {
+     "he": "יוספוס",
+     "note": "In light of the first sentence of the paragraph, the authors may have meant Philo (פילון) rather than Josephus (יוספוס), though Josephus (*Antiquities* 4.228–229) also speaks of nature not rejoicing in the union of dissimilar things."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 6:3",
+   "he": "גם המדרש מקשר את שני האיסורים הללו: \"הבא על השפחה חייב עליה משום ארבע עשרה לאוין וכרת בידי שמים, משום לא תזרע כרמך כלאים, ומשום לא תחרש בשור ובחמר, ומשום לא תלבש שעטנז, ומשום...\" (מסכת דרך ארץ, פרק עריות הי\"א). כמובן אין זו הלכה, אך מבצבצת התפיסה שאיסור כלאיים מבטא את ההתנגדות לנישואי תערובת, או שהוא חלק מאותו מערך של התבדלות.",
+   "en": "The midrash also links these two prohibitions: \"One who has relations with a maidservant is liable on her account for fourteen negative commandments and *karet* [excision] at the hands of Heaven: on account of 'You shall not sow your vineyard with kilayim' [Deut 22:9], and on account of 'You shall not plow with an ox and a donkey together' [Deut 22:10], and on account of 'You shall not wear *sha'atnez*' [Deut 22:11], and on account of...\" (Tractate Derekh Eretz, Perek Arayot, halakhah 11). Of course this is not halakhah, yet there emerges the conception that the prohibition of kilayim expresses the opposition to intermarriage, or that it is part of the same system of separation.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 6:4",
+   "he": "מדרשים אחרים, לעומת זאת, מציגים את דיני כלאיים כתעלומה, וכאחת ההלכות שאין טעמן ברור: \"ואלו שיצר הרע משיב עליהם ואומות העולם עובדי אלילים משיבין עליהם: כגון אכילת חזיר, ולבישת כלאים, וחליצה יבמה, וטהרת המצורע, שעיר המשתלח שיצר הרע משיב עליהן ואומות העולם משיבין עליהן\"{fn 27: ספרא אחרי מות, פרק יג ה\"י, פו ע\"א; פסיקתא דרב כהנא, פרה אדומה ו, עמ' 71; במדבר רבה, יט ה; תנחומא, משפטים ז; פסיקתא רבתי, פרה (יד), סד ע\"א. במדרש האמוראי כבר רוככה הבעיה שמציב ה\"יצר הרע\": שעיר המשתלח מתמיה לא בגלל גוף המעשה אלא משום שמשונה הוא שהשעיר מכפר על אחרים והוא עצמו נטמא. אם כן, אין זו כבר בעיה תאולוגית של מעשה מיסטי הנראה כעבודה זרה אלא שאלה הלכתית-טכנית. הטלת תפקיד הפקפוק על אומות העולם היא טכניקה אחרת של טשטוש השאלה וריכוכה. בתנחומא השואלים הם רק \"אומות העולם\".}. מדרכו של המדרש לשים בפיהן של אומות העולם או של נשים שאלות מביכות שיש בהן שמץ של כפירה; כביכול השאלה היא שאלה קשה, אך אין זה מן הראוי להעלות פקפוק בהיגיון של מעלה. מכל מקום, יש במדרש הודאה שטעמיה של מצוות כלאיים נעלמו מאתנו. במדרש אחר, מאוחר עוד יותר, נאמר: \"לעתיד לבוא מגלה הקב\"ה טעמי תורה לישראל, מפני מה איסור שתי אחיות? מפני מה בשר בחלב? מפני מה בשר חזיר? מפני מה כלאים? לאחר שיגלה להם טעמי תורה אומר להם לצדיקים הכנסו לגן עדן ואכלו סעודה המתוקנת לכם ושתו יין המשומר בענביו מששת ימי בראשית...\"{fn 28: מסכת גן עדן, אוצר המדרשים, עמ' 89; בית המדרש ח\"ה, עמ' 45.}. אם כן, כיום כלאיים הם בבחינת תעלומה, אבל לעתיד לבוא היא תתבהר.",
+   "en": "Other midrashim, by contrast, present the laws of kilayim as a mystery, and as one of the halakhot whose reason is not clear: \"And these are [the precepts] against which the evil inclination argues and the idolatrous nations of the world argue: such as eating pork, and wearing kilayim, and the *ḥalitzah* of a *yevamah* [levirate widow], and the purification of the *metzora* [leper], [and] the scapegoat – against which the evil inclination argues and the nations of the world argue.\"{fn 27: Sifra Aḥarei Mot, Perek 13:10, 86a; *Pesikta de-Rav Kahana*, Parah Adumah 6, p. 71; *Bamidbar Rabbah* [Numbers Rabbah] 19:5; *Tanḥuma*, Mishpatim 7; *Pesikta Rabbati*, Parah (14), 64a. In the amoraic midrash the problem posed by the \"evil inclination\" has already been softened: the scapegoat is perplexing not because of the act itself, but because it is strange that the goat atones for others while it itself becomes impure. Thus, this is no longer a theological problem of a mystical act that looks like idolatry, but a technical-halakhic question. Casting the role of doubting upon the nations of the world is another technique of blurring and softening the question. In *Tanḥuma* the questioners are only \"the nations of the world.\"} It is the way of the midrash to place in the mouths of the nations of the world or of women embarrassing questions that contain a trace of heresy; as it were, the question is a difficult question, yet it is not proper to raise doubt regarding the logic on high. In any event, there is in the midrash an admission that the reasons for the mitzvah of kilayim are hidden from us. In another, even later midrash, it is said: \"In the future to come the Holy One, blessed be He, will reveal the reasons of the Torah to Israel: why is there the prohibition of two sisters? Why meat with milk? Why the flesh of swine? Why kilayim? After He reveals to them the reasons of the Torah, He says to the righteous: Enter the Garden of Eden and eat the meal prepared for you and drink the wine preserved in its grapes from the six days of Creation...\"{fn 28: *Masekhet Gan Eden* [Tractate of the Garden of Eden], *Otzar ha-Midrashim* [Treasury of Midrashim], p. 89; *Beit ha-Midrash* [The House of Study], part 5, p. 45.} Thus, today kilayim are in the category of a mystery, but in the future to come it will become clear.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 6:5",
+   "he": "מכל המקורות עולה התחושה שחכמים לא עמדו על טעמיהן של מצווֹת כלאיים, ואלו נשארו כחוקה שאין לה הסבר.",
+   "en": "From all the sources there arises the sense that the Sages did not fathom the reasons for the mitzvot of kilayim, and these remained as a statute (*ḥukkah*) that has no explanation.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 6:6",
+   "he": "עם זאת, חכמים מייחסים למצוָות כלאיים חשיבות מיוחדת. היא מנויה בין המצוות שעליהן חייבים בני נח{fn 29: תוס', עבודה זרה פ\"ח (ט) ה\"ז; בבלי, סנהדרין נו ע\"א, ובכך נדון להלן.}, וכן מי שעובר על דיני כלאיים נחשב למשומד (תוס', הוריות פ\"א ה\"ה, עמ' 475; בבלי, שם יא ע\"א). ביטויי החומרה הללו מעידים על הרגישות לשמירת המצווה, ואף על ריבוי עבריינים, נושא שיידון להלן.",
+   "en": "Nevertheless, the Sages attribute special importance to the mitzvah of kilayim. It is counted among the mitzvot for which the Noahides are liable,{fn 29: Tosefta Avodah Zarah 8(9):7; Bavli Sanhedrin 56a, and we will discuss this below.} and likewise one who transgresses the laws of kilayim is considered an apostate (*meshumad*) (Tosefta Horayot 1:5, p. 475; Bavli ibid. 11a). These expressions of stringency attest to the sensitivity toward the observance of the mitzvah, and even to a multitude of transgressors, a topic that will be discussed below.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:1",
+   "he": "**כלאיים בחוץ לארץ**",
+   "en": "**Kilayim Outside the Land**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:2",
+   "he": "מצוות כלאי הכרם וכלאי זרעים שייכות לקבוצת המצוות התלויות בארץ. בנספח למסכת מעשרות נדון בשאלת חיובן של המצוות הללו בחוץ לארץ, ונראה כי לא היה בנושא כלל קבוע, אבל הדעה הרווחת הייתה שאלו חלות רק בארץ הקודש. הכלל ההלכתי מנוסח בפשטות במסכת קידושין (פ\"א מ\"ט): \"כל מצוה שהיא תלויה בארץ, אינה נוהגת אלא בארץ. ושאינה תלויה בארץ, נוהגת בין בארץ בין בחוצה לארץ, חוץ מן הערלה וכלאים, רבי אליעזר אומר אף מן החדש\". בדיוננו שם נמנה מקבילות מספר לכלל זה. כן משמע מהתוספתא: \"אבל ערלה וכלאי הכרם שוין לגוי בארץ ישראל, בסוריא, בחוצה לארץ\" (תרומות פ\"ב הי\"ג).",
+   "en": "The mitzvot of kilayim of the vineyard and kilayim of seeds belong to the group of mitzvot that depend on the Land. In the appendix to tractate Ma'aserot we will discuss the question of the obligation of these mitzvot outside the Land, and it appears that there was no fixed rule on the subject, but the prevailing opinion was that these apply only in the Holy Land. The halakhic rule is formulated simply in tractate Kiddushin (1:9): \"Every mitzvah that depends on the Land is practiced only in the Land; and that which does not depend on the Land is practiced both in the Land and outside the Land, except for orlah and kilayim; R. Eliezer says: Also *ḥadash* [new grain].\" In our discussion there we will enumerate several parallels to this rule. So too it is implied by the Tosefta: \"But [regarding] orlah and kilayim of the vineyard, [the law] is equal for a gentile in Eretz Yisrael, in Syria, [and] outside the Land\" (Terumot 2:13).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:3",
+   "he": "לעומת זאת, המשנה בסוף ערלה קובעת: \"החדש אסור מן התורה בכל מקום (כלומר בארץ ובחוץ לארץ), והערלה הלכה (כלומר אסורה בכל מקום, אף בחוץ לארץ, אך מעמדה נחות במקצת){fn 30: וכן בספרא אמור, סוף פרק יא (ק רע\"ד).}, והכלאים מדברי סופרים\" (אסורים בחוץ לארץ אבל לא מן התורה – פ\"ג מ\"ט).",
+   "en": "By contrast, the Mishnah at the end of Orlah establishes: \"*Ḥadash* is forbidden by the Torah in every place (that is, in the Land and outside the Land), and orlah is a halakhah [given to Moses at Sinai] (that is, it is forbidden in every place, even outside the Land, but its status is slightly lower),{fn 30: And likewise in Sifra Emor, end of Perek 11 (100d).} and kilayim is from the words of the scribes\" (forbidden outside the Land, but not by the Torah – 3:9).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:4",
+   "he": "בסוגיה בירושלמי מובא: \"שמואל אמר כהילכות המדינה. רבי יוחנן אמר הלכה למשה מסיני\" (ערלה פ\"ג ה\"ח, סג ע\"ב). רבי יסא שואל את רבי יוחנן כיצד יפרש את ההלכה המקלה בערלה בחוצה לארץ, ורבי יוחנן מסביר: \"בשעה שניתנה הלכה [ל]כך ניתנה\". מעין דברים אלו נאמר אף בבבלי, בקידושין לט ע\"א. לעומתו שמואל המפרש את לשון המשנה: \"הלכה\" – הלכות מדינה, רואה בהלכה זו רק מנהג, כאותה ששנינו בבבא מציעא: \"שומרי פירות אוכלין מהלכות מדינה אבל לא מן התורה\" (פ\"ז מ\"ח). פירושו של שמואל תואם את שנמסר בשם רבי אליעזר: \"רבי לעזר בי רבי יוסה אמר משם רבי יוסה בן דורמסקית שאמר משם רבי יוסה הגלילי שאמר משם רבי יוחנן בן נורי שאמר משם רבי ליעזר הגדול: אין ערלה בחוצה לארץ\" (תוס', ערלה פ\"א ה\"ח; בבלי, קידושין לט ע\"א). בתלמוד הבבלי, בקידושין שם, אנו למדים כי אמוראי בבל הקלו בדיני ערלה בבבל מתוך הסתמכותם על דעתו של רבי אליעזר הגדול, וכששאלו את רבי יוחנן מה דעתו על כך הוא ענה: \"וכל האומר אין ערלה בחוצה לארץ לא יהא לו נין ונכד, 'משליך חבל בגורל בקהל ה' ' (מיכה ב ה)\". עד כאן דין ערלה.",
+   "en": "In the sugya in the Yerushalmi it is brought: \"Samuel said: like the laws of the province (*hilkhot ha-medinah*). R. Yoḥanan said: a halakhah [given] to Moses at Sinai\" (Orlah 3:8, 63b). R. Yasa asks R. Yoḥanan how he would explain the lenient halakhah regarding orlah outside the Land [of Israel], and R. Yoḥanan explains: \"At the time the halakhah was given, it was given [for] this.\" Something similar to these words is also stated in the Bavli, in Kiddushin 39a. By contrast, Samuel, who explains the wording of the Mishnah, \"halakhah,\" as laws of the province, sees in this halakhah only a custom, like that which we learned in Bava Metzia: \"Watchmen of produce eat by the laws of the province, but not by the Torah\" (7:8). Samuel's explanation matches what was transmitted in the name of R. Eliezer: \"R. Lazar be-R. Yosa said in the name of R. Yosa ben Durmaskit, who said in the name of R. Yosa ha-Gelili, who said in the name of R. Yoḥanan ben Nuri, who said in the name of R. Liezer the Great: There is no orlah outside the Land\" (Tosefta Orlah 1:8; Bavli Kiddushin 39a). In the Babylonian Talmud, in Kiddushin ibid., we learn that the Amoraim of Babylonia were lenient regarding the laws of orlah in Babylonia on the basis of their reliance on the opinion of R. Eliezer the Great, and when they asked R. Yoḥanan what his opinion was on this, he answered: \"And whoever says there is no orlah outside the Land shall have neither son nor grandson 'that casts the line by lot in the assembly of the Lord' (Mic 2:5).\" Thus far the law of orlah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:5",
+   "he": "כמו במקומות אחרים בספרות התנאית הטיעון \"הלכה למשה מסיני\" אינו טיעון היסטורי, כאילו ניתנה ההלכה למשה בסיני כתורה שבעל פה, אלא זו הלכה ידועה ומובהקת אף שאינה בתורה{fn 31: ספראי, הלכה למשה מסיני.}. בספרות הפרשנית, ואולי כבר בכמה סוגיות אמוראיות (בעיקר בתלמוד הבבלי), \"הלכה למשה מסיני\" היא קטגוריה משפטית מובחנת שיש בה אותה טענה \"היסטורית\". ממשנתנו ברור ש\"הלכה\" היא בניגוד לדבר תורה, והיא הלכה מוצקת וידועה, אך לא יותר מכך. מכל מקום, כלאיים אסורים בחוץ לארץ רק מדברי סופרים.",
+   "en": "As in other places in tannaitic literature, the claim \"a halakhah [given] to Moses at Sinai\" is not a historical claim, as if the halakhah had been given to Moses at Sinai as the Oral Torah, but rather this is a well-known and clear-cut halakhah even though it is not in the Torah.{fn 31: Safrai, \"Halakhah le-Moshe mi-Sinai.\"} In the exegetical literature, and perhaps already in several amoraic sugyot (chiefly in the Babylonian Talmud), \"a halakhah [given] to Moses at Sinai\" is a distinct legal category that contains that \"historical\" claim. From our mishnah it is clear that \"halakhah\" is in contrast to a matter of Torah, and it is a solid and well-known halakhah, but no more than that. In any event, kilayim are forbidden outside the Land only by the words of the Scribes (*divrei soferim*).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:6",
+   "he": "מעתה ניתן להציע שתי גישות פרשניות. האחת רואה בשתי המסורות יחידה אחת. משנת קידושין אומרת שכלאיים חלים בחוץ לארץ, אך ממשנת ערלה ניתן להסיק שחלוּת זו היא רק מדברי סופרים, או שמא אלו מסורות חלוקות, האחת סבורה שכלאיים אינה מצווה המוגבלת לארץ והאחרת סבורה שהיא חלה רק בארץ, ורק מדברי סופרים הרחיבוה על חוץ לארץ.",
+   "en": "Henceforth two exegetical approaches can be proposed. The one sees the two traditions as a single unit: the Mishnah in Kiddushin says that kilayim apply outside the Land, while from the Mishnah in Orlah one can conclude that this applicability is only by the words of the Scribes; or perhaps these are conflicting traditions, the one holding that kilayim is not a mitzvah restricted to the Land and the other holding that it applies only in the Land, and only by the words of the Scribes did they extend it to outside the Land.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:7",
+   "he": "מבחינת תוכנן שייכות מצוות כלאי זרעים וכלאי הכרם למצוות התלויות בארץ, ומצד שני מצוות כלאי בגדים וכלאי בהמה אינן קשורות לארץ כלל ועיקר. אבל קשה להבחין בין המצוות, שכן הן כולן מכונות, לפחות בלשון חכמים, \"כלאים\". כפי שנראה להלן אכן היו חכמים שראו בטיעון זה היקש לכל דבר, זאת אף שבתורה נעשה שימוש במונח \"שעטנז\" והמינוח \"כלאים\" לא נזכר בתורה בהקשר לכלאי בגדים. מכאן הדילמה והמסורות המנוגדות.",
+   "en": "In terms of their content, the mitzvot of kilayim of seeds and kilayim of the vineyard belong to the mitzvot dependent on the Land, while on the other hand the mitzvot of kilayim of garments and kilayim of cattle are not connected to the Land at all. Yet it is difficult to distinguish between the mitzvot, since they are all termed, at least in the language of the Sages, *kilayim*. As we shall see below, there were indeed Sages who saw in this argument a full-fledged analogy (*hekkesh*), even though in the Torah use is made of the term *sha'atnez* and the terminology *kilayim* is not mentioned in the Torah in connection with kilayim of garments. Hence the dilemma and the opposing traditions.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:8",
+   "he": "בתוספתא שנינו: \"אין עושין עם ישראל בכלאים, אבל עוקרין עמו כלאים, מפני שממעט את התפלה. אין עושין עם הגוי בכלאים, ובעיירות המובלעות, כגון בית ענה (ענת), אימה וחברותיה עושין עם הגוי בכלאים. כשם שהכלאים בארץ, כך הכלאים בחוצה לארץ\" (פ\"ב הט\"ז). מהתוספתא משמע שכלאי כרם וזרעים חלים בחוץ לארץ. עד כאן ההלכה הפשוטה, אלא שהשאלה היא היכן שכנו \"בית ענה\" ו\"אימה\". אם הן שכנו בארץ ישראל אזי באה ההלכה ללמד שאמנם אסור לגדל כלאיים אך האיסור אינו חל על אדמת הגוי באותה חומרה, וכפי שנעלה להלן, אבל ניתן גם לפרש ששתי העיירות הללו הן בחוץ לארץ, ומותר לעבוד עם הגוי בכלאיים בחוץ לארץ מפני שבחוץ לארץ האיסור חמור פחות. לבירור השאלה עלינו להיעזר בסוגיית הירושלמי על אתר.",
+   "en": "In the Tosefta we learned: \"One does not work with an Israelite in kilayim, but one uproots kilayim with him, because he diminishes the impropriety (*tiflah*). One does not work with a gentile in kilayim, and in the enclaved towns, such as Beit Anah (Anat), Imah and its companions, one works with the gentile in kilayim. Just as kilayim [apply] in the Land, so kilayim [apply] outside the Land\" (2:16). From the Tosefta it is implied that kilayim of the vineyard and of seeds apply outside the Land. Thus far the plain halakhah; however, the question is where \"Beit Anah\" and \"Imah\" were located. If they were located in Eretz Yisrael, then the halakhah comes to teach that although it is forbidden to grow kilayim, the prohibition does not apply on the land of the gentile with the same stringency, as we shall bring up below; but one can also explain that these two towns are outside the Land, and it is permitted to work with the gentile in kilayim outside the Land because outside the Land the prohibition is less stringent. To clarify the question we must make use of the sugya of the Yerushalmi ad loc.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:9",
+   "he": "בירושלמי למשנת ערלה דן הירושלמי בשאלה: \"והכלאים מדברי סופרים. שמואל אמר בכלאי הכרם, הא בכלאי זרעים מותר, רבי יוחנן אמר בכלאי הכרם, הא בכלאי זרעים אסור. אמר רב חונא כד נחתון מערביא דתמן אמרונה בשם רבי יוחנן וקיימנוה [כאשר ירדו בני ארץ ישראל לשם אמרוה בשם רבי יוחנן וקיימוה], \"את חקותי תשמורו בהמתך לא תרביע כלאים שדך לא תזרע כלאים שעטנז לא יעלה עליך\" (ויקרא יט יט), הקיש כלאי זרעים לכלאי בגדים וכלאי בהמה. מה כלאי בגדים וכלאי בהמה שאין תלויין בארץ, ונוהגין בארץ ובחוצה לארץ{fn 32: כפי שרמזנו לעיל התלמוד מקיש כאן שדין כלאיים אחיד תמיד, וכן בבבלי, סנהדרין ס ע\"ב. בפועל הבחינו חכמים בין סוגי הכלאיים השונים לעניין חיובם בחוץ לארץ ולעניין חיוב הגוי בהם (להלן).}, אף כלאי זרעים אף על פי שהן תלויין בארץ נוהגין בארץ ובחוצה לארץ. חד בר נש זרע חקלייה שעורין ולפת, עבר חנין גוביתא ועקרין [אדם אחד זרע שעורים ולפת, עבר חנין מגופתה ועקר אותם]. אתא עובדא קומי שמואל וקנסיה [בא מעשה לפני שמואל וקנסו], דתני אין עושין עם ישראל בכלאים אבל עוקרין עמו בכלאים, מפני שהוא ממעט בעבירה. תני, אין עושין עם הגוי בכלאים בין בכלאי הכרם בין בכלאי זרעים, אבל עיירות המובלעות בארץ-ישראל כגון באינה ובאימה וחברותיה עושין עמהן בכלאים. כשם שכלאים בארץ כך כלאים בחוץ לארץ? שמואל פתר מתניתא, אין עושין עם הגוי בכלאים בארץ, בין בכלאי הכרם בין בכלאי זרעים, אבל עיירות המובלעות בארץ-ישראל כגון באינה ובאימה וחברותיה עושין עמהן בכלאים, כשם שכלאים בארץ כך כלאים בחוצה לארץ. כלאי הכרם, הא כלאי זרעים מותר? רבי יוחנן פתר מתניתא, אין עושין עם הגוי בכלאים בארץ, בין בכלאי הכרם בין בכלאי זרעים, אבל עיירות המובלעות בארץ-ישראל כגון באינה ובאימה וחברותיה עושין עמהן בכלאים. כשם שכלאים בארץ כך כלאים בחוצה לארץ. בכלאי הכרם, הא בכלאי זרעים אסור/מותר\" (ירו', ערלה פ\"ג ה\"ח, סג ע\"ב). בתלמוד הבבלי (קידושין לט ע\"א) מובאים מעשים ומסורות מימיהם של אמוראים המתירים כלאי זרעים בחוץ לארץ.",
+   "en": "In the Yerushalmi on the Mishnah of Orlah, the Yerushalmi discusses the question: \"'And kilayim are by the words of the Scribes.' Samuel said: With regard to kilayim of the vineyard, hence with regard to kilayim of seeds it is permitted. R. Yoḥanan said: With regard to kilayim of the vineyard, hence with regard to kilayim of seeds it is forbidden [by the Torah]. Rav Ḥuna said: When the Westerners went down there, they said it in the name of R. Yoḥanan and established it [when the people of Eretz Yisrael went down there, they said it in the name of R. Yoḥanan and established it]: 'You shall keep My statutes: you shall not let your cattle gender with a diverse kind [*kilayim*], you shall not sow your field with a diverse kind [*kilayim*], neither shall a mingled stuff [*sha'atnez*] come upon you' (Lev 19:19) – He compared kilayim of seeds to kilayim of garments and kilayim of cattle. Just as kilayim of garments and kilayim of cattle are not dependent on the Land, and apply in the Land and outside the Land,{fn 32: As we hinted above, the Talmud draws an analogy here that the law of kilayim is always uniform, and so too in Bavli Sanhedrin 60b. In practice the Sages distinguished between the different types of kilayim with regard to their obligation outside the Land and with regard to the gentile's obligation in them (below).} so too kilayim of seeds, even though they are dependent on the Land, apply in the Land and outside the Land. A certain man sowed his field with barley and turnips; Ḥanin Guveta passed by and uprooted them [a certain man sowed barley and turnips; Ḥanin of Gufeta passed by and uprooted them]. The case came before Samuel and he fined him [a case came before Samuel and he fined him], for it was taught: One does not work with an Israelite in kilayim, but one uproots kilayim with him, because he diminishes the transgression. It was taught: One does not work with the gentile in kilayim, whether in kilayim of the vineyard or in kilayim of seeds, but in the towns enclaved in Eretz Yisrael, such as Be'inah and Be'imah and its companions, one works with them in kilayim. Just as kilayim [apply] in the Land, so kilayim [apply] outside the Land? Samuel resolved the baraita: One does not work with the gentile in kilayim in the Land, whether in kilayim of the vineyard or in kilayim of seeds, but in the towns enclaved in Eretz Yisrael, such as Be'inah and Be'imah and its companions, one works with them in kilayim; just as kilayim [apply] in the Land, so kilayim [apply] outside the Land – regarding kilayim of the vineyard, hence regarding kilayim of seeds it is permitted? R. Yoḥanan resolved the baraita: One does not work with the gentile in kilayim in the Land, whether in kilayim of the vineyard or in kilayim of seeds, but in the towns enclaved in Eretz Yisrael, such as Be'inah and Be'imah and its companions, one works with them in kilayim. Just as kilayim [apply] in the Land, so kilayim [apply] outside the Land – in kilayim of the vineyard, hence in kilayim of seeds it is forbidden/permitted\" (Yerushalmi Orlah 3:8, 63b). In the Babylonian Talmud (Kiddushin 39a) incidents and traditions from the days of the Amoraim are brought that permit kilayim of seeds outside the Land.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:10",
+   "he": "הירושלמי עשיר בנתונים, ויש לפרשו. הסוגיה מניחה שאכן נאמר שכלאיים בחוץ לארץ אסורים, אלא שנחלקו האמוראים במשמעותה של ההלכה, כפי שעולה מהטבלה להלן.",
+   "en": "The Yerushalmi is rich in data, and must be explained. The sugya assumes that it was indeed stated that kilayim outside the Land are forbidden, except that the Amoraim differed over the meaning of the halakhah, as emerges from the table below.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:11",
+   "he": "כלאיים בחוץ לארץ*",
+   "en": "Kilayim outside the Land*",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:12",
+   "he": "* ההלכות שנאמרו במפורש הודגשו",
+   "en": "* The halakhot that were stated explicitly have been put in bold.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:13",
+   "he": "ייתכן ששמואל מפרש שמשנת קידושין האוסרת אוסרת רק מדרבנן, ואילו רבי יוחנן יפרש שמשנת קידושין האוסרת אוסרת רק בכלאי זרעים, ואילו משנת ערלה אוסרת את כלאי הכרם רק מדברי סופרים. בהמשך מובא סיפור על אמורא שקנס על זריעת כלאי זרעים בחוץ לארץ{fn 33: לא נאמר בתלמוד שהמעשה בחנין אירע בחוץ לארץ, אך הדבר מתבקש מהקשר הסוגיה.}, ושמואל כועס על כך לפי שיטתו שמותר לזרוע כלאי זרעים בחוץ לארץ.",
+   "en": "It is possible that Samuel explains that the Mishnah in Kiddushin, which forbids, forbids only rabbinically, whereas R. Yoḥanan would explain that the Mishnah in Kiddushin, which forbids, forbids only regarding kilayim of seeds, whereas the Mishnah in Orlah forbids kilayim of the vineyard only by the words of the Scribes. Further on, a story is brought about an Amora who imposed a fine for sowing kilayim of seeds outside the Land,{fn 33: It is not stated in the Talmud that the incident with Ḥanin took place outside the Land, but this is required by the context of the sugya.} and Samuel is angry about this⚠1 according to his view that it is permitted to sow kilayim of seeds outside the Land.",
+   "notes": {
+    "1": {
+     "he": "סיפור על אמורא שקנס על זריעת כלאי זרעים בחוץ לארץ, ושמואל כועס על כך",
+     "note": "In the Yerushalmi passage quoted in segment 6 (and as the authors themselves state in segment 11), Ḥanin uprooted kilayim of seeds and Samuel fined (or praised) him for doing so; Ḥanin did not impose a fine."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:14",
+   "he": "בהמשך הירושלמי מובא מעשה בחנין גוביתה שעקר כלאיים ושמואל קנס אותו משום שלפי שיטתו אין איסור על כלאי זרעים בחוץ לארץ. לפי נוסח זה הברייתא מהתוספתא היא שאלה על שמואל: מדוע קנסו שמואל, הרי כלאיים חלים בחוץ לארץ, והתלמוד משיב שרק כלאי הכרם חלים בחוץ לארץ. אבל הרש\"ס גרס \"וקלסיה\" שמואל; שמואל ביטא, אפוא, דעה שדין כלאיים חל בבבל, ועל כך התלמוד מביא ראיה מהתוספתא, אבל גם מזכיר שלפי שמואל אין זו ראיה. לפי נוסח זה נשארים דברי שמואל בקושיה, מעין סתירה פנימית בין תגובתו למעשהו של חנין לבין דעתו בעניין כלאיים בבבל. בהמשך מובאת התוספתא, ומשמע שלדעת שני האמוראים \"בית ענה\" ו\"אימה\" הן בארץ, ומחלוקת האמוראים היא רק בהסבר התוספתא, שכל אחד מסבירה לשיטתו. ייתכן גם שרק עורכי התלמוד ציטטו כל פעם את כל התוספתא, ובעצם המחלוקת היא האם ההיתר לסייע לגוי בכלאיים בבית ענה נובע מכך שאלו עיירות מעורבות (משום דרכי שלום), או משום שהן ספק חוץ לארץ, ולפי רבי יוחנן בחוץ לארץ האיסור הוא רק מדרבנן. מכל מקום, ממקורות מקבילים עולה שבית ענה נחשבה כחלק מארץ ישראל, ולכן הפירוש הראשון עיקר{fn 34: ראו ספראי וספראי, בית ענת.}.",
+   "en": "Further on in the Yerushalmi, an incident is brought regarding Ḥanin Guveta, who uprooted kilayim, and Samuel fined him because according to his view there is no prohibition on kilayim of seeds outside the Land. According to this reading, the baraita from the Tosefta is a question against Samuel: why did Samuel fine him, seeing that kilayim apply outside the Land? And the Talmud answers that only kilayim of the vineyard apply outside the Land. However, R. Solomon Sirilio read: Samuel \"praised him\" (וקלסיה); Samuel thus expressed an opinion that the law of kilayim applies in Babylonia, and for this the Talmud brings a proof from the Tosefta, yet also mentions that according to Samuel this is not a proof. According to this reading, Samuel's words remain in difficulty, a sort of internal contradiction between his reaction to Ḥanin's act and his opinion regarding kilayim in Babylonia. Further on, the Tosefta is brought, and it is implied that in the opinion of both Amoraim \"Beit Anah\" and \"Imah\" are in the Land, and the dispute of the Amoraim is only in the explanation of the Tosefta, which each one explains according to his own view. It is also possible that only the editors of the Talmud quoted the entire Tosefta each time, and in essence the dispute is whether the permission to assist a gentile with kilayim in Beit Anah stems from the fact that these are mixed towns (for the sake of ways of peace), or because they are doubtfully outside the Land, and according to R. Yoḥanan outside the Land the prohibition is only rabbinic. In any event, from parallel sources it emerges that Beit Anah was considered part of Eretz Yisrael, and therefore the first explanation is primary.{fn 34: See Safrai and Safrai, \"Beit Anat.\"}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:15",
+   "he": "בסוגיה אחרת הירושלמי קובע שבחוץ לארץ הלכה כרבי עקיבא המקל (פ\"ו מ\"א), משום שבחוץ לארץ הלכה כמקל. מכאן שסברו שדין כלאיים חל בחוץ לארץ אך בצורה מחמירה פחות, כמשנת ערלה וכדברי רבי יוחנן (ירו', פ\"ו ה\"א, ל ע\"ב). המדובר שם בכלאי הכרם, וכרבי יוחנן שציטטנו לעיל.",
+   "en": "In another sugya, the Yerushalmi establishes that outside the Land the halakhah is in accordance with R. Akiva, who is lenient (6:1), because outside the Land the halakhah is in accordance with the lenient authority. From here [we see] that they held that the law of kilayim applies outside the Land, but in a less stringent manner, like the Mishnah in Orlah and like the words of R. Yoḥanan (Yerushalmi 6:1, 30b). What is spoken of there is kilayim of the vineyard, and in accordance with R. Yoḥanan whom we quoted above.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:16",
+   "he": "מן הראוי להדגיש שהאבחנה בין כלאי זרעים לכלאי כרם בהקשר של התלות בארץ היא אמוראית בלבד. כפשוטן של המשניות התנאים לא חשו לאבחנה זו, ומשנת קידושין חולקת על משנת ערלה. כפי שראינו במבוא למסכת תרומות משנת קידושין מונה שלושה חריגים החלים גם בחוץ לארץ, ובכל אחד מהם יש מחלוקת תנאים האם המצווה חלה גם בחוץ לארץ.",
+   "en": "It is worth emphasizing that the distinction between kilayim of seeds and kilayim of the vineyard in the context of dependence on the Land is amoraic alone. According to the plain sense of the mishnayot, the Tannaim were not concerned with this distinction, and the Mishnah in Kiddushin disagrees with the Mishnah in Orlah. As we saw in the introduction to tractate Terumot, the Mishnah in Kiddushin lists three exceptions that apply also outside the Land, and in each one of them there is a dispute of Tannaim as to whether the mitzvah applies also outside the Land.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:17",
+   "he": "התלמוד הבבלי מספר על בני יישוב ששמו \"בשכר\" ששלחו ללוי בר סיסי האם מותר להביא כשות בכרם, והוא עונה להם שהדבר הוא בחזקת \"עירבובא\" שהוא המונח הארמי לכלאיים. התלמוד מנסה למצוא צד להקל כדברי רבי טרפון: \"דתניא: כישות, רבי טרפון אומר: אין כלאים בכרם, וחכמים אומרים: כלאים בכרם, וקיימא לן: כל המיקל בארץ – הלכה כמותו בחוצה לארץ? לפי שאינן בני תורה. מכריז רב: האי מאן דבעי למיזרע כשותא בכרמא – ליזרע. רב עמרם חסידא מנגיד עילויה, רב משרשיא יהיב ליה פרוטה לתינוק נכרי וזרע ליה. וליתן ליה לתינוק ישראל! אתי למיסרך. וליתן ליה לגדול נכרי! אתי לאיחלופי בישראל\" (בבלי, שבת קלט ע\"א). אם כן, יש מחלוקת האם כשות בכרם הם כלאיים, והתלמוד מנסה להיאחז בטענה שכל המקל הלכה כמותו בחוץ לארץ, ושוב משתמע מהטענה שאיסור כלאיים בכרם אסור רק מדרבנן.",
+   "en": "The Babylonian Talmud relates about the inhabitants of a settlement named \"Bashkar\" who sent [a question] to Levi bar Sisi as to whether it is permitted to bring hops (*keshut*) into a vineyard, and he answered them that the matter has the status of *irbuva* [mixing], which is the Aramaic term for kilayim. The Talmud attempts to find a basis for leniency in accordance with the words of R. Tarfon: \"For it was taught: Hops (*kishut*)—R. Tarfon says: It is not kilayim in a vineyard, and the Sages say: It is kilayim in a vineyard; and is it not established for us: Whoever is lenient in the Land [of Israel], the halakhah follows him outside the Land? [Levi ruled strictly for them] because they are not Torah scholars. Rav proclaimed: Whoever wishes to sow hops in a vineyard, let him sow! Rav Amram Ḥasida [the Pious] would lash [someone] over it. Rav Mesharshiya would give a *perutah* to a gentile child to sow it for him. Why not give it to a Jewish child? He will come to form a habit. And why not give it to an adult gentile? He will come to be confused with an adult Jew\" (Bavli Shabbat 139a). Thus, there is a dispute whether hops in a vineyard are kilayim, and the Talmud attempts to rely on the argument that the halakhah follows whoever is lenient outside the Land, and again it is implied from this argument that the prohibition of kilayim in a vineyard is forbidden only by rabbinic decree.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:18",
+   "he": "לעומת כל זאת, בסוגיה אחרת משמע שהמשפט \"כלאים מדברי סופרים\" הוא על דיני כלאיים אבל אינו חל על הרכבת אילן (בבלי, קידושין לט ע\"א), והרי זה תירוץ נוסף המבחין בין כלאי כרם וכלאי זרעים, שאסורים בחוץ לארץ, לבין הרכבת אילן האסורה בחוץ לארץ רק מדרבנן{fn 35: אפשר גם לפרש ההפך, שהרכבת אילן אסורה מהתורה וכלאי הכרם מדרבנן.}.",
+   "en": "In contrast to all this, in another *sugya* [Talmudic passage] it is implied that the statement \"kilayim is from the words of the Scribes\" applies to the laws of kilayim [in general] but does not apply to the grafting of a tree (Bavli Kiddushin 39a); and this is an additional resolution that distinguishes between kilayim of the vineyard and kilayim of seeds, which are forbidden outside the Land [only by rabbinic decree], and the grafting of a tree, which is forbidden outside the Land only by rabbinic decree⚠1{fn 35: It is also possible to explain the opposite, that the grafting of a tree is forbidden by the Torah and kilayim of the vineyard by rabbinic decree.}.",
+   "notes": {
+    "1": {
+     "he": "לבין הרכבת אילן האסורה בחוץ לארץ רק מדרבנן",
+     "note": "As is clear from the contrast in the sentence and from footnote 35, the authors meant \"by the Torah\" (מהתורה) here rather than \"only by rabbinic decree\" (רק מדרבנן), which applies to kilayim of the vineyard and seeds in this resolution."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:19",
+   "he": "במקור אחר שנינו: \"כרם הנטוע ירק, וירק נמכר חוצה לו, בארץ אסור בסוריא מותר בחוצה לארץ יורד ולוקט...\"{fn 36: בבלי, קידושין לט ע\"א; תוס', ערלה פ\"א ה\"ח; ירו', פ\"א ה\"ט, סג ע\"ב. הבבלי מביא עדות זו ומתדיין בהבדל שבין לוקט ולוקח, ואנו פירשנו שבלשון תנאים \"לוקט\" היינו \"לוקח\".}. כפשוטה גם עדות זו מצטרפת לראיות שמצוות כלאיים אינה חלה בחוץ לארץ, או שלפחות כלאי הכרם מותרים באכילה, או משום שהן בחוץ לארץ או משום שאלו כלאיים של גוי, וכפי שנראה להלן יש הסבורים שכלאי הגוי מותרים.",
+   "en": "In another source we have learned: \"A vineyard planted with vegetables, and vegetables are sold outside it: in the Land [of Israel] they are forbidden, in Syria they are permitted, outside the Land one may go down and gather (*loket*)...\"{fn 36: Bavli Kiddushin 39a; Tosefta Orlah 1:8; Yerushalmi [Orlah] 1:9, 63b⚠1. The Bavli cites this testimony and discusses the difference between *loket* [gathers] and *loke'aḥ* [buys], and we explained that in the language of the Tannaim *loket* means *loke'aḥ*.}. According to its plain meaning, this testimony also joins the proofs that the mitzvah of kilayim does not apply outside the Land, or that at least kilayim of the vineyard are permitted for consumption, either because they are outside the Land or because these are kilayim of a gentile, and as we shall see below, there are some who hold that the kilayim of a gentile are permitted.",
+   "notes": {
+    "1": {
+     "he": "ירו', פ\"א ה\"ט, סג ע\"ב",
+     "note": "In the Venice edition of Yerushalmi Orlah, this passage is at the end of chapter 3 (3:9 [or 3:7/8], 63b), not chapter 1."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 7:20",
+   "he": "אם כן, לפנינו עמדות שונות: האחת שדין כלאיים חל בחוץ לארץ כמו בארץ, כולל האיסורים על כלאי הנכרי, והאחרת מדגישה שאיסור כלאיים בחוץ לארץ חמור פחות, חלקים ממנו מותרים, ואיסורם קל יותר. העמדה השלישית היא זו של תנא קמא במשנת קידושין שדין כלאיים חל רק בארץ.",
+   "en": "Thus, we have before us different positions: one is that the law of kilayim applies outside the Land just as in the Land, including the prohibitions on the kilayim of a gentile; and another emphasizes that the prohibition of kilayim outside the Land is less severe, parts of it are permitted, and their prohibition is lighter. The third position is that of the First Tanna in the Mishnah of Kiddushin, that the law of kilayim applies only in the Land.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:1",
+   "he": "**כלאי גוי**",
+   "en": "**Kilayim of a Gentile**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:2",
+   "he": "השאלה האם הגוי חייב במצוות התלויות בארץ נדונה ועתידה להיות נדונה במבוא לכל אחת מהמסכתות בסדר זרעים. באופן כללי, חכמים אינם מצפים מהנכרי לשמור על כל המצוות. הניסוח ההלכתי הוא שבני נח התחייבו רק בכמה מצוות מיוחדות שנמנה להלן. עם זאת, אסור ליהודי ליהנות מהעבֵרה שהגוי מבצע בשביל יהודי; כך, למשל, אסור ליהודי ליהנות מחילול שבת שנעשה למענו. עד כאן ההלכה כפי שהתגבשה במהלך הדורות. אלא שבפועל היו הדברים מורכבים הרבה יותר. כפי שראינו במבוא למסכת שבת רווחו בין החכמים דעות שונות שאסרו על היהודי לסייע לחילול שבת של נכרי, ובכלל לסייע לו. כך גם ההלכה ש\"מחזיקין ידי נכרים בשביעית\" (משנה, שביעית פ\"ה מ\"ט ומקבילותיה) אינה מניחה שמותר לסייע לגוי בכל דבר, ודנו בכך בפירושנו למשנה. ניכר שהשאלה לא הייתה כה ברורה והיו שהתירו רק לאחל לגוי הצלחה, אך לא לסייע לו בידיים. לשאלה הכללית פן מיוחד בכל הקשור למצוות התלויות בארץ. בהקשר זה הניסוח הוא \"האם יש לגוי קניין להפקיע מקדושת מעשרות\" או ניסוח דומה. אם כן, הרי שפֵרותיו של הגוי פטורים מתרומות ומעשרות, ואם לא, הרי שישראל הקונה מהגוי חייב להרים מעשרות. כפי שראינו בפירושנו לדמאי (פ\"ה מ\"ט) בכל המקורות התנאיים ברור שפרות הגוי חייבים במעשרות.",
+   "en": "The question of whether a gentile is obligated in the mitzvot dependent on the Land has been discussed and will be discussed in the introduction to each of the tractates in Seder Zeraim. In general, the Sages do not expect a gentile to observe all the mitzvot. The halakhic formulation is that the Noahides [descendants of Noah] were obligated only in a few special mitzvot, which we shall enumerate below. Nevertheless, it is forbidden for a Jew to benefit from a transgression that a gentile performs for a Jew; thus, for example, it is forbidden for a Jew to benefit from the desecration of the Sabbath performed for his sake. Thus far is the halakhah as it crystallized over the generations. In practice, however, matters were much more complex. As we saw in the introduction to tractate Shabbat, various opinions prevailed among the Sages that forbade a Jew to assist in a gentile's desecration of the Sabbath, and in general to assist him. Similarly, the halakhah that \"one may strengthen the hands of gentiles in the Seventh Year\" (Mishnah Shevi'it 5:9⚠1 and its parallels) does not assume that it is permitted to assist a gentile in everything, and we discussed this in our commentary to the Mishnah. It is evident that the question was not so clear-cut, and there were some who permitted only wishing the gentile success, but not assisting him physically. The general question has a special aspect in everything related to the mitzvot dependent on the Land. In this context, the formulation is \"Does a gentile have acquisition [rights in the Land of Israel] to exempt from the sanctity of tithes?\" or a similar formulation. If so, then the produce of the gentile is exempt from terumot and tithes; and if not, then a Jew who buys from the gentile is obligated to separate tithes. As we saw in our commentary to Demai (5:9), in all the Tannaitic sources it is clear that the produce of a gentile is obligated in tithes.",
+   "notes": {
+    "1": {
+     "he": "משנה, שביעית פ\"ה מ\"ט",
+     "note": "In standard editions of Mishnah Shevi'it this clause appears in Shevi'it 4:3 (and in Gittin 5:9)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:3",
+   "he": "למצוות התלויות בארץ משמעות מיוחדת בהקשר זה. כאן האיסור הוא בפרי עצמו, בניגוד לאוכל שבושל בשבת שהאיסור נובע רק מבישולו בשעת איסור. לעיל דנו בשאלה האם מצוות כלאיים חלה בחוץ לארץ, ונוכיח כי הייתה מחלוקת בדבר; מכל מקום שתי השאלות כרוכות יחדיו, שכן לפי מי שסובר שמצוות כלאיים חלה רק בארץ הרי שפרות הגוי חייבים בה.",
+   "en": "The mitzvot dependent on the Land have a special significance in this context. Here the prohibition is in the fruit itself, in contrast to food cooked on the Sabbath, where the prohibition stems only from its being cooked at a forbidden time. Above we discussed the question of whether the mitzvah of kilayim applies outside the Land, and we shall prove that there was a dispute on the matter; in any event, the two questions are bound together, for according to the one who holds that the mitzvah of kilayim applies only in the Land, the produce of a gentile is obligated in it.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:4",
+   "he": "בברייתא שכבר צוטטה לעיל שנינו: \"אין עושין עם ישראל בכלאים, אבל עוקרין עמו כלאים, מפני שממעט את התפלה. אין עושין עם הגוי בכלאים, ובעיירות המובלעות, כגון בית ענה (ענת), אימה וחברותיה עושין עם הגוי בכלאים. כשם שהכלאים בארץ, כך הכלאים בחוצה לארץ\" (תוס', פ\"ב הט\"ז). מהברייתא עולה שאמנם אין ליהנות מכלאי הגוי, אבל האיסור קל יותר מאשר בכלאיים של יהודי, והתירו ביישובים מעורבים מפני דרכי שלום. בירושלמי (פ\"א ה\"ד, כז ע\"א) מתנהל דיון על גוי שהרכיב \"הפרסק על גבי עובש, אף על פי שאין רשיי לעשות כן נוטל הימנו יחור ונוטע במקום אחר\" (תוס', פ\"ב הט\"ו). לפי ההלכה אין ליהנות מכלאי הרכבה כמו מכלאי כרם, אבל הרכבה של גוי חמורה פחות; הגוי חייב במצווה, אבל מותר לישראל ליהנות מהעבֵרה. כמו כן: \"תני בשם רבי לעזר, מותר הוא גוי לזרוע וללבוש כלאים, אבל לא להרביע בהמתו כלאים, ולא להרכיב אילני כלאים. למה, מפני שכתוב בהן למיניהן\" (ירו', פ\"א ה\"ז, כז ע\"ב). ברייתא זו מהלכת בדעה שהגוי אסור רק בחלק ממצוות הכלאיים. בתוספתא עבודה זרה יש מחלוקת מפורשת על הנושא. הברייתא מונה את שבע המצוות שאומות העולם (\"בני נח\") מצווים עליהן ומסיימת: \"רבי אלעזר אומר אף על הכלאים{fn 37: המשפט \"אף על הכלאים\" חוזר בכמה הקשרים, חלקם מיוחסים לרבי אלעזר (תוס', עבודה זרה פ\"ח ה\"ח), ויש מקום לחשוש שמא בחלק מהעדויות זו העברה.} מותר לבן נח לזרוע וללבוש כלאים אסור להרביע ולהרכיב אילנות\" (פ\"ח [ט] ה\"ז, עמ' 474; בבלי, סנהדרין נו ע\"ב). מהתוספתא משמע שזו דעת רבי אליעזר, אבל חכמים סבורים שאין דין כלאיים חל על בני נח.",
+   "en": "In a baraita already quoted above, we have learned: \"One may not work with a Jew in kilayim, but one may uproot kilayim with him, because he diminishes the impropriety (*tiflah*). One may not work with a gentile in kilayim, and in enclaved towns, such as Beit Anah (Anat), Imah, and its companions, one may work with a gentile in kilayim. Just as kilayim applies in the Land, so kilayim applies outside the Land\" (Tosefta [Kilayim] 2:16). From the baraita it emerges that although one may not benefit from the kilayim of a gentile, the prohibition is lighter than in the kilayim of a Jew, and they permitted it in mixed settlements for the sake of ways of peace. In the Yerushalmi ([Kilayim] 1:4, 27a), a discussion takes place regarding a gentile who grafted \"a peach onto a quince (*ovesh*): even though one is not permitted to do so, one may take a shoot from it and plant it in another place\" (Tosefta [Kilayim] 2:15). According to the halakhah, one may not benefit from kilayim of grafting just as from kilayim of the vineyard, but the grafting of a gentile is less severe; the gentile is obligated in the mitzvah, but a Jew is permitted to benefit from the transgression. Similarly: \"It was taught in the name of R. Lazar [Eleazar]: A gentile is permitted to sow and wear kilayim, but not to mate his animal as kilayim, nor to graft trees of kilayim. Why? Because 'according to their kind' [Gen 1:11–12, 21, 24–25] is written concerning them\" (Yerushalmi [Kilayim] 1:7, 27b). This baraita follows the opinion that a gentile is forbidden only in part of the mitzvot of kilayim. In Tosefta Avodah Zarah there is an explicit dispute on the subject. The baraita enumerates the seven mitzvot that the nations of the world (\"the Noahides\") are commanded to observe, and concludes: \"R. Eleazar says: Also concerning kilayim:{fn 37: The phrase \"also concerning kilayim\" recurs in several contexts, some of them attributed to R. Eleazar (Tosefta Avodah Zarah 8:8), and there is room to suspect that in some of the testimonies this is a transference.} a Noahide is permitted to sow and wear kilayim, [and] forbidden to mate [animals] and graft trees\" (8 [9]:7, p. 474; Bavli Sanhedrin 56b). From the Tosefta it is implied that this is the opinion of R. Eliezer⚠1, whereas the Sages hold that the law of kilayim does not apply to Noahides.",
+   "notes": {
+    "1": {
+     "he": "רבי אליעזר",
+     "note": "In the quotation just above and in footnote 37 the name is R. Eleazar (רבי אלעזר)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:5",
+   "he": "לעיל הבאנו את התוספתא האומרת שדין כלאיים בגוי שווה בארץ, בסוריה ובחוץ לארץ (תוס', תרומות פ\"ב הי\"ג), וברור ששוב לפנינו גישות שונות.",
+   "en": "Above we cited the Tosefta that says that the law of kilayim regarding a gentile is the same in the Land, in Syria, and outside the Land (Tosefta Terumot 2:13), and it is clear that once again we have before us different approaches.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:6",
+   "he": "אין בברייתות הסבר מדוע הוצעה אבחנה זו שבין הרבעה והרכבה לבין יתר איסורי כלאיים. אבל לפי פשוטם של דברים הרבעה והרכבה הן עשיית כלאיים בגוף הצמח (או הבהמה), אבל כלאי זרעים וכלאי כרם הם זריעה של צמח אחד ליד השני ובכך הקלו. אם כן, לפנינו שתיים או שלוש גישות שכל אחת מהן מתירה מעט יותר מקודמתה.",
+   "en": "There is no explanation in the baraitot as to why this distinction between mating and grafting and the rest of the prohibitions of kilayim was proposed. However, according to the plain sense of things, mating and grafting are the making of kilayim in the body of the plant (or the animal), whereas kilayim of seeds and kilayim of the vineyard are the sowing of one plant next to another, and in this they were lenient. Thus, we have before us two or three approaches, each of which permits slightly more than the preceding one.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:7",
+   "he": "פירושי המינים במסכת כלאים",
+   "en": "**Explanations of the Species in Tractate Kilayim**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:8",
+   "he": "במסכת כלאים מוזכרים מונחים ושמות של מינים שונים של צמחים ובעלי חיים. עבור חוקרים של חיי היום-יום בארץ ישראל מסכת כלאים היא אוצר בלום וגנוז של מונחים ומושגים. כך היה גם בתקופות הקדומות. פרשנים קדומים הקדישו חיבורים לתרגום והסבר של מונחים וצמחים. כאלה הם פירוש הגאונים לסדר טהרות (ובעיקר למסכת כלים), פירוש רבנו נתן וכן קטע גניזה של תרגום המילים הקשות ליוונית למשניות מסדר מועד{fn 38: פירושו של רבי נתן אב הישיבה הודפס במשניות \"יכין ובועז\", כתב עליו אסף, תקופת הגאונים, עמ' שכב-רצד; קטע הגניזה ראו דה לנגה, טקסטים ביוונית, עמ' 306-295. המחבר הושפע מהבבלי (ראו פירושנו לשבת פ\"ה מ\"ד; עירובין פ\"ג מ\"א; פ\"ג מ\"ג; שבת פ\"ה מ\"ג), אך כמה מפירושיו מעידים על אי הבנת הגמרא, שימוש בלתי מדויק בה (ראו פירושנו לעירובין פ\"ג מ\"א), שימוש בהוה אמינא שהגמרא דחתה (ראו פירושנו לשבת פ\"ה מ\"ב) וטעויות סתמיות (ראו פירושנו לשבת פ\"ב מ\"ב; פ\"ה מ\"ב; עירובין פ\"ב מ\"ג).}, ופירושים אחרים. היו מגדולי ישראל שכתבו מילונים שהם בבחינת פירוש המילים הקשות, כלומר פירוש וזיהוי המונחים והצמחים. חיבורים מספר מעין אלו השתמרו{fn 39: אלבוים, זיהוי; סטר, קטע, ועוד.}. מסכת כלאים אינה תופסת בהם מקום מרכזי, אלא שמי שעסק גם במשנה פירש גם את המונחים והשמות שבמסכת שלנו. עד כאן באשר לפרשנות מימי הביניים. כנראה גם בתקופה הקדומה היו מעין מילונים לשמות צמחים ובעלי חיים. במהלך פירושנו נעלה ראיות רבות לכך ששמות צמחים ובעלי חיים תורגמו לשפה אחרת, לארמית או אף ליוונית.",
+   "en": "In tractate Kilayim, terms and names of various species of plants and animals are mentioned. For researchers of daily life in Eretz Yisrael, tractate Kilayim is a hidden treasure trove of terms and concepts. So it was in ancient times as well. Early commentators dedicated works to the translation and explanation of terms and plants. Such are the Commentary of the Geonim to Seder Tohorot (and mainly to tractate Kelim), the commentary of Rabbenu Nathan, as well as a Genizah fragment of a translation of difficult words into Greek for mishnayot from Seder Moed{fn 38: The commentary of R. Nathan Av ha-Yeshivah was printed in the *Yakhin u-Vo'az* mishnayot; Assaf wrote about it, *Tekufat ha-Geonim*, pp. 294–322⚠1; for the Genizah fragment, see De Lange, *Greek Jewish Texts*, pp. 295–306. The author was influenced by the Bavli (see our commentary to Shabbat 5:4; Eruvin 3:1; 3:3; Shabbat 5:3), but several of his explanations attest to a misunderstanding of the Gemara, an imprecise use of it (see our commentary to Eruvin 3:1), use of a *hava amina* [initial supposition] that the Gemara rejected (see our commentary to Shabbat 5:2), and simple errors (see our commentary to Shabbat 2:2; 5:2; Eruvin 2:3).}, and other commentaries. There were great Torah scholars of Israel who wrote dictionaries that serve as explanations of the difficult words, that is, the explanation and identification of the terms and plants. Several works of this kind have been preserved{fn 39: Elbaum, \"Zihui\"; Seter, \"Keta\", and others.}. Tractate Kilayim does not occupy a central place in them, except that whoever dealt with the Mishnah as well also explained the terms and names in our tractate. Thus far regarding medieval exegesis. Apparently, in the ancient period too there were sorts of dictionaries for the names of plants and animals. In the course of our commentary, we shall bring many proofs that the names of plants and animals were translated into another language, into Aramaic or even into Greek.",
+   "notes": {
+    "1": {
+     "he": "עמ' שכב-רצד",
+     "note": "Written in the Hebrew order (322–294); rendered 294–322."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:9",
+   "he": "זיהוי המונחים שאנו מדברים עליהם שונה מהסברים רגילים בתלמודים. התלמודים מסבירים לעתים קרובות מילים קשות. בדרך כלל הם מסבירים מונחים שלא היו בשימוש בחיי היום-יום של האמוראים. כך, למשל, התלמוד הבבלי מסביר מילים יווניות כאינפוריה (בבא מציעא כג ע\"ב) או פרוזבול (גיטין לו ע\"ב), ושני התלמודים מסבירים מהו מעמד הקצצה שכבר לא נהג בימיהם (ירו', קידושין פ\"א ה\"ה, ס ע\"ג; בבלי, כתובות כח ע\"ב). בכל המקרים הללו מדובר במונחים שלא היו שגורים בחיי היום-יום. באופן טבעי אנו נוטים לפרש פירושים וזיהויים כאלה גם במקומות אחרים.",
+   "en": "The identification of the terms of which we are speaking differs from ordinary explanations in the Talmuds. The Talmuds frequently explain difficult words. Usually, they explain terms that were not in use in the daily life of the Amoraim. Thus, for example, the Babylonian Talmud explains Greek words such as *anporia* (Bava Metzia 23b) or *prozbul* (Gittin 36b), and both Talmuds explain what the ceremony of *ketzatzah* [severing] is, which was no longer practiced in their days (Yerushalmi Kiddushin 1:5, 60c; Bavli Ketubot 28b). In all these cases, we are dealing with terms that were not current in daily life. Naturally, we tend to interpret such explanations and identifications in other places in the same way.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:10",
+   "he": "לעומת זאת, בתלמודים למסכת כלאים{fn 40: עיקר הפירושים הם בירושלמי למסכת כלאים, בתלמוד הבבלי פזורות רשימות דומות אגב סוגיות שונות.} יש פירושי מילים קשות וזיהויים מסוג אחר. שפת המשנה היא כידוע עברית, וכל הזיהויים הם בארמית ולעתים שמות יווניים. המשנה הראשונה במסכת מונה את סוגי הדגנים, ובבבלי: \"כוסמין – גולבא, שיפון – דישרא, שיבולת שועל – שבילי תעלא\" (פסחים לה ע\"א). ייתכן שהיה צורך פרשני להציג זיהוי לשיבולת השועל שהייתה נדירה, אבל קשה להניח שהיה מי שלא הכיר דגן מקובל ככוסמין. המקבילה הארץ-ישראלית מדגישה פן זה ביתר שאת. בירושלמי מובאת מסורת מעניינת: \"רבי יוסי בשם רבי חייה בר ווא אשכחון כתיב על פינקסיה דרבי הלל בירבי אלס רבי יונה בשם רבי חייא בר ווא, אשכחון כתיב על כותלא דרבי הלל בירבי אלס, פילה פישונה גילבונה מילותה סרפוונה פסילתה\" (פ\"א ה\"א, כז ע\"א – מצאו כתוב על פנקסו של רבי הלל בן רבי וולס, פילה [פול בארמית], פישונה [ספיר ביוונית], גילבונה [פורקדן], מילותה [טופח], סרפוונה [פול לבן], פסילתא [היא שעועית]). כפי שנראה בפירושנו למשנה זו כל השמות היווניים הם תרגומים-זיהויים לשמות העבריים במשנה, והחכם רשם את תרגומם ליוונית המקומית או כפי שהם מכונים בצורה יוונית. ה\"מילון\" רשום היה על הפנקס או על הכותל.",
+   "en": "By contrast, in the Talmuds on tractate Kilayim{fn 40: Most of the explanations are in the Yerushalmi on tractate Kilayim; in the Babylonian Talmud similar lists are scattered in the course of various sugyot.} there are explanations of difficult words and identifications of a different kind. The language of the Mishnah, as is well known, is Hebrew, and all the identifications are in Aramaic and at times Greek names. The first mishnah in the tractate enumerates the types of grains, and in the Bavli: \"Spelt (*kusmin*) – *gulba*; rye (*shifon*) – *dishra*; oats (*shibbolet shu'al*) – *shibbulei ta'ala*\" (Pesaḥim 35a). It is possible that there was an exegetical need to present an identification for oats, which were rare, but it is hard to assume that there was anyone who did not know a common grain like spelt. The Eretz Yisrael parallel emphasizes this aspect even more strongly. In the Yerushalmi an interesting tradition is brought: \"R. Yose in the name of R. Ḥiyya bar Va: They found written on the notebook (*pinkas*) of R. Hillel birabbi Alas; R. Yonah in the name of R. Ḥiyya bar Va: They found written on the wall of R. Hillel birabbi Alas: *peilah*, *peishunah*, *gilbunah*, *milutah*, *serafvanah*, *pesiltah*\" (1:1, 27a – they found written on the notebook of R. Hillel ben R. Valas: *peilah* [broad bean (*pol*) in Aramaic], *peishunah* [*sapir* in Greek], *gilbunah* [*porkedan*], *milutah* [grass pea (*tofaḥ*)], *serafvanah* [white bean (*pol lavan*)], *pesilta* [which is cowpea (*she'u'it*)]). As we shall see in our commentary on this mishnah, all the Greek names are translation-identifications for the Hebrew names in the Mishnah, and the sage wrote down their translation into the local Greek or as they are called in a Greek form. The \"dictionary\" was written down on the notebook or on the wall.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:11",
+   "he": "בשני התלמודים שהבאנו יש זיהויים למשנה א שבפרק הראשון חוץ מחיטה, זונין ושעורה, שהם המינים הנפוצים ביותר. בתלמודים למשנה ב באותו פרק מצויים זיהויים בארמית לחזרת, עולשין, טרקסימון ואף ל\"כרישים\", שהיו ירק נפוץ ביותר ממיני הקפלוטות (ראו פירושנו למשנה). גם למשנה ג סדרת זיהויים, ושוב המינים הראשונים אינם מזוהים ורק המינים שבהמשך המשנה מזוהים. ציטטנו את הירושלמי והדגשנו את הזיהויים שאינם בגוף המשנה: \"הוסיף רבי עקיבה השום והשומנית תומניתה, הבצל והבצלצול פלל גולה, התורמוס והפלוסלוס פרמועה, ואינן כלאים זה בזה\" (פ\"א ה\"ג, כז ע\"א). הזיהויים הם רק לבן הזוג השני (שומית, בצלצול ופלוסלוס) ולא לבן הזוג הראשון (שום, בצל ותורמוס). בצלצול (צנון) לא היה נדיר, אבל לפי כמות האזכורים שבספרות חז\"ל היה שכיח פחות מהבצל. הוא הדין בשומנית השכיחה פחות מהשום. התרגומים ניתנים, אפוא, למינים שאינם תדירים, אך גם אינם נדירים ביותר ושכיחותם מצויה. גם במשנה ד באותו פרק יש זיהוי: \"פרישין, אמר רבי יונה אספרלגין\" (ירו', פ\"א ה\"ד, כז ע\"א).",
+   "en": "In the two Talmuds that we cited there are identifications for mishnah 1 of the first chapter except for wheat, darnel (*zunin*), and barley, which are the most common species. In the Talmuds on mishnah 2 in the same chapter there are identifications in Aramaic for lettuce (*ḥazeret*), endives (*ulshin*), *teraksimon*, and even for \"leeks\" (*kerishin*), which were a very common vegetable among the species of *kefalotot* (see our commentary on the mishnah). For mishnah 3 as well there is a series of identifications, and again the first species are not identified and only the species later in the mishnah are identified. We have quoted the Yerushalmi and emphasized the identifications that are not in the body of the mishnah: \"R. Akiva added: garlic (*shum*) and wild garlic (*shumanit*) – *tomanitah*; the onion (*baẓal*) and the *baẓalẓul* – *pelal golah*; the lupine (*turmus*) and the wild lupine (*peluslus*) – *parmu'ah*; and they are not kilayim with one another\" (1:3, 27a). The identifications are only for the second member of each pair (*shumit*, *baẓalẓul*, and *peluslus*) and not for the first member of each pair (garlic, onion, and lupine). *Baẓalẓul* (radish)⚠1 was not rare, but according to the number of mentions in rabbinic literature it was less frequent than the onion. The same applies to *shumanit*, which is less frequent than garlic. The translations are given, therefore, for species that are not frequent, yet are also not extremely rare and whose occurrence is common. In mishnah 4 in the same chapter as well there is an identification: \"Quinces (*perishin*), R. Yonah said: *aspargilin*\" (Yerushalmi 1:4, 27a).",
+   "notes": {
+    "1": {
+     "he": "בצלצול (צנון)",
+     "note": "In the commentary on Kilayim 1:3 the authors identify בצלצול as a small onion / shallot (בצל ירוק / אשקלון), whereas צנון (radish) belongs to the previous pair in the mishnah (הצנון והנפוץ); '(צנון)' here appears to be a slip."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:12",
+   "he": "בפרק התשיעי מופיעה שוב רשימה של מיני בגדים, והתרגום מפרש ומזהה: \"השיריין מטכסה והכלך אגבין קיסריי. אמר רבן שמעון בן גמליאל, חיזרתי על כל מפרשי הים ואמרו כלכה שמו\" (ירו', פ\"ט ה\"ב, לב ע\"א). כאן מתקבל הרושם שהאמוראים אינם מכירים היטב את הכלך, אבל יש לו שם ארמי (כלכה) שהתנא רבן שמעון בן גמליאל מכירו, ושם יווני המקובל בקיסריה. השיריים הם משי, ומוהא השם היווני, ושוב, המשי לא היה תדיר ביותר אבל גם לא נדיר, אם כי ייתכן שבציבור רווח השם היווני ולא הצורה העברית הארכאית{fn 41: המילה \"שיריים\" היא בעברית, אך שאולה מהיוונית. ראו פירושנו להלן פ\"ט מ\"ב.}.",
+   "en": "In the ninth chapter a list of types of garments appears again, and the translation explains and identifies: \"*Shirayin* – *metaksa*, and *kalakh* – *agavin* of Caesarea. Rabban Simeon ben Gamaliel said: I went around to all the seafarers and they said its name is *kalkha*\" (Yerushalmi 9:2, 32a). Here one gets the impression that the Amoraim do not know *kalakh* well, but it has an Aramaic name (*kalkha*) that the Tanna Rabban Simeon ben Gamaliel knows, and a Greek name current in Caesarea. *Shirayim* is silk, and *metaksa*⚠1 is the Greek name; and again, silk was not very frequent, yet also not rare, although it is possible that among the public the Greek name was prevalent rather than the archaic Hebrew form{fn 41: The word *shirayim* is in Hebrew, but borrowed from the Greek. See our commentary below, 9:2.}.",
+   "notes": {
+    "1": {
+     "he": "ומוהא",
+     "note": "Apparent typographical corruption in the Hebrew (perhaps for ומטכסה הוא, 'and metaksa is', or והוא, 'and it is')."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:13",
+   "he": "התופעה אינה בלעדית למסכת כלאים אלא לכל המשניות המונות סדרות של שמות. כך, למשל, התלמוד הבבלי מתרגם את המשנה הראשונה במסכת דמאי המונה את \"הקלין שבדמאי\" (הזיהויים מודגשים): \" 'שיתין' אמר רבה בר בר חנה אמר רבי יוחנן: מין תאנים, 'רימין' כנדי, 'העוזרדין' טולשי, 'בנות שוח' אמר רבה בר בר חנה אמר רבי יוחנן: תאיני חיורתא, 'בנות שקמה' אמר רבה בר בר חנה אמר רבי יוחנן: דובלי, 'גופנין' שילהי גופני, 'נצפה' פרחה, 'נובלות תמרה' רבי אילעא ורבי זירא, חד אמר: בושלי כמרא, וחד אמר: תמרי דזיקא\" (בבלי, ברכות מ ע\"ב).",
+   "en": "The phenomenon is not exclusive to tractate Kilayim, but [applies] to all the mishnayot that enumerate series of names. Thus, for example, the Babylonian Talmud translates the first mishnah in tractate Demai, which enumerates \"the lenient species of *demai*\" (the identifications are emphasized): \"'*Shitin*' – Rabbah bar bar Ḥanah said in the name of R. Yoḥanan: a kind of figs; '*rimin*' – *kandei*; '*uzradin*' – *tulshei*; '*benot shuaḥ*' – Rabbah bar bar Ḥanah said in the name of R. Yoḥanan: *te'einei ḥivarta* [white figs]; '*benot shikmah*' – Rabbah bar bar Ḥanah said in the name of R. Yoḥanan: *duvlei*; '*gufnin*' – *shilhei gufnei*; '*niẓpah*' – *parḥah*; '*novlot temarah*' – R. Il'a and R. Zeira, one said: *bushlei kamra*, and one said: *tamrei de-zika*\" (Bavli Berakhot 40b).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:14",
+   "he": "דוגמה אחרת היא הפירוש לרשימת החומרים המתאימים לשמש כחומרי בעירה (שבת פ\"א מ\"א). גם שם בבבלי (כ ע\"ב) מובאת סדרת פירושים. דומה שהייתה זו סדרה ערוכה, אלא שבמהלך הסוגיה היא פורקה ומצוטטת כפירושים למילים בודדות. גם בירושלמי (ד ע\"ב) יש פירושים לחלק מהשמות, אם כי הפירושים אינם נראים כסדרה ערוכה אלא כפירושים בודדים.",
+   "en": "Another example is the commentary on the list of materials suitable to serve as fuels for burning (Shabbat 2:1⚠1). There too in the Bavli (20b) a series of explanations is brought. It seems that this was an edited series, except that in the course of the sugya it was broken up and is quoted as explanations for individual words. In the Yerushalmi (4b) as well there are explanations for some of the names, although the explanations do not look like an edited series but rather like individual explanations.",
+   "notes": {
+    "1": {
+     "he": "שבת פ\"א מ\"א",
+     "note": "The source reads Shabbat 1:1, but the list of fuels for the Sabbath lamp is in Shabbat 2:1 (corresponding to Bavli 20b and Yerushalmi 4b cited in the next sentences; compare also fn 43 below)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:15",
+   "he": "בספרות חז\"ל מצויים עוד עשרות מקרים של פירושי מילים שבמשנה, ברם המקרים שהבאנו ומקרים דומים שונים בכמה מרכיבים:",
+   "en": "In rabbinic literature there are dozens more cases of explanations of words in the Mishnah,avel the cases we have brought and similar cases differ in several elements:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:16",
+   "he": "א. המדובר בסדרת פירושים ולא בפירוש בודד.",
+   "en": "a. What is at issue is a series of explanations and not an isolated explanation.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:17",
+   "he": "ב. המילים שפורשו אינן נדירות, אולי גם אינן שכיחות מאוד, אבל קרוב לוודאי שלא נצרכו לפירוש וכל אדם הכיר אותן.",
+   "en": "b. The words that were explained are not rare; perhaps they are also not very frequent, but in all likelihood they did not require explanation and everyone knew them.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:18",
+   "he": "ג. הפירוש הוא תרגום, בדרך כלל לארמית, לעתים תרגום מילולי (שיבולת שועל – שבילי תעלא).",
+   "en": "c. The explanation is a translation, usually into Aramaic, at times a literal translation (*shibbolet shu'al* – *shibbulei ta'ala*).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:19",
+   "he": "החברה היהודית בארץ ישראל הייתה דו-לשונית וכמעט כל אחד ידע ודיבר עברית וארמית{fn 42: ראו על כך בהרחבה בנספח למסכת שקלים.}, בתנאים אלו לא היה צורך בתרגום של המשנה הכתובה עברית. אך לעתים התנהל כנראה הלימוד בארמית ואז נדרש טקסט ארמי, ולכך נועדו תרגומי המילים והמונחים.",
+   "en": "Jewish society in Eretz Yisrael was bilingual, and almost everyone knew and spoke Hebrew and Aramaic{fn 42: See on this at length in the appendix to tractate Shekalim.}. Under these conditions there was no need for a translation of the Mishnah, which is written in Hebrew. At times, however, study was apparently conducted in Aramaic, and then an Aramaic text was required, and the translations of the words and terms were intended for this purpose.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 8:20",
+   "he": "מסקנתנו מתקשרת להצעה אחרת שכבר העלינו בדבר תרגום שיטתי של המשנה לארמית כרכיב בהבנת המשנה והסברתה{fn 43: ראו פירושנו לשקלים פ\"א מ\"ח; פ\"ג מ\"ד; סוכה פ\"ג מ\"ג; פ\"ד מ\"ה; יומא פ\"א מ\"ח; להלן פ\"א מ\"א-מ\"ג; שבת פ\"ב מ\"א, וראו נספח ג למסכת שקלים.}. העדויות על כך הן מארץ ישראל ומבבל כאחת, כבר מראשית תקופת האמוראים.",
+   "en": "Our conclusion connects to another proposal that we have already raised regarding a systematic translation of the Mishnah into Aramaic as a component in understanding and explaining the Mishnah{fn 43: See our commentary on Shekalim 1:8; 3:4; Sukkah 3:3; 4:5; Yoma 1:8; below, 1:1–3; Shabbat 2:1, and see Appendix 3 to tractate Shekalim.}. The testimonies for this are from both Eretz Yisrael and Babylonia alike, already from the beginning of the Amoraic period.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 9:1",
+   "he": "**מבנה המשנה**",
+   "en": "**The Structure of the Mishnah**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 9:2",
+   "he": "באופן כללי מסכת כלאים מסודרת ומגובשת, וניכרת בה יד עורך. אבל סידורם של חלקים מספר בתוך המסכת נראה אקראי יותר. המסכת פותחת בסדרה של שש משניות המונות את אלו שהם כלאיים זה בזה: כלאי דגנים (מ\"א), כלאי ירקות (מ\"ב-מ\"ג) וכלאי אילן (מ\"ד). משנה ה חוזרת לכלאי ירקות ובכך הסדר משתבש, ומשנה ו עוסקת בכלאי חיה ובהמה. לאחר מכן מתחילה יחידה קצרה (מ\"ז-מ\"ח) העוסקת בהרכבה של אילן באילן או בירק, ואגב נושא זה מובא דין הטומן ירקות מתחת לגפן שהוא שייך שוב לכלאי כרם בירקות. ייתכן שיש להבין את המבנה באופן שונה במקצת. מ\"ז מונה את הכלל של כלאיים באופן כללי. אמנם חלקה מתפרש רק בהרכבה (ראו פירושנו למשנה), אבל יתר חלקיה הם כלליים. משנה ח מפרשת כמה מהמשפטים שבמשנה ז, ואולי משנה ט היא פירוט נוסף למשפט \"אין מביאין ירק באילן\". עם זאת, הסדר קשה.",
+   "en": "In general, tractate Kilayim is orderly and cohesive, and the hand of an editor is discernible in it. However, the arrangement of several parts within the tractate appears more random. The tractate opens with a series of six mishnayot that enumerate those things that are kilayim with one another: kilayim of grains (mishnah 1), kilayim of vegetables (mishnayot 2–3), and kilayim of trees (mishnah 4). Mishnah 5 returns to kilayim of vegetables, and thereby the order is disrupted, and mishnah 6 deals with kilayim of wild and domestic animals. After that begins a short unit (mishnayot 7–8) dealing with the grafting of a tree onto a tree or onto a vegetable, and in connection with this subject the law of one who buries vegetables under a vine is brought (mishnah 9), which belongs again to kilayim of the vineyard with vegetables. It is possible that the structure should be understood slightly differently. Mishnah 7 states the rule of kilayim in a general way. Although part of it is explained only with reference to grafting (see our commentary on the mishnah), its other parts are general. Mishnah 8 explains several of the sentences in mishnah 7, and perhaps mishnah 9 is a further specification of the sentence \"one may not bring a vegetable into a tree.\" Even so, the order is difficult.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 9:3",
+   "he": "פרק ב כולו עוסק בכלאי דגנים, מתחיל בזריעה (מ\"א-מ\"ה) וממשיך בקיום כלאיים בשדה שנזרע בטעות כלאיים. אגב דיני כלאיים של תבואה (דגנים) נזכרים גם דינים השייכים לכלאיים של תבואה וירק. פרק ג עוסק כולו בכלאי ירקות, פרקים ד-ח עוסקים בכלאי הכרם, פרק ד בהרחקה ופרק ה בהגדרת הכרם ובהבדל שבין הרחקה מעץ בודד להרחקה מכרם. ממשנה ו ואילך מתרכז פרק ה בקיום ירק בכרם ומתי יש ללקטו. פרק ו עוסק בכרם מודלה וב\"עריס\"; בפירושנו החבטנו בפירושו של המונח \"עריס\", אך ההקשר של הפרק ברור וכרם עריס הוא למעשה כרם מודלה שענפי הגפנים משתרגים בו זה בזה. פרק ז ממשיך בעיסוק בכלאי הכרם, אבל פרק זה מלוכד פחות וכולל דינים שונים שאין ביניהם מכנה משותף ברור, אך כולם בכלאי הכרם. הפרק מתחיל בדיני הברכה (מ\"א-מ\"ב) ואחר כך באלו \"האוסרים ואינם מקדשים\" (אין לנטעם, אך אינם אסורים בהנאה). היחידה מסתיימת במשנה הראשונה של פרק ח המונה את אחד הכללים היסודיים בכל דיני כלאיים, מתי אסורים הכלאיים בנטיעה, קיום, הנאה וכיוצא באלו. במונחי עריכה בני זמננו היה ראוי להציב כלל זה בפתיחת המסכת. אבל מקומו בסוף היחידה ברור, הוא קשור לכלל של \"אוסר/מקדש\" וגם לכלאי בהמה ובגדים הנזכרים להלן. המשך פרק ח, ממשנה ב ואילך, מוקדש לכלאי חיה ובהמה, ופרק ט לכלאי בגדים.",
+   "en": "Chapter 2 deals entirely with kilayim of grains, beginning with sowing (mishnayot 1–5) and continuing with maintaining kilayim in a field that was sown by mistake with kilayim. In connection with the laws of kilayim of grain (cereals), laws belonging to kilayim of grain and vegetables are also mentioned. Chapter 3 deals entirely with kilayim of vegetables; chapters 4–8 deal with kilayim of the vineyard: chapter 4 with distancing, and chapter 5 with the definition of a vineyard and the difference between distancing from a single tree and distancing from a vineyard. From mishnah 6 onward, chapter 5 focuses on maintaining a vegetable in a vineyard and when one must gather it. Chapter 6 deals with a trained vineyard (*kerem mudleh*) and with an *aris*; in our commentary we grappled with the meaning of the term *aris*, but the context of the chapter is clear, and an *aris* vineyard is in effect a trained vineyard in which the branches of the vines intertwine with one another. Chapter 7 continues dealing with kilayim of the vineyard, but this chapter is less cohesive and includes various laws that have no clear common denominator between them, though all of them are in [the category of] kilayim of the vineyard. The chapter begins with the laws of layering (*havrakhah*) (mishnayot 1–2) and afterward with those things \"that forbid but do not sanctify [forfeit]\" (one may not plant them, but they are not forbidden for benefit). The unit concludes with the first mishnah of chapter 8, which states one of the fundamental rules in all the laws of kilayim: when kilayim are forbidden with respect to planting, maintaining, benefit, and the like. In modern editorial terms it would have been fitting to place this rule at the opening of the tractate. However, its place at the end of the unit is clear: it is connected to the rule of \"forbids/sanctifies\" and also to kilayim of animals and garments mentioned below. The continuation of chapter 8, from mishnah 2 onward, is devoted to kilayim of wild and domestic animals, and chapter 9 to kilayim of garments.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 9:4",
+   "he": "נמצאנו למדים שרוב המסכת ערוכה ומגובשת, וניכרת בה יד עורך אחד. עם זאת ראינו גם סתירות הלכתיות פנימיות, והיעדר שפה הלכתית אחידה. הווה אומר, את המסכת ערך העורך בתשומת לב, אבל החומר ההלכתי עצמו מצוי בתהליכי גיבוש ועיצוב.",
+   "en": "We thus learn that most of the tractate is edited and cohesive, and the hand of a single editor is discernible in it. At the same time, we have also seen internal halakhic contradictions and the lack of a uniform halakhic language. That is to say, the editor edited the tractate with care, but the halakhic material itself is in the processes of crystallization and formation.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 9:5",
+   "he": "בפירושנו לפ\"ט מ\"א הצענו שהייתה מהדורה קודמת של מסכת כלאים שאיננה בידינו. כמובן ייתכן שזו הייתה משנה קדומה שעסקה רק בכלאי בגדים. אין בידינו לפתח השערה זו.",
+   "en": "In our commentary on 9:1 we suggested that there was an earlier edition of tractate Kilayim that is not in our possession. Of course, it is possible that this was an early mishnah-collection that dealt only with kilayim of garments. We do not have the means to develop this hypothesis.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 9:6",
+   "he": "החכמים המאוחרים הנזכרים במסכת הם, כרגיל במשנה, בני דור אושא. עם זאת, במסכת משובצים גם חכמים קדומים, וניכר שהלכות כלאיים בעיצובן זה כבר רווחו בשלהי ימי הבית השני. פעמים מספר נחלקים בית שמאי ובית הלל בפרטי הלכות, ובמחלוקתם ניכרת הסכמה על עיקרי הדינים. כך, למשל, הם נחלקים בשאלה מהו רוחב חלקה לצורך הגדרתה כשדה תבואה (פ\"ב מ\"ו){fn 44: רמזנו למשנה לפי אחד הפירושים; לפירוש חילופי ראו בפירושנו למשנה זו.}; מחלוקתם מבוססת על כמה הנחות יסוד משותפות, ושותפים בה עוד חכמים קדומים הנזכרים רק במקבילות. הם נחלקים בהגדרה מהו כרם (פ\"ד מ\"א ומ\"ה), בדין הברכת גפנים (ראו פירושנו לפ\"ו מ\"א), בהרכבת אילן{fn 45: תוס', פ\"א ה\"ג-ה\"ד; ירו', כז ע\"א. בי רב שמיי הוא בית שמאי.} ובכלאי חיות (פ\"ז מ\"ה). לעומת זאת אין מחלוקות על כלאי הכרם{fn 46: בתוס', מעשרות פ\"ג הי\"ז, מופיעה מחלוקת על הגדרת הצלף. יש לה השלכות גם על דיני כלאיים (ראו פירושנו לפ\"ה מ\"ח), אבל אין זו מחלוקת קדומה בדין כלאיים דווקא.}. כבר הערנו על איחורן של הלכות אלו והעדר מחלוקות קדומות משתלב בתמונה זו. עם זאת, העדר מחלוקות קדומות",
+   "en": "The latest sages mentioned in the tractate are, as is usual in the Mishnah, members of the Usha generation. Nevertheless, early sages are also embedded in the tractate, and it is evident that the halakhot of kilayim in this formulation were already widespread at the end of the Second Temple period. Several times Beit Shammai and Beit Hillel disagree on details of halakhot, and in their dispute an agreement on the fundamentals of the laws is evident. Thus, for example, they disagree on the question of what is the width of a plot for the purpose of defining it as a grain field (2:6);{fn 44: We alluded to the mishnah according to one of the interpretations; for an alternative interpretation see our commentary on this mishnah.} their dispute is based on several shared basic assumptions, and other early sages who are mentioned only in the parallels participate in it. They disagree on the definition of what constitutes a vineyard (4:1 and 4:5), on the law of layering vines (see our commentary on 6:1), on grafting a tree,{fn 45: Tosefta 1:3-4; Yerushalmi, 27a. *Bei Rav Shammai* is Beit Shammai.} and on kilayim of animals (7:5)⚠1. By contrast, there are no disputes regarding kilayim of the vineyard.{fn 46: In Tosefta Ma'aserot 3:17, a dispute appears regarding the definition of the caper bush (*tzalaf*). It also has implications for the laws of kilayim (see our commentary on 5:8), but this is not an early dispute specifically in the law of kilayim.} We have already noted the lateness of these halakhot, and the absence of early disputes fits into this picture. Nevertheless, the absence of early disputes",
+   "notes": {
+    "1": {
+     "he": "פ\"ז מ\"ה",
+     "note": "Mishnah Kilayim 7:5 deals with the vineyard, whereas kilayim of animals and the dispute of Beit Shammai and Beit Hillel appear in 8:5; probably a slip for 8:5."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 9:7",
+   "he": "לעתים אינו ראיה לאיחורו של נושא ונובע מדרך השתלשלות המסורת ותו לא. במקרה שלפנינו הראיות לאיחור הן אחרות, והיעדר אזכור למחלוקות קדומות הוא רק תוצאה.",
+   "en": "is sometimes not proof of the lateness of a subject, and stems from the way the tradition was transmitted and nothing more. In the case before us the proofs for lateness are different, and the absence of any mention of early disputes is only a result.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 9:8",
+   "he": "כאמור, עריכת המסכת מאוחרת. בתוספתא נאמר: \"רבי מאיר אומר כל המדות שאמרו חכמים בכרם כגון 'חרבן הכרם' ו'מחול הכרם' ו'פיסקי עריס' ו'מותר האפיפירות' כולן באמה של חמשה טפחים\" (כלים בבא מציעא, פ\"ו הי\"ג, עמ' 585). רבי מאיר מכיר, אפוא, את המונחים הקדומים, מתייחס אליהם ודן בפרט משני הקשור אליהם. עם זאת אין כאן ראיה לכך שהכיר את המשנה ערוכה, אלא התייחס רק להלכות הקדומות שבה שברובן נחלקו בית שמאי ובית הלל.",
+   "en": "As stated, the redaction of the tractate is late. In the Tosefta it is stated: \"R. Meir says: All the measures that the sages stated regarding a vineyard, such as 'the bald spot of the vineyard' (*ḥurban ha-kerem*) and 'the perimeter of the vineyard' (*meḥol ha-kerem*) and 'the spaces of an arbor' (*piskei aris*) and 'the余 remnant of the trellises' (*motar ha-apifirot*), are all by a cubit of five handbreadths\" (Kelim Bava Metzia 6:13, p. 585). R. Meir thus knows the early terms, refers to them, and discusses a secondary detail connected to them. Nevertheless, there is no proof here that he knew the redacted Mishnah; rather, he referred only to the early halakhot in it, regarding most of which Beit Shammai and Beit Hillel disagreed.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 9:9",
+   "he": "לעתים מצינו במסכת משניות המסבירות משניות או הלכות קדומות. כזאת היא המשנה הראשונה בפרק ו (איזהו עריס). אנו הסברנו את המשנה הראשונה בפרק ג לפי עיקרון ומינוח המופיעים רק במשנה ג באותו פרק.",
+   "en": "At times we find in the tractate mishnayot that explain early mishnayot or halakhot. Such is the first mishnah in chapter 6 (\"What is an *aris*?\"). We explained the first mishnah in chapter 3 according to a principle and terminology that appear only in mishnah 3 of that chapter.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 10:1",
+   "he": "**כתבי היד ועדי הנוסח**",
+   "en": "**Manuscripts and Textual Witnesses**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 10:2",
+   "he": "בכל סדר זרעים עומדת לרשותנו מהדורה עם חילופי נוסחאות מבית מדרשו של מכון \"התלמוד הישראלי השלם\". המהדורה כוללת חילופי נוסח מדפוסים, כתבי יד וקטעי גניזה. אמנם מצויים מעט קטעים נוספים, אך די במה שיש כדי להציג את המצוי כיום בידינו. העורך זיכנו בתוספת הערות מראשונים נבחרים, אם כי חלק זה מלא פחות מהחלק הקודם.",
+   "en": "Throughout Seder Zeraim, an edition with variant readings from the school of the \"Complete Israeli Talmud\" Institute (*Makhon ha-Talmud ha-Yisraeli ha-Shalem*) is at our disposal. The edition includes variant readings from printed editions, manuscripts, and Genizah fragments. Although a few additional fragments exist, what is there suffices to present what is currently in our possession. The editor has favored us with the addition of notes from selected Rishonim [medieval commentators], although this part is less full than the preceding part.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:1",
+   "he": "**רשימת קיצורי הדפוסים וכתבי היד**",
+   "en": "**List of Abbreviations of Printed Editions and Manuscripts**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:2",
+   "he": "א – אוקספורד 366",
+   "en": "א – Oxford 366",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:3",
+   "he": "ב – משנה זרעים עם פירוש הרמב\"ם, כתב יד ברלין 93",
+   "en": "ב – Mishnah Zeraim with the commentary of Maimonides, MS Berlin 93",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:4",
+   "he": "ג – קטעי גניזה, רשימה מצויה במהדורת התלמוד השלם",
+   "en": "ג – Genizah fragments, a list is found in the edition of *Ha-Talmud ha-Shalem*",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:5",
+   "he": "ו – דפוס ונציה רפ\"א",
+   "en": "ו – Venice printed edition, 5281 [1521]",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:6",
+   "he": "ז – כתב יד קמברידג' 470.1 (לאו)",
+   "en": "ז – MS Cambridge 470.1 (Lowe)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:7",
+   "he": "ט – דפוס קושטא",
+   "en": "ט – Constantinople printed edition",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:8",
+   "he": "י – קטעי ירושלמי מגניזת קהיר",
+   "en": "י – Yerushalmi fragments from the Cairo Genizah",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:9",
+   "he": "כ – משנה זרעים עם פירוש הרמב\"ם, כתב יד פריז 329",
+   "en": "כ – Mishnah Zeraim with the commentary of Maimonides, MS Paris 329",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:10",
+   "he": "ל – כתב יד ליידן לירושלמי",
+   "en": "ל – MS Leiden of the Yerushalmi",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:11",
+   "he": "מ – מינכן 95",
+   "en": "מ – Munich 95",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:12",
+   "he": "נ – דפוס נפולי",
+   "en": "נ – Naples printed edition",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:13",
+   "he": "ס – פירוש ר\"ש סירליאו, כתב יד המוזאון הבריטי 403",
+   "en": "ס – Commentary of R. Solomon Sirilio, MS British Museum 403",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:14",
+   "he": "ע – משנה זרעים עם פירוש הרמב\"ם, כתב יד ענלאו 270",
+   "en": "ע – Mishnah Zeraim with the commentary of Maimonides, MS Enelow 270",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:15",
+   "he": "פ – פרמא 138קול – קולומביה T141 – X893",
+   "en": "פ – Parma 138⚠1 קול – Columbia T141 – X893",
+   "notes": {
+    "1": {
+     "he": "פרמא 138קול",
+     "note": "A line break is missing in the source between the entry for פ (Parma 138) and the entry for קול (Columbia T141 – X893)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:16",
+   "he": "פ1 – דפוס פארו",
+   "en": "פ1 – Faro printed edition",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:17",
+   "he": "צ – כתב יד פלורנץ",
+   "en": "צ – MS Florence",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:18",
+   "he": "ק – כתב יד קופמן, משמש כבסיס לדיוננו, מובא בגוף הטקסט",
+   "en": "ק – MS Kaufmann, serves as the basis for our discussion, cited in the body of the text",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:19",
+   "he": "ר – כתב יד רומי של הירושלמי (וטיקן 133)",
+   "en": "ר – MS Rome of the Yerushalmi (Vatican 133)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:20",
+   "he": "ש – כתב יד ששון 531",
+   "en": "ש – MS Sassoon 531",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:21",
+   "he": "ת – כתב יד תימני (קפאח) למשנה",
+   "en": "ת – Yemenite manuscript (Kafih) of the Mishnah",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:22",
+   "he": "ת2 – כתב יד תימני של הרב מימון",
+   "en": "ת2 – Yemenite manuscript of R. Maimon",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:23",
+   "he": "ת3 – כתב יד תימני סמינר ניו יורק 30\\31",
+   "en": "ת3 – Yemenite manuscript, New York Seminary 30/31",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Kilayim, Preface 11:24",
+   "he": "מבין המפרשים נזכיר את פירושו של פליקס לפרקים א-ב של התלמוד הירושלמי. בפירוש זה השתמשנו רבות, ולעתים אף הבאנו מדבריו מבלי לציין זאת במפורט, כפי שאנו נוהגים בפירושי ראשונים רבים.",
+   "en": "Among the commentators, we shall mention the commentary of Feliks on chapters 1–2 of the Jerusalem Talmud. We have made extensive use of this commentary, and at times we have even cited from his words without noting this in detail, as we are accustomed to doing with the commentaries of many Rishonim.",
+   "notes": {}
+  }
+ ]
+}

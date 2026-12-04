@@ -1,0 +1,1281 @@
+{
+ "unit": "sukkah-introduction",
+ "kind": "tractate-introduction",
+ "tractate": "Sukkah",
+ "section_en": "Preface",
+ "section_he": "מבוא",
+ "title": "Mishnat Eretz Yisrael on Mishnah Sukkah",
+ "heTitle": "משנת ארץ ישראל על משנה סוכה",
+ "versionTitle": "Mishnat Eretz Yisrael, Seder Moed, Jerusalem, 2008-2012",
+ "license": "CC-BY",
+ "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002634378/NLI",
+ "gs_path": "gs://sefaria-export/json/Mishnah/Modern Commentary on Mishnah/Mishnat Eretz Yisrael/Seder Moed/Mishnat Eretz Yisrael on Mishnah Sukkah/Hebrew/Mishnat Eretz Yisrael, Seder Moed, Jerusalem, 2008-2012.json",
+ "translation_models": [
+  "google/gemini-4-argon"
+ ],
+ "segments_translated": 188,
+ "segments_total": 188,
+ "translation_note": "Machine translation (OpenRouter), not reviewed. Source CC-BY (Sefaria).",
+ "segments": [
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:1",
+   "he": "שמות כג טז-יז",
+   "en": "Exod 23:16–17",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:2",
+   "he": "וחג הקציר בכורי מעשיך אשר תזרע בשדה וחג האסִף בצאת השנה באספך את מעשיך מן השדה: שלש פעמים בשנה יראה כל זכורך אל פני האדֹן ה':",
+   "en": "And the feast of the harvest, the first fruits of your labors, which you sow in the field; and the feast of ingathering, at the end of the year, when you gather in your labors out of the field. Three times in the year all your males shall appear before the Lord God.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:3",
+   "he": "שמות לד כב-כג",
+   "en": "Exod 34:22–23",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:4",
+   "he": "וחג שבֻעֹת תעשה לך בכורי קציר חטים וחג האסיף תקופת השנה: שלש פעמים בשנה יראה כל זכורך את פני האדֹן ה' אלהי ישראל:",
+   "en": "And you shall observe the feast of weeks, even of the first fruits of wheat harvest, and the feast of ingathering at the turn of the year. Three times in the year shall all your males appear before the Lord God, the God of Israel.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:5",
+   "he": "ויקרא כג לג-מג",
+   "en": "Lev 23:33–43",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:6",
+   "he": "וידבר ה' אל משה לאמר: דבר אל בני ישראל לאמר בחמשה עשר יום לחדש השביעי הזה חג הסֻכות שבעת ימים לה': ביום הראשון מקרא קֹדש כל מלאכת עבדה לא תעשו: שבעת ימים תקריבו אשה לה' ביום השמיני מקרא קֹדש יהיה לכם והקרבתם אשה לה' עצרת הִוא כל מלאכת עבֹדה לא תעשו: אלה מועדי ה' אשר תקראו אֹתם מקראי קֹדש להקריב אשה לה' עֹלה ומנחה זבח ונסכים דבר יום ביומו: מלבד שבתֹת ה' ומלבד מתנותיכם ומלבד כל נדריכם ומלבד כל נדבותיכם אשר תתנו לה': אך בחמשה עשר יום לחדש השביעי באספכם את תבואת הארץ תחֹגו את חג ה' שבעת ימים ביום הראשון שבתון וביום השמיני שבתון: ולקחתם לכם ביום הראשון פרי עץ הדר כפֹת תמרים וענף עץ עבֹת וערבי נחל ושמחתם לפני ה' אלהיכם שבעת ימים: וחגֹתם אתו חג לה' שבעת ימים בשנה חֻקת עולם לדֹרֹתיכם בחדש השביעי תחֹגו אֹתו: בסֻכֹת תשבו שבעת ימים כל האזרח בישראל ישבו בסֻכֹת: למען ידעו דֹרֹתיכם כי בסֻכות הושבתי את בני ישראל בהוציאי אותם מארץ מצרים אני ה' אלהיכם:",
+   "en": "And the Lord spoke unto Moses, saying: Speak unto the children of Israel, saying: On the fifteenth day of this seventh month is the feast of tabernacles for seven days unto the Lord. On the first day shall be a holy convocation; you shall do no manner of servile work. Seven days you shall bring an offering made by fire unto the Lord; on the eighth day shall be a holy convocation unto you; and you shall bring an offering made by fire unto the Lord; it is a solemn assembly; you shall do no manner of servile work. These are the appointed seasons of the Lord, which you shall proclaim to be holy convocations, to bring an offering made by fire unto the Lord, a burnt-offering, and a meal-offering, a sacrifice, and drink-offerings, each on its own day; beside the sabbaths of the Lord, and beside your gifts, and beside all your vows, and beside all your freewill-offerings, which you give unto the Lord. Howbeit on the fifteenth day of the seventh month, when you have gathered in the fruits of the land, you shall keep the feast of the Lord seven days: on the first day shall be a solemn rest, and on the eighth day shall be a solemn rest. And you shall take you on the first day the fruit of goodly trees, branches of palm-trees, and boughs of thick trees, and willows of the brook, and you shall rejoice before the Lord your God seven days. And you shall keep it a feast unto the Lord seven days in the year; it is a statute for ever in your generations; you shall keep it in the seventh month. You shall dwell in booths seven days; all that are home-born in Israel shall dwell in booths; that your generations may know that I made the children of Israel to dwell in booths, when I brought them out of the land of Egypt: I am the Lord your God.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:7",
+   "he": "במדבר כט יב-לד",
+   "en": "Num 29:12–34",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:8",
+   "he": "ובחמשה עשר יום לחדש השביעי מקרא קדש יהיה לכם כל מלאכת עבֹדה לא תעשו וחגֹתם חג לה' שבעת ימים: והקרבתם עֹלה אשה ריח ניחֹח לה' פרים בני בקר שלשה עשר אילִם שנים כבשים בני שנה ארבעה עשר תמימִם יהיו: ומנחתם סלת בלולה בשמן שלשה עשרֹנים לפר האחד לשלשה עשר פרים שני עשרֹנים לאיל האחד לשני האילִם: ועשרון עשרון לכבש האחד לארבעה עשר כבשים: ושעיר עזים אחד חטאת מלבד עֹלת התמיד מנחתה ונסכה: וביום השני פרים בני בקר שנים עשר אילִם שנים כבשים בני שנה ארבעה עשר תמימִם: ומנחתם ונסכיהם לפרים לאילִם ולכבשים במספרם כמשפט: ושעיר עזים אחד חטאת מלבד עֹלת התמיד ומנחתה ונסכיהם: וביום השלישי פרים עשתי עשר אילִם שנים כבשים בני שנה ארבעה עשר תמימִם: ומנחתם ונסכיהם לפרים לאילִם ולכבשים במספרם כמשפט: ושעיר חטאת אחד מלבד עֹלת התמיד ומנחתה ונסכה: וביום הרביעי פרים עשרה אילִם שנים כבשים בני שנה ארבעה עשר תמימִם: מנחתם ונסכיהם לפרים לאילִם ולכבשים במספרם כמשפט: ושעיר עזים אחד חטאת מלבד עֹלת התמיד מנחתה ונסכה: וביום החמישי פרים תשעה אילִם שנים כבשים בני שנה ארבעה עשר תמימִם: ומנחתם ונסכיהם לפרים לאילִם ולכבשים במספרם כמשפט: ושעיר חטאת אחד מלבד עֹלת התמיד ומנחתה ונסכה: וביום הששי פרים שמֹנה אילִם שנים כבשים בני שנה ארבעה עשר תמימִם: ומנחתם ונסכיהם לפרים לאילִם ולכבשים במספרם כמשפט: ושעיר חטאת אחד מלבד עלת התמיד מנחתה ונסכיה: וביום השביעי פרים שבעה אילִם שנים כבשים בני שנה ארבעה עשר תמימִם: ומנחתם ונסכֵהם לפרים לאילִם ולכבשים במספרם כמשפטם: ושעיר חטאת אחד מלבד עֹלת התמיד מנחתה ונסכה:",
+   "en": "And on the fifteenth day of the seventh month you shall have a holy convocation: you shall do no manner of servile work, and you shall keep a feast unto the Lord seven days; and you shall present a burnt-offering, an offering made by fire, of a sweet savor unto the Lord: thirteen young bullocks, two rams, fourteen he-lambs of the first year; they shall be without blemish; and their meal-offering, fine flour mingled with oil, three tenth parts for each bullock of the thirteen bullocks, two tenth parts for each ram of the two rams, and a several tenth part for each lamb of the fourteen lambs; and one he-goat for a sin-offering, beside the continual burnt-offering, the meal-offering thereof, and the drink-offering thereof. And on the second day you shall present twelve young bullocks, two rams, fourteen he-lambs of the first year without blemish; and their meal-offering and their drink-offerings for the bullocks, for the rams, and for the lambs, according to their number, after the ordinance; and one he-goat for a sin-offering; beside the continual burnt-offering, and the meal-offering thereof, and their drink-offerings. And on the third day eleven bullocks, two rams, fourteen he-lambs of the first year without blemish; and their meal-offering and their drink-offerings for the bullocks, for the rams, and for the lambs, according to their number, after the ordinance; and one he-goat for a sin-offering; beside the continual burnt-offering, and the meal-offering thereof, and the drink-offering thereof. And on the fourth day ten bullocks, two rams, fourteen he-lambs of the first year without blemish; their meal-offering and their drink-offerings for the bullocks, for the rams, and for the lambs, according to their number, after the ordinance; and one he-goat for a sin-offering; beside the continual burnt-offering, the meal-offering thereof, and the drink-offering thereof. And on the fifth day nine bullocks, two rams, fourteen he-lambs of the first year without blemish; and their meal-offering and their drink-offerings for the bullocks, for the rams, and for the lambs, according to their number, after the ordinance; and one he-goat for a sin-offering; beside the continual burnt-offering, and the meal-offering thereof, and the drink-offering thereof. And on the sixth day eight bullocks, two rams, fourteen he-lambs of the first year without blemish; and their meal-offering and their drink-offerings for the bullocks, for the rams, and for the lambs, according to their number, after the ordinance; and one he-goat for a sin-offering; beside the continual burnt-offering, the meal-offering thereof, and the drink-offerings thereof. And on the seventh day seven bullocks, two rams, fourteen he-lambs of the first year without blemish; and their meal-offering and their drink-offerings for the bullocks, for the rams, and for the lambs, according to their number, after the ordinance thereof; and one he-goat for a sin-offering; beside the continual burnt-offering, the meal-offering thereof, and the drink-offering thereof.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:9",
+   "he": "מלכים א ח א-ב; סה-סו",
+   "en": "1 Kgs 8:1–2; 65–66",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:10",
+   "he": "אז יקהל שלמה את זקני ישראל את כל ראשי המטות נשיאי האבות לבני ישראל אל המלך שלמה ירושלם להעלות את ארון ברית ה' מעיר דוד היא ציון: ויקהלו אל המלך שלמה כל איש ישראל בירח האתנים בחג הוא החֹדש השביעי:... ויעש שלמה בעת ההיא את החג וכל ישראל עִמו קהל גדול מלבוא חמת עד נחל מצרים לפני ה' אלהינו שבעת ימים ושבעת ימים ארבעה עשר יום: ביום השמיני שלח את העם ויברכו את המלך וילכו לאהליהם שמחים וטובי לב על כל הטובה אשר עשה ה' לדוד עבדו ולישראל עמו:",
+   "en": "Then Solomon assembled the elders of Israel, and all the heads of the tribes, the princes of the fathers' houses of the children of Israel, unto King Solomon in Jerusalem, to bring up the ark of the covenant of the Lord out of the city of David, which is Zion. And all the men of Israel assembled themselves unto King Solomon at the feast, in the month Ethanim, which is the seventh month... So Solomon held the feast at that time, and all Israel with him, a great congregation, from the entrance of Hamath unto the Brook of Egypt, before the Lord our God, seven days and seven days, even fourteen days. On the eighth day he sent the people away, and they blessed the king, and went unto their tents joyful and glad of heart for all the goodness that the Lord had shown unto David His servant, and to Israel His people.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:11",
+   "he": "מלכים א יב לב-לג",
+   "en": "1 Kgs 12:32–33",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:12",
+   "he": "ויעש ירבעם חג בחדש השמיני בחמשה עשר יום לחדש כחג אשר ביהודה ויעל על המזבח כן עשה בבית אל לזבֵח לעגלים אשר עשה והעמיד בבית אל את כהני הבמות אשר עשה: ויעל על המזבח אשר עשה בבית אל בחמשה עשר יום בחדש השמיני בחדש אשר בדא מלבו ויעש חג לבני ישראל ויעל על המזבח להקטיר:",
+   "en": "And Jeroboam ordained a feast in the eighth month, on the fifteenth day of the month, like unto the feast that is in Judah, and he went up unto the altar; so did he in Beth-el, to sacrifice unto the calves that he had made; and he placed in Beth-el the priests of the high places that he had made. And he went up unto the altar which he had made in Beth-el on the fifteenth day in the eighth month, even in the month which he had devised of his own heart; and he ordained a feast for the children of Israel, and went up unto the altar, to offer.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:13",
+   "he": "יחזקאל מה כה",
+   "en": "Ezek 45:25",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:14",
+   "he": "בשביעי בחמשה עשר יום לחדש בחג יעשה כאלה שבעת הימים כחטאת כעֹלה וכמנחה וכשמן:",
+   "en": "In the seventh month, in the fifteenth day of the month, in the feast, shall he do the like the seven days; according to the sin-offering, according to the burnt-offering, and according to the meal-offering, and according to the oil.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:15",
+   "he": "זכריה יד טז-כא",
+   "en": "Zech 14:16–21",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:16",
+   "he": "והיה כל הנותר מכל הגוים הבאים על ירושלם ועלו מדי שנה בשנה להשתחֲוֹת למלך ה' צבאות ולחֹג את חג הסֻכות: והיה אשר לא יעלה מאת משפחות הארץ אל ירושלם להשתחֲוֹת למלך ה' צבאות ולא עליהם יהיה הגשם: ואם משפחת מצרים לא תעלה ולא באה ולא עליהם תהיה המגפה אשר יגֹף ה' את הגוים אשר לא יעלו לחֹג את חג הסֻכות: זאת תהיה חטאת מצרים וחטאת כל הגוים אשר לא יעלו לחֹג את חג הסֻכות: ביום ההוא יהיה על מצלות הסוס קדש לה' והיה הסירות בבית ה' כמזרקים לפני המזבח: והיה כל סיר בירושלם וביהודה קֹדש לה' צבאות ובאו כל הזֹבחים ולקחו מהם ובשלו בהם ולא יהיה כנעני עוד בבית ה' צבאות ביום ההוא.",
+   "en": "And it shall come to pass, that every one that is left of all the nations that came against Jerusalem shall go up from year to year to worship the King, the Lord of hosts, and to keep the feast of tabernacles. And it shall be, that whoso of the families of the earth goes not up unto Jerusalem to worship the King, the Lord of hosts, upon them there shall be no rain. And if the family of Egypt go not up, and come not, neither shall it be upon them; there shall be the plague, wherewith the Lord will smite the nations that go not up to keep the feast of tabernacles. This shall be the punishment of Egypt, and the punishment of all the nations that go not up to keep the feast of tabernacles. In that day shall there be upon the bells of the horses: HOLY UNTO THE LORD; and the pots in the Lord's house shall be like the basins before the altar. Yea, every pot in Jerusalem and in Judah shall be holy unto the Lord of hosts; and all they that sacrifice shall come and take of them, and seethe therein; and in that day there shall be no more a trafficker in the house of the Lord of hosts.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:17",
+   "he": "עזרא ג א-ו",
+   "en": "Ezra 3:1–6",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:18",
+   "he": "ויגע החדש השביעי ובני ישראל בערים ויאספו העם כאיש אחד אל ירושלם: ויקם ישוע בן יוצדק ואחיו הכהנים וזרֻבבל בן שאלתיאל ואחיו ויבנו את מזבח אלהי ישראל להעלות עליו עֹלות ככתוב בתורת משה איש האלהים: ויכינו המזבח על מכוֹנֹתָו כי באימה עליהם מעמי הארצות ויעלֻ עליו עֹלות לה' עֹלות לבֹקר ולערב: ויעשו את חג הסֻכות ככתוב ועֹלַת יום ביום במספר כמשפט דבר יום ביומו: ואחרי כן עֹלת תמיד ולחדשים ולכל מועדי ה' המקֻדשים ולכל מתנדב נדבה לה': מיום אחד לחדש השביעי החלו להעלות עֹלות לה' והיכל ה' לא יֻסד:",
+   "en": "And when the seventh month was come, and the children of Israel were in the cities, the people gathered themselves together as one man to Jerusalem. Then stood up Jeshua the son of Jozadak, and his brethren the priests, and Zerubbabel the son of Shealtiel, and his brethren, and built the altar of the God of Israel, to offer burnt-offerings thereon, as it is written in the Law of Moses the man of God. And they set the altar upon its bases; for fear was upon them because of the peoples of the countries, and they offered burnt-offerings thereon unto the Lord, even burnt-offerings morning and evening. And they kept the feast of tabernacles, as it is written, and offered the daily burnt-offerings by number, according to the ordinance, as the duty of every day required; and afterward the continual burnt-offering, and the offerings of the new moons, and of all the appointed seasons of the Lord that were hallowed, and of every one that willingly offered a freewill-offering unto the Lord. From the first day of the seventh month began they to offer burnt-offerings unto the Lord; but the foundation of the temple of the Lord was not yet laid.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:19",
+   "he": "נחמיה ח יד-יח",
+   "en": "Neh 8:14–18",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:20",
+   "he": "וימצאו כתוב בתורה אשר צוה ה' ביד משה אשר יֵשבו בני ישראל בסֻכות בחג בחדש השביעי: ואשר ישמיעו ויעבירו קול בכל עריהם ובירושלם לאמר צאו ההר והביאו עלי זית ועלי עץ שמן ועלי הדס ועלי תמרים ועלי עץ עבֹת לעשֹת סֻכֹת ככתוב: ויצאו העם ויביאו ויעשו להם סֻכות איש על גגו ובחצרֹתיהם ובחצרות בית האלהים וברחוב שער המים וברחוב שער אפרים: ויעשו כל הקהל השבים מן השבי סֻכות וישבו בסֻכות כי לא עשו מימי ישוע בן נון כן בני ישראל עד היום ההוא ותהי שמחה גדולה מאד: ויקרא בספר תורת האלהים יום ביום מן היום הראשון עד היום האחרון ויעשו חג שבעת ימים וביום השמיני עצרת כמשפט:",
+   "en": "And they found written in the Law, how that the Lord had commanded by Moses, that the children of Israel should dwell in booths in the feast of the seventh month; and that they should publish and proclaim in all their cities, and in Jerusalem, saying: Go forth unto the mount, and fetch olive branches, and branches of wild olive, and myrtle branches, and palm branches, and branches of thick trees, to make booths, as it is written. So the people went forth, and brought them, and made themselves booths, every one upon the roof of his house, and in their courts, and in the courts of the house of God, and in the broad place of the water gate, and in the broad place of the gate of Ephraim. And all the congregation of them that were come back out of the captivity made booths, and dwelt in the booths; for since the days of Joshua the son of Nun unto that day had not the children of Israel done so. And there was very great gladness. Also day by day, from the first day unto the last day, he read in the book of the Law of God. And they kept the feast seven days; and on the eighth day was a solemn assembly, according unto the ordinance.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:21",
+   "he": "דברי הימים ב ז ח-י; ח יג",
+   "en": "2 Chr 7:8–10; 8:13",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 1:22",
+   "he": "ויעש שלמה את החג בעת ההיא שבעת ימים וכל ישראל עמו קהל גדול מאד מלבוא חמת עד נחל מצרים: ויעשו ביום השמיני עצרת כי חנכת המזבח עשו שבעת ימים והחג שבעת ימים: וביום עשרים ושלשה לחדש השביעי שלח את העם לאהליהם שמחים וטובי לב על הטובה אשר עשה ה' לדויד ולשלמה ולישראל עמו:... ובדבר יום ביום להעלות כמצות משה לשבתות ולחדשים ולמועדות שלוש פעמים בשנה בחג המצות ובחג השבֻעות ובחג הסֻכות:",
+   "en": "So Solomon held the feast at that time seven days, and all Israel with him, a very great congregation, from the entrance of Hamath unto the Brook of Egypt. And on the eighth day they held a solemn assembly; for they kept the dedication of the altar seven days, and the feast seven days. And on the three and twentieth day of the seventh month he sent the people away unto their tents, joyful and glad of heart for the goodness that the Lord had shown unto David, and to Solomon, and to Israel His people... even after a certain rate every day, offering according to the commandment of Moses, on the sabbaths, and on the new moons, and on the appointed seasons, three times in the year, even in the feast of unleavened bread, and in the feast of weeks, and in the feast of tabernacles.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 2:1",
+   "he": "**מקראות חיצוניים**",
+   "en": "**Apocryphal and Pseudepigraphical Sources**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 2:2",
+   "he": "ספר היובלים טז כא",
+   "en": "*Sefer ha-Yovelim* [Book of Jubilees] 16:21⚠1",
+   "notes": {
+    "1": {
+     "he": "טז כא",
+     "note": "The quoted passage spans Jubilees 16:21–31."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 2:3",
+   "he": "ויבן סוכות לו ולעבדיו בחג ההוא והוא הראשון עשה הסוכות בארץ. ובשבעת הימים האלה יקריב אברהם מידי יום ביומו על המזבח עולה לה'. פרים שנים כבשים שבעה ושעיר אחד לחטאת ולכפר בו עליו ועל זרעו. ולקורבן שלמים אילים שבעה שעירים שבעה כבשים שבעה ושבע עיזים ומנחתם ונסכיהם. על כל חלבם יקטיר על מזבח העולה לרצון לה' לריח ניחוח והקטיר בוקר וערב קטורת סמים ולבונה וחלבנה ונטף ונרד ומור וקושט כל שבעה. אלה יקריב וישחק יחד בד בבד טהור. ויעש כן חג שבעה ימים וישמח בכל לבו ובכל נפשו... על כן הוקם בלוחות השמים על ישראל, כי יהיו עושים את חג הסוכות שבעת ימים בשמחה. בחודש השביעי ויהי לרצון חוק עולם לדורותם בכל שנה ושנה. ואין לזה קץ הימים כי לעולם הוקם לישראל לעשותו. וישבו בסוכות ושמו כתרים על ראשם ולקחו ענף עץ עבות וערבי נחל. וייקח אברהם לבות תמרים ופרי עץ הדר וסבב מידי יום ביומו את המזבח בענפים שבע ליום ובבקר יהלל ויודה לאלוהיו על הכל בשמחה.",
+   "en": "And he built booths for himself and for his servants on this festival, and he was the first to celebrate the feast of tabernacles on the earth. And during these seven days Abraham brought every day to the altar a burnt-offering to the Lord, two oxen, seven rams, and one he-goat for a sin-offering, that he might atone thereby for himself and for his seed. And, as a thank-offering, seven rams, seven kids, seven sheep, and seven he-goats, and their fruit-offerings and their drink-offerings; and he burnt all the fat thereof on the altar of burnt-offering, a chosen offering unto the Lord for a sweet-smelling savor. And morning and evening he burnt fragrant substances, frankincense and galbanum, and stacte, and nard, and myrrh, and spice, and costum; all these seven he offered, crushed, mixed together in equal parts and pure. And he celebrated this feast during seven days, rejoicing with all his heart and with all his soul... For this reason it is ordained on the heavenly tablets concerning Israel, that they shall celebrate the feast of tabernacles seven days with joy, in the seventh month, acceptable before the Lord—a statute for ever throughout their generations every year and year. And to this there is no limit of days; for it is ordained for ever regarding Israel that they should celebrate it and dwell in booths, and set wreaths upon their heads, and take leafy boughs, and willows of the brook. And Abraham took branches of palm trees, and the fruit of goodly trees, and every day going round the altar with the branches seven times a day in the morning, he praised and gave thanks to his God for all things in joy.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 2:4",
+   "he": "קדמוניות המקרא יג ז",
+   "en": "*Kadmoniyot ha-Mikra* [Biblical Antiquities / Pseudo-Philo] 13:7",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 2:5",
+   "he": "ועשיתם לי חג הסוכות ולקחתם לי פרי עץ הדר וכף תמר וערבה ואתרוג וענפי הדס ואזכור מטר כל הארץ ותקבע מידת העתים ואסדר את הכוכבים ואצווה את העננים ותרעשנה הרוחות וירוצו הברקים ויהיה רעש ורעמים. וזאת תהיה לאות עולם והלילות יתנו טל כאשר אמרתי אחר מבול הארץ.",
+   "en": "And you shall celebrate for Me the festival of booths and you shall take for Me the fruit of the goodly tree and the palm branch and the willow and the cedar [etrog] and branches of myrtle. And I will remember the rain of the whole earth, and the measure of the seasons will be established, and I will set the stars in order and command the clouds, and the winds will resound, and lightnings will rush forth and there will be a thunderstorm. And this will be for an everlasting sign; and the nights will yield dew, as I said after the flood of the earth.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 3:1",
+   "he": "**החג במקרא**",
+   "en": "**The Festival in the Bible**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 3:2",
+   "he": "חג הסוכות נזכר במקרא כאחד משלושת הרגלים, ונזכרות שתי מצוות מיוחדות: ישיבה בסוכה ונטילת ארבעה מינים. רשימת המינים מופיעה, אם כי מלשון המקרא עצמו ניתן להתרשם שאין הם בבחינת חובה אלא אמצעי עזר לחגיגה לפני ה'. רק פרשנות חז\"ל העניקה לפסוק זה את משמעותו המחייבת והנורמטיבית. כן נזכרים קרבנות החג המיוחדים. סוכות שונה מפסח בכך שיש דגש רב על כל ימי החג ולא רק על היום הראשון. לכל יום קרבנות מיוחדים, וכמות הפרים פוחתת והולכת. לא נעסוק כאן בטעמן של המצוות, אך מן הראוי להעיר שהמרכיב של חג האסיף בולט, והמצוות אף הן קשורות לטבע.",
+   "en": "The festival of Sukkot is mentioned in the Bible as one of the three pilgrimage festivals, and two special mitzvot are mentioned: dwelling in a sukkah and taking the four species. The list of the species appears [Lev 23:40], although from the wording of the Bible itself one can get the impression that they are not in the nature of an obligation, but rather an auxiliary means for celebrating before the Lord. Only the interpretation of the Sages gave this verse its binding and normative meaning. The special sacrifices of the festival are also mentioned [Num 29:12-38]. Sukkot differs from Passover in that there is great emphasis on all the days of the festival and not only on the first day. Each day has special sacrifices, and the number of bulls decreases progressively. We will not deal here with the rationale for the mitzvot, but it is worth noting that the element of the Festival of Ingathering is prominent, and the mitzvot themselves are also connected to nature.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 3:3",
+   "he": "חנוכת המקדש הראשון בימי שלמה הייתה בחודש השביעי, הוא חודש החגים. היא הסתיימה ביום כג בחודש השביעי (דברי הימים ב ז י). במסגרת זו חגגו ארבעה עשר יום; כך החגיגה מתוארת בספר מלכים (א ח סה): \"שבעת ימים ושבעת ימים ארבעה עשר יום ביום השמיני שילח את העם\". ובספר דברי הימים (ב ז ט) מפורש: \"שבעת ימים והחג שבעת ימים\". אם כן, היו אלו שבעה ימים של חג סתם ועוד שבעת ימי החג, ומן הסתם הכוונה לסוכות. אם כן, ספר מלכים אינו מדגיש את חג הסוכות, והיום השמיני הנזכר אינו חג אלא שילוח העם לביתו. אבל ניתן לפרש את הכתובים כמתכוונים לחג הסוכות. הכתוב מזכיר את \"החג\", ואולי הכוונה לסוכות, אך ניתן גם לפרש ש\"החג\" הוא חג חנוכת המקדש. אם נדייק בתיאור שבספר דברי הימים נמצא ששבעת הימים הם טז-כב בתשרי, ותאריך זה אינו הולם במדויק את חג הסוכות. בעל ספר דברי הימים כבר רומז לחג הסוכות, ומזכיר במפורש את העצרת ביום השמיני. בספרות חז\"ל אין התייחסות לשוני זה שבין הספרים. יוספוס מתאר את האירוע כפי שהוא מופיע בדברי הימים ומסביר בפשטות שחגגו את החג \"הקרוי הסוכות\" ארבעה עשר יום, וגם הוא מתעלם משמיני עצרת{fn 1: קד', ח 123.}. גם חז\"ל מזכירים את המאורע אך ללא כל התייחסות לשאלת הנסיעה ביום השמיני, וברור שפירשו את ספר מלכים כמו בדברי הימים, שהפרידה הייתה לאחר שמיני עצרת. מכל מקום, ספר נחמיה (ח יז) מצהיר: \"כי לא עשו מימי ישוע בן נון כן בני ישראל עד היום ההוא\", ודומה שהצהרה זו יש בה אמת היסטורית, והחג לא תפס מקום מרכזי אלא מתקופת שיבת ציון ואילך. עם זאת, ירבעם ייסד את החג \"שבדה מלבו\" בחודש השמיני, כנראה כנגד סוכות. המקרא מתאר את החג מנקודת מבט של מי שמכיר את חג הסוכות וזועם על חילול החג. לא מן הנמנע שירבעם הכיר חג בחודש השמיני, או שחידש בכך חג מקומי קדום. לא נאמר כמה ימים חגגו את החג שבדה ירבעם מלבו.",
+   "en": "The dedication of the First Temple in the days of Solomon was in the seventh month, which is the month of the festivals. It ended on the twenty-third day of the seventh month (2 Chr 7:10). Within this framework, they celebrated for fourteen days; thus the celebration is described in the Book of Kings (1 Kgs 8:65–66): \"seven days and seven days, fourteen days. On the eighth day he sent the people away.\" And in the Book of Chronicles (2 Chr 7:9) it is explicit: \"seven days, and the festival seven days.\" If so, these were seven days of an unspecified celebration and another seven days of the festival, and presumably the reference is to Sukkot. Thus, the Book of Kings does not emphasize the festival of Sukkot, and the eighth day mentioned is not a festival, but the sending away of the people to their homes. However, it is possible to interpret the verses as referring to the festival of Sukkot. The verse mentions \"the festival,\" and perhaps the reference is to Sukkot, but it is also possible to interpret \"the festival\" as the festival of the dedication of the Temple. If we examine the description in the Book of Chronicles closely, we find that the seven days are 16–22 Tishrei, and this date does not fit the festival of Sukkot precisely. The author of the Book of Chronicles already alludes to the festival of Sukkot, and explicitly mentions the assembly [Atzeret] on the eighth day. In rabbinic literature there is no reference to this difference between the books. Josephus describes the event as it appears in Chronicles and explains simply that they celebrated the festival \"called Sukkot\" for fourteen days, and he too ignores Shemini Atzeret.{fn 1: *Antiquities*, 8:123.} The Sages also mention the event, but without any reference to the question of traveling on the eighth day, and it is clear that they interpreted the Book of Kings as in Chronicles, that the parting took place after Shemini Atzeret. In any event, the Book of Nehemiah (8:17) declares: \"for since the days of Jeshua son of Nun until that day the Israelites had not done so,\" and it seems that this declaration contains historical truth, and that the festival did not occupy a central place until the period of the Return to Zion and onward. Nevertheless, Jeroboam established the festival \"which he had devised of his own heart\" in the eighth month [1 Kgs 12:32–33], apparently as a counterpart to Sukkot. The Bible describes the festival from the perspective of someone who knows the festival of Sukkot and is furious at the desecration of the festival. It is not impossible that Jeroboam knew of a festival in the eighth month, or that in doing so he renewed an ancient local festival. It is not stated how many days they celebrated the festival that Jeroboam devised of his own heart.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 3:4",
+   "he": "הציטוטים שהובאו מספרי עזרא ונחמיה מוכיחים כי בראשית הבית השני נחוג החג בפאר והדר. נחמיה מזכיר חגיגה עם ענפים, מעין ארבעת המינים: \"צאו ההר והביאו עלי זית ועלי עץ שמן ועלי הדס ועלי תמרים ועלי עץ עבֹת לעשֹת סֻכֹת ככתוב\" (נחמיה ח טו). ניתן לראות בפסוקים אלו רמז לארבעת המינים, אך אולי אלו חומרי גלם להכנת הסוכות. מכל מקום, הרשימה אינה זהה לרשימת ארבעת המינים, אם כי היא דומה לה, ושלושת המינים האחרונים שברשימה בספר נחמיה דומים לרשימת המינים שבתורה.",
+   "en": "The quotations brought from the Books of Ezra and Nehemiah prove that at the beginning of the Second Temple period, the festival was celebrated with splendor and majesty. Nehemiah mentions a celebration with branches, a sort of four species: \"Go out to the mountain and bring olive branches, branches of oil trees, myrtle branches, palm branches, and branches of leafy trees to make booths, as it is written\" (Neh 8:15). One can see in these verses an allusion to the four species, though perhaps these are raw materials for preparing the booths. In any event, the list is not identical to the list of the four species, although it is similar to it, and the last three species in the list in the Book of Nehemiah are similar to the list of the species in the Torah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 3:5",
+   "he": "בספרי עזרא ונחמיה שצוטטו לעיל בולטת חשיבותו של החג. ביטוי לכך יש גם בדברי זכריה הנביא, מאותה תקופה, שחג הסוכות מובא בהם כדוגמה לחג גדול ומועד התכנסות לרגל: \"והיה כל הנותר מכל הגוים הבאים על ירושלם ועלו מדי שנה בשנה להשתחֲוֹת למלך ה' צבאות ולחֹג את חג הסֻכות: והיה אשר לא יעלה מאת משפחות הארץ אל ירושלם להשתחֲוֹת למלך ה' צבאות ולא עליהם יהיה הגשם\" (זכריה טז-יז). בפסוקים אלו בא לידי ביטוי גם ההקשר המיוחד של חג הסוכות כמועד הקשור לירידת גשמים.",
+   "en": "In the Books of Ezra and Nehemiah quoted above, the importance of the festival is prominent. Expression of this is also found in the words of the prophet Zechariah, from the same period, in which the festival of Sukkot is brought as an example of a great festival and an appointed time of gathering for pilgrimage: \"Then all who survive of all the nations that came against Jerusalem shall go up year after year to bow down to the King, the Lord of Hosts, and to celebrate the festival of Sukkot. And whoever of the families of the earth does not go up to Jerusalem to bow down to the King, the Lord of Hosts, upon them there shall be no rain\" (Zech 16–17)⚠1. In these verses, the special context of the festival of Sukkot as an appointed time connected to the falling of rain is also expressed.",
+   "notes": {
+    "1": {
+     "he": "זכריה טז-יז",
+     "note": "Chapter number omitted in source; read Zech 14:16–17."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 3:6",
+   "he": "עד כאן החומר המקראי, ולא באנו לנתחו אלא להציגו כמכלול שלם, וכפי שעמד לפני חכמינו.",
+   "en": "Thus far the biblical material, and we have not come to analyze it, but rather to present it as a complete whole, and as it stood before our Sages.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 4:1",
+   "he": "**החג בספרות חז\"ל**",
+   "en": "**The Festival in Rabbinic Literature**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 4:2",
+   "he": "לחג הסוכות כמה מצוות וקווי אופי המייחדים אותו בלוח השנה. החג רווי מצוות יותר מכל חג אחר. על היחיד חלה מצוות ארבעה מינים ומצוות סוכה הכוללת מצווה לשבת בסוכה, איסור על אכילה מחוץ לה ואולי אף מצווה לבנות סוכה (להלן). בתחום הציבורי נוספה סדרה של מצוות: ניסוך המים, ערבה ושמחת בית השואבה. החג נחשב לקדוש ומיוחד. יוספוס חוזר פעמים מספר על כך ש\"חג הסוכות הנחשב אצל העברים לקדוש ביותר\"{fn 2: קד', ח 100; קד', טו 50.}, ורבים עלו בו לרגל{fn 3: מלח' ב, יט א, 515.}. אין להסיק מכאן שחג סוכות קדוש יותר מיום הכיפורים; לכל חג ייחוד משלו, ואי אפשר להשוות בין החגים. גם חז\"ל כינו את המועד \"החג\", בה\"א הידיעה{fn 4: ראו למשל משנה, ראש השנה פ\"א מ\"א ופירושנו לה.}. ושוב, אין כאן דירוג מסודר. כאמור, רושם דומה מתקבל מספרי המקרא מתקופת שיבת ציון (זכריה, נחמיה) שבהם חג הסוכות מוצג כחג העיקרי.",
+   "en": "The festival of Sukkot has several mitzvot and characteristics that distinguish it in the calendar. The festival is more laden with mitzvot than any other festival. Upon the individual falls the mitzvah of the four species and the mitzvah of the sukkah, which includes a mitzvah to dwell in the sukkah, a prohibition against eating outside of it, and perhaps even a mitzvah to build a sukkah (below). In the public sphere, a series of mitzvot was added: the water libation, the willow branch [aravah], and the Rejoicing of the Place of the Water-Drawing [Simḥat Beit ha-Sho'evah]. The festival was considered sacred and special. Josephus repeats several times that \"the festival of Sukkot is considered among the Hebrews to be the most sacred,\"{fn 2: *Antiquities*, 8:100; *Antiquities*, 15:50.} and many went up on pilgrimage during it.{fn 3: *Jewish War* 2, 19:1, 515.} One should not conclude from this that the festival of Sukkot is more sacred than Yom Kippur; each festival has its own uniqueness, and it is impossible to compare the festivals. The Sages also called the appointed time \"the Festival\" [*ha-Ḥag*], with the definite article.{fn 4: See for example Mishnah Rosh Hashanah 1:1 and our commentary there.} And again, there is no ordered ranking here. As stated, a similar impression is received from the books of the Bible from the period of the Return to Zion (Zechariah, Nehemiah), in which the festival of Sukkot is presented as the primary festival.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 4:3",
+   "he": "ייחודו בולט גם בתחום ההלכתי: יש בו שבעה ימים ועוד יום חג בסופו, בניגוד לפסח שבו בימי חול המועד לא הייתה פעילות מקדשית מיוחדת, ואילו בסוכות חגגו את ניסוך המים ואת שמחת בית השואבה והקיפו את המזבח בערבות. בפסח לא היו מצוות חג בחול המועד (להוציא איסור אכילת חמץ), אם כי גם בפסח היום השביעי הוא יום חג. בנוסף לכך אמרו בחול המועד של סוכות הלל, מה שאין כן בפסח: \"שמונה עשר יום בשנה ולילה אחד קורין בהן את ההלל, ואילו הן, שמונת ימי החג ושמונת ימי חנוכה ויום טוב הראשון של פסח ולילו ויום טוב של עצרת\"{fn 5: תוס', פ\"ג ה\"ב; ירו', פ\"ד ה\"ה, נד ע\"ג; בבלי, תענית כח ע\"ב; ערכין י ע\"א ומקבילות נוספות. בתלמוד הבבלי חילקו בין אמירת הלל לגמירתו, אך לכך אין הד במקורות התנאיים.}. בניגוד לכך, פילון מזכיר את החג ללא הדגשה מיוחדת; עבורו יום הצום (יום הכיפורים) הוא החג המרכזי ופסח חשוב, ואילו לסוכות אין חשיבות מיוחדת{fn 6: לחשיבותו של יום הכיפורים אצל פילון ראו במבוא למסכת יומא. לסוכות ראו: על החוקים א, 189; על החוקים ב, 204.}.",
+   "en": "Its uniqueness is prominent in the halakhic sphere as well: it has seven days and another festival day at its end, in contrast to Passover, in which during the intermediate days of the festival [Ḥol ha-Mo'ed] there was no special Temple activity, whereas on Sukkot they celebrated the water libation and the Rejoicing of the Place of the Water-Drawing and circled the altar with willow branches. On Passover there were no festival mitzvot during the intermediate days (apart from the prohibition of eating leavened bread [ḥametz]), although on Passover too the seventh day is a festival day. In addition to this, they recited Hallel during the intermediate days of Sukkot, which is not the case on Passover: \"On eighteen days in a year and one night they recite Hallel, and these are they: the eight days of the Festival [Sukkot], the eight days of Ḥanukkah, the first festival day of Passover and its night, and the festival day of Atzeret [Shavuot].\"{fn 5: Tosefta [Sukkah] 3:2; Yerushalmi [Sukkah] 4:5, 54c; Bavli Ta'anit 28b; Arakhin 10a and additional parallels. In the Babylonian Talmud they distinguished between reciting Hallel and completing it, but there is no echo of this in the tannaitic sources.} In contrast to this, Philo mentions the festival without special emphasis; for him, the Day of the Fast (Yom Kippur) is the central festival and Passover is important, whereas Sukkot has no special importance.{fn 6: For the importance of Yom Kippur in Philo, see the Introduction to Tractate Yoma. For Sukkot, see: *On the Special Laws* [De Specialibus Legibus] 1, 189; *On the Special Laws* 2, 204.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 5:1",
+   "he": "**מצוות סוכה**",
+   "en": "**The Mitzvah of Sukkah**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 5:2",
+   "he": "מצוות הסוכה מנוסחת בתורה באופן כללי: \"בסֻכֹת תשבו שבעת ימים כל האזרח בישראל ישבו בסֻכֹת\" (ויקרא כג מב). הציווי מופנה אל הכול. בספר דברים המצווה מנוסחת בלשון יחיד: \"חג הסֻכֹת תעשה לך\" (דברים טז יג). מצוות רבות בספר דברים מנוסחות בניסוח דומה: \"שבעה שבֻעֹת תספר לך\" (דברים טז ט); \"שֹפטים ושֹטרים תתן לך\" (דברים טז יח). סגנון הפנייה בציווי אופייני לספר דברים, אך התוספת וההדגשה לך באה רק באחדות מהמצוות. מספר דברים לא ברור האם המצווה מוטלת על הציבור או על היחיד. מצוות מינוי שופטים מוטלת, מטבעה, על הציבור; מצוות ספירת העומר שנויה במחלוקת חז\"ל, וההלכה המאוחרת הורתה שכל יחיד ויחיד צריך לספור לעצמו. אך לפי פשוטם של דברים זו הוראה לציבור (\"בית דין\") שיחשב את מועד חג השבועות. כך גם מצוות סוכה.",
+   "en": "The mitzvah of the sukkah is formulated in the Torah in a general manner: \"You shall dwell in booths seven days; every citizen in Israel shall dwell in booths\" (Lev 23:42). The command is directed to everyone. In the Book of Deuteronomy, the mitzvah is formulated in the singular: \"You shall make for yourself [לך] the festival of Sukkot\" (Deut 16:13). Many mitzvot in the Book of Deuteronomy are formulated in a similar phrasing: \"Seven weeks you shall count for yourself [לך]\" (Deut 16:9); \"Judges and officers you shall appoint for yourself [לך]\" (Deut 16:18). The style of address in the imperative is characteristic of the Book of Deuteronomy, but the addition and emphasis of לך [\"for yourself\"] comes only in a few of the mitzvot. From the Book of Deuteronomy it is not clear whether the mitzvah is incumbent upon the public or upon the individual. The mitzvah of appointing judges is incumbent, by its nature, upon the public; the mitzvah of counting the Omer is the subject of a dispute among the Sages, and the later halakhah instructed that each and every individual must count for himself. Yet according to the plain sense of the words, this is an instruction to the public (\"the court\") to calculate the date of the festival of Shavuot. So too is the mitzvah of sukkah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 5:3",
+   "he": "מהתורה לא ברור האם כל אחד צריך לעשות סוכה בביתו, או שמא יש לבנות סוכה רק במקדש כשם שתקיעת שופר היא רק במקדש, וחז\"ל הרחיבו אותה לכל בית כנסת ותפילת חג. ברור שחז\"ל פירשו שמצוות סוכה חלה על כל אדם, ואף עיצבו אותה כאילו הייתה גם מצוות \"לא תעשה\". כל אדם צריך לבנות סוכה, בכל מקום צריך לבנותה, ואסור לאכול ואולי אף לישון מחוץ לסוכה. דומה שחז\"ל ראו בכך פרשנות פשוטה לתורה, ולא הרחבה של מצוות המקדש. כל זאת בניגוד למצוות תקיעה בשופר. חז\"ל הורו לתקוע בכל מקום, אך לא טענו כי זו פרשנות לתורה, אלא ראו בכך הרחבה של מצוות המקדש. הם סברו שבסמכותם להורות על הרחבה מעין זו, ולא העמידוה כפרשנות אלא כחידוש{fn 7: ראו פירושנו לראש השנה פ\"ד מ\"א-מ\"ב.}. כפי שנראה להלן, חז\"ל הרחיבו את מצוות הישיבה והגדירו מצווה נוספת לבנות סוכה.",
+   "en": "From the Torah it is not clear whether everyone must make a sukkah at his home, or whether one should build a sukkah only in the Temple, just as the blowing of the shofar is only in the Temple, and the Sages expanded it to every synagogue and festival prayer. It is clear that the Sages interpreted the mitzvah of sukkah as applying to every person, and even shaped it as though it were also a negative commandment [\"you shall not do\"]. Every person must build a sukkah, one must build it in every place, and it is forbidden to eat and perhaps even to sleep outside the sukkah. It seems that the Sages saw in this a plain interpretation of the Torah, and not an expansion of the mitzvah of the Temple. All this is in contrast to the mitzvah of blowing the shofar. The Sages instructed to blow it in every place, but they did not claim that this is an interpretation of the Torah; rather, they saw in this an expansion of the mitzvah of the Temple. They held that it was within their authority to instruct an expansion of this kind, and they did not present it as an interpretation, but as an innovation.{fn 7: See our commentary to Rosh Hashanah 4:1–2.} As we shall see below, the Sages expanded the mitzvah of dwelling and defined an additional mitzvah to build a sukkah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 5:4",
+   "he": "אין בתנ\"ך עדויות על שמירת חג הסוכות הלכה למעשה, אך הידיעות מימי בית שני רבות. בספר נחמיה מסופר על חידוש חגיגת חג הסוכות ובניית הסוכות: \"וישבו בסֻכות כי לא עשו מימי ישוע בן נון כן בני ישראל עד היום ההוא\" (נחמיה ח יז). אי אפשר לראות בדברים עדות מלאה כי בימי בית ראשון לא הכירו כלל את מצוות הישיבה בסוכה, אך עבור שבי הגולה היה בכך חידוש. שבי הגולה בנו את הסוכות ברחבת המקדש ובבתיהם: \"ויעשו להם סֻכות איש על גגו ובחצרֹתיהם ובחצרות בית האלהים\" (שם טז). שבי ציון הבינו, אפוא, שמצוות סוכה חלה על כל אדם, אך הדגישו את בניית הסוכות בחצר המקדש.",
+   "en": "There is no evidence in the Bible of the observance of the festival of Sukkot in actual practice, but the reports from the Second Temple period are numerous. In the Book of Nehemiah it is told of the renewal of the celebration of the festival of Sukkot and the building of the booths: \"And they dwelt in booths, for since the days of Jeshua son of Nun until that day the Israelites had not done so\" (Neh 8:17). It is impossible to see in these words complete evidence that in the days of the First Temple they did not know the mitzvah of dwelling in a sukkah at all, but for the returnees from the Exile there was an innovation in this. The returnees from the Exile built the booths in the Temple plaza and in their homes: \"and they made for themselves booths, each on his roof, and in their courtyards, and in the courtyards of the House of God\" (ibid. 16). The returnees to Zion understood, therefore, that the mitzvah of sukkah applies to every person, yet they emphasized the building of the booths in the courtyard of the Temple.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 5:5",
+   "he": "בעל מגילת המקדש מייצג, כידוע, את הלכות כתות מדבר יהודה, והוא מדגיש את בניית הסוכה בחצר המקדש: \"ועל גג השלישית תעשה עמודים ומקורים בקורות מעמוד אל עמוד מקום לסוכות\"{fn 8: מגילת המקדש, דף מב, 12; ידין, מגילת המקדש ב, עמ' 127-126, וראו עוד שם, שורה 17. בעמ' מד מוזכרת חלוקת הסוכות לשבטים, שהיא כמובן תאורטית, שהרי החלוקה לשבטים כבר לא נהגה הלכה למעשה.}. אין הוא מזכיר כל מצווה לבנות סוכה בבית. אמנם החיבור קטוע, וכמו כן עניינו בעיקר במקדש, אך יש בדבריו רמז לכך שבני הכת סברו שמצוות סוכה היא בהר הבית בלבד. בברית דמשק נאמר שאסור לאדם הגר בסוכה להוציא ממנה דבר בשבת. היו שפירשו זאת לעניין חג הסוכות, ומכאן שההלכה הכיתתית הבינה שכל אדם בונה לעצמו סוכה ליד ביתו{fn 9: שיפמן, הלכה, עמ' 120-118; ברית דמשק, יא 9-7.}, ברם למעשה אין המגילה מדברת בהכרח על חג הסוכות אלא על מציאות שגרתית ביותר של מגורים רגילים בסוכה. טבעי הוא שעבור חוקרי הלכה נועדה סתם \"סוכה\" לקיום מצוות סוכה. ברם, במציאות יש לסוכה תפקידים נוספים והיו שהתגוררו בסוכות, דרך קבע, או בעונה החמה, ללא קשר למצוות סוכה. בני הכת עצמם התגוררו בסוכות או במערות, ואין להתפלא שהם מנסחים את הלכותיהם לפי מציאות חייהם. נראה, אפוא, שבני הכת סברו שהישיבה בסוכה היא חלק ממצוות עלייה לרגל.",
+   "en": "The author of the *Megillat ha-Mikdash* [Temple Scroll] represents, as is well known, the laws of the Judean Desert sects, and he emphasizes the building of the sukkah in the Temple courtyard: \"And on the roof of the third [story] you shall make columns, roofed over with beams from column to column, a place for sukkot\"{fn 8: *Megillat ha-Mikdash*, col. 42, line 12; Yadin, *Megillat ha-Mikdash* II, pp. 126-127, and see further ibid., line 17. On col. 44 the division of the sukkot among the tribes is mentioned, which is of course theoretical, since the division into tribes was no longer practiced in actual halakhah.}. He mentions no mitzvah to build a sukkah at home. True, the composition is fragmentary, and furthermore its main subject is the Temple, yet there is a hint in his words that the members of the sect held that the mitzvah of sukkah applies on the Temple Mount alone. In the *Berit Damesek* [Damascus Document] it is stated that a person who lives in a sukkah is forbidden to carry anything out of it on the Sabbath. Some have interpreted this in reference to the festival of Sukkot, inferring from here that sectarian halakhah understood that every person builds himself a sukkah next to his house{fn 9: Schiffman, *Halakhah*, pp. 118-120; *Berit Damesek*, 11:7-9.}; however, in fact the scroll does not necessarily speak of the festival of Sukkot, but rather of a very routine reality of ordinary dwelling in a booth [sukkah]. It is natural that for scholars of halakhah anunspecified \"sukkah\" is meant for the fulfillment of the mitzvah of sukkah. However, in reality a sukkah has additional functions, and there were people who lived in booths permanently, or during the hot season, with no connection to the mitzvah of sukkah. The members of the sect themselves lived in booths or in caves, and it is no wonder that they formulate their laws according to the reality of their lives. It appears, therefore, that the members of the sect held that dwelling in a sukkah is part of the mitzvah of pilgrimage.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 5:6",
+   "he": "ההגבלות על גודל הסוכה נלמדו מן המקדש{fn 10: פ\"א מ\"א; תבורי, מועדים, עמ' 161.}, ברם דומה שאין ללמוד מכאן שבעיני חכמים הסוכה קשורה למקדש. המקדש שימש מקור השראה למצוות רבות, וגם דיני עירובין ומלאכות השבת נקשרות למקדש. אין בכך כדי ללמד על קשר פנימי בין השניים, אלא על זיקה שעיקרה סמלית או ספרותית, מעין השראה ותו לא.",
+   "en": "The restrictions on the size of the sukkah were derived from the Temple{fn 10: 1:1; Tabory, *Mo'adim* [Jewish Festivals in the Time of the Mishnah and Talmud], p. 161.}, yet it seems that one should not learn from this that in the eyes of the Sages the sukkah is connected to the Temple. The Temple served as a source of inspiration for many mitzvot, and the laws of eruvin and the forbidden labors of the Sabbath are also linked to the Temple. This does not indicate an intrinsic connection between the two, but rather an affinity that is mainly symbolic or literary, a sort of inspiration and nothing more.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 5:7",
+   "he": "זולאי פרסם פיוט המדגיש את בניית הסוכות בהר הבית: \"עשות סוכה בהר הבית בהבאת עלי זית\"{fn 11: זולאי, פיוטים, עמ' 562.}. ברם, פיוט מאוחר זה ודאי אינו מבטא הלכה כיתתית. הוא מתאר, בלשון כללית, את הנוהג בראשית התקופה הערבית להתכנס בסוכות על הר הזיתים, כנגד הר הבית. ודאי שבהתכנסות זו נבנו סוכות, אך הדבר לא נועד לצמצם את בניית הסוכות ברחבי אזורי המגורים. עם זאת, יש בפיוט ביטוי לתפיסה הפשוטה הכורכת את בניית הסוכה גם עם עלייה לרגל (תמונה 1 הר הזיתים).",
+   "en": "Zulay published a piyyut [liturgical poem] that emphasizes the building of sukkot on the Temple Mount: \"Making a sukkah on the Temple Mount with the bringing of olive leaves\"{fn 11: Zulay, *Piyyutim*, p. 562.}. However, this late piyyut certainly does not express sectarian halakhah. It describes, in general language, the custom at the beginning of the Arab period to gather on Sukkot on the Mount of Olives, opposite the Temple Mount. Certainly sukkot were built at this gathering, but this was not meant to restrict the building of sukkot throughout the residential areas. Nevertheless, there is in the piyyut an expression of the simple conception that links the building of the sukkah with pilgrimage as well (Figure 1, the Mount of Olives).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 5:8",
+   "he": "המדרש התנאי דורש: \"חג הסוכות{fn 12: כך בנוסח הדפוס, אף שבתורה \"סכת\" בכתיב חסר.} תעשה לך שבעה ימים – להדיוט\" (ספרי דברים, קמ, עמ' 193), זאת אף שהפסוק המקביל העוסק בשבועות נדרש ההפך: \"שבעה שבועות תספר לך – בבית דין\" (ספרי דברים, קלו, עמ' 191){fn 13: לעומת זאת, בעל מדרש התנאים סבור שאמנם \"תספר\" משמעו ספירה בבית דין, אבל \"ספירת כל אחד ואחד מנין? תלמוד לומר תספר לך\" (מדרש תנאים לדברים, טז ט, עמ' 93). בעל תורת כוהנים לומד זאת מהפסוק בספר ויקרא \"וספרתם לכם\"; ראו ספרא, אמור פרק יב ה\"א, ק ע\"ד.}. את מצוות הספירה של היחיד הוא לומד מ\"וספרתם לכם\" (ויקרא כג טו). בעל המדרש מדייק את הדרשה מן הכתוב, לשון היחיד \"לך\" (דברים טז ט), ולשון הרבים \"לכם\" (ויקרא כג טו). גם אם הדרשה היא דיוק מן הכתוב, היא נדרשת כנראה כדי להוציא מלבם של בני הכת. שהרי משעה שידוע לנו שהיו שהדגישו את בניית הסוכה דווקא בהר הבית הדרשה מקבלת משמעות חברתית-דתית. גם בעל תורת כוהנים דורש: \"יכול תהא חגיגה וסוכה לגבוה תלמוד לומר חג הסוכות תעשה לך...\", והוא מסיק לבסוף: \"חגיגה לגבוה וסוכה להדיוט\" (ספרא, אמור פרשה יב ה\"ג, קב ע\"ב). אם כן, הסוכה אינה כקרבן ואינה מצוות ציבור אלא מצוות היחיד.",
+   "en": "The tannaitic midrash expounds: \"'You shall make for yourself the festival of Sukkot{fn 12: Thus in the printed version, even though in the Torah \"Sukkot\" (סכת) is written in defective spelling.} for seven days' [Deut 16:13] – for the ordinary individual [hedyot]\" (Sifre Devarim, 140, p. 193), and this is so even though the parallel verse dealing with Shavuot is expounded the opposite way: \"'Seven weeks you shall count for yourself' [Deut 16:9] – by the court [beit din]\" (Sifre Devarim, 136, p. 191){fn 13: By contrast, the author of *Midrash Tannaim* holds that although \"you shall count\" means counting by the court, still, \"from where [do we learn] the counting of each and every individual? Scripture says, 'you shall count for yourself'\" (*Midrash Tannaim* on Deuteronomy, 16:9, p. 93). The author of *Torat Kohanim* [Sifra] derives this from the verse in Leviticus \"And you shall count for yourselves\" [Lev 23:15]; see Sifra, Emor, Perek 12:1, 100d.}. The mitzvah of counting by the individual it derives from \"And you shall count for yourselves\" (Lev 23:15). The author of the midrash bases the exposition on a close reading of the text: the singular form \"for yourself\" (Deut 16:9) and the plural form \"for yourselves\" (Lev 23:15). Even if the exposition is a close reading of the text, it was probably expounded in order to counter the view of the members of the sect. For once we know that there were those who emphasized building the sukkah specifically on the Temple Mount, the exposition takes on a socio-religious meaning. The author of *Torat Kohanim* likewise expounds: \"One might think that the ḥagigah offering and the sukkah belong to the Most High [la-gavohah]; Scripture says, 'You shall make for yourself the festival of Sukkot'...\", and he concludes at the end: \"The ḥagigah belongs to the Most High and the sukkah to the ordinary individual\" (Sifra, Emor, Parashah 12:3, 102b). Thus, the sukkah is not like a sacrifice and is not a communal mitzvah, but rather a mitzvah of the individual.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 5:9",
+   "he": "על ביצוע המצווה הלכה למעשה בימי הבית השני ניתן ללמוד מעדותו של יוספוס: \"ואותה שעה משמש ובא החג שבו מקימים סוכות לכבוד אלוהים...\"{fn 14: קדמ', יג 304. גם פילון מתאר אותו מאורע ומדגיש את הישיבה בסוכה. ראו נגד פלקוס, 116.}. בהמשך שם מסופר על עלייה לרגל למקדש; המדובר בשנות השישים שלפני מניינם. כמו כן: \"החג אשר בו חוק לכל היהודים להקים סוכות לכבוד האלוהים\"{fn 15: מלח' ו, ה ג, 300.}.",
+   "en": "About the performance of the mitzvah in actual practice during the Second Temple period one can learn from the testimony of Josephus: \"And at that time the festival was approaching in which they erect sukkot in honor of God...\"{fn 14: *Antiquities*, 13.304. Philo also describes the same event and emphasizes dwelling in the sukkah. See *Against Flaccus*, 116.}. Further on there, a pilgrimage to the Temple is recounted; this refers to the sixties BCE⚠1. And similarly: \"the festival on which it is a law for all the Jews to erect sukkot in honor of God\"{fn 15: *Jewish War* 6.5.3, 300.}.",
+   "notes": {
+    "1": {
+     "he": "בשנות השישים שלפני מניינם",
+     "note": "Josephus, *Antiquities* 13.304 recounts the death of Aristobulus I in 103 BCE, whereas Philo, *Against Flaccus* 116 recounts the arrest of Flaccus in 38 CE; neither took place in the 60s BCE."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 5:10",
+   "he": "מהתורה משמע שהמצווה היא לשבת בסוכה, וכך גם אנו מברכים היום רק על המצווה לשבת בסוכה. בספרות חז\"ל ניכרת הרחבה של המצווה. המרכיב הראשון היה היחס לסוכה עצמה. בספרות התנאית הסוכה והכנתה נידונות כמצווה בפני עצמה: יש לבנות את הסוכה מתוך כוונה לקיום המצווה, כשם שכל המצוות \"צריכות כוונה\", כלומר יש לבצען מתוך מודעות לכך שזו מצווה. במקביל יש לברך על בניית הסוכה{fn 16: ראו דיוננו להלן, פ\"א מ\"א.}. כך בהלכה התנאית הארץ-ישראלית. אמוראי בבל ריככו מגמה זו ופסקו שאין לברך על בניית סוכה. ההלכה שסוכה ישנה פסולה שייכת למכלול זה, וכפי שנראה במקרה זה התקבלה, לפחות במישור העקרוני, גישתם המחמירה של בית שמאי שסוכה ישנה פסולה{fn 17: שם, שם.}. גם במגילת המקדש מחייבים בנייה של הסוכות כל שנה מחדש{fn 18: עמ' מב 13-12.}, כדעת בית שמאי, ואולי אף בצורה מחמירה יותר.",
+   "en": "From the Torah it is implied that the mitzvah is to dwell in the sukkah, and so too today we recite a blessing only over the mitzvah to dwell in the sukkah. In rabbinic literature an expansion of the mitzvah is evident. The first element was the attitude toward the sukkah itself. In tannaitic literature the sukkah and its preparation are discussed as a mitzvah in its own right: one must build the sukkah with the intention of fulfilling the mitzvah, just as all mitzvot \"require intention,\" meaning that they must be performed with awareness that this is a mitzvah. Correspondingly, one must recite a blessing over the building of the sukkah{fn 16: See our discussion below, 1:1.}. Thus it is in the tannaitic halakhah of Eretz Yisrael. The Amoraim of Babylonia softened this tendency and ruled that one does not recite a blessing over building a sukkah. The halakhah that an old sukkah is invalid belongs to this complex, and as we shall see, in this case the stringent approach of Beit Shammai that an old sukkah is invalid was accepted, at least on the level of principle{fn 17: Ibid.}. In the *Megillat ha-Mikdash* as well, they require building the sukkot anew every year{fn 18: Col. 42, lines 12-13.}, in accordance with the view of Beit Shammai, and perhaps even in a more stringent manner.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 5:11",
+   "he": "ביטוי אחר למרכיב זה של הצורך לבנות סוכה, ולא רק לשבת בתוכה, יש במדרש הקובע שאין אדם יוצא ידי חובה בסוכתו של חברו. בכך הושג מעין שוויון בין ארבעת המינים (\"לולב\") ובין סוכה. זו דעתו של רבי אליעזר, וחכמים חולקים וקובעים שיוצא אדם בסוכתו של חברו (ספרי דברים, קמ, עמ' 194; בבלי, כז ע\"א; לא ע\"א). רבי אליעזר היה כידוע \"שמותי\", מממשיכי בית שמאי, ונראה שאף הלכה זו שלו היא מהלכות בית שמאי, או לפחות באותו כיוון רעיוני. עם זאת, להלכה זו של בית שמאי לא נותר שריד, והיא קשה לביצוע. אין היא מתאימה לתנאים של עלייה המונית לרגל, ואף לא לביקור משפחות הדדי בימי החג.",
+   "en": "Another expression of this element of the need to build a sukkah, and not merely to dwell in it, is found in the midrash that establishes that a person does not fulfill his obligation in his fellow's sukkah. Thereby a sort of parity was achieved between the four species (\"lulav\") and the sukkah. This is the opinion of R. Eliezer, while the Sages disagree and establish that a person does fulfill his obligation in his fellow's sukkah (Sifre Devarim, 140, p. 194; Bavli, 27a; 31a). R. Eliezer was, as is well known, a *Shammuti*, one of the continuators of Beit Shammai, and it appears that this halakhah of his is also from the laws of Beit Shammai, or at least in the same conceptual direction. Even so, no trace remained of this halakhah of Beit Shammai, and it is difficult to carry out. It is not suited to conditions of mass pilgrimage, nor to mutual family visits during the days of the festival.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 5:12",
+   "he": "חז\"ל קבעו את מידות המינימום של הסוכה ואת מידותיה המרביות, קבעו מאילו חומרים תוקם ועסקו בשאלות דומות. רוב המגבלות (ההלכות) חלות על בניית הסכך, וכאילו הוא עיקר הסוכה והדפנות הם אמצעי עזר שניתן לבצעו כמעט בכל צורה ומכל חומר{fn 19: הלכות הסוכה והסכך נידונות בעיקר בפרקים א-ב, וראו תבורי, מועדים עמ' 163-162.}. זו גם הסיבה שסוכה שאין לה סכך (כצריף) פסולה (פ\"א מי\"א).",
+   "en": "The Sages established the minimum dimensions of the sukkah and its maximum dimensions, determined from what materials it should be erected, and dealt with similar questions. Most of the restrictions (the halakhot) apply to the construction of the *sekhakh* [roofing], as though it were the essence of the sukkah and the walls were an auxiliary means that can be executed in almost any form and from any material{fn 19: The laws of the sukkah and the *sekhakh* are discussed mainly in chapters 1-2, and see Tabory, *Mo'adim*, pp. 162-163.}. This is also the reason why a sukkah that has no *sekhakh* (such as a conical hut) is invalid (1:11).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 5:13",
+   "he": "לפי המקרא יש מצווה כללית לשבת בסוכה, מונח שמכיל את החובה לסעוד ולישון. חכמים הרחיבו את המצווה על עשיית הסוכה עצמה. תפיסה זו היא משל בית שמאי, ובית הלל מתנגדים לה. ברם, בניגוד למצב הרגיל התקבלו קווים מההלכה של בית שמאי לדורות, אף אם ההלכה עצמה כבית הלל (ראו פירושנו לפ\"א מ\"ג). אכן החובה העיקרית היא לגור בסוכה, וחכמים פירשו שהכוונה בראש ובראשונה לאכילה בתוך הסוכה, ואכילה משמעה רק סעודת קבע. הגדרת מצוות האכילה נדונה בפ\"ב מ\"ו. בנוסף לכך תבעו חכמים לישון בסוכה כדרך קבע{fn 20: לטעמי המצווה ראו תבורי, מועדים, עמ' 159-157; לישיבה בסוכה ראו שם, עמ' 172-168.}. הלכות רבות וסיפורים עוסקים בהלכות השינה בסוכה. מעבר לכך דרשו חכמים שאדם ירבה לשבת בסוכה, גם ללא חובה מוגדרת (פ\"א מ\"ג). הם גם תבעו שישיבה לסעודה תהיה ממושכת ולא ביקור חפוז, שלא יהיה יוצא \"מסוכה לסוכה\" (בבלי, כז ע\"א). כך גם פירשו חכמים את הצו המקראי \"בסֻכֹת תשבו – כעין תדורו\" (ספרא, אמור פרק יז ה\"ה, קג ע\"א), ותבעו שהסוכה תהיה יציבה, גדולה ונאה דיה למגורים. במדרש יש אף תביעה שיהיה אדם מטייל בסוכה (ספרא, שם). האמוראים בתורם הוסיפו גם את התביעה שיהיה אדם \"משנן בסוכה\" (בבלי, כח ע\"ב). הוספה זו אופיינית לספרות אמוראים שכללו את לימוד התורה כמרכיב בכל מעמד, מצווה ואירוע, פרטי או ציבורי.",
+   "en": "According to Scripture there is a general mitzvah to dwell in the sukkah, a term that includes the obligation to dine and to sleep. The Sages expanded the mitzvah to the making of the sukkah itself. This conception belongs to Beit Shammai, and Beit Hillel oppose it. However, contrary to the usual situation, lines from the halakhah of Beit Shammai were accepted for generations, even if the halakhah itself follows Beit Hillel (see our commentary to 1:3⚠1). Indeed, the main obligation is to live in the sukkah, and the Sages interpreted that this refers first and foremost to eating inside the sukkah, and eating means only a set meal. The definition of the mitzvah of eating is discussed in 2:6. In addition to this, the Sages demanded that one sleep in the sukkah regularly{fn 20: For the reasons of the mitzvah, see Tabory, *Mo'adim*, pp. 157-159; for dwelling in the sukkah, see ibid., pp. 168-172.}. Many halakhot and stories deal with the laws of sleeping in the sukkah. Beyond this, the Sages demanded that a person spend much time sitting in the sukkah, even without a defined obligation (1:3⚠2). They also demanded that sitting for a meal be prolonged and not a hasty visit, so that one should not go out \"from sukkah to sukkah\" (Bavli, 27a). Thus too the Sages interpreted the biblical command \"'You shall dwell in sukkot' [Lev 23:42] – in the manner that you ordinarily reside [tadur]\" (Sifra, Emor, Perek 17:5, 103a), and demanded that the sukkah be stable, large, and handsome enough for residence. In the midrash there is even a demand that a person stroll in the sukkah (Sifra, ibid.). The Amoraim in their turn added also the demand that a person \"study [meshannen] in the sukkah\" (Bavli, 28b). This addition is characteristic of amoraic literature, which included Torah study as a component in every occasion, mitzvah, and event, private or public.",
+   "notes": {
+    "1": {
+     "he": "לפ\"א מ\"ג",
+     "note": "The dispute between Beit Shammai and Beit Hillel over an old sukkah (made prior to the festival) is in Sukkah 1:1, not 1:3."
+    },
+    "2": {
+     "he": "פ\"א מ\"ג",
+     "note": "Sukkah 1:3 deals with a sheet spread over the sukkah; the authors may have intended chapter 2 (e.g., 2:4 or 2:9)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 5:14",
+   "he": "בגלות אירופה התערערה חובת המגורים בסוכה ועקב תנאי האקלים הצטמצמה לחובת סעודה, וזאת בהתאם להלכה שאם המגורים בסוכה (או האוכל) הופכים למטרד, עקב השמש או הגשם, הדבר מהווה עילה שלא לגור בסוכה (פ\"ב מ\"ט). באירופה התפתח פטור כללי משינה בסוכה, אך הדבר כבר חורג מתחום דיוננו בהלכה התלמודית.",
+   "en": "In the European diaspora the obligation of residing in the sukkah was weakened, and due to climatic conditions it was reduced to the obligation of dining, in accordance with the halakhah that if residing in the sukkah (or the food) becomes a nuisance because of the sun or the rain, this constitutes grounds not to reside in the sukkah (2:9). In Europe a general exemption from sleeping in the sukkah developed, but this already goes beyond the scope of our discussion of talmudic halakhah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 5:15",
+   "he": "הלכות סוכה הן פשוטות למדי, וחכמים קבעו רק כללים מעטים המגבילים את בנייתה. מרבית ההלכות בנושא מתייחסות לבניית הסכך; הוא נחשב ללב הסוכה וכל פגם בו פוסל את הסוכה. משנה ד בפרק א סודרת שני כללים לסכך כשר: אינו מקבל טומאה וגידולו מן הארץ. ברם, עיון בפרטי הדינים מוכיח כי היו מגבלות נוספות, כגון שלא יהיה מחובר לארץ. ראינו כי ספק אם מגבלה זו נקבעה בימי התנאים (פ\"א מ\"ד). כן נקבע שאסור שהסכך ייראה כדומה לכלי, אף אם אינו מקבל טומאה. הווה אומר, הכלל היה שהסכך לא יהיה כלי; המונח \"מקבל טומאה\" הוא מונח קרוב, אך יש מקרים שחפצים הם כלי ואינם מקבלים טומאה כגון פשוטי כלי עץ (שפודים או ארוכות המיטה – פ\"א מ\"ח). מעבר לכך, דומה שהייתה מגבלה נוספת שלא נוסחה כהלכה נורמטיבית והיא שהסכך והסוכה יהיו מכובדים, שלא ייעשו מאוכל ולא מחפצי פסולת.",
+   "en": "The laws of the sukkah are fairly simple, and the Sages established only a few rules restricting its construction. Most of the laws on the subject relate to the construction of the *sekhakh* [roofing]; it is considered the heart of the sukkah and any defect in it disqualifies the sukkah. Mishnah 4 in Chapter 1 sets out two rules for valid *sekhakh*: it is not susceptible to ritual impurity and its growth is from the earth. However, an examination of the details of the laws proves that there were additional restrictions, such as that it must not be attached to the ground. We have seen that it is doubtful whether this restriction was established in the days of the Tannaim (1:4). It was also established that it is forbidden for the *sekhakh* to look like a vessel, even if it is not susceptible to ritual impurity. That is to say, the rule was that the *sekhakh* must not be a vessel; the term \"susceptible to ritual impurity\" is a closely related term, but there are cases where objects are a vessel and are not susceptible to ritual impurity, such as flat wooden vessels (spits or the sideboards of a bed – 1:8). Beyond this, it seems that there was an additional restriction that was not formulated as a normative halakhah, namely that the *sekhakh* and the sukkah should be respectable, and should be made neither of food nor of waste objects.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 5:16",
+   "he": "את הסוכה קישטו בחפצים שונים, ובמקביל אנו שומעים על מאמץ שנעשה שארבעת המינים יהיו נאים: \" 'ואנוהו' רבי ישמעאל אומר וכי אפשר לבשר ודם להנות לקונו אלא אנוה לו במצות אעשה לפניו לולב נאה, סוכה נאה, ציצית נאה...\"{fn 21: מכילתא דרבי ישמעאל, מסכתא דשירה ג, עמ' 127; מכילתא דרבי שמעון בן יוחאי, טו ב, עמ' 79-78; בבלי, שבת קלג ע\"ב.}. אמנם הרשימה במדרש כוללת מצוות נוספות, אך דומה שההדר מודגש במיוחד במצוות חג הסוכות. כך אנו שומעים על קישוט הסוכה: \"תלה בה אגוזין הפרסקאות ורמונים וגלוסקאות פרכילי ענבים ועטרות של שובלין כשירה, לא יאכל מהן אפילו ביום טוב האחרון של חג, ואם התנה עליהן שיאכל מהן בחג מותר\" (תוס', פ\"א ה\"ז; בבלי, י ע\"א; יג ע\"ב ועוד). המדובר בתליית מוצרים מן החי כקישוט, ואין לאכול מהם כי בכך הם הפכו לחלק מהסוכה. אין ספק שתליית הפֵרות הללו נחשבה למעשה קישוט, והא ראיה שפרות אלו משמשים גם כקישוט לעבודה זרה. נראה, אפוא, שאלו היו חומרי קישוט מקובלים{fn 22: תוס', תמורה פ\"ד ה\"ד, עמ' 555; משנה, עבודה זרה פ\"ד ה\"ב. ממקורות אלו משמע שזה היה מנהג מובהק של עבודה זרה לתלות מפֵרות אלו, או את כולם יחד. ניתן אולי אף להגדיר את השימוש בהם בסוכה כהשפעה של מנהגי עבודה זרה.}. נראה שגם פרישת הסדין בסוכה לא הייתה רק לצורך הגנה אלא גם כנוי לסוכה (פ\"א מ\"ג).",
+   "en": "They decorated the sukkah with various objects, and in parallel we hear of an effort that was made so that the four species would be beautiful: \"'And I will beautify Him' [Exod 15:2] – R. Ishmael says: And is it possible for flesh and blood to beautify his Creator? Rather, I shall beautify myself before Him in mitzvot: I shall make before Him a beautiful lulav, a beautiful sukkah, beautiful tzitzit...\"{fn 21: *Mekhilta de-Rabbi Ishmael*, *Massekhta de-Shirah* 3, p. 127; *Mekhilta de-Rabbi Shimon ben Yoḥai*, 15:2, pp. 78–79; Bavli, Shabbat 133b.}. Admittedly, the list in the midrash includes additional mitzvot, but it seems that beauty (*hadar*) is emphasized especially in the mitzvot of the festival of Sukkot. Thus we hear of the decoration of the sukkah: \"If he hung in it nuts, peaches, pomegranates, fine loaves, clusters of grapes, and wreaths of ears of grain, it is valid; he may not eat of them even on the last festival day of the Festival, and if he stipulated concerning them that he would eat of them on the Festival, it is permitted\" (Tosefta 1:7; Bavli 10a; 13b, etc.). This refers to hanging organic products⚠1 as decoration, and one may not eat of them because thereby they have become part of the sukkah. There is no doubt that hanging these fruits was considered an act of decoration, and the proof is that these fruits also serve as decoration for idolatry. It appears, therefore, that these were accepted decorative materials{fn 22: Tosefta Temurah 4:4, p. 555; Mishnah Avodah Zarah 4:2. From these sources it is implied that it was a distinct custom of idolatry to hang some of these fruits, or all of them together. One might perhaps even define the use of them in the sukkah as an influence of idolatrous customs.}. It appears that spreading a sheet in the sukkah was also not only for the purpose of protection, but also as an ornament (*noi*) for the sukkah (1:3).",
+   "notes": {
+    "1": {
+     "he": "מוצרים מן החי",
+     "note": "Literally 'products from the living [i.e. animal products]', a slip in the Hebrew for מן הצומח ('from plants / agricultural produce'), as the list in the quoted baraita consists of fruits and grain and the next sentence calls them 'these fruits'."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 5:17",
+   "he": "גם על המצווה להדר בארבעת המינים אנו שומעים ממקורות רבים. עצם הקביעה שלולב יבש פסול או שאתרוג יבש פסול נובעת מסיבה זו (פ\"ג מ\"א-מ\"ג). במקביל אנו שומעים על עשירים שאגדו את ארבעת המינים בגימוניות של זהב (פ\"ג מ\"ח), ואף זה ביטוי לרצון להדר. דומה, אפוא, שהשאיפה להדר במצוות מצאה לה ביטוי מרכזי בסוכות. משום מה דווקא בחג זה הדגישו את המצווה להדר. יש להניח שהביטוי המקראי \"פרי עץ הדר\" היווה מקור השראה לתפיסה זו.",
+   "en": "We also hear from many sources about the mitzvah to beautify (*lehader*) the four species. The very ruling that a dry lulav is invalid or that a dry etrog is invalid stems from this reason (3:1–3). In parallel, we hear of wealthy people who bound the four species with bands of gold (3:8), and this too is an expression of the desire to beautify. It seems, therefore, that the aspiration to beautify mitzvot found a central expression on Sukkot. For some reason, specifically on this festival they emphasized the mitzvah to beautify. One may assume that the biblical expression \"the fruit of a goodly (*hadar*) tree\" [Lev 23:40] served as a source of inspiration for this conception.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 6:1",
+   "he": "**ארבעה מינים **(איורים 1, 2)",
+   "en": "**The Four Species** (Figures 1, 2)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 6:2",
+   "he": "מצווה עיקרית שנייה היא ליטול ארבעה מינים. המונח שהכתוב המקראי משתמש בו הוא \"ולקחתם לכם\" (ויקרא כג מ). התורה מתארת את ארבעת המינים במונחים מעורפלים במקצת: \"ולקחתם לכם ביום הראשון פרי עץ הדר כפֹת תמרים וענף עץ עבֹת וערבי נחל\" (שם). יוספוס מספר על ארבעת המינים, וברור שעבורו הם אחד ממרכיבי החג{fn 23: קד', יג 372.}. במקום אחר{fn 24: קד', ד 246-245.} הוא מזכיר את החג ואינו מזכיר את ניסוך המים ואת שמחת בית השואבה, וגם לא ערבה.",
+   "en": "A second main mitzvah is to take the four species. The term that the biblical verse uses is \"And you shall take for yourselves\" (Lev 23:40). The Torah describes the four species in somewhat vague terms: \"And you shall take for yourselves on the first day the fruit of a goodly (*hadar*) tree, branches of palm trees, and boughs of thick (*avot*) trees, and willows of the brook\" (ibid.). Josephus tells of the four species, and it is clear that for him they are one of the components of the festival{fn 23: *Antiquities* 13.372.}. In another place{fn 24: *Antiquities* 4.245–246.⚠1} he mentions the festival and does not mention the water libation and the Simḥat Beit ha-Sho'evah [Rejoicing of the Place of the Water-Drawing], nor the willow (*aravah*).",
+   "notes": {
+    "1": {
+     "he": "קד', ד 246-245",
+     "note": "In Josephus's *Antiquities*, the laws of Sukkot and the four species appear in 3.245–246, not Book 4."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 6:3",
+   "he": "לעומת זאת פילון אינו מזכיר את ארבעת המינים. אין ספק שדברי יוספוס מייצגים את ההוויה בארץ ישראל, והא ראיה הופעת הלולב וארבעת המינים במטבעות ובאגרות בר כוכבא{fn 25: ועל כך ראו אופנהיימר, בר כוכבא.}. לכאורה היה מקום לטעון שבתפוצות היו ארבעת המינים נפוצים פחות, בגלל הקושי הרב להבטיח אספקה שוטפת של לולבים. אמנם על קושי זה אנו שומעים במקורות (ראו פירושנו לפ\"ג מ\"א), אך דווקא במצרים אין כל קושי למצוא לולבים או אתרוגים. מכל מקום, בממצא האמנותי מן התפוצות ארבעת המינים מופיעים לעתים קרובות, ואין מקום לחשוד שמא לא היו מוכרים{fn 26: חכלילי, סמלים בגולה, עמ' 356-348.}. ייתכן גם שהחלטתם של חכמים להחיל את מצוות לולב על המדינה לא התפשטה מיד בתפוצות, וסמלי האמנות הקדומים מתארים את המקדש. רק מאוחר יותר התפשטה המצווה גם בתפוצות.",
+   "en": "By contrast, Philo does not mention the four species. There is no doubt that the words of Josephus represent the reality in Eretz Yisrael, and the proof is the appearance of the lulav and the four species on the coins and in the letters of Bar Kokhba{fn 25: And on this see Oppenheimer, *Bar Kokhba*.}. Ostensibly, there would be room to argue that in the Diaspora the four species were less widespread, because of the great difficulty in ensuring a regular supply of lulavs. Indeed, we hear of this difficulty in the sources (see our commentary to 3:1), yet specifically in Egypt there is no difficulty in finding lulavs or etrogs. In any event, in the artistic findings from the Diaspora the four species appear frequently, and there is no room to suspect that perhaps they were not known{fn 26: Hachlili, *Semalim ba-Golah* [Jewish Art in the Golah], pp. 348–356.}. It is also possible that the decision of the Sages to apply the mitzvah of lulav to the province [i.e., outside the Temple] did not spread immediately in the Diaspora, and the early artistic symbols depict the Temple. Only later did the mitzvah spread in the Diaspora as well.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 6:4",
+   "he": "לתנאים ולאמוראים היה ברור מהם ארבעת המינים, ובכך לא נחלק אדם. עם זאת, מצינו דרשות רבות המנמקות מדוע \"כפֹת תמרים\" הן דווקא לולב, או מדוע \"פרי עץ הדר\" הוא דווקא אתרוג{fn 27: ריכוז הדרשות מצוי בתורה שלמה לספר ויקרא כג מ.}. ריבוי הדרשות השונות המבוססות על שפות שונות (ארמית, עברית ויוונית) מעיד עד כמה אין אלו פירושי פשט. הדרשות אינן משכנעות כשלעצמן, ונראה שלא מהן למדו חכמים מהם ארבעת המינים. ארבעת המינים נקבעו כנראה במסורת, וחז\"ל ניסו לעגנה בפסוקי המקרא, בבחינת \"אסמכתא בעלמא\". המדרש מודה בכך במפורש: \"ומי פירש להן לישראל ארבעת מינין הללו שהן אתרוג, לולב, הדס וערבה – חכמים, שנאמר 'והמה חכמים מחוכמים' \" (ויקרא רבה, ל טו, עמ' תשיג). המדרש אמנם אינו תולה את הדברים ישירות במסורת אלא בכוח הפרשני ה\"מחוכם\" של חכמים, אך יש בכך הודאה שהמידע על זיהוי ארבעת המינים אינו מצוי בפשט המקראות.",
+   "en": "To the Tannaim and the Amoraim it was clear what the four species were, and no one disputed this. Nevertheless, we find many homiletical expositions (*derashot*) explaining why \"branches of palm trees\" are specifically a lulav, or why \"the fruit of a goodly tree\" is specifically an etrog{fn 27: A collection of the expositions is found in *Torah Shelemah* to Lev 23:40.}. The multiplicity of different expositions based on different languages (Aramaic, Hebrew, and Greek) testifies to the extent to which these are not plain-sense (*peshat*) interpretations. The expositions are not convincing in themselves, and it appears that it was not from them that the Sages learned what the four species are. The four species were apparently established by tradition, and the Sages tried to anchor it in the verses of Scripture, by way of a \"mere support\" (*asmakhta be-alma*). The midrash admits this explicitly: \"And who explained to Israel these four species, that they are the etrog, lulav, myrtle (*hadas*), and willow (*aravah*)? The Sages, as it is said: 'And they are exceedingly wise [ḥakhamim meḥukkamim]' [Prov 30:24]\" (*Vayikra Rabbah* 30:15, p. 713). Admittedly, the midrash does not attribute the matter directly to tradition, but rather to the \"clever\" (*meḥukkam*) interpretive power of the Sages, yet there is in this an admission that the information regarding the identification of the four species is not found in the plain sense of the verses.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 6:5",
+   "he": "ארבעת המינים נזכרים בספר נחמיה, בספר היובלים, ביוספוס ובקדמוניות המקרא. רשימת המינים אינה אחידה. אמנם חלק מאי האחידות נובע מתרגומי הצמחים; במעבר של ספר היובלים מעברית (או ארמית) ליוונית וקופטית השתבשו שמות הצמחים, ואף על פי כן דומה שהרשימה אינה אחידה. ספר היובלים מערב את מצוות לולב עם מצוות ערבה (להלן), כפי שאולי קרה גם בקדמוניות המקרא. מכל מקום, קדמוניות המקרא מזכיר חמישה מינים וביניהם האתרוג ו\"פרי עץ הדר\", משמע שפרי עץ הדר אינו אתרוג, ושאולי יש להביא מינים נוספים. בספר מכבים נזכר מעמד טיהור המקדש שנקבע כנגד הזמן שבו נמנע מהעם לחוג את חג הסוכות. שם נמנים \"ענף עץ עבות, ענפי הדר וכפות תמרים\"{fn 28: מכבים ב י ז.}, אך הערבה חסרה, אולי במקרה. דרך אגב באה בפסוק זה לידי ביטוי הדעה שארבעת המינים הם אחת ממצוות המקדש, וזו עדות לתקופה שלפני הרחבת המצווה על פני כל הארץ (להלן).",
+   "en": "The four species are mentioned in the book of Nehemiah, in the Book of Jubilees, in Josephus, and in *Liber Antiquitatum Biblicarum* [Pseudo-Philo's *Biblical Antiquities*]. The list of the species is not uniform. Admittedly, part of the lack of uniformity stems from the translations of the plants; in the transition of the Book of Jubilees from Hebrew (or Aramaic) to Greek and Coptic⚠1 the names of the plants were corrupted, and nevertheless it seems that the list is not uniform. The Book of Jubilees mixes the mitzvah of lulav with the mitzvah of willow (*aravah*) (below), as perhaps also happened in *Liber Antiquitatum Biblicarum*. In any event, *Liber Antiquitatum Biblicarum* mentions five species, and among them the etrog and \"the fruit of a goodly tree,\" which implies that the fruit of a goodly tree is not an etrog, and that perhaps one must bring additional species. In the book of Maccabees, the ceremony of the purification of the Temple is mentioned, which was established corresponding to the time when the people were prevented from celebrating the festival of Sukkot. There, \"boughs of thick trees, goodly branches, and branches of palm trees\" are enumerated{fn 28: 2 Macc 10:7.}, but the willow is missing, perhaps by chance. Incidentally, in this verse expression is given to the view that the four species are one of the mitzvot of the Temple, and this is evidence for the period before the expansion of the mitzvah throughout the entire land (below).",
+   "notes": {
+    "1": {
+     "he": "וקופטית",
+     "note": "The complete text of Jubilees was preserved in Ge'ez (Ethiopic) and fragments in Latin (via Greek); the authors wrote 'Coptic'."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 6:6",
+   "he": "השאלה היא עד כמה קדומים הזיהויים המוכרים לנו, וליתר דיוק ממתי הם מוכרים. בספר נחמיה, נחמיה אומר לעם במסגרת ההכנות לחג: \"צאו ההר והביאו עלי זית ועלי עץ שמן ועלי הדס ועלי תמרים ועלי עץ עבֹת לעשֹת סֻכֹת ככתוב\" (נחמיה ח טו). לא נאמר שם שאלו נועדו לארבעת המינים, אלא לבניית הסוכה או לסכך. אבל הקרבה לרשימת המינים בולטת. עוד משתמע ש\"ענף עץ עבֹת\" אינו הדס, שכן אלו נמנים לחוד. חז\"ל אמנם ידעו לתרץ ולהסביר שהדס לסוכה וענף עץ עבות ללולב, כלומר שמדובר באותו מין, אבל לסכך די בהדסים פשוטים, וללולב יש צורך להדר אחר הדסים נאים במיוחד (משולשים?) (ירו', פ\"ג ה\"ב, נג ע\"ד). זהו, אגב, המקור הקדום להקפדה הרבה בבחירת ארבעת המינים, מנהג שאנו מכירים ממקור ארץ-ישראלי זה ואין לו עדות מקבילה במקורות הבבליים. גם המקורות התנאיים מדברים כמובן על כך שיש לבחור פרי נאה, ופרות או ענפים דלים נפסלו, אך ההדגשה על הקפדה בבחירה מתגלה במקור הארץ-ישראלי הזה.",
+   "en": "The question is how ancient the identifications familiar to us are, or more precisely, from when they are known. In the book of Nehemiah, Nehemiah says to the people within the framework of the preparations for the festival: \"Go out to the mountain and bring olive branches, and branches of oil trees, and myrtle (*hadas*) branches, and palm branches, and branches of thick (*avot*) trees, to make sukkot, as it is written\" (Neh 8:15). It is not said there that these were intended for the four species, but rather for the construction of the sukkah or for the *sekhakh*. However, the closeness to the list of the species is striking. It is further implied that \"a bough of a thick tree\" is not myrtle, since these are enumerated separately. The Sages, to be sure, knew how to resolve and explain that \"myrtle\" is for the sukkah and \"a bough of a thick tree\" is for the lulav—that is to say, that it refers to the same species, but for the *sekhakh* ordinary myrtles suffice, whereas for the lulav there is a need to seek out especially beautiful myrtles (triple-leaved?) (Yerushalmi 3:2, 53d). This, incidentally, is the early source for the great strictness in choosing the four species, a custom that we know from this Eretz Yisrael source and that has no parallel evidence in the Babylonian sources. The Tannaitic sources as well speak, of course, of the fact that one must choose a beautiful fruit, and poor fruits or branches were disqualified, but the emphasis on strictness in selection is revealed in this Eretz Yisrael source.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 6:7",
+   "he": "כל הפסולים הם רק ביום טוב ראשון (ירו', פ\"ג הי\"ג, נד ע\"א ומקבילות), שכן רק אז נטילת לולב היא מהתורה. בפועל, מי שיש לו ארבעה מינים ביום הראשון ימשיך, כמובן, להשתמש בהם כל ימי החג, אך ההגבלות ההלכתיות חלות רק על היום הראשון. פסוקי המקרא בנושא אינם מכריעים: \"ולקחתם לכם ביום הראשון פרי עץ הדר כפֹת תמרים וענף עץ עבֹת וערבי נחל ושמחתם לפני ה' אלהיכם שבעת ימים. וחגֹתם אֹתו חג לה' שבעת ימים בשנה\" (ויקרא כג מ-מא). מצוות הלקיחה היא רק ביום הראשון, אבל השמחה והחג הם שבעה ימים. המילים \"וחגתם אתו\" עשויות להיות נקראות \"וחגותם אֹתו\" – את החג, או \"וחגותם אִתו\" – עם הלולב. כך או כך, בסוף ימי בית שני נטלו את הלולב כל שבעת הימים במקדש. בשלב שני החילו את המצווה על כל המדינה (פ\"ג מי\"ב, וראו פירושנו לה), ואז זכה היום הראשון למעמד עדיף. ייתכן שבתחילה חגגו גם במקדש את מצוות לולב רק יום אחד, אך משלב זה לא נותרו עדויות.",
+   "en": "All the disqualifications apply only on the first festival day (Yerushalmi 3:13, 54a and parallels), since only then is the taking of the lulav from the Torah. In practice, one who has the four species on the first day will, of course, continue to use them all the days of the festival, but the halakhic restrictions apply only to the first day. The biblical verses on the subject are not decisive: \"And you shall take for yourselves on the first day the fruit of a goodly tree, branches of palm trees, and boughs of thick trees, and willows of the brook; and you shall rejoice before the Lord your God seven days. And you shall celebrate it as a festival to the Lord seven days in the year\" (Lev 23:40–41). The mitzvah of taking is only on the first day, while the rejoicing and the festival are seven days. The words וחגתם אתו may be read *ve-ḥaggotem oto* – \"and you shall celebrate it\" (the festival), or *ve-ḥaggotem itto* – \"and you shall celebrate with it\" (with the lulav). Either way, at the end of the Second Temple period they took the lulav all seven days in the Temple. At a second stage they applied the mitzvah to the entire province (3:12, and see our commentary there), and then the first day gained a preferred status. It is possible that at first they celebrated the mitzvah of lulav in the Temple as well for only one day, but from that stage no evidence has survived.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 6:8",
+   "he": "לפי ההלכה התנאית אין נטילת הלולב מוגבלת לבית הכנסת. ברור שעיקר נטילת לולב הייתה בתפילה, אך מצפים ממי שלא נטל בבית הכנסת ליטול לולב בביתו (להלן, פ\"ג מ\"ט). עם הלולב הלכו כל היום (תוס', פ\"ב ה\"י), אם כי כמובן מי שעבד או למד השאיר את הלולב בביתו.",
+   "en": "According to Tannaitic halakhah, the taking of the lulav is not limited to the synagogue. It is clear that the main taking of the lulav was during prayer, but one who did not take it in the synagogue is expected to take the lulav in his home (below, 3:9). They walked with the lulav all day (Tosefta 2:10), although of course one who worked or studied left the lulav in his home.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 6:9",
+   "he": "הלולב והאתרוג גדלו במטעים מסודרים כעצי פרי לכל דבר. הערבה גדלה ליד הנחלים כצמח בר. עם זאת אנו שומעים בבבל על \"מגדלי הושענה\" (בבלי, לז ע\"א); אין הם מגדלי הערבות (ערבות גדלו בר בצדי נחלים) אלא הגודלים אותם, כלומר קולעים אותם, ונראה שהם קלעו יחדיו את הערבות שנוטלים במסגרת ארבעת המינים, או לשם חביטת ערבה. בארץ ישראל, בבבל ובמצרים לא היה כל קושי להשיג את ארבעת המינים. ניתן להניח שבארצות רחוקות יותר היה קושי להשיג את האתרוג, אבל זה היה פרי שנמכר ושווק. אמנם פעם אחת נזכרים בני כרכי (הים) שהיו להם לולבים או אתרוגים ישנים בלבד: \"מעשה באנשי כרכין שהיו מורישין לולביהן לבניהן בשעת הדחק. אמרו לו אין שעת הדחק ראיה\" (תוס', פ\"ב ה\"ט; ירו', פ\"ג ה\"א, נג ע\"ג){fn 29: ראו פירושנו לפ\"ג מ\"א.}. מן הסתם היה קשה עוד יותר להשיג לולבים באזורים ובארצות שבהם התמרים נדירים. הלולב אינו פרי, ואין טעם לשווקו ולמכרו בשוק, על כן היו בתפוצות מקומות שלולבים היו נדירים בהם ביותר. מן הסתם התפתחה לצורך זה מין מערכת שיווק יהודית של סוחרים שהעבירו חפצי מצווה אלו לארצות שאליהן נסעו.",
+   "en": "The lulav and the etrog grew in orderly orchards like any other fruit trees. The willow grew beside streams as a wild plant. Nevertheless, in Babylonia we hear of *megadlei hoshana* (Bavli, 37a); they are not those who grow the willows (willows grew wild alongside streams), but rather those who braid (*godlim*) them, that is, weave them, and it seems that they wove together the willows that are taken as part of the Four Species, or for the purpose of beating the willow. In Eretz Yisrael, in Babylonia, and in Egypt there was no difficulty at all in obtaining the Four Species. One may assume that in more distant lands there was difficulty in obtaining the etrog, but this was a fruit that was sold and marketed. Indeed, on one occasion the inhabitants of the (coastal) cities are mentioned as having only old lulavs or etrogs: \"It happened that the people of the cities used to bequeath their lulavs to their sons in a time of pressing need. They said to him: A time of pressing need is no proof\" (Tosefta, 2:9; Yerushalmi, 3:1, 53c).{fn 29: See our commentary on 3:1.} Presumably, it was even more difficult to obtain lulavs in regions and lands where dates are rare. The lulav is not a fruit, and there is no point in marketing and selling it in the market; therefore, in the Diaspora there were places where lulavs were extremely rare. Presumably, a kind of Jewish marketing network of merchants developed for this purpose, who transported these ritual articles to the lands to which they traveled.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 7:1",
+   "he": "**התפילה לגשם**",
+   "en": "**The Prayer for Rain**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 7:2",
+   "he": "סוכות הוא החג שבו מתפללים על הגשם. כבר ראינו כי בעל ספר זכריה רומז על כך, או מכל מקום הפסוק בזכריה עשוי להתפרש כאילו העונש על אי שמירת מצוות סוכות היא מחסור בגשמים. כן מודגש בספרות חז\"ל: \"בארבעה פרקים העולם נידון... ובחג נידונין על המים\" (משנה, ראש השנה פ\"א מ\"ב, וראו פירושנו לה). אחד ממרכיבי תפילת הגשם הוא הנענוע של הלולב המבטא תפילה לכל רוחות העולם (להלן, פ\"ג מ\"ט, וראו פירושנו לה). במשנה זו באה לידי ביטוי גם מגמתם של חכמים למעט במחוות גופניות. הם תובעים נענוע עדין, ואילו בציבור הרחב היו שהעדיפו \"טירוף\", כלומר נענוע עז שבעיני חכמים נחשב לפראי. חג סוכות חל לפני עונת הגשם, ומתאים מאין כמוהו לתפילה על הגשם. ברוח זו נחגגו כנראה ההושענות, ועליהן נעמוד להלן. גם בעל קדמוניות המקרא (יג ז) מזכיר במפורש את התפילה לגשם: \"ועשיתם לי חג הסוכות ולקחתם לי פרי עץ הדר וכף תמר וערבה ואתרוג וענפי הדס ואזכור מטר כל הארץ\".",
+   "en": "Sukkot is the festival on which one prays for rain. We have already seen that the author of the book of Zechariah hints at this, or at any rate the verse in Zechariah [Zech 14:17] may be interpreted as though the punishment for not observing the mitzvah of Sukkot is a lack of rain. This is likewise emphasized in rabbinic literature: \"At four times the world is judged... and on the Festival [of Sukkot] they are judged concerning water\" (Mishnah, Rosh Hashanah 1:2, and see our commentary there). One of the components of the prayer for rain is the waving of the lulav, which expresses prayer to all the directions of the world (below, 3:9, and see our commentary there). In this mishnah, the tendency of the Sages to minimize bodily gestures also finds expression. They demand a gentle waving, whereas among the general public there were those who preferred *tiruf*, that is, a vigorous waving that in the eyes of the Sages was considered wild. The festival of Sukkot falls before the rainy season, and is uniquely suited for the prayer for rain. It was apparently in this spirit that the *hoshanot* were celebrated, which we shall discuss below. The author of *Biblical Antiquities* (13:7) also explicitly mentions the prayer for rain: \"And you shall keep the festival of Sukkot for Me, and you shall take for Me the fruit of goodly trees and branches of palm trees and willow and cedar [etrog] and branches of myrtle, and I will remember the rain of all the earth.\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 8:1",
+   "he": "**מצוות ערבה**",
+   "en": "**The Mitzvah of the Willow**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 8:2",
+   "he": "מצוות ערבה כוללת מרכיבים מספר, וכולם מתוארים בפרק ד:",
+   "en": "The mitzvah of the willow includes several components, all of which are described in Chapter 4:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 8:3",
+   "he": "1. הקפת המזבח בענפי ערבה. זו הקפה סטטית, עיטור בענפים טריים שנקטפו באותו הבוקר מהמעיין במוצא. התיאור המדויק יידון בפ\"ד מ\"ה.",
+   "en": "1. Surrounding the altar with willow branches. This is a static surrounding, an adornment with fresh branches that were cut that same morning from the spring at Moẓa. The precise description will be discussed in 4:5.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 8:4",
+   "he": "2. הקפת המזבח על ידי הציבור. לא נאמר מה החזיקו בני העם בידיהם. ייתכן שהחזיקו ארבעה מינים וייתכן שהחזיקו ענפי ערבה. \"אותו היום מקיפין את המזבח שבע פעמים. אמר רבי אחא זיכר ליריחו\" (ירו', פ\"ד ה\"ג, נד ע\"ב). שאלה שנייה היא האם היה זה חלק מעבודת היום של הכוהנים או שמא השתתפו בהקפות גם ישראלים, וכוהנים בעלי מומים. מבחינה הלכתית לשני האחרונים אותו מעמד. כפי שנראה בפירושנו למשנה שני הפירושים מופיעים במקורות. ההבדל בין הפירושים מהותי: אם הכוהנים הם המקיפים – הרי שהקפת המזבח היא פרט מעבודת המקדש, אך אם משתתפים בכך ישראלים – הרי שזהו המרכיב הבולט ביותר של עבודת ה' בעלייה לרגל. עולי הרגל הגיעו בהמוניהם למקדש וכמהו להשתתף בעבודות, ולו בצורה פסיבית. בפסח הם שחטו את קרבן הפסח, וכמובן גם אכלוהו. ביום הכיפורים הם היו ערים בערב החג, ליוו את הכוהן הגדול וצפו בו בעבודתו. חלק מהנוכחים ליוו את המשלח את השעיר לעזאזל, ואת שורפי הבשר בדרכם מחוץ למקדש. הם הקשיבו לקריאת התורה של הכוהן הגדול, וכרעו כששמעו את השם המפורש{fn 30: מרכיב זה שנוי במחלוקת. ראו פירושנו ליומא פ\"ג מ\"ח.}. לפי הסבר זה גם בסוכות היה להם חלק בעבודה. כפי שנראה בפירושנו מסתבר שאכן עולי הרגל הם שהקיפו. בכך נפטרת גם השאלה הקודמת: עולי הרגל באו למקדש ובידם ארבעה מינים, לפיכך ברור שהחזיקו אותם בידיהם גם בזמן הקפת המזבח.",
+   "en": "2. Circling the altar by the public. It is not stated what the people held in their hands. It is possible that they held the Four Species and it is possible that they held willow branches. \"That day they circle the altar seven times. R. Aḥa said: A remembrance of Jericho\" (Yerushalmi, 4:3, 54b). A second question is whether this was part of the service of the day by the priests, or whether Israelites and priests with blemishes also participated in the circuits. From a halakhic standpoint, the latter two have the same status. As we shall see in our commentary on the Mishnah, both interpretations appear in the sources. The difference between the interpretations is fundamental: if the priests are the ones who circle—then circling the altar is a detail of the Temple service; but if Israelites participate in it—then this is the most prominent component of the service of God during the pilgrimage. The pilgrims arrived in their masses at the Temple and yearned to participate in the services, even if only in a passive manner. On Pesaḥ they slaughtered the Pesaḥ sacrifice, and of course also ate it. On Yom Kippur they stayed awake on the eve of the festival, accompanied the High Priest, and watched him in his service. Some of those present accompanied the one who sent away the scapegoat, and those who burned the flesh on their way outside the Temple. They listened to the Torah reading of the High Priest, and bowed down when they heard the Ineffable Name.{fn 30: This component is a subject of dispute. See our commentary on Yoma 3:8.} According to this explanation, on Sukkot too they had a part in the service. As we shall see in our commentary, it stands to reason that it was indeed the pilgrims who circled. By this the previous question is also resolved:⚠1 the pilgrims came to the Temple with the Four Species in their hands, and therefore it is clear that they held them in their hands also at the time of circling the altar.",
+   "notes": {
+    "1": {
+     "he": "נפטרת",
+     "note": "In the sense of נפתרת ('is resolved'); translated accordingly."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 8:5",
+   "he": "3. חיבוט הערבה. חיבוט הערבה נעשה ביום האחרון של החג.",
+   "en": "3. Beating the willow. Beating the willow was performed on the last day of the festival.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 8:6",
+   "he": "מצוות ערבה אינה נזכרת במקרא, וחכמים נחלקים מה מקורה{fn 31: תוס', פ\"ג ה\"א; ספרא, אמור פרק טז ה\"ו, קב ע\"ד; ירו', פ\"ג ה\"ג, כג ע\"ג; בבלי, לד ע\"א, וראו דיוננו להלן, פ\"ג מ\"ג.}. אבא שאול מוצא לה רמז מהמקרא; רבי יוחנן אומר שהיא הלכה למשה מסיני, ויש אף המציעים שהיא \"יסוד נביאים\", מונח נדיר יחסית המעניק לנוהג הוד קדומים בצד הודאה בחצי פה בכך שהוא מחודש. מחלוקת דומה מצויה לגבי ניסוך המים, אלא שלגבי ערבה מובאת הצעה נוספת שהיום הראשון הוא מהתורה ושאר הימים מדרבנן. כאמור, היום האחרון הוא אכן היום החשוב של מצוות ערבה, בניגוד לניסוך המים שבו כל הימים שווים. כך גם ברור מהמשנה שעיקרו של מנהג ערבה הוא ביום האחרון של החג, שאז הוא גם דוחה שבת, ממש כפי שעיקרה של מצוות לולב ביום הראשון (פ\"ד מ\"ג).",
+   "en": "The mitzvah of the willow is not mentioned in Scripture, and the Sages differ as to its origin.{fn 31: Tosefta, 3:1; Sifra, Emor, perek 16:6, 102d; Yerushalmi, 3:3, 23c;⚠1 Bavli, 34a, and see our discussion below, 3:3.⚠2} Abba Shaul finds a hint for it in Scripture; R. Yoḥanan says that it is a halakhah [given] to Moses at Sinai, and there are even those who suggest that it is a \"foundation of the Prophets\" (*yesod nevi'im*), a relatively rare term that grants the custom an aura of antiquity alongside a half-hearted admission that it is an innovation. A similar dispute is found regarding the water libation, except that regarding the willow an additional suggestion is brought that the first day is from the Torah and the remaining days are rabbinic.⚠3 As stated, the last day is indeed the important day of the mitzvah of the willow, in contrast to the water libation in which all the days are equal. Thus it is also clear from the Mishnah that the essence of the custom of the willow is on the last day of the festival, when it also overrides the Sabbath, just as the essence of the mitzvah of the lulav is on the first day (4:3).",
+   "notes": {
+    "1": {
+     "he": "ירו', פ\"ג ה\"ג, כג ע\"ג",
+     "note": "In Yerushalmi Sukkah, folio 23c is a typo for 53c (or 54b, Sukkah 4:1, where the parallel discussion of the willow appears)."
+    },
+    "2": {
+     "he": "פ\"ג מ\"ג",
+     "note": "The mishnah dealing with the willow and lulav overriding the Sabbath is 4:1–3 rather than 3:3."
+    },
+    "3": {
+     "he": "שהיום הראשון הוא מהתורה ושאר הימים מדרבנן",
+     "note": "In the sources, this distinction (first day from the Torah, remaining days rabbinic / from the Prophets) applies to the lulav (e.g., Sukkah 4:1; Bavli Sukkah 44a), whereas the willow is performed specifically on the seventh day."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 8:7",
+   "he": "שתי המצוות שנויות במחלוקת כיתתית. צדוקים לא הכירו בניסוך המים והשתדלו שלא לקיימו. כאמור גם יוספוס אינו מזכיר את המצוות הללו בין מצוות החג, וייתכן שהוא משקף את ההלכה הצדוקית בנושא{fn 32: קד', ג 246-245.}. בספרות חז\"ל (תוס', פ\"ג הט\"ז ומקבילות) סיפור דומה על כוהן צדוקי אנונימי שניסך את המים על רגליו, עורר את זעם ההמון והותקף באתרוגים. סיפורם של חז\"ל מעיד על התנגדות הצדוקים לניסוך המים. יוספוס מספר על ינאי המלך שהיה גם כוהן גדול והותקף על ידי המתפללים בעת שהקריב אחד מהקרבנות בימי הסוכות{fn 33: קד', יג 246, וראו להלן, פ\"ג מ\"ח. ייתכן שחז\"ל כבר לא זכרו מי היה הכוהן הרשע, וייתכן שניסו לטשטש את העובדה שהיה זה המלך ולהגן מעט על כבודו.}. דומה שיוספוס מספר אותו סיפור בעיקרו, אך ללא אזכור לניסוך המים שבו לא הכיר, ושני הסיפורים (של יוספוס ושל חז\"ל) נסובים על אותו מעשה. עם זאת הזהות אינה מלאה, ומידי ספק לא יצאנו.",
+   "en": "Both mitzvot are the subject of sectarian dispute. The Sadducees did not recognize the water libation and endeavored not to fulfill it. As stated, Josephus too does not mention these mitzvot among the mitzvot of the festival, and it is possible that he reflects the Sadducean halakhah on the subject.{fn 32: *Antiquities*, 3:245–246.} In rabbinic literature (Tosefta, 3:16 and parallels) there is a similar story about an anonymous Sadducean priest who poured the water over his feet, aroused the wrath of the multitude, and was pelted with etrogs. The story of the Sages attests to the opposition of the Sadducees to the water libation. Josephus tells of King Yannai, who was also High Priest and was pelted by the worshippers while offering one of the sacrifices during the days of Sukkot.{fn 33: *Antiquities*, 13:246,⚠1 and see below, 3:8.⚠2 It is possible that the Sages no longer remembered who the wicked priest was, and it is possible that they tried to obscure the fact that it was the king and to protect his honor somewhat.} It seems that Josephus tells essentially the same story, but without mention of the water libation, which he did not recognize, and both stories (that of Josephus and that of the Sages) revolve around the same incident. Nevertheless, the identity is not complete, and we are not free of doubt.",
+   "notes": {
+    "1": {
+     "he": "קד', יג 246",
+     "note": "In Josephus's Antiquities Book 13, the story of Alexander Yannai being pelted with citrons on Sukkot is at 13:372 (246 appears to be a carry-over from 3:245–246 in the previous footnote)."
+    },
+    "2": {
+     "he": "פ\"ג מ\"ח",
+     "note": "The mishnah about the water libation and the priest who poured it at his feet is Sukkah 4:9."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 8:8",
+   "he": "יוספוס ופילון אינם מזכירים את מנהג ערבה ואת ניסוך המים, הוא הדין בספרות בני הכת, אלא שייתכן שרק במקרה נפגעו הקטעים הרלוונטיים במגילת המקדש. לפי התוספתא התנגדו הבייתוסים לא לדין ערבה עצמו אלא רק להקפת המזבח בשבת, ואכן בספר היובלים, המשקף בדרך כלל את הלכות כת קומרן, דין ערבה נזכר. אברהם הקיף את המזבח: \"ויקח אברהם ליבות תמרים ופרי עץ הדר וסבב מידי יום ביומו את המזבח בענפים שבע ליום\"{fn 34: יובלים, טז לא. ספר היובלים הוא ספר כיתתי, אם כי כמובן אי אפשר לקבוע איזה פלג בדיוק הוא מייצג.}. לפי תיאור זה הייתה הקפת המזבח עם ארבעת המינים, ונעשתה יום יום. על כן יש להסיק אחת משתיים: או שספר היובלים מייצג כת שהכירה במצוות ערבה, כמקובל בספרות חז\"ל (בניגוד למשתמע מיתר כתבי הכת שאינם מזכירים את מצוות ערבה), או שמא גם ספר היובלים מכיר בהקפת המזבח בערבות רק בימי חול, וגם הוא התנגד להקפת המזבח בשבת. לפי הסבר זה ספר היובלים מייצג את הלכת הצדוקים כפי שהיא מתוארת במשנה. אבל תמוה מדוע לא יזכיר ספר היובלים, העסוק כל כך בחלוקה לשבע ובמשמעות השבת, את הקפת המזבח שבע פעמים ואת הקפתו בשבת במפורש.",
+   "en": "Josephus and Philo do not mention the custom of the willow and the water libation, and the same is true in the literature of the sectarians [of Qumran], although it is possible that the relevant sections in the *Temple Scroll* were damaged merely by chance. According to the Tosefta, the Boethusians opposed not the law of the willow itself, but only the circling of the altar on the Sabbath; and indeed in the Book of Jubilees, which generally reflects the halakhot of the Qumran sect, the law of the willow is mentioned. Abraham circled the altar: \"And Abraham took the hearts of palm trees and the fruit of goodly trees, and every day he circled the altar with the branches seven times a day.\"{fn 34: Jubilees 16:31. The Book of Jubilees is a sectarian book, although of course it is impossible to determine which exact faction it represents.} According to this description, the circling of the altar was with the Four Species, and was done every day. Therefore one must conclude one of two things: either the Book of Jubilees represents a sect that recognized the mitzvah of the willow, as is accepted in rabbinic literature (in contrast to what is implied by the rest of the writings of the sect, which do not mention the mitzvah of the willow), or else the Book of Jubilees too recognizes the circling of the altar with willows only on weekdays, and it too opposed circling the altar on the Sabbath. According to this explanation, the Book of Jubilees represents the halakhah of the Sadducees as it is described in the Mishnah.⚠1 However, it is puzzling why the Book of Jubilees, which is so preoccupied with the division into seven and with the significance of the Sabbath, would not explicitly mention circling the altar seven times⚠2 and circling it on the Sabbath.",
+   "notes": {
+    "1": {
+     "he": "במשנה",
+     "note": "The Boethusians' opposition to the willow on the Sabbath is described in Tosefta Sukkah 3:1 (and Bavli Sukkah 43b), rather than in the Mishnah itself."
+    },
+    "2": {
+     "he": "את הקפת המזבח שבע פעמים",
+     "note": "Jubilees 16:31 (quoted just above) does state that he circled the altar seven times a day; the authors may mean circling seven times specifically on the seventh day, or not circling on the Sabbath."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 8:9",
+   "he": "עוד מן הראוי להזכיר את עדותו של פלוטרך על כניסה למקדש עם ארבעה מינים, אך הניסוח עמום, כמו גם ידיעותיו של סופר יווני זה. ייתכן שהוא מדבר על כניסה למקדש עם ענפים, ואולי הם ענפי הערבה{fn 35: פלוטרך, שאלות 6.2, וראו להלן, פ\"ג מי\"ב.}.",
+   "en": "It is also worth mentioning the testimony of Plutarch regarding entering the Temple with the Four Species, though the formulation is vague, as is the knowledge of this Greek writer. It is possible that he is speaking of entering the Temple with branches, and perhaps they are the willow branches.{fn 35: Plutarch, *Quaestiones Convivales* [Table-Talk] 4.6.2,⚠1 and see below, 3:12.}",
+   "notes": {
+    "1": {
+     "he": "פלוטרך, שאלות 6.2",
+     "note": "The passage in Plutarch's Quaestiones Convivales is Book 4, Question 6.2 (Moralia 671D–E)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 8:10",
+   "he": "איננו יודעים מתי הונהג מנהג ערבה, אך כפי שנראה להלן ניסוך המים הנזכר עמו הוא נוהג קדום, לפחות מימי ינאי, ואולי כבר מימי טיהור המקדש בשנת 164 לפני הספירה. כל התאריכים הללו הם התאריכים המאוחרים ביותר, ואין כל סיבה להניח כי ערבה או ניסוך המים אינם קדומים עוד יותר, אף שספר נחמיה אינו מזכירם.",
+   "en": "We do not know when the custom of the willow was instituted, but as we shall see below, the water libation mentioned alongside it is an ancient custom, at least from the days of Yannai, and perhaps already from the days of the purification of the Temple in the year 164 BCE. All these dates are the latest possible dates, and there is no reason to assume that the willow or the water libation are not even more ancient, even though the book of Nehemiah does not mention them.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 8:11",
+   "he": "ההדגשה שערבה וניסוך המים הם \"הלכה למשה מסיני\" אינה מקרית. שתי ההלכות היו, כאמור, בוויכוח כיתתי, ובמסגרת הוויכוח יוחסו לימים קדומים. המינוח \"הלכה למשה מסיני\" אינו בא לציין כי ערבה וניסוך המים נוסדו מסיני; אין זו הצהרה היסטורית אלא אמת תאולוגית. כלומר, אלו מצוות חשובות ובטוחות שאין לפקפק בהן. מבחינה זו אין המונח \"הלכה למשה מסיני\" סותר את הטענה שהמצווה היא מהתורה או מימות הנביאים. עם זאת, התלמודים כבר הבינו כי אכן \"הלכה למשה מסיני\" הוא תיאור היסטורי של מצווה שניתנה למשה במדבר, וראו בכך סתירה להגדרות האחרות. הניסיונות ליישב את הסתירה כבר אינם מתחום דיוננו{fn 36: הוא הדין במצוות ערלה בחוץ לארץ המכונה \"הלכה\" (סוף משנת ערלה), ורבי יוחנן מפרש שהלכה זו היא \"הלכה למשה מסיני\" (ירו', סוף ערלה סג ע\"ב; בבלי, קידושין לח ע\"ב), ואף היא מחלוקת כיתתית, ובמגילת המקדש נקבע שערלה חלה רק בארץ. ראו המבוא למסכת ערלה והנספח למסכת שביעית.}.",
+   "en": "The emphasis that the willow and the water libation are \"a halakhah [given] to Moses at Sinai\" is not accidental. Both halakhot were, as stated, the subject of sectarian debate, and within the framework of that debate they were attributed to ancient times. The terminology \"a halakhah [given] to Moses at Sinai\" does not come to indicate that the willow and the water libation were instituted at Sinai; this is not a historical statement, but a theological truth. That is to say, these are important and certain mitzvot that are not to be doubted. From this perspective, the term \"a halakhah [given] to Moses at Sinai\" does not contradict the claim that the mitzvah is from the Torah or from the days of the Prophets. Nevertheless, the Talmuds already understood that \"a halakhah [given] to Moses at Sinai\" is indeed a historical description of a mitzvah given to Moses in the wilderness, and saw in this a contradiction to the other definitions. The attempts to resolve this contradiction are already beyond the scope of our discussion{fn 36: The same applies to the mitzvah of orlah outside Eretz Yisrael, which is called \"halakhah\" (end of Mishnah Orlah), and R. Yoḥanan explains that this halakhah is \"a halakhah [given] to Moses at Sinai\" (Yerushalmi, end of Orlah, 63b; Bavli Kiddushin 38b), and it too is a sectarian dispute, while in the *Temple Scroll* it is established that orlah applies only in the Land. See the introduction to tractate Orlah and the appendix to tractate Shevi'it.}.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 8:12",
+   "he": "ניסוך המים והקפת המזבח בערבה נעשו בעסק גדול. ברור שחכמים רצו שהמצוות תיעשנה בפומבי, כפי שהירושלמי אומר בפירוש (פ\"ד ה\"ו, נד ע\"ג). לכאורה היה מקום לחשוב כי גם הפומביות קשורה למאבק הכיתתי. מצוות הבאת העומר, למשל, הייתה אף היא במחלוקת, והקצירה הפומבית \"בעסק גדול\" מנומקת במפורש במשנה בצורך להוציא מלבם של בייתוסים (ירו', שם). עם זאת, דומה שההנמקה הפולמוסית היא משנית. גם נטילת לולב במקדש הייתה בעסק גדול, והבאת ארבעת המינים בערב החג הייתה פומבית לא פחות מהבאת הערבה. על ארבעת המינים לא חלקו צדוקים ובייתוסים, לפחות לפי הידוע לנו. גם על מנהג ערבה שבכל יום לא חלקו הכתות השונות. יתרה מזו, גם במצוות היום של יום הכיפורים ובסדרי ההקרבה של כל יום היו מרכיבים שנקבעו כדי לעשות פומבי לדבר. הירושלמי חוזר ומדגיש שכל הפייסות וסדרי העבודה נעשו כדי לעשות \"פומפי, שנאמר בבית אלהים נהלך ברגש\"{fn 37: ירו', יומא פ\"ב ה\"ה, לט ע\"ד; פ\"ב ה\"ה, מ ע\"א, ועוד. \"רגש\" התפרש כמעמד ציבורי, וראו עוד שם פ\"ד ה\"א, מא ע\"ב.}. הווה אומר, עבודות מסוימות נחשבו לטקסיות, ואחרות לעבודות שירות שאין צורך להעמידן במרכז ההתעניינות הציבורית{fn 38: ראו פירושנו ליומא פ\"ב מ\"ג.}. הוא הדין בדישון המנורה שנעשה בהגרלה כדי לתת \"פומפי לדבר\" (ירו', יומא פ\"ב ה\"ג, לט ע\"ד) ועבודות נוספות כפרה אדומה, השקאת סוטה ועוד{fn 39: כגון התהלוכה של העלאת האברים למזבח (ירו', יומא פ\"ב ה\"ה, מ ע\"א); הוצאת השקלים מקופת המקדש (ירו', שקלים פ\"א ה\"א, מה ע\"ד), וראו פירושנו לשקלים פ\"ג מ\"ד.}. אם כן, השאיפה לפומביות היא מרכיב חשוב בעיצוב כלל טקסי המקדש, והיא פן מרכזי בניהול חיי המקדש, כמו גם בעיצוב המבנה המפואר. מן הסתם גם הפולמוס הכיתתי השפיע על הפומביות, אך השפעתו לא הייתה מרכזית תמיד. יש להניח שהפומביות היא זיכרון היסטורי איתן. עם זאת, ובמקביל, היא גם חלק מעיצוב זיכרון המקדש כמקום מרכזי בעל טקסים מתוכננים המוניים ומפוארים{fn 40: בכך הרחבנו מעט במבוא למסכת שקלים.}.",
+   "en": "The water libation and the circling of the altar with the willow were performed with great fanfare. Clearly, the Sages wanted the mitzvot to be performed publicly, as the Yerushalmi explicitly states (4:6, 54c). Ostensibly, there would be room to think that this publicity is also connected to the sectarian struggle. The mitzvah of bringing the Omer, for example, was also in dispute, and its public reaping \"with great fanfare\" is explicitly justified in the Mishnah by the need to counter the view of the Boethusians (Yerushalmi, ibid.⚠1). Even so, it seems that the polemical justification is secondary. The taking of the lulav in the Temple was also done with great fanfare, and the bringing of the four species on the eve of the festival was no less public than the bringing of the willow. The Sadducees and Boethusians did not disagree over the four species, at least as far as we know. Nor did the various sects disagree over the custom of the willow on every day. Moreover, in the mitzvot of the day of Yom Kippur and in the daily sacrificial order as well, there were elements instituted in order to give the matter publicity. The Yerushalmi repeatedly emphasizes that all the lots and the orders of the service were done in order to create \"pomp (*pompi*), as it is said: 'In the house of God we walked with the crowd (*be-regesh*)'\" [Ps 55:15]{fn 37: Yerushalmi Yoma 2:5, 39d; 2:5, 40a, and passim. \"*Regesh*\" was interpreted as a public ceremony; see further ibid. 4:1, 41b.}. That is to say, certain services were considered ceremonial, while others were considered maintenance services that did not need to be placed at the center of public attention{fn 38: See our commentary on Yoma 2:3.}. The same applies to the clearing of the ashes from the menorah, which was done by lot in order to give \"pomp (*pompi*) to the matter\" (Yerushalmi Yoma 2:3, 39d), and to other services such as the red heifer, giving the sotah [suspected adulteress] the water to drink, and others{fn 39: Such as the procession of bringing the limbs up to the altar (Yerushalmi Yoma 2:5, 40a); taking the shekels out of the Temple chamber (Yerushalmi Shekalim 1:1, 45d), and see our commentary on Shekalim 3:4.}. Thus, the aspiration for publicity is an important element in the shaping of all the Temple rituals, and it is a central aspect in the conduct of Temple life, just as it is in the design of the magnificent building. Presumably, the sectarian polemic also influenced the publicity, but its influence was not always central. It may be assumed that the publicity is a solid historical memory. At the same time, and in parallel, it is also part of shaping the memory of the Temple as a central place with planned, mass, and magnificent ceremonies{fn 40: We expanded on this somewhat in the introduction to tractate Shekalim.}.",
+   "notes": {
+    "1": {
+     "he": "ירו', שם",
+     "note": "The reaping of the Omer 'with great fanfare' because of the Boethusians is in Mishnah Menahot 10:3, though it is also cited in Yerushalmi Sukkah 4:6, 54c."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 8:13",
+   "he": "הרחבת המצווה והטרמתה (כלומר התחלה שלה לפני מועד החיוב) אופייניות למצוות המקדש. גם את יום הכיפורים מתחילים במקדש שבעה ימים קודם בהפרשת הכוהן הגדול ובתרגולו (משנה, יומא פ\"א מ\"א), כך גם בשחיטת פרה אדומה (משנה, פרה פ\"א מ\"א) וכן במעמדות נוספים. גם מצוות שאינן במקדש זכו להרחבה דומה. כך, למשל, את הפסח מתחילים בבדיקת חמץ בערב הקודם ובהפסקת מלאכה בצהריים. לשבת הוסיפו תוספת שבת ומאוחר יותר הקדימו את כניסת השבת בשעה, וכיוצא באלו מצוות נוספות. ההטרמה נעשתה להגדלת חשיבות המצווה ולהדגשת חביבותה והשמחה שבה אנו מקבלים את פניה.",
+   "en": "The expansion of a mitzvah and its anticipation (that is, beginning it before the time of obligation) are characteristic of the mitzvot of the Temple. Yom Kippur, too, is begun in the Temple seven days beforehand with the sequestration of the High Priest and his training (Mishnah Yoma 1:1); so too with the slaughtering of the red heifer (Mishnah Parah 1:1⚠1), and likewise in other ceremonies. Mitzvot that are not in the Temple were also accorded a similar expansion. Thus, for example, Passover is begun with the search for ḥametz [leaven] on the preceding evening and the cessation of work at midday. To the Sabbath they added *tosefet Shabbat* [an extension of the Sabbath], and later they advanced the onset of the Sabbath by an hour, and so on with other such mitzvot. This anticipation was done to increase the importance of the mitzvah and to emphasize its belovedness and the joy with which we welcome it.",
+   "notes": {
+    "1": {
+     "he": "משנה, פרה פ\"א מ\"א",
+     "note": "The seven-day sequestration of the priest who burns the red heifer appears in Mishnah Parah 3:1, not 1:1."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 8:14",
+   "he": "רוב העדויות על מנהג הקפת המזבח מזכירות את הערבה. אך רבי יוחנן בן ברוקה מזכיר את חריות הדקל, ואותן חובטים. לפי ההקשר מדובר שם בהקפת המזבח, אך אולי הוא התכוון רק לאותו מרכיב המכונה חיבוט ערבה, שלדעתו הוא חיבוט חריות.",
+   "en": "Most of the testimonies about the custom of circling the altar mention the willow. R. Yoḥanan ben Beroka, however, mentions palm branches (*ḥariyot shel dekel*), and it is these that are beaten. According to the context, this refers there to the circling of the altar, though perhaps he meant only that component called the beating of the willow, which in his view is the beating of palm branches.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 8:15",
+   "he": "הערבה גדלה על המים וחבטת ערבה עשויה להתקשר לתפילה על הגשם; תפילה זו הייתה אחד ממרכיבי החג. תהלוכות עם ענפים היו מקובלות בעולם הקדום, אך לאו דווקא ערבות.",
+   "en": "The willow grows by the water, and the beating of the willow may be connected to the prayer for rain; this prayer was one of the elements of the festival. Processions with branches were common in the ancient world, though not necessarily with willows.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 8:16",
+   "he": "לאחר החורבן חודש מנהג חיבוט הערבה, ועל כך להלן.",
+   "en": "After the destruction [of the Temple], the custom of beating the willow was renewed, on which see below.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 9:1",
+   "he": "**ניסוך המים**",
+   "en": "**The Water Libation**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 9:2",
+   "he": "גם ניסוך המים אינו מופיע במקרא, ואף לא בספר היובלים, וכל שאנו יודעים עליו הוא מספרות חז\"ל, ואולי גם עדות בודדת של יוספוס. לפי התיאור הכינו מבעוד מועד כלי ובו מים, מעין מי קודש, אם כי מרכיב הקודש רק רמוז. את המים ניסכו, יחד עם יין, על המזבח. היה בכך מעין ביטוי ציורי למזיגת יין, כלומר עירוב יין ומים לשתייה. אלא שהנוזלים נוקזו ישירות למערכת הניקוז של המקדש (איור 3). חז\"ל מספרים שבייתוסים חלקו על ניסוך המים, ואף ניסו למנוע את ביצועו. בפירושנו לפ\"ד מ\"ט, וכן לעיל, הבאנו את המסורת על הכוהן הגדול שניסה שלא לנסך את המים, ונרגם באתרוגים. הבאנו שם סיפור דומה של יוספוס על המלך ינאי שנרגם באתרוגים, אך יוספוס אינו מזכיר מעשה וגדר של חילול קודש. אם אכן אלו אותם מעשים – הרי שזו עדות חיצונית לניסוך המים. ברם, בפירושנו הטלנו ספק בזהות זו. לפי מסורת חז\"ל ניסכו את המים לשני צינורות ניקוז (חוטמים) שהיו במזבח; המזבח שופץ בימי המכבים, ואם הסיפור מדויק הרי שבניית המזבח נעשתה על ידי מי שתכננו לבצע את מעמד ניסוך המים.",
+   "en": "The water libation, too, does not appear in Scripture, nor in the *Book of Jubilees*, and all that we know about it comes from rabbinic literature, and perhaps also a single testimony of Josephus. According to the description, they prepared in advance a vessel containing water, a kind of holy water, although the element of holiness is only hinted at. They poured the water, together with wine, upon the altar. In this there was a sort of figurative expression of the mixing of wine, that is, mixing wine and water for drinking. The liquids, however, were drained directly into the drainage system of the Temple (fig. 3). The Sages relate that the Boethusians disagreed over the water libation and even tried to prevent its performance. In our commentary on 4:9, as well as above, we cited the tradition about the High Priest who tried not to pour the water libation and was pelted with etrogim [citrons]. We cited there a similar story of Josephus about King Yannai, who was pelted with etrogim, but Josephus does not mention an act amounting to a desecration of the sacred. If these are indeed the same incidents, then this is external evidence for the water libation. However, in our commentary we cast doubt on this identification. According to rabbinic tradition, they poured the water into two drainage pipes (*ḥotamim* [nostrils]) that were in the altar; the altar was renovated in the days of the Maccabees, and if the story is accurate, then the construction of the altar was carried out by those who planned to perform the ceremony of the water libation.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 9:3",
+   "he": "ניסוך המים קשור לתפילות לגשם, ועל הקשר בין החג לתפילות הגשם עמדנו לעיל. מן הראוי להזכיר את אשר הערנו בפירוש. בחוק המקראי אין עדות לניסוך מים, אך בספרי הנביאים הד למנהג זה. כמו כן הוא היה מקובל מאוד בעולם הפגני, וסתם תהלוכת קודש יוונית כללה, בצד הקרבן, גם הבאת פֵרות וכד מים שניסכו ממנו למרגלות המזבח והתיזו ממנו קלות על הנוכחים{fn 41: ואן סטרטן, פולחנות, עמ' 164 ואילך, איורים 131, 132, ועוד.}.",
+   "en": "The water libation is connected to the prayers for rain, and we have dwelt above on the connection between the festival and the prayers for rain. It is worth mentioning what we noted in the commentary. In biblical law there is no evidence of a water libation, but in the books of the Prophets there is an echo of this custom. Likewise, it was very common in the pagan world, and an ordinary Greek sacred procession included, alongside the sacrifice, also the bringing of fruit and a pitcher of water from which they poured a libation at the foot of the altar and lightly sprinkled those present{fn 41: Van Straten, *Hierà Kalá* [sacred rituals], p. 164 et seq., figs. 131, 132, and passim.}.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 10:1",
+   "he": "**שמחת בית השואבה**",
+   "en": "**Simḥat Beit ha-Sho'evah [The Rejoicing of the Place of the Water-Drawing]**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 10:2",
+   "he": "הנוהג מתואר בהרחבה בארבע המשניות הראשונות של הפרק החמישי. לפי התיאור הדליקו בעזרה תאורה זמנית ורקדו עד אור הבוקר עם לפידי אש, ובסוף הריקודים החל מעמד ניסוך המים. איננו יודעים מתי החל המנהג. חז\"ל אינם מציגים אותו כמצווה, הוא אינו נוהג בשבת ואף לא נאמר שהוא הלכה למשה מסיני או מיסוד נביאים כמו ניסוך המים וערבה. בספר מכבים ב מסופר שאת חג החנוכה הנהיגו כזכר לסוכות (מכבים ב י ז); במחקר מקובל להניח שהדלקת הנרות בחנוכה היא מעין הד לשמחת בית השואבה ולמרכיב האש שבו. אם כך זו עדות עקיפה לנוהג של שמחת בית השואבה.",
+   "en": "The practice is described at length in the first four mishnayot of the fifth chapter. According to the description, they lit temporary illumination in the Temple Courtyard and danced until daybreak with flaming torches, and at the end of the dancing the ceremony of the water libation began. We do not know when the custom began. The Sages do not present it as a mitzvah; it is not practiced on the Sabbath, nor is it said to be a halakhah [given] to Moses at Sinai or an institution of the Prophets like the water libation and the willow. In the second book of Maccabees it is related that the festival of Ḥanukkah was instituted as a remembrance of Sukkot (2 Macc 10:7); in scholarship it is accepted to assume that the lighting of the lamps on Ḥanukkah is a sort of echo of Simḥat Beit ha-Sho'evah and the element of fire in it. If so, this is indirect evidence for the practice of Simḥat Beit ha-Sho'evah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 11:1",
+   "he": "**עלייה לרגל, שמחה וחגיגה**",
+   "en": "**Pilgrimage, Rejoicing, and Ḥagigah**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 11:2",
+   "he": "כמו כל אחד משלושת הרגלים חלה בסוכות חובת עלייה לרגל, שמחה וחגיגה, כלומר הקרבת קרבן חגיגה. באלו דנו במבוא למסכת חגיגה.",
+   "en": "Like each of the three pilgrim festivals, on Sukkot there applies the obligation of pilgrimage, rejoicing (*simḥah*), and *ḥagigah*, that is, the offering of the ḥagigah [festival] sacrifice. We discussed these in the introduction to tractate Ḥagigah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:1",
+   "he": "**חג הסוכות לאחר החורבן**",
+   "en": "**The Festival of Sukkot after the Destruction**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:2",
+   "he": "חלק גדול ממצוות חג הסוכות קשורות למקדש. למעשה רק מצוות סוכה מנותקת מהמקדש, אם כי ראינו שייתכן שבעבר הקדום הייתה נהוגה דווקא בו. מכל מקום, לאחר חורבן המקדש התמידו לקיים את מצוות סוכה, ולחורבן המקדש לא הייתה השפעה של ממש.",
+   "en": "A large portion of the mitzvot of the festival of Sukkot are connected to the Temple. In practice, only the mitzvah of the sukkah is detached from the Temple, although we saw that in the ancient past it may have been practiced specifically there. In any case, after the destruction of the Temple they continued to observe the mitzvah of the sukkah, and the destruction of the Temple had no real impact.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:3",
+   "he": "מצוות ארבעת המינים הורחבה על פני כל הארץ כבר בימי בית שני. לפיכך קל היה לקיימה במדינה, ונקבעו הסדרים לכך. העיקרון היה שנוטלים ארבעה מינים בימי חול, ובשבת רק אם היום הראשון חל בשבת (פ\"ג מי\"ב). בארץ ישראל התמיד נוהג זה עד לימי הראשונים. אבל בתפוצות לא נטלו לולב בשבת, בעיקר בגלל הספק בקביעת המועד המדויק של החג, ודנו בכך במפורט. במקרה זה הצעד העיקרי של הרחבת המצווה גם מחוץ למקדש נעשה כבר בימי בית שני, וכל שצריך היה הוא לקבוע את סדריו.",
+   "en": "The mitzvah of the four species had been expanded across the entire Land already in Second Temple times. Therefore, it was easy to observe it in the provinces [outside the Temple], and arrangements were established for this. The principle was that the four species are taken on weekdays, and on the Sabbath only if the first day falls on the Sabbath (3:12). In Eretz Yisrael, this practice persisted until the days of the Rishonim [medieval rabbinic authorities]. In the Diaspora, however, they did not take the lulav on the Sabbath, mainly because of the doubt in fixing the exact date of the festival, and we have discussed this in detail. In this case, the main step of expanding the mitzvah outside the Temple as well had already been taken in Second Temple times, and all that was needed was to establish its procedures.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:4",
+   "he": "מצוות חגיגה, שמחה וניסוך המים הן חלק מהקרבת הקרבנות, או שלפחות דומות להם באופיין, על כן טבעי הוא שלאחר החורבן לא נותרו מהן אלא תפילות ופיוטים. שמחת בית השואבה אף היא לא חודשה בצורתה, אף שניתן היה לרקוד ולשמוח גם ללא מקדש. ייתכן שהאבל על המקדש גרם לריסון השמחה, ברם הסבר זה נראה נאיבי ופשטני. הציבור היהודי המשיך לשמוח ולחגוג בשמחות פרטיות (חתונות וכיוצא באלו), ואי אפשר לרסן רגשות שמחה לאורך זמן. על כן סביר יותר שבתודעת העם נקשרה השמחה למקדש, והא ראיה שגם בזמן המקדש לא צוין המעמד מחוץ למקדש.",
+   "en": "The mitzvot of ḥagigah, rejoicing, and the water libation are part of the offering of sacrifices, or at least resemble them in character; therefore, it is natural that after the destruction nothing remained of them except prayers and liturgical poems (*piyyutim*). Simḥat Beit ha-Sho'evah, too, was not renewed in its original form, even though it would have been possible to dance and rejoice without a Temple as well. It is possible that mourning for the Temple caused a restraint of joy, yet this explanation seems naive and simplistic. The Jewish public continued to rejoice and celebrate at private joyous occasions (weddings and the like), and it is impossible to restrain feelings of joy over a long period of time. Therefore, it is more likely that in the consciousness of the people this rejoicing was bound up with the Temple—and proof of this is that even while the Temple stood, the ceremony was not observed outside the Temple.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:5",
+   "he": "מסובך יותר הוא מנהג ערבה. קשה לעקוב אחר גלגוליו משום שאיננו יודעים כיצד התנהל בזמן הבית. ברור שהוא קשור למזבח ולמקדש, אף יותר ממצוות ארבעה מינים, שכן במהלך המעמד הקיפו את המזבח. כמו כן לא ידוע לנו על מנהג ערבה מחוץ למקדש בימי הבית. אף על פי כן, המנהג המשיך בדרך זו או אחרת.",
+   "en": "More complicated is the custom of the willow. It is difficult to trace its developments because we do not know how it was conducted while the Temple stood. Clearly, it was connected to the altar and the Temple, even more so than the mitzvah of the four species, since during the ceremony they circled the altar. Likewise, we know of no custom of the willow outside the Temple during the days of the Temple. Nevertheless, the custom continued in one way or another.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:6",
+   "he": "המנהג המקובל כיום, ומופיע כבר בספרות הגאונים, הוא לקיים כל יום מעין הקפה של המזבח. העדות הקדומה והברורה לו היא במדרש תהילים{fn 42: מדרש תהילים הוא מהמדרשים המאוחרים ונערך בשלהי התקופה הביזנטית (מאה שישית או שביעית בערך). כמובן רוב החומר שבו קדום, אך יש בו גם חלקים מימי עריכתו.}: \"עבר ראש השנה וכל ישראל באים ביום הכפורים ומתענים בו, ולובשים בגדים לבנים ונאים, עבר יום הכפורים ואין אדם יודע מי נוצח אם ישראל אם אומות העולם, כיון שהגיע יום טוב הראשון של חג, וכל ישראל גדולים וקטנים נוטלין לולביהם בימינם, ואתרוגיהם בשמאלם, מיד הכל יודעין שישראל נוצחין בדין, וכיון שהגיע יום הושענא רבה, נוטלין ערבי נחל, ומקיפין שבע הקפות, וחזן הכנסת עומד כמלאך אלהים, וספר תורה בזרועו, והעם מקיפין אותו דוגמת המזבח, שכך שנו רבותינו בכל יום היו מקיפין את המזבח, ואומרים אנא ה' הושיעה נא, אנא ה' הצליחה נא, וביום השביעי היו מקיפין שבע פעמים, וכן מפורש על ידי דוד מלך ישראל, שנאמר ארחץ בנקיון כפי ואסבבה את מזבחך ה' (תהילים כו ו)\"{fn 43: המילים \"שכך שנו רבותינו\" אינן בכתב יד ג.}.",
+   "en": "The custom accepted today, which appears already in the literature of the Geonim, is to perform every day a kind of circuit of the altar. The earliest and clearest testimony to it is in *Midrash Tehillim* [Midrash on Psalms]:{fn 42: *Midrash Tehillim* is one of the late midrashim and was edited at the end of the Byzantine period (approximately the sixth or seventh century). Naturally, most of the material in it is early, but it also contains sections from the time of its redaction.} \"Rosh Hashanah passes, and all Israel come on Yom Kippur and fast on it, and wear white and handsome garments; Yom Kippur passes, and no man knows who is victorious, whether Israel or the nations of the world. Once the first festival day of the Festival [of Sukkot] arrives, and all Israel, great and small, take their lulavs in their right hands and their etrogs in their left hands, immediately everyone knows that Israel are victorious in judgment. And once the day of Hoshana Rabbah arrives, they take willows of the brook and make seven circuits, and the *ḥazzan* of the synagogue stands like an angel of God with a Torah scroll in his arm, and the people circle him after the manner of the altar, for thus our Rabbis taught: Every day they used to circle the altar and say, 'Please, O Lord, save now! Please, O Lord, grant success now!' [Ps 118:25], and on the seventh day they used to circle seven times; and so it is stated explicitly by David, king of Israel, as it is said: 'I wash my hands in innocence, and go around Your altar, O Lord' (Ps 26:6)\"{fn 43: The words \"for thus our Rabbis taught\" are absent in MS ג.}.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:7",
+   "he": "מסורת זו מובאת בראשונים בשם ה\"ירושלמי\"{fn 44: ספר המנהיג, עמ' תו-תי; גנזי שכטר ב, עמ' 609; ספר ראבי\"ה, תרצ\"ב. הקטע החשוב לדיוננו חסר בכמה עדי נוסח.}. תופעה זו של ציטוט קטעים בשם הירושלמי שאינם בידינו מוכרת היטב. מקובל להניח שלפני הראשונים היה מונח ספר שכלל קטעים רבים מהירושלמי עם הרחבות מאוחרות, ועל כל פנים אין הוא הירושלמי המקורי. אם כן, היום האחרון מכונה \"יום הושענא\" ובו מקיפין את תיבת הספרים או את החזן עם ארבעת המינים שבע פעמים. לכאורה יש אולי גם רמז לכך שבכל יום מבצעים הקפה אחת, אבל אין הדבר נאמר במפורש. נאמר שם שבמקדש היו עושים כן, אך לא בהכרח גם בבית הכנסת. מנהגנו, לפחות מימי הגאונים, להקיף בכל יום פעם אחת, ביום האחרון שבע פעמים, ולכך נוסף, כנראה מאוחר עוד יותר, המנהג לחבוט ערבות.",
+   "en": "This tradition is cited by the Rishonim [early medieval commentators] in the name of the \"Yerushalmi\"{fn 44: *Sefer ha-Manhig* [The Book of the Guide], pp. 406–410; *Ginzei Schechter* [Schechter's Genizah Studies] 2, p. 609; *Sefer Rabiah*, 692. The passage important for our discussion is missing in several textual witnesses.}. This phenomenon of quoting passages in the name of the Yerushalmi that are not in our possession is well known. It is generally assumed that before the Rishonim lay a book that included many passages from the Yerushalmi with late expansions, and in any event it is not the original Yerushalmi. Thus, the last day is called \"the day of Hoshana,\" and on it they circle the ark of the scrolls or the *ḥazzan* with the four species seven times. Ostensibly there may also be a hint that on every day one circuit is performed, but this is not stated explicitly. It is stated there that in the Temple they used to do so, but not necessarily in the synagogue as well. Our custom, at least since the days of the Geonim, is to circle once every day, [and] seven times on the last day, and to this was added, apparently even later, the custom of beating willows.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:8",
+   "he": "השאלה היא ממתי נהגה שרשרת מנהגים אלו, והאם יש לראות בהם העברה ישירה של המצווה הנוהגת במקדש לכלל ישראל. במקורות התנאיים אין רמז למנהג של הקפה עם ארבעת המינים או עם ערבה. כל העדויות הן אמוראיות או בתר אמוראיות בלבד. נפתח בעדות המשתמעת מן התלמוד הבבלי. מסורת חז\"ל מגדירה, כידוע, את מנהג ערבה כהלכה למשה מסיני, כמנהג נביאים או כמצווה מן התורה. לפי דרכנו אין סתירה בין ההגדרות הללו. המונח \"הלכה למשה מסיני\" אינו תיאור היסטורי אלא הצהרה דתית, שההלכה תקפה ואמִתית{fn 45: תוס', פ\"ג ה\"א; ספרא אמור, פרק טז ה\"ו, קב ע\"ד, וראו פירושנו לפ\"ד מ\"ה; ספראי, הלכה למשה מסיני, א.}. ההגדרה שמצווה היא \"מהתורה\" (\"מדאורייתא\") אף היא אינה הגדרה היסטורית. כפי שראינו במבוא הכללי לפירוש המשניות, בלשונם של תנאים המונח \"מהתורה\" אינו אלא הדגשה של חשיבות המצווה, ואין הוא הגדרה היסטורית או טקסטואלית. נמצאנו למדים שהאבחנות הנזכרות אינן באות אלא לדרג את חשיבות המצווה ולא לקבוע את מקורה הספרותי. ברם, התלמודים הבינו את ההגדרות הללו כסותרות זו את זו, ועמלו להסביר את הכפילות. בירושלמי ברור שהערבה שמדובר עליה היא הערבה של הלולב והערבה של המקדש, ולא נאמר האם בערבה מעטרים את המזבח או שהעם (או הכוהנים) מקיפים את המזבח בערבות (פ\"ד ה\"ג, נד ע\"ב; שביעית פ\"א ה\"ה, לג ע\"ב ומקבילות נוספות). רק בבבלי מנסים במהלך הדיון להשתמש בהסבר: \"כאן במקדש כאן בגבולין\" (מד ע\"א). מכאן משמע שיש ערבה בגבולין. הסבר זה שייך לשלב הדיאלקטי שבתלמוד, ואין לראות בו פרשנות היסטורית של דברי התנאים או של דברי אמוראים ראשונים, והוא גם אינו מובא בירושלמי. עם זאת יש בו עדות לימי התלמוד, או לפחות לימים שבהם נערך באופן סופי.",
+   "en": "The question is since when this chain of customs was practiced, and whether they should be viewed as a direct transfer of the mitzvah practiced in the Temple to all of Israel. In the tannaitic sources there is no hint of a custom of circling with the four species or with a willow. All the testimonies are amoraic or post-amoraic only. Let us begin with the testimony implied by the Babylonian Talmud. The tradition of the Sages defines, as is well known, the custom of the willow as a halakhah [given] to Moses at Sinai, as a custom of the prophets, or as a mitzvah from the Torah. According to our approach there is no contradiction between these definitions. The term \"a halakhah [given] to Moses at Sinai\" is not a historical description but a religious declaration that the halakhah is valid and true{fn 45: Tosefta 3:1; Sifra Emor, perek 16, halakhah 6, 102d, and see our commentary on 4:5; Safrai, \"Halakhah le-Moshe mi-Sinai,\" 1.}. The definition that a mitzvah is \"from the Torah\" (*mi-d'oraita*) is likewise not a historical definition. As we saw in the general introduction to the commentary on the Mishnah, in the language of the Tannaim the term \"from the Torah\" is nothing other than an emphasis on the importance of the mitzvah, and is not a historical or textual definition. We thus learn that the aforementioned distinctions come only to grade the importance of the mitzvah and not to determine its literary source. However, the Talmuds understood these definitions as contradicting one another, and labored to explain the duplication. In the Yerushalmi it is clear that the willow spoken of is the willow of the lulav and the willow of the Temple, and it is not stated whether they adorn the altar with the willow or whether the people (or the priests) circle the altar with willows (4:3, 54b; Shevi'it 1:5, 33b, and additional parallels). Only in the Bavli do they attempt during the course of the discussion to use the explanation: \"Here in the Temple, here in the provinces [outside Jerusalem]\" (44a). From this it is implied that there is a willow [ritual] in the provinces. This explanation belongs to the dialectical stage of the Talmud, and should not be seen as a historical interpretation of the words of the Tannaim or of the words of the early Amoraim, and it is also not brought in the Yerushalmi. Nevertheless, there is in it testimony to the days of the Talmud, or at least to the days in which it was finally redacted.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:9",
+   "he": "כן יוצא לכאורה מסוגיה אחרת (מג ע\"ב). הגמרא שואלת מדוע ערבה דוחה שבת ביום השביעי (והכוונה עדיין למקדש). ההסבר הוא \"כדי לפרסמה שהיא מן התורה\", ומכיוון שהדבר מסור לבית דין, כלומר שלא כל אחד לוקט לעצמו, אין חשש שמא ישכח ויטלטל. כל זאת לשיטת הבבלי שאיסור נטילת לולב בשבת נובע מהחשש שמא ישכח ויטלטל. לאור מסקנה זו הגמרא ממשיכה: \"אי הכי, האידנא נמי לידחי! – אנן לא ידעינן בקיבועא דירחא. – אינהו דידעו בקיבועא דירחא, לידחי! – כי אתא בר הדיא אמר: לא איקלע. כי אתא רבין וכל נחותי אמרי: איקלע, ולא דחי. ואלא קשיא! אמר רב יוסף: מאן לימא לן דערבה בנטילה, דלמא בזקיפה?\". להלן תרגומו של הקטע, ובסוגריים ההסבר: אם כך היום גם תדחה (מצוות ערבה את השבת, שהרי אין סיבה לא לקיימה). אנו (בני בבל) איננו יודעים את קביעת הירח, הם (בני ארץ ישראל, או בתקופת המקדש) שידעו בקביעת הירח ידחו. כאשר בא בר הדיה (מארץ ישראל לבבל) אמר: לא נקלע (לא קרה שיום אחרון חל בשבת). כאשר באו רבין וכל היורדים (אלו החכמים שירדו מארץ ישראל לבבל), אמרו ניקלע ולא דחתה (ערבה חלה בשבת ולא דחתה אותו). וקשה! (מדוע מצוות ערבה אינה דוחה את השבת). אמר רב יוסף מנין לך שערבה היא בנטילה (שיש חשש של טלטול) אולי היא בזקיפה (כלומר בעיטור המזבח, ואת הערבות מביאים מערב שבת, ולכן אין כלל חשש טלטול ולכן מצוות ערבה דוחה שבת). בהמשך הסוגיה דנה בשאלה האם מצוות ערבה היא הקפת המזבח עם ארבעה מינים, או בערבה, והאם ההקפה היא בנטילה, כלומר בהליכה סביב המזבח עם הערבה (או כל המינים), או בזקיפה (העמדת הערבות סביב המזבח).",
+   "en": "So too it ostensibly emerges from another sugya (43b). The Gemara asks why the willow overrides the Sabbath on the seventh day (and the reference is still to the Temple). The explanation is \"in order to publicize that it is from the Torah,\" and since the matter is entrusted to the beit din, meaning that not everyone gathers for himself, there is no concern lest he forget and carry [on the Sabbath]. All this is according to the view of the Bavli that the prohibition of taking the lulav on the Sabbath stems from the concern lest he forget and carry. In light of this conclusion the Gemara continues: \"If so, nowadays too let it override! – We do not know the fixing of the month. – They, who know the fixing of the month, let it override! – When Bar Hedya came, he said: It never happened [that the seventh day fell on the Sabbath]. When Ravin and all those who go down [from Eretz Yisrael to Babylonia] came, they said: It did happen, and it did not override. Well then, it is a difficulty! Rav Yosef said: Who says to us that the willow is [performed] by taking? Perhaps it is by setting up!\" Below is the translation of the passage, with the explanation in parentheses: If so, today too let it override (the mitzvah of the willow [override] the Sabbath, for there is no reason not to fulfill it). We (the people of Babylonia) do not know the fixing of the moon; they (the people of Eretz Yisrael, or in the Temple period) who knew the fixing of the moon, let them override. When Bar Hedya came (from Eretz Yisrael to Babylonia) he said: It did not happen (it did not occur that the last day fell on the Sabbath). When Ravin and all those who go down (these are the Sages who went down from Eretz Yisrael to Babylonia) came, they said: It did happen and it did not override (the willow [day] fell on the Sabbath and did not override it). And it is difficult! (Why does the mitzvah of the willow not override the Sabbath?). Rav Yosef said: From where do you know that the willow is by taking (where there is a concern of carrying)? Perhaps it is by setting up (meaning by adorning the altar, and they bring the willows from the eve of the Sabbath, and therefore there is no concern of carrying at all, and therefore the mitzvah of the willow overrides the Sabbath). Further on, the sugya discusses the question of whether the mitzvah of the willow is the circling of the altar with the four species or with the willow, and whether the circling is by taking, meaning by walking around the altar with the willow (or all the species), or by setting up (standing the willows around the altar).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:10",
+   "he": "שיקולים דיאלקטיים מעורבים בסוגיה במציאות רֵאלית, וההפרדה ביניהם קשה. השאלה היא מדוע אין ערבה דוחה שבת, ומשתמע שגם כיום קיים מנהג ערבה אך הוא אינו דוחה שבת. ברם, הסוגיה מניחה שתי הנחות: הראשונה שמדובר רק ביום האחרון, והשנייה שמצוות ערבה מסורה לבית דין. הרושם המתקבל הוא כאילו מדובר במנהג ערבה במקדש, ולא במציאות ממשית בחיי הקהילות בבבל.",
+   "en": "Dialectical considerations are mingled in the sugya with real-life reality, and separating between them is difficult. The question is why the willow does not override the Sabbath, and it is implied that even today the custom of the willow exists, yet it does not override the Sabbath. However, the sugya makes two assumptions: the first, that it speaks only of the last day, and the second, that the mitzvah of the willow is entrusted to the beit din. The impression received is as though it is speaking of the custom of the willow in the Temple, and not of an actual reality in the life of the communities in Babylonia.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:11",
+   "he": "גם ההמשך בעייתי. התלמוד מתחבט האם מנהג ערבה של המקדש היה בהקפה או בנטילה, אבל הוא ודאי מכיר את המנהג של ימיו, ולכאורה הוא עוסק במנהג ערבה של ימיו, אם כן מה השאלה? נראה, אפוא, שהסוגיה שלפנינו מורכת מדיונים שונים שאוחדו. נראה שהשאלה האם אירע שיום אחרון של סוכות חל אי פעם בשבת היא סיפור נפרד, והדיון בשאלה האם ערבה היא בזקיפה או בנטילה עוסק רק במקדש, או שבבבל היו מנהגים שונים בעניין. ואכן בסוגיית הירושלמי יש דיון על כך, והוא מעיד על פקפוקיהם של חכמים בנושא. מכל מקום, דיון זה אינו קשור לשאלה האם ערבה דוחה שבת.",
+   "en": "The continuation is also problematic. The Talmud deliberates whether the custom of the willow of the Temple was by circling or by taking,⚠1 but it certainly knows the custom of its own days, and ostensibly it is dealing with the custom of the willow of its own days; if so, what is the question? It seems, therefore, that the sugya before us is composed⚠2 of different discussions that were combined. It seems that the question of whether it ever happened that the last day of Sukkot fell on the Sabbath is a separate story, and the discussion on the question of whether the willow is by setting up or by taking deals only with the Temple, or else in Babylonia there were different customs in the matter. And indeed in the sugya of the Yerushalmi there is a discussion about this, and it testifies to the doubts of the Sages on the subject. In any case, this discussion is not connected to the question of whether the willow overrides the Sabbath.",
+   "notes": {
+    "1": {
+     "he": "בהקפה או בנטילה",
+     "note": "In the preceding and following sentences, the contrast in the Talmud is between זקיפה (setting up) and נטילה (taking); \"בהקפה\" here seems to be a slip for \"בזקיפה\"."
+    },
+    "2": {
+     "he": "מורכת",
+     "note": "Typo in the Hebrew for \"מורכבת\" (composed)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:12",
+   "he": "בסוגיה אחרת אביי שואל את רבא: \"מאי שנא לולב דעבדינן ליה שבעה זכר למקדש, ומאי שנא ערבה דלא עבדינן לה שבעה זכר למקדש?\" (בבלי, מד ע\"א – במה שונה לולב שעושים לו שבעה זכר למקדש, ממצוות ערבה שאין עושים לה שבעה זכר למקדש?). ההסברים השונים בגמרא אינם חשובים לענייננו, אך ברור שהבבלי אינו מכיר נוהג מעשי של נטילת ערבה ביום אחרון שחל בשבת, ומכאן גם שלדעתו נוטלים ערבה כל יתר ימי חול המועד החלים בימי חול{fn 46: לולב שבעה הוא כאשר יום ראשון חל ביום שבת. בבבל לא נטלו לולב בשבת גם ביום הראשון, אם כן השאלה היא לדידם של בני ארץ ישראל.}. נראה גם שמנהג ערבה כלל הקפה של הארון בערבה ולא בארבעה מינים. לא ייתכן שאסור יהיה ליטול לולב בשבת שחל באחרון של סוכות, אך יהיה מותר (מצווה) ליטול אותם ארבעה מינים בשבת ולהקיף בהם את הארון או התיבה.",
+   "en": "In another sugya, Abaye asks Rava: \"How is the lulav different, that we perform it for seven [days] in remembrance of the Temple, and how is the willow different, that we do not perform it for seven [days] in remembrance of the Temple?\" (Bavli, 44a – How is the lulav, which we perform for seven [days] in remembrance of the Temple, different from the mitzvah of the willow, which we do not perform for seven [days] in remembrance of the Temple?). The various explanations in the Gemara are not important for our purpose, but it is clear that the Bavli does not know of a practical custom of taking the willow on the last day when it falls on the Sabbath, and from this too [it follows] that in its view they take the willow on all the other intermediate days of the festival that fall on weekdays⚠1{fn 46: The lulav for seven [days] is when the first day falls on the Sabbath. In Babylonia they did not take the lulav on the Sabbath even on the first day; if so, the question is according to the view of the people of Eretz Yisrael.}. It also seems that the custom of the willow included circling the ark with a willow and not with the four species. It is not possible that it would be forbidden to take the lulav on the Sabbath that falls on the last [day] of Sukkot, yet it would be permitted (a mitzvah) to take those four species on the Sabbath and circle the ark or the *teivah* [prayer-desk/ark] with them.",
+   "notes": {
+    "1": {
+     "he": "אך ברור שהבבלי אינו מכיר נוהג מעשי של נטילת ערבה ביום אחרון שחל בשבת, ומכאן גם שלדעתו נוטלים ערבה כל יתר ימי חול המועד החלים בימי חול",
+     "note": "The argument seems inverted or corrupt in the source: Abaye's question in Bavli 44a presupposes that the willow is NOT taken on all seven days (only on the seventh), whereas the text here infers that the willow is taken on all the other intermediate days."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:13",
+   "he": "גם מסוגיה אחרת משמע שקיימת מצווה של נטילת ערבה גם בימי האמוראים: \"אמר רבי אמי: ערבה צריכה שיעור, ואינה ניטלת אלא בפני עצמה, ואין אדם יוצא ידי חובתו בערבה שבלולב... ורב חסדא אמר רבי יצחק: אדם יוצא ידי חובתו בערבה שבלולב (ביום טוב הראשון של חג). וכמה שיעורה?\". עד כאן הדיון עשוי להתייחס לימי הבית, אבל ההמשך עוסק במציאות של ימי האמוראים: \"אמר אייבו: הוה קאימנא קמיה דרבי אלעזר בר צדוק, ואייתי ההוא גברא ערבה קמיה, שקיל, חביט חביט ולא בריך. קסבר: מנהג נביאים הוא. אייבו וחזקיה בני ברתיה דרב אייתו ערבה לקמיה דרב, חביט חביט ולא בריך, קא סבר: מנהג נביאים הוא\" (בבלי, מד ע\"ב). כל האמוראים הללו מקיימים את מנהג ערבה, חובטים בה ואינם מברכים, משום שערבה אינה מצווה מן התורה. מכאן עולות ארבע מסקנות: הראשונה שערבה נהגה בימיהם; השנייה שהם ראו במנהג של זמנם את קיום מצוות ערבה של המקדש; השלישית שהמנהג כלל חבטת הערבה, מן הסתם רק ביום האחרון, אם כי הדבר לא נאמר. חבטה משמע, מן הסתם, חבטתה בקרקע במשמעות המונח לחבוט בכל ספרות חז\"ל{fn 47: תבורי, מועדים, עמ' 190 הערה 133, מביא את פירוש רש\"י (ואחרים) שחביטה היא נענוע. דומה שפירוש זה אינו פשט, ואין הוא אלא ביטוי להתנגדות חכמים לחביטת ערבה בקרקע, העלולה להתפרש כמנהג פגני.}. המסקנה הרביעית היא שערבה אינה ארבעת המינים, ובערבה זו הקיפו את מה שהקיפו כל ימי החג, אם כי יש גם מי שסבור שניתן לצאת ידי חובה בערבה שבלולב. מן הסתם הכוונה רק לחביטת הערבה ולא להקפה, כפי שהסקנו לעיל.",
+   "en": "From another sugya as well it is implied that a mitzvah of taking the willow branch (*aravah*) existed even in the days of the Amoraim: \"R. Ammi said: The willow branch requires a minimum measure, and it is taken only by itself, and a person does not fulfill his obligation with the willow branch that is in the *lulav*... And Rav Ḥisda said [in the name of] R. Isaac: A person fulfills his obligation with the willow branch that is in the *lulav* (on the first festival day of the Festival [of Sukkot]). And how much is its measure?\" Up to this point the discussion may refer to the days of the Temple, but the continuation deals with the reality of the days of the Amoraim: \"Aivu said: I was standing before R. Eleazar bar Ẓadok, and a certain man brought a willow branch before him; he took it, beat it, beat it, and did not recite a blessing. He held: It is a custom of the prophets. Aivu and Hezekiah, the sons of Rav's daughter, brought a willow branch before Rav; he beat it, beat it, and did not recite a blessing. He held: It is a custom of the prophets\" (Bavli, 44b). All these Amoraim fulfill the custom of the willow branch, beat it, and do not recite a blessing, because the willow branch is not a mitzvah from the Torah. From here four conclusions arise: The first is that the willow branch was practiced in their days; the second is that they saw in the custom of their time the fulfillment of the mitzvah of the willow branch of the Temple; the third is that the custom included beating the willow branch, presumably only on the last day, although this is not stated. \"Beating\" (*ḥavatah*) means, presumably, beating it on the ground, in accordance with the meaning of the term \"to beat\" (*laḥavot*) throughout rabbinic literature.{fn 47: Tabory, *Mo'adim* [Jewish Festivals in the Time of the Mishnah and Talmud], p. 190 n. 133, cites the commentary of Rashi (and others) that *ḥavitah* is waving. It seems that this interpretation is not the plain meaning, and is nothing other than an expression of the sages' opposition to beating the willow branch on the ground, which was liable to be interpreted as a pagan custom.} The fourth conclusion is that the willow branch is not the four species, and with this willow branch they circled whatever they circled all the days of the Festival, although there is also one who holds that one can fulfill his obligation with the willow branch that is in the *lulav*. Presumably the intention is only with regard to beating the willow branch and not to circling, as we concluded above.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:14",
+   "he": "מן הירושלמי נראה שיום ערבה, שהוא היום האחרון של החג, היה יום יחיד מיוחד: \"אמר רבי יונה כתיב 'ואותי יום יום ידרושון' זו תקיעה וערבה\" (ראש השנה פ\"ד ה\"ח, נט ע\"ג). אם כן, יום התקיעה (ראש השנה) ויום ערבה הם ימים שבהם הכול מגיעים לבית הכנסת. רבי יונה חי ופעל בסוף תקופת האמוראים בארץ ישראל.",
+   "en": "From the Yerushalmi it appears that the day of the willow branch, which is the last day of the Festival, was a unique and special day: \"R. Yonah said: It is written, 'Yet they seek Me day by day' [Isa 58:2]—this is the sounding [of the shofar] and the willow branch\" (Rosh Hashanah 4:8, 59c). If so, the day of the sounding [of the shofar] (Rosh Hashanah) and the day of the willow branch are days on which everyone comes to the synagogue. R. Yonah lived and was active at the end of the Amoraic period in Eretz Yisrael.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:15",
+   "he": "יום הערבה מכונה בירושלמי \"ערובתא\". כך מדובר על נשים שנהגו שלא לעבוד במועדים מיוחדים, ואחד מהם הוא \"יומא דערובתא – אינו מנהג. מן מנחתא ולעיל מנהג\" (פסחים פ\"ד ה\"א, ל ע\"ד). ניתן לפרש שהנשים נהגו שלא לעבוד ביום הערבה, וחכמים מתנגדים לכך. ייתכן שהמנחה הנזכרת היא המנחה של יום הערבה, והמנהג שלא לעבוד מהמנחה ולמעלה (ערב שמיני עצרת) נחשבה בעיני חכמים למנהג טוב. לפי פירוש זה המנהג, שהיה הקיים בימי האמוראים, מעיד על ייחודו של היום. ברם, בעל אהבת ציון וירושלים למקום מביא סדרת ראשונים המפרשים שהכוונה לערב שבת. חכמים דוחים את המנהג שלא לעבוד בערב שבת, אבל מסכימים למנהג שלא לעבוד מהמנחה ולמעלה{fn 48: אהבת ציון וירושלים, פסחים, עמ' 56.}, ואכן יש מקורות נוספים שבהם ברור שערובתא היא ערב שבת{fn 49: למשל ירו', תרומות פ\"ח ה\"י, מו ע\"ב ומקבילות רבות.}. ניכרים דברי אמת, ומן הסתם אין למקור זה קשר לענייננו. עוד נזכרת הערובתא פעמים מספר בסוגיה אחרת בירושלמי: \"רבי יוחנן אמר לרבי חייה בר בא בבלייא תרין מילין סלקון בידיכון מפשיטותה דתעניתא וערובתא דיומא שביעייא... רבי סימון מפקד לאילין דמחשבין יהבון דעתכון דלא תעבדון לא תקיעתה בשבתא ולא ערבתא בשבתא ואין אדחקתון עבדון תקיעתה ולא תעבדון ערבתא\" (פ\"ד ה\"א, נד ע\"ב) – רבי יוחנן אמר לרבי חייה בר אבא: בבלי!{fn 50: רבי חייא עלה מבבל לארץ ישראל ולכן הוא מכונה \"בבלי\".} שני דברים עלו על ידכם (מבבל): השתחוויה בתענית וערבה של יום השביעי... רבי סימון הורה לאלו שמחשבים (את עיבור השנים) תנו דעתכם שלא תעשו לא את ראש השנה בשבת ולא את יום ערבה בשבת, ואם אתם נדחקים – עשו בשבת את ראש השנה ולא את יום הערבה). החכם מפקפק בהיתר לתקוע בשופר בראש השנה שחל בשבת וליטול ערבה ביום אחרון של סוכות שחל בשבת, ולכן מעדיף לתכנן את לוח השנים כך שהדבר לא יקרה. בשעת הכרח הוא מעדיף לקבוע את ראש השנה בשבת אך לא את שביעי של סוכות. נראה, אפוא, שהיום האחרון של סוכות אכן זכה לשם מיוחד המלמד על ייחודו. רבי סימון מפקפק אם לפי ההלכה יש לקיים את מנהג ערבה בשבת, מכל מקום מנהג ערבה מוכר. אשר לרישא, את דברי רבי יוחנן צריך להבין שלדעתו מנהג ערבה הוא מיסוד \"נביאים ראשונים\", והוא עלה, אפוא, מבבל בימי שיבת ציון. ניתן היה לפרש שרבי יוחנן מדבר רק על המנהג בזמן המקדש, אם כי לשון הקטע, הדמיון למנהגי תענית וההמשך מלמדים כי גם הוא מדבר על מנהג הקיים בימיו.",
+   "en": "The day of the willow branch is called *aruvta* in the Yerushalmi. Thus it is spoken of women who were accustomed not to work on special occasions, and one of them is: \"the day of *aruvta*—it is not a custom; from *minḥah* and onward, it is a custom\" (Pesaḥim 4:1, 30d). One can explain that the women were accustomed not to work on the day of the willow branch, and the sages object to this. It is possible that the *minḥah* mentioned is the *minḥah* [afternoon] of the day of the willow branch, and the custom not to work from *minḥah* and onward (the eve of Shemini Atzeret) was considered a good custom in the eyes of the sages. According to this explanation, the custom, which existed in the days of the Amoraim, attests to the uniqueness of the day. However, the author of *Ahavat Tzion vi-Yerushalayim* [Love of Zion and Jerusalem] ad loc. cites a series of Rishonim who explain that the reference is to the eve of the Sabbath. The sages reject the custom not to work on the eve of the Sabbath, but agree to the custom not to work from *minḥah* and onward,{fn 48: *Ahavat Tzion vi-Yerushalayim*, Pesaḥim, p. 56.} and indeed there are additional sources in which it is clear that *aruvta* is the eve of the Sabbath.{fn 49: For example, Yerushalmi Terumot 8:10, 46b, and many parallels.} Words of truth are recognizable, and presumably this source has no connection to our subject. *Aruvta* is mentioned several more times in another sugya in the Yerushalmi: \"R. Yoḥanan said to R. Ḥiyya bar Ba: Babylonian! Two things came up in your hands: the prostration of the fast day and the *aruvta* of the seventh day... R. Simon commanded those who calculate: Pay attention that you do not make either the sounding [of the shofar] on the Sabbath or the *aravta* on the Sabbath, and if you are pressed, make the sounding on the Sabbath and do not make the *aravta*\" (4:1, 54b)—R. Yoḥanan said to R. Ḥiyya bar Abba: Babylonian!{fn 50: R. Ḥiyya ascended from Babylonia to Eretz Yisrael and therefore he is called \"Babylonian.\"} Two things came up by your hands (from Babylonia): prostration on a fast day and the willow branch of the seventh day... R. Simon instructed those who calculate (the intercalation of the years): Pay attention that you do not make either Rosh Hashanah on the Sabbath or the day of the willow branch on the Sabbath, and if you are pressed—make Rosh Hashanah on the Sabbath and not the day of the willow branch). The sage doubts the permission to sound the shofar on Rosh Hashanah that falls on the Sabbath and to take the willow branch on the last day of Sukkot that falls on the Sabbath, and therefore prefers to plan the calendar of years so that this will not happen. In a time of necessity, he prefers to fix Rosh Hashanah on the Sabbath, but not the seventh day of Sukkot. It appears, therefore, that the last day of Sukkot indeed merited a special name that teaches of its uniqueness. R. Simon doubts whether according to the halakhah one should fulfill the custom of the willow branch on the Sabbath; in any case, the custom of the willow branch is known. As for the first clause, the words of R. Yoḥanan must be understood as meaning that in his opinion the custom of the willow branch was established by the \"former prophets,\" and it ascended, therefore, from Babylonia in the days of the Return to Zion. One could have explained that R. Yoḥanan speaks only of the custom during the time of the Temple, although the phrasing of the passage, the similarity to the customs of a fast day, and the continuation teach that he too speaks of a custom existing in his days.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:16",
+   "he": "אגב אנו שומעים שהעיבור נקבע לא רק על ידי שיקולים ציבוריים שבית הדין אחראי עליהם אלא גם בעזרת ייעוץ מתמטי, ודנו בכך במבוא לראש השנה.",
+   "en": "Incidentally, we hear that intercalation was determined not only by public considerations for which the beit din was responsible, but also with the help of mathematical consultation, and we discussed this in the introduction to Rosh Hashanah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:17",
+   "he": "מעתה אנו צריכים להיזקק למונח \"הושענא\" (הושענה) או \"יום הושענא\" (הושענה){fn 51: הכינוי \"הושענא\" ליום האחרון של נטילת ערבה מופיע רק במקורות אמוראיים ארץ-ישראליים (ויקרא רבה שיצוטט להלן). המינוח \"הושענה רבה\" מופיע לראשונה במדרש תהלים המאוחר (יז ה, עמ' 129-128). מדרש תהלים הוא משלהי התקופה הביזנטית ומתאר (לראשונה) את מנהג ההקפות המוכר מספרות הגאונים (להלן).}. היום האחרון של החג מכונה בארץ ישראל \"יום הושענא\", והוא היום המיוחד של ערבה. סיפור ארוך במדרש ויקרא רבה מספר על פלוני שהגיע ביום הושענא לבית הכנסת ולקח עמו מהאתרוגים שהתינוקות שומטים, כפי שנרמז גם במשנה: \"מיד התינוקות שֹמטים את לולביהם ואוכלים [את] אתרוגיהם\" (פ\"ד מ\"ז). אתרוגים אלו נחשבו לסגולה, הם שימשו לרפואה והעשירו את בעליהם (ויקרא רבה, לז כ, עמ' תתנו-תתס). יום הושענא נזכר, כאמור, גם במדרש תהלים שציטטנו לעיל (יז ה, עמ' 129-128), שם ברור כי נהגו במנהג הקפות כל ימי הסוכות, וביום הושענא שבע הקפות. זאת ועוד, יום הושענא מצטייר כמין פסגה, היום החשוב בסוכות, חלק משרשרת ימי הכפרה המתחילה בראש השנה, עוברת דרך יום כיפור ומסתיימת ביום הושענא.",
+   "en": "From here on we must have recourse to the term *hoshana* or \"the day of *hoshana*.\"{fn 51: The designation *hoshana* for the last day of taking the willow branch appears only in Eretz Yisrael Amoraic sources (Vayikra Rabbah, which will be quoted below). The terminology *Hoshana Rabbah* appears for the first time in the late Midrash Tehillim (17:5, pp. 128–129). Midrash Tehillim is from the end of the Byzantine period and describes (for the first time) the custom of the circuits (*hakafot*) known from Geonic literature (below).} The last day of the Festival is called \"the day of *hoshana*\" in Eretz Yisrael, and it is the special day of the willow branch. A long story in Midrash Vayikra Rabbah tells of a certain person who came on the day of *hoshana* to the synagogue and took with him some of the *etrogim* [citrons] that the children drop, as is also hinted at in the Mishnah: \"Immediately the children drop their *lulavim* and eat their *etrogim*\" (4:7). These *etrogim* were considered an auspicious charm (*segulah*); they served for healing and enriched their owners (Vayikra Rabbah, 37:20 ⚠1, pp. 856–860). The day of *hoshana* is mentioned, as stated, also in Midrash Tehillim which we quoted above (17:5, pp. 128–129); there it is clear that they practiced the custom of circuits all the days of Sukkot, and on the day of *hoshana* seven circuits. Moreover, the day of *hoshana* is depicted as a kind of peak, the most important day of Sukkot, part of the chain of days of atonement that begins on Rosh Hashanah, passes through Yom Kippur, and ends on the day of *hoshana*.",
+   "notes": {
+    "1": {
+     "he": "לז כ",
+     "note": "Vayikra Rabbah 37 has only 4 sections; the story is in 37:2 (Margulies ed., pp. 856–860). 'כ' is a typo for 'ב'."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:18",
+   "he": "המונח \"הושענא\" נזכר גם בתלמוד הבבלי, אלא ששם הוא כינוי כללי לארבעת המינים. כך, למשל, התלמוד דן בהושענא שנגנבה, והאם היא כשרה לארבעה מינים. לכאורה יש להתיר אותה משום שחל בה שינוי; השינוי הוא האגד, מכאן שהושענא היא אגד ארבעת המינים (ל ע\"ב). כמו כן, רבה נותן הוראות לאלו המגדלים הושענא של בית ראש הגולה. לגדל משמעו לקלוע, ולפי הסוגיה שם הם אוגדים את ארבעת המינים, או נכון יותר את שלושת המינים (לז ע\"א); אסור לרוץ או לקפוץ עם הושענא כדי שלא ינשרו עלים ותהיה חציצה (לז ע\"ב), או להחזיק את ההושענא בבגד (לז ע\"א), וכן יוצא מסוגיות נוספות{fn 52: בבלי, לג ע\"ב; מו ע\"ב, והערות נוספות שם, לז ע\"א.}, ובכולן ההושענא היא אגד ארבעת המינים. מכל מקום, סוגיית הבבלי מסכמת ש\"הושענא\" היא כינוי לערבות ולכל האגד כאחד.",
+   "en": "The term *hoshana* is also mentioned in the Babylonian Talmud, except that there it is a general designation for the four species. Thus, for example, the Talmud discusses a *hoshana* that was stolen, and whether it is valid for the four species. Ostensibly one should permit it because a change has occurred in it; the change is the binding (*eged*), from which it follows that *hoshana* is the bundle of the four species (30b). Similarly, Rabbah gives instructions to those who plait (*megaddelim*) the *hoshana* of the house of the Exilarch. *Legaddel* means to braid, and according to the sugya there they bind the four species, or more accurately the three species (37a); it is forbidden to run or jump with the *hoshana* so that leaves will not fall off and create an interposition (37b) ⚠1, or to hold the *hoshana* with a garment (37a), and so it emerges from additional sugyot,{fn 52: Bavli, 33b; 46b, and additional notes there, 37a.} and in all of them the *hoshana* is the bundle of the four species. In any case, the sugya of the Bavli summarizes that *hoshana* is a designation for the willow branches and for the entire bundle together.",
+   "notes": {
+    "1": {
+     "he": "(לז ע\"ב)",
+     "note": "In Bavli Sukkah 37a–b, the discussion about leaves falling and creating an interposition is not about running or jumping, which does not appear there."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:19",
+   "he": "ההושענא מופיעה בברית החדשה במשמעות דומה. שם מסופר כיצד קיבל ההמון את פני ישו העולה לעיר לפני פסח: \"כשמוע ההמון הרב אשר באו לחוג את החג כי יבוא ישוע לירושלים. ויקחו בידם כפות תמרים ויצאו לקראתו ויריעו לאמור הושע נא ברוך הבא בשם ה' אלוהי ישראל\"{fn 53: יוחנן יב 13.}. אם כן, \"הושע נא\" היא קריאה בשעת תהלוכה עם ענפים. במשנתנו, מקיפי המזבח משמיעים קריאה דומה בשעת מעמד הערבה: \"אני והוא והושיעה נא\" (להלן, פ\"ד מ\"ה). נראה, אפוא, שבבבל כונתה הערכה של ארבעת המינים \"הושענא\". ייתכן שהדבר מעיד על כך שחכמי בבל הניחו שהקפת המזבח הייתה עם ארבעה מינים, זאת אף שבתלמוד עצמו יש מחלוקת האם הקיפו את המזבח בלולב או בערבה. זאת ועוד; את המונח \"הושענא\" לא חכמים טבעו, אדרבה, בתלמוד הבבלי יש דיון מה משמעותו המדויקת של המונח. מי שטבע את המונח הוא הציבור, שכך הבין או זכר את המסורת. לעומת זאת, בארץ ישראל התייחד המונח \"הושענא\" ליום האחרון. אם כן, זו מסורת אחרת. חילוף המסורות מלמד אולי שאין זו מסורת עתיקה אלא פרשנות שונה של כל תלמוד לחוד.",
+   "en": "The *hoshana* appears in the New Testament with a similar meaning. There it is told how the crowd welcomed Jesus ascending to the city before Pesaḥ: \"When the great crowd that had come to celebrate the festival heard that Jesus was coming to Jerusalem, they took branches of palm trees in their hands and went out to meet him, and cried out, saying: *Hosha na*, blessed is he who comes in the name of the Lord, the God of Israel.\"{fn 53: John 12:13.} If so, *hosha na* is a cry during a procession with branches. In our Mishnah, those who circle the altar utter a similar cry during the ceremony of the willow branch: \"I and He, *hoshi'ah na* [save, we pray]\" (below, 4:5). It appears, therefore, that in Babylonia the set of the four species was called *hoshana*. It is possible that this attests that the sages of Babylonia assumed that the circling of the altar was with the four species, even though in the Talmud itself there is a dispute as to whether they circled the altar with a *lulav* or with a willow branch. Furthermore, it was not the sages who coined the term *hoshana*; on the contrary, in the Babylonian Talmud there is a discussion as to what the precise meaning of the term is. The one who coined the term was the public, who thus understood or remembered the tradition. By contrast, in Eretz Yisrael the term *hoshana* was reserved specifically for the last day. If so, this is a different tradition. The divergence of traditions perhaps teaches that this is not an ancient tradition, but rather a different interpretation of each Talmud separately.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:20",
+   "he": "בספרות הפייטנית פיוטי ההושענא תופסים מקום חשוב, והם מוכרים עד היום בסידור התפילה כמרכיב בתפילות החג. ניצולו של חומר זה לדיוננו בעייתי, משום שלא תמיד ברור האם הפייטנים מדברים על זמנם או מפייטים לזכר המצוות שנעשו בעבר במקדש. נסתפק בכך שבחלק מהפיוטים אין זכר ליום הושענא כיום מיוחד. כזה, למשל, הוא הפיוט \"וארץ אשר...\" לרבי פנחס. הפיוט מזכיר את ראש השנה, יום כיפור, סוכות ושמיני עצרת, ואינו מזכיר, ולו ברמז, את היום המיוחד של הושענא{fn 54: זולאי, פיוטים, עמ' 100.}. אך ספק רב אם היעדר האזכור למועד זה מלמד דבר.",
+   "en": "In liturgical poetry (*piyyut* literature), the *hoshana* poems occupy an important place, and they are known to this day in the prayer book as a component in the prayers of the Festival. Utilizing this material for our discussion is problematic, because it is not always clear whether the liturgical poets (*paytanim*) are speaking of their own time or composing poetry in memory of the mitzvot that were performed in the past in the Temple. We will suffice with the fact that in some of the *piyyutim* there is no mention of the day of *hoshana* as a special day. Such, for example, is the *piyyut* \"Ve-Eretz Asher...\" by R. Pinḥas. The *piyyut* mentions Rosh Hashanah, Yom Kippur, Sukkot, and Shemini Atzeret, and does not mention, even by a hint, the special day of *hoshana*.{fn 54: Zulay, *Piyyutim* [Liturgical Poems], p. 100.} Yet it is very doubtful whether the absence of a mention of this occasion teaches anything.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:21",
+   "he": "מאוחר יותר, בתקופת הגאונים בארץ ישראל, יום הושענא מקבל משמעות מיוחדת. ביום זה נאספו בני הציבור היהודי על הר הזיתים במעמד הנראה כמו עלייה לרגל. כאן נערכו מעמדות ציבור, תפילות ציבוריות והחרמות בענייני ציבור, ועל כך מצויה ספרות רבה{fn 55: מבין שלל חיבורים העוסקים בפרשה נזכיר את גיל, ארץ ישראל, עמ' 516-499.}. מתקופה זו בידינו גם פיוטים מיוחדים ליום ההושענא. עם זאת, המונח \"הושענה רבה\" ותפיסת היום כציר מרכזי בתהליך הכפרה מאוחרים יותר; תפיסה זו מתגבשת רק בתורת הסוד של ימי הביניים.",
+   "en": "Later, during the Geonic period in Eretz Yisrael, the Day of Hoshana acquires special significance. On this day, members of the Jewish public gathered on the Mount of Olives in a ceremony resembling a pilgrimage. Public ceremonies, public prayers, and excommunications regarding public matters were held here, on which there is an extensive literature.{fn 55: Among the multitude of works dealing with this episode, we will mention Gil, *Eretz Yisrael*, pp. 499–516.} From this period we also possess special liturgical poems (*piyyutim*) for the Day of Hoshana. Nevertheless, the term \"Hoshana Rabbah\" and the conception of the day as a central axis in the process of atonement are later; this conception crystallizes only in the esoteric lore [Kabbalah] of the Middle Ages.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 12:22",
+   "he": "ניתן, אפוא, לסכם ולומר שלפנינו עדויות מספיקות לשחזורו של תהליך היסטורי חשוב ומעניין שיש לו השלכות על אופי ההתמודדות של הציבור היהודי עם חורבן המקדש. בימי המקדש נחגג מנהג ערבה במקדש ברוב עם. הוא לא הועבר מהמקדש לרחבי המדינה, זאת אף שנתפס כמצווה. בתקופת התנאים איננו שומעים על ניסיון לחדש אותו בבית הכנסת. אחת התוצאות של החלטה זו היא מיעוט המידע על מה שהיה במקדש, וכך עומעמה המסורת על דרכי ביצועה של המצווה. ברם, בימי האמוראים היא שבה ועולה מחדש. מבחינה פורמלית היו כל הטיעונים צריכים להוביל לכך שבארץ ישראל יחגגו אותו גם בשבת. אבל בפועל פקפקו בכך, ובעיקר ניסו לעקוף את הצורך להחליט בנושא. בבבל לא נהגו, כמובן, במנהג ערבה בשביעי של סוכות שחל בשבת. הידיעות על מנהג ערבה בימי החול בחול המועד בבבל עמומות. מהמקורות עולה שקיימו מעמד כלשהו של \"ערבה\", אך לא ברור כיצד (בזקיפה או בהקפה, בארבעה מינים או בערבה לחוד). נראה שלא היה מנהג קבוע, אך בשביעי של סוכות חבטו ערבות דווקא. בארץ ישראל העדויות ברורות יותר, אך עיקרן מסוף ימי האמוראים (רבי יונה). בסוף תקופת האמוראים, או אפילו אחריה, נקבע המונח \"יום הושענא\" שבו חבטו ערבות, אולי גם בשבת. בתקופה הבתר תלמודית הלכה וגדלה חשיבותו של היום כיום התכנסות לאומי, וכחלק מציר מיוחד של ימי הכפרה. בתלמוד הירושלמי אין עדות לנוהג הערבה בימי חול המועד אלא ביום ערבה (יום הושענא) בלבד. על נוהג הקפות בלולב אנו שומעים רק במדרשים בתר אמוראיים, אם כי לא ברור למה התכוונו בתלמודים כשדיברו על \"ערבה\" בימי חול המועד של סוכות. ביום אחרון של סוכות התכוונו גם, או רק, לחביטת ערבה. אבל לא שמענו על חביטת ערבה אלא ביום אחרון, ולא שמענו כיצד ביצעו את מנהג הערבה בימי חול המועד. הדעת נותנת שמנהג ערבה התבצע בערבה ולא בלולב (האגד של ארבעת המינים), אבל המדרש המזכיר לראשונה את ההקפות בימי חול המועד אומר שהדבר נעשה עם לולב.",
+   "en": "One may therefore summarize and say that before us is sufficient evidence to reconstruct an important and interesting historical process that has implications for the nature of how the Jewish public coped with the destruction of the Temple. In Temple times, the custom of the willow (*aravah*) was celebrated in the Temple with a multitude of people. It was not transferred from the Temple throughout the country, even though it was perceived as a mitzvah. In the Tannaitic period, we do not hear of an attempt to renew it in the synagogue. One of the results of this decision is the scarcity of information about what took place in the Temple, and thus the tradition regarding the ways of performing the mitzvah became blurred. However, in the days of the Amoraim it re-emerges anew. From a formal standpoint, all the arguments should have led to its being celebrated in Eretz Yisrael even on the Sabbath. In practice, however, they doubted this, and primarily tried to circumvent the need to decide on the matter. In Babylonia they did not, of course, practice the custom of the willow on the seventh day of Sukkot that fell on the Sabbath. The information regarding the custom of the willow on the weekdays of Ḥol ha-Mo'ed in Babylonia is vague. From the sources it emerges that they held some sort of ceremony of \"willow,\" but it is not clear how (by setting it upright or by circling, with the four species or with the willow alone). It seems that there was no fixed custom, yet on the seventh day of Sukkot they specifically beat willows. In Eretz Yisrael the testimonies are clearer, though most of them are from the end of the Amoraic period (R. Yonah). At the end of the Amoraic period, or even after it, the term \"Day of Hoshana\" was established, on which they beat willows, perhaps even on the Sabbath. In the post-Talmudic period, the importance of the day grew steadily as a day of national gathering, and as part of a special axis of the days of atonement. In the Yerushalmi there is no evidence of the practice of the willow during the days of Ḥol ha-Mo'ed, but only on the Day of the Willow (the Day of Hoshana). Of the practice of circling (*hakkafot*) with the lulav we hear only in post-Amoraic midrashim, although it is not clear what they meant in the Talmuds when they spoke of \"willow\" during the days of Ḥol ha-Mo'ed of Sukkot. On the last day of Sukkot they meant also, or only, the beating of the willow. Yet we have not heard of beating the willow except on the last day, and we have not heard how they performed the custom of the willow during the days of Ḥol ha-Mo'ed. It stands to reason that the custom of the willow was performed with a willow and not with a lulav (the bundle of the four species), but the midrash that first mentions the circlings during the days of Ḥol ha-Mo'ed says that the matter was done with a lulav.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 13:1",
+   "he": "**פירושי המסכת**",
+   "en": "**Commentaries on the Tractate**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 13:2",
+   "he": "התלמוד הבבלי – מסכת שלמה בתלמוד מוקדשת למשנתנו, אך משניות אחדות במסכת סוכה לא התפרשו במקומן. כלומר, סוגיות התלמוד הבבלי על המשנה מתעלמות מהאמור במשנה ואינן מפרשות אותה. עד כאן אין בכך קושי, שכן לעתים קרובות אין בגמרא פירושים לחלקי משניות. המוזר הוא שסוגיות מפורטות המפרשות משניות אלו מופיעות במקומות אחרים, והסוגיות אינן נמצאות במקומן הטבעי. כך, למשל, המשנה בפרק ב משנה ג עוסקת בבניית סוכה על אילנות, והיא מתפרשת ונדונה בבבלי במסכת שבת (קנד ע\"ב). המשנה העוסקת במי שיושב בסוכה ושולחנו בתוך הבית (פ\"ב מ\"ז) נדונה ארוכות בראשית המסכת (ב ע\"ב - ג ע\"א), ודוגמאות נוספות. נראה כאילו הייתה לפני האמוראים מסכת סוכה אחרת שבה נדונו משניות אלו במקומן, סוגיות שלמות ממנה הועברו למקומות אחרים ובידינו נותרה עריכה אחרת, חלקית או שונה. במסגרת זו איננו עוסקים בתלמוד הבבלי למסכת, ונסתפק בהערה זו.",
+   "en": "The Babylonian Talmud – An entire tractate in the Talmud is dedicated to our Mishnah, yet several mishnayot in Tractate Sukkah were not explained in their place. That is to say, the sugyot of the Babylonian Talmud on the Mishnah ignore what is stated in the Mishnah and do not explain it. Thus far there is no difficulty in this, for oftentimes there are no explanations in the Gemara for parts of mishnayot. What is strange is that detailed sugyot explaining these mishnayot appear in other places, and the sugyot are not found in their natural place. Thus, for example, the Mishnah in 2:3 deals with building a sukkah on trees, and it is explained and discussed in the Bavli in Tractate Shabbat (154b). The Mishnah dealing with one who sits in the sukkah while his table is inside the house (2:7) is discussed at length at the beginning of the tractate (2b–3a), along with further examples. It seems as though the Amoraim had before them another Tractate Sukkah in which these mishnayot were discussed in their place; entire sugyot from it were transferred to other places, and what remained in our hands is a different, partial, or altered redaction. Within this framework we do not deal with the Babylonian Talmud on the tractate, and we will suffice with this remark.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 13:3",
+   "he": "תלמוד ירושלמי – כרגיל הירושלמי מקדיש מסכת למשנתנו, ובה דיונים ופירושים כרגיל.",
+   "en": "The Jerusalem Talmud – As usual, the Yerushalmi dedicates a tractate to our Mishnah, containing discussions and explanations as usual.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 13:4",
+   "he": "פירושים מודרניים – בנוסף לפירושים הרגילים השתמשנו בעבודת הדוקטור של מנחם צבי פוקס{fn 56: פוקס, סוכה.}; יש בה מהדורה מבוקרת ודיונים בנוסח המשנה, החורגים לעתים גם לעבר שאלות פרשניות הקשורות לנוסח. בחיבור אוצר בלום של דיונים בנוסח המשנה ובבעיות של פילולוגיה נמוכה וגבוהה. הפירוש היה נגד עינינו, ומקצת שבמקצת הבאנו. במסגרת זו התמקדנו רק בחילופים שיש להם משמעות מבחינת התוכן או שיש להם השלכות על הרקע ההלכתי או החברתי של הדיון, ואידך זיל גמור.",
+   "en": "Modern Commentaries – In addition to the standard commentaries, we made use of the doctoral dissertation of Menaḥem Ẓevi Fox;{fn 56: Fox, *Sukkah*.} it contains a critical edition and discussions of the text of the Mishnah, which at times also extend toward exegetical questions connected to the text. The work contains a treasure trove of discussions on the text of the Mishnah and on problems of lower and higher philology. The commentary was before our eyes, and we brought a small fraction of it. Within this framework we focused only on variants that have significance in terms of content or that have implications for the halakhic or social background of the discussion; as for the rest, go and complete it [Shabbat 31a].",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 14:1",
+   "he": "**מבנה המסכת**",
+   "en": "**Structure of the Tractate**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 14:2",
+   "he": "מסכת סוכה סודרת את הלכות חג הסוכות. במסכת סוכה שני גושים עיקריים. פרקים א-ג, שהם פרקי הלכה רגילים, ופרקים ד-ה, שלהם אופי שונה. המסכת פותחת בדיני הסוכה ופרטי החובות הכרוכות בהקמתה (פרקים א-ב). לאחר מכן היא מציגה את הלכות ארבעת המינים, כל אחד לגופו (פרק ג): לולב, ערבה, הדס ואתרוג. ממשנה ח בפרק ג היא דנה בהלכות ארבעת המינים כמצווה אחת. כאן המונח \"לולב\" אינו מתייחס למין הלולב, אלא לכל ארבעת המינים. שני הפרקים האחרונים הם חטיבה כשלעצמם. כאן המשנה מספרת את ההלכות והנוהגים של חג הסוכות במקדש, מצוות לולב, ניסוך המים, בית השואבה ופרטים נוספים. פרקים אלו מצטרפים לפרקים המתארים את עבודת המקדש, כפי שהייתה בזמנו. כולם פרקי הווי שמשולבת בהם מעט הלכה, כמו במסכתות יומא ושקלים. הפרקים הללו בולטים בכך שהם סיפור טהור, כמעט ללא תוספות הלכתיות.",
+   "en": "Tractate Sukkah arranges the laws of the festival of Sukkot. In Tractate Sukkah there are two main blocks: Chapters 1–3, which are regular halakhic chapters, and Chapters 4–5, which have a different character. The tractate opens with the laws of the sukkah and the details of the obligations involved in erecting it (Chapters 1–2). Afterward, it presents the laws of the four species, each one on its own (Chapter 3): lulav, willow (*aravah*), myrtle (*hadas*), and citron (*etrog*). From Mishnah 8 in Chapter 3, it discusses the laws of the four species as a single mitzvah. Here the term \"lulav\" does not refer to the species of the lulav, but to all four species. The last two chapters are a unit unto themselves. Here the Mishnah recounts the laws and practices of the festival of Sukkot in the Temple: the mitzvah of lulav, the water libation, the Beit ha-Sho'evah [Place of the Water-Drawing], and additional details. These chapters join the chapters that describe the Temple service as it was in its time. All of them are chapters of life and custom (*havai*) into which a small amount of halakhah is integrated, as in Tractates Yoma and Shekalim. These chapters stand out in that they are pure narrative, almost without halakhic additions.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 14:3",
+   "he": "המילה \"לולב\" (במשמעות של ארבעת המינים) מחברת בין שני החלקים. בכך מסתיים החלק הראשון, ובכך פותח החלק השני. לחטיבה השנייה (פרקים ד-ה) חוט שוזר נוסף. הם פותחים בכלל מספרי: \"לולב וערבה ששה ושבע [ההלל] והשמחה שמונה סוכה וניסוך המים שבעה והחליל חמשה וששה\", ולאחר מכן מפרטים כל אחד ואחד מהמשפטים הללו עד פ\"ה מ\"ד. בהמשך מובאים עוד אחדים מפרטי המקדש שגם להם אופי מספרי: כמה תקיעות היו במקדש, כמה פרים, \"בשלושה פרקים...\", ובסוף קטע קטן נוסף (משנה ח) שהוא המשך של המשנה הקודמת, ללא אופי מספרי. כאמור מצויים במשנה פרקי נוסטלגיה נוספים, ואף פרקים שעריכתם מספרית, אך כאן מצינו תופעה חריגה של שילוב בין השניים.",
+   "en": "The word \"lulav\" (in the sense of the four species) connects the two parts. With it the first part concludes, and with it the second part opens. The second unit (Chapters 4–5) has an additional unifying thread. They open with a numerical rule: \"The lulav and the willow are six and seven; [the Hallel] and the rejoicing are eight; the sukkah and the water libation are seven; and the flute is five and six\" [Sukkah 4:1], and afterward they detail each and every one of these clauses up to 5:4. Subsequently, several more details of the Temple are brought which also have a numerical character: how many blasts were sounded in the Temple, how many bulls, \"At three times...\", and at the end an additional small section (Mishnah 8) which is a continuation of the previous mishnah, without a numerical character. As stated, additional chapters of nostalgia are found in the Mishnah, as well as chapters whose redaction is numerical, but here we find an unusual phenomenon of a combination between the two.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 14:4",
+   "he": "סדר המצוות הוא לפי מניין הימים שהם נוהגים בהם (שמונה, שבעה, שישה וכו'), אלא שהעורך הקדים את הלולב כדי לפתוח במה שסיים הפרק הקודם (החטיבה הקודמת). זאת ועוד, אין בפרק ד פירוט של \"מצוות סוכה כיצד\" כמו ביתר המצוות, משום שזו נדונה לעיל בפרק א, ואולי גם משום שאינה ייחודית למקדש. הווה אומר, העורך לא הסתפק בליקוט המסורות ובהבאת חטיבה ב במלואה, אלא נכנס לתוכן המסורות ושינה מעט כדי שהעריכה שלו תהיה \"חלקה\".",
+   "en": "The order of the mitzvot is according to the count of the days on which they are practiced (eight, seven, six, etc.), except that the redactor placed the lulav first in order to open with that with which the previous chapter (the previous unit) concluded. Furthermore, in Chapter 4 there is no detailing of \"How is the mitzvah of sukkah [performed]?\" as with the rest of the mitzvot, because this was discussed above in Chapter 1, and perhaps also because it is not unique to the Temple. That is to say, the redactor did not suffice with collecting the traditions and bringing Unit B in its entirety, but entered into the content of the traditions and altered them slightly so that his redaction would be \"smooth.\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 14:5",
+   "he": "ברור ששתי החטיבות לא יצאו מתחת יד עורך אחד. משנה א בפרק ד פותחת בהבאת לולב להר הבית, ואותה הלכה מצויה בפרק הקודם (פ\"ג מי\"ג) ועוסקת בהבאת הלולב לבית הכנסת. אין כאן סתירה, אך יש כפילות{fn 57: על כך עמד כבר אפשטיין, מבואות, עמ' 38.}. אפשטיין מדקדק וטוען שפרק ד ופרק ה יצאו מידי עורכים שונים{fn 58: שם, עמ' 39-38.}. חוקר זה, ש\"כל רז לא אניס ליה\"{fn 59: השוו בבלי, חולין נט ע\"א.}, אולי מיצה כאן את מידותיו יתר על המידה{fn 60: ראו פירושנו לפ\"ה מ\"ד הנראית כסותרת מעט את פ\"ד מ\"ה, אך אין זו סתירה אלא הבדלי הדגשה. גם פ\"ה מ\"ה אינה סותרת את משנה ד שבאותו פרק. פרק ה אינו פותח בפתיחה הרגילה, \"חליל חמישה וששה כיצד\", אלא בפתיחה חלקית, אך שוב אין זו עריכה שונה ממש אלא גיוון קל.}, ואכן להערכתנו מדובר ככל הנראה בעריכות שונות לאותם נושאים. מצד שני ברור שמשנה ט בפרק ד מתארת את הבאת המים לניסוך המים, ומשנה ד בפרק ה את השלב הקודם. העורך טרח ומנע כפילות בין המשניות{fn 61: כך הוא שמר על המבנה המספרי המדויק, על חשבון התיאור הכרונולוגי הסדיר.}. הווה אומר, העורך האחרון היה קפדן ולא נמנע מלשנות בגוף המסורות שאסף, וכבר עמדנו על כך.",
+   "en": "It is clear that the two units did not come from the hand of a single redactor. Mishnah 1 in Chapter 4 opens with bringing the lulav to the Temple Mount,⚠1 and the same halakhah is found in the previous chapter (3:13) and deals with bringing the lulav to the synagogue. There is no contradiction here, but there is a duplication.{fn 57: Epstein, *Mevo'ot* [Introductions to Tannaitic Literature], p. 38, already noted this.} Epstein examines closely and argues that Chapter 4 and Chapter 5 came from the hands of different redactors.{fn 58: Ibid., pp. 38–39.} This scholar, from whom \"no secret hides,\"{fn 59: Compare Bavli, Ḥullin 59a [and Dan 4:6].} perhaps applied his methods here to excess,{fn 60: See our commentary on 5:4, which appears to slightly contradict 4:5,⚠2 yet this is not a contradiction but differences of emphasis. Likewise, 5:5 does not contradict Mishnah 4 of the same chapter. Chapter 5 does not open with the usual opening, \"How is the flute five and six?\", but with a partial opening, yet again this is not a truly different redaction, but a slight variation.} and indeed, in our assessment, these are in all likelihood different redactions of the same subjects. On the other hand, it is clear that Mishnah 9 in Chapter 4 describes the bringing of the water for the water libation, and Mishnah 4 in Chapter 5 describes the preceding stage.⚠3 The redactor took pains and prevented duplication between the mishnayot.{fn 61: Thus he preserved the precise numerical structure, at the expense of the regular chronological description.} That is to say, the final redactor was meticulous and did not refrain from making changes in the body of the traditions that he collected, as we have already noted.",
+   "notes": {
+    "1": {
+     "he": "משנה א בפרק ד פותחת בהבאת לולב להר הבית",
+     "note": "In the standard numbering of Mishnah Sukkah, bringing the lulav on the Sabbath to the Temple Mount is in 4:2 (or 4:3–4), while 4:1 is the numerical list quoted in the previous segment."
+    },
+    "2": {
+     "he": "פ\"ד מ\"ה",
+     "note": "5:4 deals with the celebrations of Beit ha-Sho'evah and the water libation; the parallel in Chapter 4 is 4:9–10 (4:5 deals with the willow)."
+    },
+    "3": {
+     "he": "ומשנה ד בפרק ה את השלב הקודם",
+     "note": "Sukkah 5:4 describes the night of Beit ha-Sho'evah and the procession at dawn going out to the Shiloah (or up to the eastern gate), which precedes the filling and libation of the water in 4:9–10."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:1",
+   "he": "**עדי הנוסח**",
+   "en": "**The Textual Witnesses**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:2",
+   "he": "זכינו בכך שלמסכת סוכה מהדורה מדעית וביקורתית שעליה שקד פוקס. המהדורה הוגשה כעבודת דוקטור לאוניברסיטה העברית, ויחד עם כל לומדי התלמוד אנו ממתינים לפרסומה בדפוס. במהדורה חילופי נוסח שיטתיים בעזרת עדי הנוסח, הכוללים ציטוטי ראשונים, כתבי יד, קטעי גניזה וכו'. המחבר הוסיף דיון מלומד בפרטים רבים. אנו ממעטים לעסוק בדיונים לשוניים אלא אם כן יש להם משמעות להבנת המשנה עצמה. מכל מקום, הרוצה להרחיב בתחום זה ימצא במהדורה זו אוצר בלום. השתמשנו במהדורה זו להערות טקסטואליות. להלן רשימת כתבי היד לפי מהדורת פוקס:",
+   "en": "We are fortunate that Tractate Sukkah has a scientific and critical edition on which Fox labored. The edition was submitted as a doctoral dissertation to the Hebrew University, and together with all students of the Talmud we await its publication in print. The edition contains systematic variant readings with the aid of the textual witnesses, which include citations of the Rishonim, manuscripts, Genizah fragments, etc. The author added a learned discussion on many details. We seldom engage in linguistic discussions unless they have significance for understanding the Mishnah itself. In any event, anyone wishing to expand in this area will find a treasure trove in this edition. We used this edition for textual notes. Below is the list of manuscripts according to Fox's edition:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:3",
+   "he": "פ – פרמה 138",
+   "en": "פ – MS Parma 138",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:4",
+   "he": "ן – ניו יורק (בהמ\"ל) 451",
+   "en": "ן – MS New York (Jewish Theological Seminary) 451",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:5",
+   "he": "ט – ניו יורק (בהמ\"ל) 6744",
+   "en": "ט – MS New York (Jewish Theological Seminary) 6744",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:6",
+   "he": "ל – קמברידג' 470.1",
+   "en": "ל – MS Cambridge 470.1",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:7",
+   "he": "ת1 – ניו יורק קולומביה 55J",
+   "en": "ת1 – MS New York Columbia J55",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:8",
+   "he": "ג1 – קטעי גניזה שונים (פירוט אצל פוקס)",
+   "en": "ג1 – Various Genizah fragments (detailed in Fox)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:9",
+   "he": "כתבי יד עם פירוש הרמב\"ם:",
+   "en": "Manuscripts with Maimonides' Commentary:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:10",
+   "he": "ר – האוניברסיטה העברית (ששון 722-92)",
+   "en": "ר – MS Hebrew University (Sassoon 722-92)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:11",
+   "he": "ע – וטיקן 60.645",
+   "en": "ע – MS Vatican 60.645",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:12",
+   "he": "ה – דפוס נפולי",
+   "en": "ה – Naples Print [1492]",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:13",
+   "he": "ר1 – הגהות ר' שמואל לירמה בתוך דפוס נפולי (ה)",
+   "en": "ר1 – Glosses of R. Samuel Lerma inside the Naples Print (ה)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:14",
+   "he": "ר2 – אוקספורד בודלי 2662",
+   "en": "ר2 – MS Oxford Bodleian 2662",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:15",
+   "he": "ר3 – אוקספורד בודלי401",
+   "en": "ר3 – Oxford Bodleian 401",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:16",
+   "he": "ר4 – אוקספורד בודלי 402",
+   "en": "ר4 – Oxford Bodleian 402",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:17",
+   "he": "ר5 – לונדון 450",
+   "en": "ר5 – London 450",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:18",
+   "he": "ר6 – לונדון 451",
+   "en": "ר6 – London 451",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:19",
+   "he": "ר7 – לונדון 452",
+   "en": "ר7 – London 452",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:20",
+   "he": "ר8 – לונדון 453",
+   "en": "ר8 – London 453",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:21",
+   "he": "ר9 – לונדון 463",
+   "en": "ר9 – London 463",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:22",
+   "he": "ר10 – ששון 1126",
+   "en": "ר10 – Sassoon 1126",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:23",
+   "he": "ר11 – ניו יורק להמן 299",
+   "en": "ר11 – New York, Lehman 299",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:24",
+   "he": "ר12 – המבורג 156a",
+   "en": "ר12 – Hamburg 156a",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:25",
+   "he": "ר13 – ברלין 24/1",
+   "en": "ר13 – Berlin 24/1",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:26",
+   "he": "ר14 – קמברידג'",
+   "en": "ר14 – Cambridge",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:27",
+   "he": "ר15 – ברלין 94a",
+   "en": "ר15 – Berlin 94a",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:28",
+   "he": "ר16 – פריס 330.2",
+   "en": "ר16 – Paris 330.2",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:29",
+   "he": "ר17 – פרמה פירו 50.1",
+   "en": "ר17 – Parma, Perreau 50.1",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:30",
+   "he": "ר18 – דפוס פיזארו",
+   "en": "ר18 – Pesaro printed edition",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:31",
+   "he": "ר19 – ניו יורק בהמ\"ל 5861",
+   "en": "ר19 – New York, Jewish Theological Seminary 5861",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:32",
+   "he": "ר20 – ניו יורק בהמ\"ל 5856",
+   "en": "ר20 – New York, Jewish Theological Seminary 5856",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:33",
+   "he": "ר21 – קמברידג' 172",
+   "en": "ר21 – Cambridge 172",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:34",
+   "he": "ר22 – ניו יורק בהמ\"ל 6033",
+   "en": "ר22 – New York, Jewish Theological Seminary 6033",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:35",
+   "he": "ר23 – ניו יורק בהמ\"ל 6027",
+   "en": "ר23 – New York, Jewish Theological Seminary 6027",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:36",
+   "he": "ר24 – ניו יורק בהמ\"ל 6034",
+   "en": "ר24 – New York, Jewish Theological Seminary 6034",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:37",
+   "he": "ר25 – ניו יורק בהמ\"ל 6026",
+   "en": "ר25 – New York, Jewish Theological Seminary 6026",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:38",
+   "he": "ר27 – פריס 329.2-328",
+   "en": "ר27 – Paris 328–329.2",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:39",
+   "he": "ר28 – ניו יורק בהמ\"ל 269",
+   "en": "ר28 – New York, Jewish Theological Seminary 269",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:40",
+   "he": "ר29 – גינצבורג 864",
+   "en": "ר29 – Guenzburg 864",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:41",
+   "he": "ר30 – הגהות בכתב יד בתוך דפוס נפולי",
+   "en": "ר30 – Handwritten glosses in the Naples printed edition",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:42",
+   "he": "ר31 – נחום",
+   "en": "ר31 – Nahum",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:43",
+   "he": "דפוסי משנה",
+   "en": "Printed Editions of the Mishnah",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:44",
+   "he": "ד\"ק – דפוס קושטא",
+   "en": "ד\"ק – Constantinople printed edition",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:45",
+   "he": "ד\"א – דפוס אמשטרדם",
+   "en": "ד\"א – Amsterdam printed edition",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:46",
+   "he": "ילון – ש\"ס מפורש על ידי ח' אלבק",
+   "en": "ילון – *Shishah Sidrei Mishnah*⚠1 explained by Ḥ. Albeck [vocalized by H. Yalon]",
+   "notes": {
+    "1": {
+     "he": "ש\"ס מפורש על ידי ח' אלבק",
+     "note": "ש\"ס here stands for ששה סדרי משנה (Six Orders of the Mishnah), the edition vocalized by Henoch Yalon and commented on by Ḥanoch Albeck."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:47",
+   "he": "משניות סוכה בירושלמי",
+   "en": "Mishnayot of Sukkah in the Yerushalmi",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:48",
+   "he": "דו – דפוס ונציה",
+   "en": "דו – Venice printed edition",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:49",
+   "he": "ש – ליידן",
+   "en": "ש – Leiden",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:50",
+   "he": "ש1 – קמברידג' 10/64",
+   "en": "ש1 – Cambridge 10/64",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:51",
+   "he": "שונות",
+   "en": "Miscellaneous",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:52",
+   "he": "ף1-ף45 – כתבי יד של הרי\"ף (פירוט אצל פוקס)",
+   "en": "ף1–ף45 – Manuscripts of R. Isaac Alfasi [the Rif] (detailed in Fuchs)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:53",
+   "he": "משניות בבבלי",
+   "en": "Mishnayot in the Bavli",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:54",
+   "he": "ת – אוקסורד בודלי 2677",
+   "en": "ת – Oxford Bodleian 2677",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:55",
+   "he": "ת2 – ניו יורק בהמ\"ל 270",
+   "en": "ת2 – New York, Jewish Theological Seminary 270",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:56",
+   "he": "ת3 – ניו יורק בהמ\"ל 319",
+   "en": "ת3 – New York, Jewish Theological Seminary 319",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:57",
+   "he": "ת4 – גנזי תימן, נחום",
+   "en": "ת4 – Ginzei Teiman, Nahum",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:58",
+   "he": "ת6 – גנזי תימן, מכון שוקן",
+   "en": "ת6 – Ginzei Teiman, Schocken Institute",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:59",
+   "he": "מ – מינכן 95.1",
+   "en": "מ – Munich 95.1",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:60",
+   "he": "ו – וטיקן 134",
+   "en": "ו – Vatican 134",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:61",
+   "he": "א – ניו יורק בהמ\"ל אדלר 850",
+   "en": "א – New York, Jewish Theological Seminary, Adler 850",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:62",
+   "he": "ז – מינכן 140",
+   "en": "ז – Munich 140",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:63",
+   "he": "ס – אוקספורד בודלי 366/3",
+   "en": "ס – Oxford Bodleian 366/3",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:64",
+   "he": "נ – לונדון 400",
+   "en": "נ – London 400",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:65",
+   "he": "ד – דפוס ונציה",
+   "en": "ד – Venice printed edition",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:66",
+   "he": "ד1 – דפוס פיזארו",
+   "en": "ד1 – Pesaro printed edition",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:67",
+   "he": "ד2 – דפוס ונציה",
+   "en": "ד2 – Venice printed edition",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:68",
+   "he": "ב – אוקספורד בודלי 2676/1",
+   "en": "ב – Oxford Bodleian 2676/1",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:69",
+   "he": "ב1-ב43 – קטעי גניזה שונים (פירוט אצל פוקס)",
+   "en": "ב1–ב43 – Various Genizah fragments (detailed in Fuchs)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Preface 15:70",
+   "he": "י – פסקי הרי\"ד על פי כתב יד",
+   "en": "י – *Piskei ha-Rid* [Rulings of R. Isaiah di Trani] according to a manuscript",
+   "notes": {}
+  }
+ ]
+}

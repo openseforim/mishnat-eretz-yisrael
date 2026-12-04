@@ -1,0 +1,105 @@
+{
+ "unit": "berakhot-foreword",
+ "kind": "foreword",
+ "tractate": "Berakhot",
+ "section_en": "Introduction",
+ "section_he": "הקדמה",
+ "title": "Mishnat Eretz Yisrael on Mishnah Berakhot",
+ "heTitle": "משנת ארץ ישראל על משנה ברכות",
+ "versionTitle": "Mishnat Eretz Yisrael, Seder Zeraim, Tel Aviv, 2008-2016",
+ "license": "CC-BY",
+ "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002609942/NLI",
+ "gs_path": "gs://sefaria-export/json/Mishnah/Modern Commentary on Mishnah/Mishnat Eretz Yisrael/Seder Zeraim/Mishnat Eretz Yisrael on Mishnah Berakhot/Hebrew/Mishnat Eretz Yisrael, Seder Zeraim, Tel Aviv, 2008-2016.json",
+ "translation_models": [
+  "google/gemini-4-argon"
+ ],
+ "segments_translated": 14,
+ "segments_total": 14,
+ "translation_note": "Machine translation (OpenRouter), not reviewed. Source CC-BY (Sefaria).",
+ "segments": [
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Berakhot, Introduction 1",
+   "he": "פירוש משנת ברכות המונח לפני הקורא ללימוד ולעיון הוא המשך הסדרה של פירוש המשניות במסגרת פרויקט משנת ארץ ישראל. מסכת ברכות פותחת את הש\"ס והייתה צריכה גם לפתוח את פירושנו, אבל מאילוצים שונים סדר הפרסום איננו סדר המסכתות. מסכת ברכות היא הכרך העשירי היוצא לאור. המספר עשר במסורת ישראל מסמל שלמות וכוליות. אף פעם לא ציפינו לשלמות בפירושנו. אין זה מעשה ליחידים, וקשה להתיימר לכך. אבל אנו משתדלים לפרש את המשנה כמות שהיא נערכה, תוך כדי הערת הערות מספר גם על המשך מסורת הלימוד שלה, אם כי הערות אלו אינן מגוף הפרויקט. את המבוא העקרוני ואת ההקדמה ימצא הקורא במסכת שבת. עם זאת איננו פטורים מהבעת תודה מסודרת לכל אלו שליוו אותנו, בעיקר בשלבי הבראשית של הפרויקט.",
+   "en": "The commentary on Mishnah Berakhot set before the reader for study and reflection is a continuation of the series of commentaries on the Mishnah within the framework of the *Mishnat Eretz Yisrael* [The Mishnah of the Land of Israel] project. Tractate Berakhot opens the Six Orders of the Mishnah and should also have opened our commentary, but due to various constraints the order of publication is not the order of the tractates. Tractate Berakhot is the tenth volume to be published. In Jewish tradition, the number ten symbolizes completeness and totality. We have never expected completeness in our commentary. This is not a task for individuals, and it is difficult to lay claim to such a thing. However, we endeavor to explain the Mishnah as it was redacted, while also making a number of remarks on the continuation of the tradition of its study, even though these remarks are not part of the core of the project. The reader will find the methodological introduction and the foreword in Tractate Shabbat. Nevertheless, we are not exempt from an orderly expression of gratitude to all those who have accompanied us, especially in the initial stages of the project.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Berakhot, Introduction 2",
+   "he": "בשנת תשנ\"ו, לאחר שסיימנו אבי (הרב פרופסור שמואל ספראי ז\"ל) ואנוכי את פירוש ההגדה, החלטנו ללמוד את מסכת מגילה, שהייתה מוכרת לשנינו היטב. במהלך הלימוד ראינו שיש בידנו להוסיף תוספות משמעותיות לפירוש המשנה המקובל. בשלב זה טרם העזנו לחלום על פירוש המשנה. בשנתיים הראשונות היה זה מעין שעשוע אינטלקטואלי, אבל לאט לאט הבנו שפירוש מחודש של המשנה, על כלל התשתית המהווה בסיס לה, הוא משימה שאנו עשויים לתרום לה רבות, ונרתמנו שנינו למשימה כעיסוק עיקרי שלנו. הערכנו שהפרויקט יכלול כארבעים עד ארבעים וחמישה כרכים, תחזית שהתגלתה כנכונה באופן כללי.",
+   "en": "In the year 5756 [1996], after my father (Rabbi Prof. Shmuel Safrai of blessed memory) and I completed our commentary on the Haggadah, we decided to study Tractate Megillah, which was well known to both of us. In the course of our study, we saw that we had significant additions to contribute to the accepted commentary on the Mishnah. At this stage we did not yet dare to dream of a commentary on the [entire] Mishnah. For the first two years it was a kind of intellectual pastime, but little by little we realized that a renewed commentary on the Mishnah, along with the entire infrastructure that forms its basis, was a task to which we could contribute a great deal, and the two of us harnessed ourselves to the task as our primary occupation. We estimated that the project would comprise some forty to forty-five volumes, a forecast that proved to be generally correct.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Berakhot, Introduction 3",
+   "he": "כאשר סיימנו את סדרי מועד וזרעים (זה היה סדר הלימוד) יצר ידידנו ד\"ר יאיר ברקאי את הקשר עם מכללת ליפשיץ. ד\"ר יעקב הדני, שהיה בשעתו נשיא מכללת ליפשיץ, הציע ליטול תחת חסותו את המפעל כולו. ד\"ר ברקאי היה אז סגן ראש המכללה ובינתיים הפך לנשיא המכללה, וממשיך להיות ידיד נאמן ומשענת לפרויקט כולו. אבא למד ולימד בסמינר ליפשיץ בזמנו, והיה לו קשר עמוק למוסד, ואנו שמחנו לחסות בצלו של המוסד. זה היה השלב שבו תכננו את הפרויקט, את העיצוב של הדף, את בחירת הטקסט היסודי (כתב יד קופמן), את הצבתו מול נוסח הדפוס הראשון וכן הלאה. במכמני תורת הדפוס ליווה אותנו חננאל גולדברג, אז העורך הראשי של יד בן צבי, שהביא לבית הדפוס מאות ספרים ומאמרים (ביניהם גם של אבא בשעתו ושלי). מאיר גרוס התמנה אז ליד המבצעת והדוחפת של המבצע כולו. המתכונת שעיצב עבורנו חננאל גולדברג עומדת למעשה במבחן הביצוע, אם כי הצד האסטטי שופר מאז הכרכים הראשונים, וזאת בעיקר בדחיפתו של ידידנו דוד יסלזון.",
+   "en": "When we completed the Orders of Moed and Zeraim (this was the order of study), our friend Dr. Yair Barkai established contact with Lifshitz College. Dr. Yaakov Hadani, who was at the time the president of Lifshitz College, offered to take the entire enterprise under his auspices. Dr. Barkai was then vice-president of the college and in the meantime has become president of the college, and he continues to be a loyal friend and a mainstay for the entire project. Father studied and taught at the Lifshitz Seminary in his day, and had a deep connection to the institution, and we were glad to take shelter in the shadow of the institution. This was the stage at which we planned the project, the layout of the page, the selection of the base text (MS Kaufmann), its placement alongside the text of the first printed edition, and so forth. In the mysteries of the art of printing we were accompanied by Hananel Goldberg, then the editor-in-chief of Yad Ben-Zvi, who saw hundreds of books and articles through the press (including those of my father in his day and my own). Meir Gross was appointed at that time as the executive and driving force of the entire operation. The format that Hananel Goldberg designed for us has in practice stood the test of execution, although the aesthetic aspect has been improved since the first volumes, mainly at the urging of our friend David Jeselsohn.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Berakhot, Introduction 4",
+   "he": "מעטים הם המחברים הזוכים לתמיכה ולמחויבות של מוסד כזה העומד מאחורי הפרויקט. שנה אחת קיבלתי את פרס שר החינוך ליצירה יהודית, ואני מודה על שנת חופש ופנאי שאפשרה לי להקדיש את מלוא עתותיי למפעל.",
+   "en": "Few are the authors who merit the support and commitment of such an institution standing behind the project. One year I received the Minister of Education's Prize for Jewish Creativity, and I am grateful for a year of freedom and leisure that enabled me to dedicate all my time to the enterprise.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Berakhot, Introduction 5",
+   "he": "במבט לאחור אני מתפעל לא רק מהעזרה שקיבלנו אלא מהאמון שאכן ניתן להוציא לפועל פרויקט בהיקף כזה. בזמנו לא הבנתי עד כמה הפרויקט נשמע יומרני גם מבחינת התוכן וגם מבחינת ההיקף. אנו אסירי תודה לחננאל שלמרות היותו איש דפוס ותיק שראה וידע כמה קשה להוציא פרויקט כזה אל הפועל הזהיר אותנו בעדינות (\"העמיד בפני הקשיים\") וסייע לנו ללא כל תמורה, ותודתנו לו על כך. יתר השותפים ממשיכים ללוות את הפרויקט במהלך העבודה. ד\"ר הדני, שהעמיד את משאבי המכללה ואת יכולתה הארגונית לרשותו של המפעל, פרש בשנת תש\"ע מתפקידו זה והוא ממשיך ללוותנו ממרחק מה. את מקומו ממלא, כאמור, ד\"ר ברקאי.",
+   "en": "Looking back, I marvel not only at the help we received, but at the trust that a project of such scope could indeed be brought to fruition. At the time, I did not understand just how pretentious the project sounded in terms of both content and scope. We are deeply grateful to Hananel, who, despite being a veteran print professional who had seen and knew how difficult it is to bring such a project to fruition, warned us gently (\"confronted us with the difficulties\") and assisted us without any remuneration, and our thanks go to him for this. The other partners continue to accompany the project in the course of the work. Dr. Hadani, who placed the resources of the college and its organizational capacity at the disposal of the enterprise, retired from this position in 5770 [2010] and continues to accompany us from some distance. His place is filled, as mentioned, by Dr. Barkai.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Berakhot, Introduction 6",
+   "he": "זמן רב לקח לנו לאתר עורך לשון ראוי שגם בר הכי במקורות, וגם יוכל לעבוד בקצב המהיר הדרוש. בסופו של דבר (אחרי סיום מסכת שבת), מצאנו את דן הלוי ואנו אסירי תודה לו על עבודתו המדויקת, המסורה ועל זריזותו הרבה.",
+   "en": "It took us a long time to locate a suitable copy editor who was both well-versed in the sources and able to work at the rapid pace required. Ultimately (after the completion of Tractate Shabbat), we found Dan Halevy, and we are deeply grateful to him for his precise, dedicated work and his great alacrity.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Berakhot, Introduction 7",
+   "he": "במהלך העבודה עברו על הפרויקט טלטולים ושינויים אישיים רבים. ראשית נפטרה אמנו חיה ז\"ל. בשנת תשס\"ב הצטרפה אלינו אחותי חנה, גם היא פרופ' לספרות רבנית, ומסדר נשים היא הפכה לשותף מלא. שנתיים אחר כך נפטר מורנו אבינו בשיבה טובה. יחד הספקנו ללמוד את רוב סדר נשים. אבא עצמו נפטר באמצע כתיבת הפירוש למסכת כתובות, ועל שולחנו הדף שבו כתב את הפירוש למשנה ד בפרק ד של כתובות שבה מתחייב אדם להביא את אשתו לקבורה, \"אפילו עני שבישראל לא יפחת משני חלילים ומקוננת\". חנה נפטרה בשנת תשס\"ח, ממש בשבוע שבו יצא הכרך הראשון מהדפוס (מסכת שביעית).",
+   "en": "In the course of the work, the project underwent many upheavals and personal changes. First, our mother Chaya of blessed memory passed away. In the year 5762 [2002] my sister Chana, also a professor of rabbinic literature, joined us, and from the Order of Nashim she became a full partner. Two years later, our teacher and father passed away at a ripe old age. Together we managed to study most of the Order of Nashim. Father himself passed away in the middle of writing the commentary on Tractate Ketubot, and on his desk was the page on which he wrote the commentary on Mishnah 4 of Chapter 4 of Ketubot, in which a man is obligated to bring his wife to burial: \"Even the poorest man in Israel may not provide fewer than two flutes and a lamenting woman.\" Chana passed away in the year 5768 [2008], in the very week in which the first volume came off the press (Tractate Shevi'it).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Berakhot, Introduction 8",
+   "he": "גם במעטפת ההפקתית חלו שינויים. כאמור, מצאנו עורך לשון (אי\"ה עד סוף המבצע). בתחילה ביצע את העימוד יוני גמליאל מחברת \"תוים\"; נהננו מאוד מהעבודה אתו, אך מסיבות מנהליות נאלצנו להחליף אותו וכיום מבצעת את העבודה עדי צור (ממסכת תענית-מגילה ואילך), ויצחק רקנטי משמש כמביא לבית הדפוס. זו השלישייה הטכנית המובילה, שבלעדיה היה הפירוש טובע בים הדפוס. חובה נעימה היא לנו להודות לכל אלה שהזכרנו על התמיכה והעידוד והמקצועיות הרבה.",
+   "en": "Changes also took place in the production team. As mentioned, we found a copy editor (God willing, until the end of the project). Initially, the typesetting was done by Yoni Gamliel of the \"Tavim\" company; we greatly enjoyed working with him, but for administrative reasons we were forced to replace him, and today the work is performed by Adi Tzur (from Tractate Ta'anit–Megillah onward), and Yitzhak Recanati serves as the production coordinator. This is the leading technical trio, without whom the commentary would have drowned in the sea of print. It is a pleasant duty for us to thank all those we have mentioned for their support, encouragement, and great professionalism.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Berakhot, Introduction 9",
+   "he": "חובה נעימה לא פחות היא לציין את עזרתם של תלמידים-חברים שעזרו בעיקר באיסוף האיורים, ד\"ר בועז זיסו, פרופ' חנן אשל ז\"ל, אליקים איטלי, בנותיי עדי ואסנת, מרדכי בר דרומא, ולאשתי דינה שהפכה לצלמת הבית וגם למפיקה של הפרויקט. לאחרונה הצטרף לצוות תלמיד-חבר נוסף, ד\"ר יואל פיקסלר, שתרומתו לגיוון האיורים רבה עד מאוד. על עיצוב העטיפה אנו מודים לנחמה שפילמן ולמיכל אלטמן מ\"עדי עיצובים\" שבביתי, בקבוצת יבנה. גברת רחל גרוסמן העתיקה עבורנו מכתב ידו של אבא את החלקים שכתב, ובעיקר את המשנה מדפוס נפולי, ועל העתקתה הנקייה היא ראויה לשבחים מיוחדים. חברתנו איילה אפרתי הגיהה שנית את העתקת הדפוס. לפרופ' שאול שטמפפר אני מודה על הגהה נוספת של הביבליוגרפיה שעזרה לניכוש עוד מעט מהשגיאות שנפלו במהלך שנות העבודה. תודה מסוג אחר אני חב לד\"ר דוד יסלזון שבזכותו הבנתי את חשיבות העיצוב החיצוני של הספר. ואכן כבר במסכת עירובין, ועוד יותר במסכתות הבאות, שקדנו על שיפור צורתו החיצונית של החיבור ועל נגישותו לציבור.",
+   "en": "A no less pleasant duty is to note the assistance of students and colleagues who helped mainly in gathering the illustrations: Dr. Boaz Zissu, Prof. Hanan Eshel of blessed memory, Elyakim Itali, my daughters Adi and Osnat, Mordechai Bar-Daroma, and my wife Dina, who became the in-house photographer as well as the producer of the project. Recently, another student and colleague joined the team, Dr. Yoel Fixler, whose contribution to diversifying the illustrations is very great indeed. For the cover design we thank Nechama Spielman and Michal Altman of \"Adi Designs\" in my home community, Kvutzat Yavne. Mrs. Rachel Grossman transcribed for us from my father's handwriting the parts that he wrote, and especially the Mishnah from the Naples printed edition, and for her clean transcription she is worthy of special praise. Our friend Ayala Efrati proofread the transcription of the printed edition a second time. I thank Prof. Shaul Stampfer for an additional proofreading of the bibliography, which helped weed out a few more of the errors that crept in over the years of work. A debt of gratitude of a different kind I owe to Dr. David Jeselsohn, thanks to whom I understood the importance of the external design of the book. And indeed, already in Tractate Eruvin, and even more so in the subsequent tractates, we labored to improve the external appearance of the work and its accessibility to the public.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Berakhot, Introduction 10",
+   "he": "בתחום הכספי נעזרנו ב\"קרן הזיכרון לתרבות יהודית\" שסייעה לנו בשני מענקים, בקרנות המחקר שליד המחלקה ללימודי ארץ ישראל וארכיאולוגיה על שם מרטין זוס באוניברסיטת בר-אילן, בקרן קושיצקי ובקרן לחקר ארץ ישראל בגבולותיה ההיסטוריים על שם א' וצ' מוסקוביץ. מה טוב שאנו יכולים לגמול להם בתודה. אני חב תודה למרכז דוד וימימה יסלזון לחקר תולדות ישראל לאור האפיגרפיה באוניברסיטת בר-אילן ולפרופ' חנן אשל ז\"ל שעמד בראשו עד ימיו האחרונים על סיועם לעיצוב החיצוני של החיבור, ולד\"ר אסתי אשל הממלאת את התפקיד עתה. ברצוני להביע תודה מיוחדת ונוספת לדוד וימימה יסלזון שהגדילו את סיועם. אחרונים חביבים הם בני ובנותיי, שכולם עזרו לי בדרכם ובמקומם במתן \"רוח גבית אוהבת\" ופה ושם בהעתקות, צילומים והגהות, ובעיקר לאשתי שעמלה רבות גם בתחום הארגוני וגם בהכנת האיורים לדפוס. יבואו כולם על הטובה ועל הברכה.",
+   "en": "In the financial sphere we were assisted by the Memorial Foundation for Jewish Culture, which aided us with two grants; the research funds associated with the Martin (Szusz) Department of Land of Israel Studies and Archaeology at Bar-Ilan University; the Koschitzky Fund; and the A. and Z. Moskowitz Fund for the Study of the Land of Israel in its Historical Borders. How good it is that we can repay them with gratitude. I owe thanks to the David and Jemima Jeselsohn Epigraphic Center for Jewish History at Bar-Ilan University and to Prof. Hanan Eshel of blessed memory, who headed it until his final days, for their assistance with the external design of the work, and to Dr. Esti Eshel, who fills the position now. I wish to express special and additional thanks to David and Jemima Jeselsohn, who increased their support. Last but not least are my sons and daughters, who all helped me in their own way and place by providing a \"loving tailwind\" and here and there with transcriptions, photographs, and proofreading, and especially to my wife, who toiled greatly both in the organizational sphere and in preparing the illustrations for print. May they all be blessed with goodness.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Berakhot, Introduction 11",
+   "he": "אסיר תודה אני לשלושת הבתים שאני חי בהם. הראשון הוא ביתי המדעי באוניברסיטת בר-אילן, שחרתה על דגלה את שילוב התורה והמדע; אני מקווה שהכרך המונח לפני הקוראים ייחשב בעיניהם כביטוי הולם של השילוב בין העולמות הנתפסים לעתים כסותרים. תודה מסוג אחר היא לביתי בקבוצת יבנה. החיים בקיבוץ דתי המתחבט כקהילה בבעיות של שמירת מצוות ושל גיבוש הסכמה חברתית ללא אמצעי אכיפה, ציבור המתמודד גם הוא בשאלות של ניסוח משפטי של רעיונות מופשטים וניסוחם המרומם בלשון של חוק ונוהל, כל אלה חידדו את הבנת הרקע החברתי שבו פעלו חכמים. במקביל לחכמים של אז, גם כיום אנו מתחבטים כיצד לנסח בצורה משפטית הסכמות חברתיות, הסכמות שניסוחן קשה ומעורפל אבל הן מובנות ללא מילים, והמילים רק מגמדות את הרעיון הגדול. אורח החיים בקיבוץ דתי, ובחברה הדתית הכללית בת זמננו, העניק לנו מבט נוסף על תהליך עיצוב ההלכה, מבט שבו ניסינו לשתף את הקוראים.",
+   "en": "I am deeply grateful to the three homes in which I live. The first is my scholarly home at Bar-Ilan University, which has inscribed on its banner the integration of Torah and science; I hope that the volume set before the readers will be regarded by them as a fitting expression of the integration between worlds that are sometimes perceived as contradictory. Gratitude of a different kind goes to my home in Kvutzat Yavne. Life in a religious kibbutz that grapples as a community with problems of mitzvah observance and of forging social consensus without means of enforcement, a public that likewise confronts questions of the legal formulation of abstract ideas and their elevated articulation in the language of law and procedure—all these have sharpened the understanding of the social background in which the Sages operated. Parallel to the Sages of old, today too we grapple with how to formulate social agreements in legal form—agreements whose formulation is difficult and vague, yet are understood without words, and words only dwarf the great idea. The way of life in a religious kibbutz, and in contemporary religious society in general, has granted us an additional perspective on the process of the shaping of halakhah, a perspective that we have tried to share with the readers.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Berakhot, Introduction 12",
+   "he": "ועל כולם יתברך ויתפאר שמו. זכות מיוחדת שזכיתי לה מהחונן לאדם דעת היא שעבודתי היא לי אורח חיים. את יום העבודה אני מתחיל ומסיים בשירת \"מה אהבתי תורתך כל היום היא שיחתי\", ואשריי שזכיתי לכך.",
+   "en": "And above all, may His name be blessed and glorified. A special privilege that I have been granted by the One who graciously bestows knowledge upon man is that my work is for me a way of life. I begin and end the workday with the song, \"O how I love Your Torah! It is my meditation all the day\" [Ps 119:97], and fortunate am I to have merited this.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Berakhot, Introduction 13",
+   "he": "זאב ספראי",
+   "en": "Ze'ev Safrai",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Berakhot, Introduction 14",
+   "he": "ראש חודש מרחשוון תשע\"א",
+   "en": "Rosh Chodesh Marḥeshvan 5771 [October 2010]",
+   "notes": {}
+  }
+ ]
+}

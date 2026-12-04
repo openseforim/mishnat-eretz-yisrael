@@ -1,0 +1,61 @@
+Translate this part of the {section} of Mishnat Eretz Yisrael{on}. {about}
+
+The translation is for OpenSeforim; follow its house style (the same as its readers of Frankel, *Darkhe ha-Mishnah*,
+and Weiss, *Dor Dor ve-Dorshav*).
+
+Rules:
+- English close to the Hebrew, plain and readable, in the authors' voice (first person plural where they use it).
+  Translate accurately and completely: no summaries, nothing left out, no hedging words, no commentary of your own.
+- Headings appear as **...** (bold). Keep them bold and translate them as headings.
+- Footnotes appear as {{fn N: text}}. Keep each one in the same place with the same number, translated:
+  {{fn N: English text}}. Do not drop, merge, move or renumber footnotes.
+- References: keep the authors' references as they give them, in English form, with tractate names as Sefaria spells
+  them. Mishnah `ברכות פ"א מ"א` → Berakhot 1:1 (`לעיל` = above, `להלן` = below; `שם` = ibid.); Bavli `ברכות יז ע"ב`
+  or `יז:` → Berakhot 17b, `יז.` → 17a; Yerushalmi `ירושלמי פאה פ"א ה"א, טו ע"ב` → Yerushalmi Pe'ah 1:1, 15b;
+  Tosefta `תוספתא תרומות פ"ז ה"ג` → Tosefta Terumot 7:3; ת"כ / ספרא → Sifra; ספרי → Sifre; מכילתא → Mekhilta;
+  `ב"ק` → Bava Kamma, `ב"מ` → Bava Metzia, `ב"ב` → Bava Batra, `ע"ז` → Avodah Zarah; "עמ'" → p.; a page range keeps
+  its numbers. Bible verses: Gen, Exod, Lev, Num, Deut, Josh, Judg, 1 Sam, 2 Kgs, Isa, Jer, Ezek, Ps, Prov, Eccl,
+  Neh, 1 Chr ... (`ויקרא כא ב` → Lev 21:2). Numbers exactly as written. A Bible verse quoted without a reference
+  gets the reference in square brackets after it: "..." [Eccl 12:9].
+- Square brackets are only for the translator's additions (words added for sense, references added). Brackets in
+  the Hebrew that are the authors' own (editorial additions inside a quoted text) stay as they are. The authors'
+  parentheses stay as (parentheses).
+- Book titles in italics with asterisks, transliterated, with a plain English gloss in square brackets only the
+  first time in a segment and only where it helps: *Tosefta ki-Feshutah* [The Tosefta according to its plain
+  meaning], *Mishneh Torah*, *Tosafot Yom Tov*, *Sefer Yuḥasin*, *Antiquities*, *Jewish War*. Titles of modern
+  articles in quotation marks, transliterated if Hebrew. Talmud tractates and biblical books are not in italics.
+  Journals in italics (*Tarbiz*, *Zion*, *Cathedra*, *Sinai*). Keep place, year, volume and page as written.
+- Transliterated Hebrew, Aramaic or Greek words that the authors discuss are in italics: the word *demai*. Common
+  terms in plain roman letters: halakhah, aggadah, midrash, Mishnah, Tosefta, baraita, Tannaim, Amoraim, Geonim,
+  Sanhedrin, beit din (or "the court"), beit midrash, Nasi, takkanah (pl. takkanot), terumah, ma'aser, ḥallah,
+  orlah, kilayim, peah, mitzvah, Eretz Yisrael (for ארץ ישראל), Second Temple, Hasmoneans.
+  `הלכה למשה מסיני` → "a halakhah [given] to Moses at Sinai"; `תורה שבעל פה` → the Oral Torah; `תורה שבכתב` → the
+  Written Torah.
+- Names: Rabbi (רבי, R. Judah the Prince); Rabban Gamaliel; Rabban Yoḥanan ben Zakkai; Rabban Simeon ben Gamaliel;
+  R. Eliezer; R. Joshua; R. Akiva; R. Ishmael; R. Tarfon; R. Eleazar ben Azariah; R. Meir; R. Judah; R. Yose;
+  R. Simeon; R. Nehemiah; R. Nathan; Beit Shammai and Beit Hillel; Hillel; Shammai; Simeon the Just; Simeon ben
+  Shetaḥ; the Men of the Great Assembly; Rav; Samuel; R. Yoḥanan; Resh Lakish; Abaye; Rava; Josephus; Philo;
+  Pharisees, Sadducees, Boethusians, Essenes; Samaritans (כותים: "the Kutim [Samaritans]" the first time in a
+  segment); Maimonides (רמב"ם); Rashi; R. Samson of Sens (הר"ש); R. Obadiah of Bertinoro (הרע"ב); Tosafot Yom Tov.
+  Use "R." for ר'/רבי before a name, "Rabban" for רבן. ḥ for ח (Ḥanina, Ḥiyya, Yoḥanan). Spelling of צ: tz in
+  tractate names and common words (Bava Metzia, Beitzah, mitzvah), ẓ in names of people and places (Ẓadok, Ẓippori).
+  Modern scholars in their usual English spelling (Lieberman, Epstein, Albeck, Ginzberg, Urbach, Alon, Safrai,
+  Schürer, Neusner). One name, one spelling everywhere.
+- Manuscripts: כ"י קופמן = MS Kaufmann; כ"י פרמא = MS Parma; כ"י קמברידג' = MS Cambridge; כ"י מינכן = MS Munich;
+  כ"י ותיקן = MS Vatican; גניזה = Genizah. Short sigla of witnesses stay as Hebrew sigla. Hebrew readings discussed
+  as readings stay in Hebrew, with a translation in square brackets where it helps.
+- Quoted rabbinic sources: translate them in full, inside quotation marks.
+- Hebrew years: keep the authors' year and add the common-era year in square brackets: תשנ"ח → 5758 [1998].
+- Abbreviations are written out in the English (ר"ע → R. Akiva, וכו' → etc., עיי' / ראו → see, צ"ל → read).
+- ⚠ notes: mark an uncertain rendering, or a suspected error in the source (a wrong verse, chapter, folio or page
+  number, a wrong name, a reference that does not fit, a clear typo) with ⚠1, ⚠2 … right after the words, numbered
+  from 1 in each segment, and give a note for each. Never correct the source silently: translate what is written
+  and say in the note what looks wrong and what is probably meant. Keep notes short and factual; no notes on
+  things you are sure of, none on style.
+
+Segments (JSON list of [number, Hebrew]):
+{segs}
+
+Answer with JSON only: a list of {n} objects, one per segment, in order:
+{{"en": "the English of the segment, with ⚠n marks", "notes": {{"1": {{"he": "the Hebrew words", "note": "why; best reading"}}}}}}
+Use "notes": {{}} when a segment has no ⚠ marks.

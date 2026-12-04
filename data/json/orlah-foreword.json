@@ -1,0 +1,73 @@
+{
+ "unit": "orlah-foreword",
+ "kind": "foreword",
+ "tractate": "Orlah",
+ "section_en": "Introduction",
+ "section_he": "הקדמה",
+ "title": "Mishnat Eretz Yisrael on Mishnah Orlah",
+ "heTitle": "משנת ארץ ישראל על משנה ערלה",
+ "versionTitle": "Mishnat Eretz Yisrael, Seder Zeraim, Tel Aviv, 2008-2016",
+ "license": "CC-BY",
+ "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002609942/NLI",
+ "gs_path": "gs://sefaria-export/json/Mishnah/Modern Commentary on Mishnah/Mishnat Eretz Yisrael/Seder Zeraim/Mishnat Eretz Yisrael on Mishnah Orlah/Hebrew/Mishnat Eretz Yisrael, Seder Zeraim, Tel Aviv, 2008-2016.json",
+ "translation_models": [
+  "google/gemini-4-argon"
+ ],
+ "segments_translated": 7,
+ "segments_total": 7,
+ "translation_note": "Machine translation (OpenRouter), not reviewed. Source CC-BY (Sefaria).",
+ "segments": [
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Orlah, Introduction 1",
+   "he": "פירוש מסכתות עורלה וביכורים המונח לפני הקורא ללימוד ולעיון הוא המשך הסדרה של פירוש המשניות במסגרת פרויקט משנת ארץ ישראל. המסכתות הללו מסיימות את סדר זרעים והקדמנום מסיבות טכניות שונות. את תולדות הפרויקט ורשימת סקרנו בכרכים הקודמים ולא נחזור על כל הפרטים.",
+   "en": "The commentary on Tractates Orlah and Bikkurim placed before the reader for study and reflection is the continuation of the series of commentaries on the Mishnah within the framework of the *Mishnat Eretz Yisrael* [The Mishnah of the Land of Israel] project. These tractates conclude Seder Zeraim, and we have brought their publication forward for various technical reasons. We have surveyed the history of the project and the list⚠1 in the previous volumes, and we will not repeat all the details.",
+   "notes": {
+    "1": {
+     "he": "ורשימת",
+     "note": "A word appears to have been omitted after ורשימת ('and the list of...'), perhaps ורשימת המסייעים ('and the list of those who assisted') or ורשימת המקורות ('and the list of sources')."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Orlah, Introduction 2",
+   "he": "חובה נעימה לנו היא לציין את עזרתם של תלמידים-חברים שעזרו בעיקר באיסוף האיורים, ד\"ר בועז זיסו, פרופ' חנן אשל ז\"ל, אליקים איטלי, בנותיי עדי ואסנת, מרדכי בר דרומא, ולאשתי דינה שהפכה לצלמת הבית וגם למפיקה של הפרויקט. לאחרונה הצטרף לצוות תלמיד-חבר נוסף, ד\"ר יואל פיקסלר, שתרומתו לגיוון האיורים רבה עד מאוד. כן נהנתי רבות מצילומים שהכינה ענת אביטל באתרים ארכיאולוגיים ובמוזיאונים. על עיצוב העטיפה אנו מודים לנחמה שפילמן ולמיכל אלטמן מ\"עדי עיצובים\" שבביתי, בקבוצת יבנה. גברת רחל גרוסמן העתיקה עבורנו מכתב ידו של אבא את החלקים שכתב, ובעיקר את המשנה מדפוס נפולי, ועל העתקתה הנקייה היא ראויה לשבחים מיוחדים. חברתנו איילה אפרתי הגיהה שנית את העתקת הדפוס. לפרופ' שאול שטמפפר אני מודה על הגהה נוספת של הביבליוגרפיה שעזרה לניכוש עוד מעט מהשגיאות שנפלו במהלך שנות העבודה. תודה מסוג אחר אני חב לד\"ר דוד יסלזון שבזכותו הבנתי את חשיבות העיצוב החיצוני של הספר. ואכן כבר במסכת עירובין, ועוד יותר במסכתות הבאות, שקדנו על שיפור צורתו החיצונית של החיבור ועל נגישותו לציבור.",
+   "en": "It is a pleasant duty for us to note the assistance of students and colleagues who helped mainly in gathering the illustrations: Dr. Boaz Zissu, the late Prof. Hanan Eshel of blessed memory, Elyakim Itali, my daughters Adi and Osnat, Mordechai Bar-Daroma, and my wife Dina, who became the in-house photographer as well as the producer of the project. Recently, another student and colleague joined the team, Dr. Yoel Fixler, whose contribution to diversifying the illustrations is very great. I also benefited greatly from photographs prepared by Anat Avital at archaeological sites and museums. For the cover design we thank Nechama Spielman and Michal Altman of \"Adi Designs\" in my home, Kvutzat Yavneh. Mrs. Rachel Grossman transcribed for us from my father's handwriting the parts that he wrote, and mainly the Mishnah from the Naples printed edition, and for her clean transcription she is worthy of special praise. Our friend Ayala Efrati proofread the transcription of the printed edition a second time. I thank Prof. Shaul Stampfer for an additional proofreading of the bibliography, which helped weed out a few more of the errors that crept in during the years of work. A thanks of a different kind I owe to Dr. David Jeselsohn, thanks to whom I understood the importance of the external design of the book. And indeed, already in Tractate Eruvin, and even more so in the subsequent tractates, we labored to improve the external form of the work and its accessibility to the public.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Orlah, Introduction 3",
+   "he": "בתחום הכספי נעזרנו ב\"קרן הזיכרון לתרבות יהודית\" שסייעה לנו בשני מענקים, בקרנות המחקר שליד המחלקה ללימודי ארץ ישראל וארכיאולוגיה על שם מרטין זוס באוניברסיטת בר-אילן, בקרן קושיצקי ובקרן לחקר ארץ ישראל בגבולותיה ההיסטוריים על שם א' וצ' מוסקוביץ. מה טוב שאנו יכולים לגמול להם בתודה. אני חב תודה למרכז דוד וימימה יסלזון לחקר תולדות ישראל לאור האפיגרפיה באוניברסיטת בר-אילן ולפרופ' חנן אשל ז\"ל שעמד בראשו עד ימיו האחרונים על סיועם לעיצוב החיצוני של החיבור, ולד\"ר אסתי אשל הממלאת את התפקיד עתה. ברצוני להביע תודה מיוחדת ונוספת לדוד וימימה יסלזון שהגדילו את סיועם. אחרונים חביבים הם בני ובנותיי, שכולם עזרו לי בדרכם ובמקומם במתן \"רוח גבית אוהבת\" ופה ושם בהעתקות, צילומים והגהות, ובעיקר לאשתי שעמלה רבות גם בתחום הארגוני וגם בהכנת האיורים לדפוס. יבואו כולם על הטובה ועל הברכה.",
+   "en": "In the financial sphere, we were assisted by the Memorial Foundation for Jewish Culture, which helped us with two grants; by the research funds attached to the Martin (Szusz) Department of Land of Israel Studies and Archaeology at Bar-Ilan University; by the Koschitzky Fund; and by the I. and C. Moskowitz Fund for the Study of Eretz Yisrael in its Historic Borders. How good it is that we are able to repay them with gratitude. I owe thanks to the David and Jemima Jeselsohn Epigraphic Center of Jewish History at Bar-Ilan University, and to the late Prof. Hanan Eshel of blessed memory, who stood at its head until his final days, for their assistance with the external design of the work, and to Dr. Esti Eshel, who fills the position now. I wish to express special and additional thanks to David and Jemima Jeselsohn, who increased their assistance. Last but most dear are my sons and daughters, all of whom helped me in their own way and place by providing a \"loving tailwind,\" and here and there with transcriptions, photographs, and proofreading, and especially to my wife, who toiled greatly both in the organizational sphere and in preparing the illustrations for print. May they all be blessed with goodness.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Orlah, Introduction 4",
+   "he": "אסיר תודה אני לשלושת הבתים שאני חי בהם. הראשון הוא ביתי המדעי באוניברסיטת בר-אילן, שחרתה על דגלה את שילוב התורה והמדע; אני מקווה שהכרך המונח לפני הקוראים ייחשב בעיניהם כביטוי הולם של השילוב בין העולמות הנתפסים לעתים כסותרים. תודה מסוג אחר היא לביתי בקבוצת יבנה. החיים בקיבוץ דתי המתחבט כקהילה בבעיות של שמירת מצוות ושל גיבוש הסכמה חברתית ללא אמצעי אכיפה, ציבור המתמודד גם הוא בשאלות של ניסוח משפטי של רעיונות מופשטים וניסוחם המרומם בלשון של חוק ונוהל, כל אלה חידדו את הבנת הרקע החברתי שבו פעלו חכמים. במקביל לחכמים של אז, גם כיום אנו מתחבטים כיצד לנסח בצורה משפטית הסכמות חברתיות, הסכמות שניסוחן קשה ומעורפל אבל הן מובנות ללא מילים, והמילים רק מגמדות את הרעיון הגדול. אורח החיים בקיבוץ דתי, ובחברה הדתית הכללית בת זמננו, העניק לנו מבט נוסף על תהליך עיצוב ההלכה, מבט שבו ניסינו לשתף את הקוראים.",
+   "en": "I am grateful to the three homes in which I live.⚠1 The first is my academic home at Bar-Ilan University, which has inscribed on its banner the integration of Torah and science; I hope that the volume placed before the readers will be considered in their eyes a fitting expression of the integration between worlds that are sometimes perceived as contradictory. A thanks of a different kind is to my home in Kvutzat Yavneh. Life in a religious kibbutz that grapples as a community with problems of observing mitzvot and of forging social consensus without means of enforcement—a public that also contends with questions of the legal formulation of abstract ideas and their elevated formulation in the language of law and procedure—all these have sharpened the understanding of the social background in which the Sages operated. Parallel to the Sages of old, today too we grapple with how to formulate social agreements in a legal manner—agreements whose formulation is difficult and vague, yet they are understood without words, and words only dwarf the great idea. The way of life in a religious kibbutz, and in contemporary religious society in general, has granted us an additional perspective on the process of the shaping of the halakhah, a perspective that we have tried to share with the readers.",
+   "notes": {
+    "1": {
+     "he": "לשלושת הבתים",
+     "note": "The author mentions 'the three homes in which I live,' and then enumerates two in this paragraph (Bar-Ilan University and Kvutzat Yavneh); the third is evidently his family home, thanked in the previous paragraph, or the house of Torah study mentioned in the next paragraph."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Orlah, Introduction 5",
+   "he": "ועל כולם יתברך ויתפאר שמו. זכות מיוחדת שזכיתי לה מהחונן לאדם דעת היא שעבודתי היא לי אורח חיים. את יום העבודה אני מתחיל ומסיים בשירת \"מה אהבתי תורתך כל היום היא שיחתי\", ואשריי שזכיתי לכך.",
+   "en": "And above all of them, may His name be blessed and glorified. A special privilege that I have merited from Him who graciously grants knowledge to man is that my work is for me a way of life. I begin and end the workday with the song, \"O how I love Your Torah! It is my meditation all the day\" [Ps 119:97], and fortunate am I to have merited this.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Orlah, Introduction 6",
+   "he": "זאב ספראי",
+   "en": "Ze'ev Safrai",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Orlah, Introduction 7",
+   "he": "ראש חודש שבט תשע\"א",
+   "en": "Rosh Ḥodesh Shevat 5771 [2011]",
+   "notes": {}
+  }
+ ]
+}

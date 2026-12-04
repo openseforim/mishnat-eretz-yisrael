@@ -1,0 +1,75 @@
+{
+ "unit": "sukkah-foreword",
+ "kind": "foreword",
+ "tractate": "Sukkah",
+ "section_en": "Introduction",
+ "section_he": "הקדמה",
+ "title": "Mishnat Eretz Yisrael on Mishnah Sukkah",
+ "heTitle": "משנת ארץ ישראל על משנה סוכה",
+ "versionTitle": "Mishnat Eretz Yisrael, Seder Moed, Jerusalem, 2008-2012",
+ "license": "CC-BY",
+ "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002634378/NLI",
+ "gs_path": "gs://sefaria-export/json/Mishnah/Modern Commentary on Mishnah/Mishnat Eretz Yisrael/Seder Moed/Mishnat Eretz Yisrael on Mishnah Sukkah/Hebrew/Mishnat Eretz Yisrael, Seder Moed, Jerusalem, 2008-2012.json",
+ "translation_models": [
+  "google/gemini-4-argon"
+ ],
+ "segments_translated": 9,
+ "segments_total": 9,
+ "translation_note": "Machine translation (OpenRouter), not reviewed. Source CC-BY (Sefaria).",
+ "segments": [
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Introduction 1",
+   "he": "פירוש משנת סוכה המונח לפני הקורא ללימוד ולעיון הוא המשך הסדרה של פירוש המשניות במסגרת פרויקט משנת ארץ ישראל. אנו מניחים שהמפעל כבר מוכר, ולכן איננו רוצים לחזור על ההיסטוריה שלו, אותה פרסנו בכרכים הקודמים.",
+   "en": "The commentary on Mishnah Sukkah that lies before the reader for study and reflection is a continuation of the series of commentaries on the Mishnah within the framework of the *Mishnat Eretz Yisrael* project. We assume that the enterprise is already familiar, and therefore we do not wish to repeat its history, which we laid out in the previous volumes.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Introduction 2",
+   "he": "חובה נעימה היא לנו להודות לחברים רבים שסייעו לנו במהלך עבודתו. בראש ובראשונה התודה לד\"ר יעקב הדני, מנהלה של מכללת ליפשיץ בשעתו. ד\"ר הדני הציע ליטול תחת חסותו את המפעל כולו, ומאז העמיד את משאבי המכללה ואת יכולתה הארגונית לרשותו של המפעל. בפועל, מי שהניע את מנועי המפעל היה ידידנו מאיר גרוס, שקידם ודחף את העשייה. ייזכר לטוב גם ידידנו ד\"ר יאיר ברקאי, סגן ראש המכללה, שהיה היוזם והמתווך של השידוך המוצלח, ובאחרונה בתוקף תפקידו כנשיא המוסד הוא ממשיך לסייע ולקדם את המפעל. מעטים הם המחברים הזוכים לתמיכה ולמחויבות של מוסד כזה העומד מאחורי הפרויקט. שנה אחת קיבלתי את פרס שר החינוך ליצירה יהודית, ואני מודה על שנת חופש ופנאי שאפשרה לי להקדיש את מלוא עתותיי למפעל.",
+   "en": "It is a pleasant duty for us to thank the many friends who assisted us during the course of its work. First and foremost, thanks are due to Dr. Yaakov Hadani, then director of Lifshitz College. Dr. Hadani offered to take the entire enterprise under his wing, and since then has placed the resources of the college and its organizational capability at the disposal of the project. In practice, the one who drove the engines of the enterprise was our friend Meir Gross, who promoted and pushed the work forward. May our friend Dr. Yair Barkai, vice president of the college, also be remembered for good; he was the initiator and mediator of this successful match, and recently, by virtue of his position as president of the institution, he continues to assist and advance the project. Few are the authors who merit the support and commitment of such an institution standing behind their project. One year I received the Minister of Education's Prize for Jewish Creativity, and I am grateful for a year of leave and leisure that enabled me to devote all my time to the project.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Introduction 3",
+   "he": "אנו מודים לדן הלוי על עריכת הלשון ולד\"ר יצחק ש' רקנטי, המביא לבית הדפוס. כל אחד במקומו עזר לניכוש השגיאות שבספר ולצורתו החיצונית. חובה נעימה לא פחות היא לציין את עזרתם של תלמידים-חברים שעזרו בעיקר באיסוף האיורים, ד\"ר בועז זיסו, פרופ' חנן אשל ז\"ל, אליקים איטלי, בנותיי עדי ואסנת, מרדכי בר דרומא, ולאשתי דינה שהפכה לצלמת הבית וגם למפיקה של הפרויקט. לאחרונה הצטרף לצוות תלמיד-חבר נוסף, ד\"ר יואל פיקסלר, שתרומתו לגיוון האיורים רבה עד מאוד. על עיצוב העטיפה אנו מודים לנחמה שפילמן ולמיכל אלטמן מ\"עדי עיצובים\" שבביתי, בקבוצת יבנה. גברת רחל גרוסמן העתיקה עבורנו מכתב ידו של אבא את החלקים שכתב, ובעיקר את המשנה מדפוס נפולי, ועל העתקתה הנקייה היא ראויה לשבחים מיוחדים. חברתנו איילה אפרתי הגיהה שנית את העתקת הדפוס. לפרופ' שאול שטמפפר אני מודה על הגהה נוספת של הביבליוגרפיה שעזרה לניכוש עוד מעט מהשגיאות שנפלו במהלך שנות העבודה. אנו מודים גם לעדי צור ששיפרה את עיצוב הספר וגם עימדה אותו בדייקנות מופתית והוציאה לפועל בכישרון את המסכת כפי שחלמנו עליה. תודה מסוג אחר אני חב לד\"ר דוד יסלזון שבזכותו הבנתי את חשיבות העיצוב החיצוני של הספר.",
+   "en": "We thank Dan Halevi for the linguistic editing and Dr. Yitzhak S. Recanati, who saw the book through the press. Each in his own domain helped weed out errors in the book and contributed to its external form. A no less pleasant duty is to note the help of student-colleagues who assisted mainly in gathering the illustrations: Dr. Boaz Zissu, the late Prof. Hanan Eshel, Elyakim Itali, my daughters Adi and Osnat, Mordechai Bar-Daroma, and my wife Dina, who became the house photographer as well as the producer of the project. Recently, another student-colleague joined the team, Dr. Yoel Fixler, whose contribution to diversifying the illustrations is very great indeed. For the cover design we thank Nechama Spielman and Michal Altman of \"Adi Designs\" in my home, Kvutzat Yavne. Mrs. Rachel Grossman transcribed for us from my father's handwriting the parts that he wrote, and especially the Mishnah from the Naples edition, and for her clean transcription she deserves special praise. Our friend Ayala Efrati proofread the transcription of the printed edition a second time. I thank Prof. Shaul Stampfer for an additional proofreading of the bibliography, which helped weed out a few more of the errors that crept in during the years of work. We also thank Adi Tzur, who improved the design of the book and also typeset it with exemplary precision, skillfully bringing to fruition the tractate as we dreamed of it. I owe thanks of a different kind to Dr. David Jeselsohn, thanks to whom I understood the importance of the book's external design.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Introduction 4",
+   "he": "בתחום הכספי נעזרנו ב\"קרן הזיכרון לתרבות יהודית\" שסייעה לנו בשני מענקים, בקרנות המחקר שליד המחלקה ללימודי ארץ ישראל וארכיאולוגיה על שם מרטין זוס באוניברסיטת בר-אילן, בקרן קושיצקי ובקרן לחקר ארץ ישראל בגבולותיה ההיסטוריים על שם א' וצ' מוסקוביץ. מה טוב שאנו יכולים לגמול להם בתודה. אני חב תודה למרכז דוד וימימה יסלזון לחקר תולדות ישראל לאור האפיגרפיה באוניברסיטת בר-אילן, לפרופ' חנן אשל ז\"ל שעמד בראשו עד ימיו האחרונים על סיועם לעיצוב החיצוני של החיבור, ולד\"ר אסתי אשל הממלאת את התפקיד עתה. ברצוני להביע תודה מיוחדת ונוספת לדוד וימימה יסלזון שהגדילו את סיועם.",
+   "en": "In the financial sphere, we were assisted by the Memorial Foundation for Jewish Culture, which helped us with two grants; the research funds affiliated with the Martin (Szusz) Department of Land of Israel Studies and Archaeology at Bar-Ilan University; the Koschitzky Fund; and the A. and Z. Moskowitz Fund for the Study of Eretz Yisrael in its Historical Borders. How good it is that we can repay them with gratitude. I owe thanks to the David and Jemima Jeselsohn Epigraphic Center for Jewish History at Bar-Ilan University, to the late Prof. Hanan Eshel who headed it until his final days for their assistance with the external design of the work, and to Dr. Esti Eshel who now fills the position. I wish to express special and additional thanks to David and Jemima Jeselsohn, who increased their support.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Introduction 5",
+   "he": "אסיר תודה אני לשלושת הבתים שאני חי בהם. הראשון הוא ביתי המדעי באוניברסיטת בר-אילן, שחרתה על דגלה את שילוב התורה והמדע; אני מקווה שהכרך המונח לפני הקוראים ייחשב בעיניהם כביטוי הולם של השילוב בין העולמות הנתפסים לעתים כסותרים. תודה מסוג אחר היא לביתי בקבוצת יבנה. החיים בקיבוץ דתי המתחבט כקהילה בבעיות של שמירת מצוות ושל גיבוש הסכמה חברתית ללא אמצעי אכיפה, ציבור המתמודד גם הוא בשאלות של ניסוח משפטי של רעיונות מופשטים וניסוחם המרומם בלשון של חוק ונוהל, כל אלה חידדו את הבנת הרקע החברתי שבו פעלו חכמים. במקביל לחכמים של אז, גם כיום אנו מתחבטים כיצד לנסח בצורה משפטית הסכמות חברתיות, הסכמות שניסוחן קשה ומעורפל אבל הן מובנות ללא מילים, והמילים רק מגמדות את הרעיון הגדול. אורח החיים בקיבוץ דתי, ובחברה הדתית הכללית בת זמננו, העניק לנו מבט נוסף על תהליך עיצוב ההלכה, מבט שבו ניסינו לשתף את הקוראים.",
+   "en": "I am deeply grateful to the three homes in which I live. The first is my academic home at Bar-Ilan University, which has inscribed on its banner the integration of Torah and science; I hope that the volume lying before the readers will be regarded by them as a fitting expression of the integration between worlds that are sometimes perceived as contradictory. Thanks of a different kind go to my home in Kvutzat Yavne. Life in a religious kibbutz that grapples as a community with problems of observing mitzvot and forging social consensus without means of enforcement, a public that also contends with questions of the legal formulation of abstract ideas and their elevated articulation in the language of law and procedure—all these have sharpened our understanding of the social background in which the Sages operated. Parallel to the Sages of old, today too we grapple with how to formulate social agreements in legal form—agreements whose formulation is difficult and vague yet are understood without words, and words only diminish the grand idea. The way of life in a religious kibbutz, and in contemporary religious society in general, has granted us an additional perspective on the process of shaping halakhah, a perspective that we have tried to share with the readers.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Introduction 6",
+   "he": "אחרונים חביבים הם בני ובנותיי, שכולם עזרו לי בדרכם ובמקומם במתן \"רוח גבית אוהבת\" ופה ושם בהעתקות, צילומים והגהות, ובעיקר לאשתי שעמלה רבות גם בתחום הארגוני וגם בהכנת האיורים לדפוס. יבואו כולם על הטובה ועל הברכה.",
+   "en": "Last but most dear are my sons and daughters, all of whom helped me in their own way and place by giving a \"loving tailwind\" and here and there with transcriptions, photographs, and proofreading, and especially my wife, who toiled greatly both in the organizational sphere and in preparing the illustrations for print. May they all be rewarded with goodness and blessing.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Introduction 7",
+   "he": "ועל כולם יתברך ויתפאר שמו. זכות מיוחדת שזכיתי לה מהחונן לאדם דעת היא שעבודתי היא לי אורח חיים. את יום העבודה אני מתחיל ומסיים בשירת \"מה אהבתי תורתך כל היום היא שיחתי\", ואשריי שזכיתי לכך.",
+   "en": "And above all, may His name be blessed and glorified. A special privilege that I have merited from Him who graciously grants knowledge to man is that my work is for me a way of life. I begin and end the workday singing, \"Oh, how I love Your Torah! It is my study all the day\" [Ps 119:97], and fortunate am I to have merited this.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Introduction 8",
+   "he": "זאב ספראי",
+   "en": "Ze'ev Safrai",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Sukkah, Introduction 9",
+   "he": "ראש חודש אלול תש\"ע",
+   "en": "Rosh Ḥodesh Elul 5770 [2010]",
+   "notes": {}
+  }
+ ]
+}

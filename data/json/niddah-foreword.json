@@ -1,0 +1,122 @@
+{
+ "unit": "niddah-foreword",
+ "kind": "foreword",
+ "tractate": "Niddah",
+ "section_en": "Introduction",
+ "section_he": "הקדמה",
+ "title": "Mishnat Eretz Yisrael on Mishnah Niddah",
+ "heTitle": "משנת ארץ ישראל על משנה נדה",
+ "versionTitle": "Mishnat Eretz Yisrael, Nidah, Elon Shvut, 2019",
+ "license": "CC-BY",
+ "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH997007950037605171/NLI",
+ "gs_path": "gs://sefaria-export/json/Mishnah/Modern Commentary on Mishnah/Mishnat Eretz Yisrael/Seder Tahorot/Mishnat Eretz Yisrael on Mishnah Niddah/Hebrew/Mishnat Eretz Yisrael, Nidah, Elon Shvut, 2019.json",
+ "translation_models": [
+  "google/gemini-4-argon"
+ ],
+ "segments_translated": 16,
+ "segments_total": 16,
+ "translation_note": "Machine translation (OpenRouter), not reviewed. Source CC-BY (Sefaria).",
+ "segments": [
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Niddah, Introduction 1",
+   "he": "מסכת נידה עוסקת בתופעה ביולוגית של הופעתו המחזורית של דם הנידה. התורה קבעה שדם זה טמא ומטמא בצורה חמורה. התורה לא פירשה ממה נובעת הטומאה, ולמה שונה דם זה מכל פצע או הפרשה אחרת. שיבוצה של מסכת נידה בסדר טהרות נובע מכך שטומאת הנידה נתפשת כמו כל טומאה אחרת. גורם טכני שיש לו כללים משפטיים מתי הוא מטמא ועד כמה. כן מוצגים במסכת תנאי ההיטהרות שגם הם טכניים (זמן וטבילה). הנידה קשורה כמובן לאישה בלבד אך המסכת לא שובצה בסדר נשים אלא בסדר טהרות, זאת למרות ההקשר החברתי לנשים. יתר על כן, שיבוצה של מסכת זבים בסדר טהרות, יוצר רושם כאילו הזיבה אצל הגבר היא תופעה מקבילה לנידה של האישה. רושם חיצוני כזה הוא כמובן מוטעה. זיבה היא מחלה שיש לגבר, וגם לאישה זיבה שמעמדה שונה וסיבותיה שונות מזו של הגבר. נידה היא תופעה שונה, היא איננה מחלה אלא חלק משגרה ברוכה.",
+   "en": "Tractate Niddah deals with the biological phenomenon of the cyclical appearance of menstrual blood. The Torah established that this blood is impure and imparts severe impurity. The Torah did not explain whence this impurity stems, nor why this blood differs from any other wound or discharge. The placement of Tractate Niddah in the Order of Tohorot stems from the fact that the impurity of the *niddah* [menstruant] is perceived like any other impurity: a technical factor that has legal rules governing when it imparts impurity and to what extent. Likewise, the conditions of purification, which are also technical (time and immersion), are presented in the tractate. *Niddah* is of course connected to women alone, yet the tractate was placed not in the Order of Nashim [Women] but in the Order of Tohorot [Purities], despite the social context relating to women. Furthermore, the placement of Tractate Zavim in the Order of Tohorot creates the impression that *zivah* [gonorrheal discharge] in a man is a phenomenon parallel to *niddah* in a woman. Such an external impression is, of course, mistaken. *Zivah* is an illness that affects a man, and a woman also has *zivah*, whose status and causes differ from those of a man. *Niddah* is a different phenomenon; it is not an illness, but part of a blessed routine.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Niddah, Introduction 2",
+   "he": "עבור הרופא, ובעולם הביולוגי, מחזור ההולדה הוא כמו כל מחזור גופני. אם הנידה איננה מחלה, ואיננה עונש, היא איננה מכובדת או מגונה, היא תופעה טבעית. אבל בעולם ה'אמיתי' מבחינה חברתית, העיסוק בנושא עמוס בתכנים בעלי רגישות דתית ומוסרית אינו פשוט. אין מדברים בפומבי על נושאים אלו והעיסוק בהם משיק לתחומים שהצנעה יפה להם. גם אנחנו כלומדים, פרשנים וחוקרים, וגם הקוראים את החיבור, איננו משוחררים מכבלים אלו של רגישות תרבותית. יתר על כן, גם איננו רוצים להשתחרר מהם. מה שמתאים לשיחת לומדים או רופאים איננו מתאים לשיחת שולחן חברתית. מצב זה השפיע על בחירת סגנון הדיון, ואולי גם על הצגת התמונות, אך מבחינה תוכנית - 'תורה היא וללמוד אנו צריכים'. אנו מתקשים לקבל שינוי מילים רגישות בשלל כינויים מגבירי צניעות. כל כינוי יהפוך בעצמו לשפה בלתי ראויה. השתדלנו לכתוב בשפה מובנת לכל.",
+   "en": "For the physician, and in the biological world, the reproductive cycle is like any bodily cycle. If *niddah* is neither an illness nor a punishment, it is neither honorable nor shameful; it is a natural phenomenon. However, in the socially 'real' world, engaging with a subject laden with content of religious and moral sensitivity is not simple. One does not speak publicly about these matters, and dealing with them touches upon areas where modesty is becoming. Both we—as students, commentators, and scholars—and the readers of this work are not free from these bonds of cultural sensitivity. Moreover, we do not wish to free ourselves from them. What is suitable for a conversation among students or physicians is not suitable for social table talk. This situation has influenced the choice of style for the discussion, and perhaps also the presentation of the illustrations, but in terms of content—'it is Torah, and we must study it' [Berakhot 62a]. We find it difficult to accept the replacement of sensitive words with a host of modesty-enhancing euphemisms. Every euphemism will itself turn into inappropriate language. We have endeavored to write in language understandable to all.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Niddah, Introduction 3",
+   "he": "מסכת נידה נלמדה במסגרת פירושנו פעמָיים. בפעם הראשונה למדנו את המסכת אני ואחותי. השתדלנו למצוא את פשוטם של דברים, ולמצוא את דרכנו ללא הנחות פרשניות וללא אפולוגטיקה או פולמוס, שני מרכיבים שהם טבעיים בלימודם של עניינים כאלה. לאחר מותה של אחותי, פרופ' חנה ספראי ז\"ל, למדנו את המסכת בשנית, ד\"ר דניאל רוזנק, גניקולוג בכיר בבית החולים, שבקיא גם בהלכות נידה, ואנוכי. נדרשתי לכך משום שרציתי שהפירוש יהיה מבוסס על אדנים מקצועיים בתחום הריאליה הרפואית. כשם שבלימוד מסכת כלים נזקקתי למידע מתחום הקרמיקה הארכיאולוגית.",
+   "en": "Tractate Niddah was studied twice within the framework of our commentary. The first time, my sister and I studied the tractate. We endeavored to find the plain meaning of the text, and to find our way without interpretive assumptions and without apologetics or polemics—two elements that are natural in the study of such matters. After the death of my sister, Prof. Chana Safrai of blessed memory, we studied the tractate a second time: Dr. Daniel Rosenak, a senior hospital gynecologist who is also well-versed in the laws of *niddah*, and I. I required this because I wanted the commentary to be based on professional foundations in the field of medical realia, just as in the study of Tractate Kelim I required information from the field of archaeological ceramics.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Niddah, Introduction 4",
+   "he": "על התחום הרפואי ניתן למצוא מידע אינטרנטי רב. חלקו נכתב מתוך מבט המבוסס בעיקר על ההלכה היהודית לדורותיה, זאת על חשבון הדיוק העובדתי-ריאלי. כתוצאה מכך המידע איננו בטוח ואיננו מקצועי. התערבבו בו לא מעט אמונות תפלות. המידע הרפואי שבחיבורנו מבוסס על מחקר וניסיון רפואי רב היבטי, שמציג ד\"ר רוזנק. הוא עדיף בהכרח על המידע הרווח בציבור, וכן על המידע שיש לנשים עצמן, שכל אחת מהן מכירה את ניסיונה האישי בלבד.",
+   "en": "Much internet information can be found on the medical field. Part of it is written from a perspective based primarily on Jewish halakhah throughout the generations, at the expense of factual-realistic accuracy. As a result, the information is neither reliable nor professional. Not a few superstitions have been mixed into it. The medical information in our work is based on multi-faceted medical research and experience, presented by Dr. Rosenak. It is necessarily preferable to the information prevalent among the public, as well as to the information possessed by women themselves, each of whom knows only her own personal experience.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Niddah, Introduction 5",
+   "he": "מסכת נידה מציבה לפני החוקר והלומד הדתי אתגר מיוחד. העולם הקדום ניצב לפני תופעת הלידה והמחזור הביולוגי של האישה בפליאה. סביב דם המחזור נקשרו אגדות, וגישה ריאלית התערבבה עם פחדים, חששות מאגיים, ואמונות תפלות. מה שנראה עבור חוקר מודרני כתופעה ביולוגית ברוכה, תנאי הכרחי ללידה, וחלק מהגלגל הביולוגי של האישה היה בימי קדם גם מבעית ומפחיד.{fn 1: ראו דוגלאס, טומאה ופחד.} בתנאים אלו יש לצפות גם להשתלבות מרכיבים מסוג זה בהלכה, או לפחות לחדירתם אליה. במצב כזה יש לצפות להופעתם של מרכיבים עממיים שיכללו השקפות רבות מעבר להלכה, מתוך שילוב של יראת שמים וחרדה. אנו נָראה שבהלכה התנאית נעשה מאמץ רב שלא לכלול מרכיבים חוץ הלכתיים בהלכה. בתקופות מאוחרות חדרו מרכיבים כאלה. במקביל, חלק מההסברים האמוראיים אינם עומדים במבחן התצפיות הרפואיות בנות זמננו. בספרות חז\"ל הקנונית, הגישה המאגית נדחקה לשוליים, אך לא נעלמה.",
+   "en": "Tractate Niddah presents a special challenge to the religious scholar and student. The ancient world stood in wonder before the phenomenon of birth and the biological cycle of the woman. Legends were woven around menstrual blood, and a realistic approach was mixed with fears, magical anxieties, and superstitions. What appears to a modern scholar as a blessed biological phenomenon, a necessary condition for birth, and part of the woman's biological cycle, was in ancient times also terrifying and frightening.{fn 1: See Douglas, *Purity and Danger* [Hebrew title: *Tum'ah va-Faḥad*].} Under these conditions, one should also expect the integration of elements of this sort into halakhah, or at least their penetration into it. In such a situation, one should expect the appearance of popular elements that would include many views beyond halakhah, out of a combination of fear of Heaven and anxiety. We shall show that in Tannaitic halakhah a great effort was made not to include extra-halakhic elements within the halakhah. In later periods, such elements penetrated. At the same time, some of the Amoraic explanations do not stand the test of contemporary medical observations. In the canonical rabbinic literature, the magical approach was pushed to the margins, though it did not disappear.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Niddah, Introduction 6",
+   "he": "כך נחלקים חז\"ל, האם הופעת דם המחזור היא קללה או ברכה. ביטוי לכך יש במשנה להלן בפ\"ט מ\"א ובדיונים סביבה. המשנה מציינת שיש נשים שדמן מרובה ויש שדמן מועט. ונראה שבעיני המשנה זו תופעה טכנית, אך בתלמודים המפרשים את המשנה מתקיים דיון האם הדם הוא סימן קללה או ברכה. \"תנא: דור קטוע. תני רבי חייא: כשם שהשאור יפה לעיסה - כך דמים יפין לאשה. תנא משום ר\"מ: כל אשה שדמיה מרובין - בניה מרובין\" (סד ע\"ב). בסוגיה זו שתי דעות. האחת טבעית וריאלית והשנייה פחות. כך גם בסוגיה בבלית אחרת (כתובות י ע\"א) שיש לה מקבילה ארץ ישראלית (מדרש שמואל ב יג).",
+   "en": "Thus the Sages differ as to whether the appearance of menstrual blood is a curse or a blessing. An expression of this is found in the Mishnah below, 9:1, and in the discussions surrounding it. The Mishnah notes that there are women whose blood is abundant and others whose blood is scant. It appears that in the eyes of the Mishnah this is a technical phenomenon, yet in the Talmuds that expound the Mishnah a discussion takes place as to whether the blood is a sign of a curse or a blessing. \"A Tanna taught: A cut-off generation. R. Ḥiyya taught: Just as leaven is good for the dough, so blood is good for a woman. A Tanna taught in the name of R. Meir: Every woman whose blood is abundant, her children are numerous\" ([Niddah] 64b). In this *sugya* [Talmudic passage] there are two opinions: one is natural and realistic, and the second less so. So too in another Babylonian *sugya* (Ketubot 10a) which has a Palestinian parallel (*Midrash Shmuel* 2:13⚠1).",
+   "notes": {
+    "1": {
+     "he": "מדרש שמואל ב יג",
+     "note": "In Midrash Shmuel the parallel to Ketubot 10b (the curses of Eve) is at 5:13 (or parashah 5); 'ב יג' may be a misprint."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Niddah, Introduction 7",
+   "he": "כך גם במקורות אחרים, הופעת המחזור היא אחת הקללות שנתקללה האישה ועונש על חטאה של חוה. במדרש קיצוני, שטרם נדפס מובאת התקווה או האמונה \"ולעתיד לבוא יסורו אלו הגזירות (עשר הגזירות שהונחתו על חוה בגלל חטאה) מתוך היראה והדעה שתהיה בישראל\".{fn 2: מתוך קטע מדרשי הקרוב למדרש 'פתרון תורה' מצוי בספרית המכון לכתבי יד באוניברסיטה העברית בירושלים. .75, 02052/10 אם יזכני החונן לאדם דעת, נפרסמו.} העמדה שמצוות בטילות לעתיד לבוא נדירה במחשבת ישראל, והרמב\"ם רואה בה כפירה בעיקר. זו רק דוגמה להתרשמות עד כמה מיוחד היה היחס למצוות נידה בחברה היהודית. במהלך המבוא והפירוש נעמוד על מרכיבים אלו.",
+   "en": "So too in other sources, the appearance of the menstrual cycle is one of the curses with which the woman was cursed and a punishment for the sin of Eve. In an extreme midrash, which has not yet been printed, the hope or belief is brought: \"And in the future to come, these decrees (the ten decrees inflicted upon Eve because of her sin) will be removed through the fear [of God] and the knowledge that will exist in Israel.\"{fn 2: From a midrashic fragment close to Midrash *Pitron Torah*, found in the library of the Institute of Microfilmed Hebrew Manuscripts at the Hebrew University of Jerusalem, 75, 02052/10. If He who graciously bestows knowledge upon man grants me the merit, we shall publish it.} The position that mitzvot will be nullified in the future to come is rare in Jewish thought, and Maimonides views it as heresy against a fundamental principle. This is only an example to illustrate how unique the attitude toward the mitzvah of *niddah* was in Jewish society. In the course of the introduction and the commentary, we shall dwell on these elements.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Niddah, Introduction 8",
+   "he": "למסכת זו התברכנו במהדורה מדעית שאותה ההדירה בשעתה תרצה מיטשם לבית פוקס. המהדורה פורסמה רק כעבודת דוקטורט, ושימשה עבורנו כמקור מרכזי. במחקר המודרני יש עיסוק רב ומחודש במסכת. השתמשנו כמובן בספרות זו, תוך שאנו משתדלים לנפות היבטים פולמוסיים מחד גיסא, ואפולוגטיים מאידך גיסא. אלו גם אלו מצויים בשפע במחקר ובפרשנות המודרנית.",
+   "en": "For this tractate we have been blessed with a scientific edition prepared in its time by Tirzah Meacham (née Fuchs). The edition was published only as a doctoral dissertation, and it served as a central source for us. In modern scholarship there is extensive and renewed engagement with the tractate. We have of course made use of this literature, while endeavoring to sift out polemical aspects on the one hand, and apologetic ones on the other. Both of these are found in abundance in modern scholarship and commentary.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Niddah, Introduction 9",
+   "he": "המסכת נערכה במערכת תבונות, וכמובן הפירושים עוררו ויכוחים ומחלוקות, בגישה ובפרטים. על המסקנות הרעיוניות אחראים אנו המחברים. ברצוני להודות ליהושע גרינברג האחראי על עריכת המשנה וכן לרב אב\"י ונגרובר שעסק בניכוש השגיאות.",
+   "en": "The tractate was edited by the editorial board of Tevunot, and naturally the interpretations aroused debates and disagreements, both in approach and in detail. For the conceptual conclusions, we, the authors, are responsible. I wish to thank Yehoshua Greenberg, who is responsible for the editing of the Mishnah, as well as Rabbi Avi Wengrover, who engaged in weeding out the errors.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Niddah, Introduction 10",
+   "he": "משנת נידה יוצאת מתוך הבית החדש של פירוש המשנה, והיא מכללת הרצוג. המכללה קיבלה על עצמה להיות בית לפרויקט, ואני מקווה להביאו, יחד עימה לסיומו.",
+   "en": "Mishnah Niddah goes forth from the new home of the Mishnah commentary, namely Herzog College. The college has taken upon itself to be a home for the project, and I hope to bring it, together with them, to its completion.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Niddah, Introduction 11",
+   "he": "בהוצאה השתתפו עימנו רבים. בני משפחתי הרבים ובראשם אשתי דינה שנרתמו לצילום התמונות. תודה מסוג אחר חייב אני לד\"ר דוד יסלזון הדוחף אותי תמיד לשיפור חזותו האסטתית של הספר. עזרתו הכספית מעניקה לי את הבסיס לעבודה. שנים רבות שימשתי כראש הקתדרה על שם א' וצ' מושקוביץ.הקתדרה תמכה ככל יכולתה בפרויקט, וזו הזדמנות להודות למשפחת מושקוביץ על העזרה. תודה מסוג מיוחד אני חייב לידידי ד\"ר יואל פיקסלר המצלם עבורי תמונות ברחבי הארץ והעולם, מעבד אותן ומסייע למצוא תמונות נידחות. תמונות נדירות נוספות סיפק לי פרופ' מרדכי אביעם ואני מודה גם לו על העזרה בתמונות ומציאת הספרות. את צורתו הסופית של הספר עיצבה זהבה ולדמן מסטודיו ולדמן, בטוב טעם ורגישות תוכנית ואסטתית. את העטיפה היא עיצבה כך שתהיה קרובה מאד לעיצוב הקודם שעיצבה בזמנו מיכל שליסלברג מ'עדי-גראף', ותודתנו לכולן.",
+   "en": "Many participated with us in the publication: my many family members, headed by my wife Dvora [Dina], who enlisted to take the photographs. A debt of gratitude of another kind I owe to Dr. David Jeselsohn, who always pushes me to improve the aesthetic appearance of the book. His financial assistance grants me the basis for the work. For many years I served as head of the I. and C. Moskowitz Chair. The Chair supported the project to the best of its ability, and this is an opportunity to thank the Moskowitz family for their help. A special debt of gratitude I owe to my friend Dr. Yoel Fixler, who takes photographs for me throughout the country and the world, processes them, and helps find obscure images. Additional rare photographs were provided to me by Prof. Mordechai Aviam, and I thank him as well for his help with photographs and in locating literature. The final form of the book was designed by Zehava Waldman of Studio Waldman, with good taste and sensitivity to both content and aesthetics. She designed the cover so that it would be very close to the previous design created in its time by Michal Shlisselberg of 'Adi-Graf', and our thanks go to them all.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Niddah, Introduction 12",
+   "he": "מודה אני לשלושת הבתים בהם אני חי. הראשון הוא ביתי האישי. משפחתי, אשתי דינה, בני ובנותיי, שכולם עזרו לי בדרכם ובמקומם במתן \"רוח גבית אוהבת\" ופה ושם בהעתקות ובהגהות, ובעיקר לאשתי שעמלה רבות גם בתחום הארגוני ולמעשה הפכה למנפיקה של הפרויקט, וגם סייעה בהכנת האיורים לדפוס. דינה הפכה לשותפה מלאה בגוף ובנפש שלי ושל המפעל.",
+   "en": "I give thanks to the three homes in which I live. The first is my personal home: my family, my wife Dina, my sons and my daughters, all of whom helped me in their own way and place by providing a \"loving tailwind\" and here and there with copying and proofreading, andespecially to my wife, who labored greatly in the organizational sphere as well and in effect became the producer of the project, and also assisted in preparing the illustrations for print. Dina has become a full partner, body and soul, to me and to the enterprise.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Niddah, Introduction 13",
+   "he": "קיבוצי בית קבוצת יבנה המהווה בשבילי בית שני אך גם מעבדה לחיי קהילה שומרת מצוות. הרגישות הקהילתית, היא חלק מהתודעה הדתית שאני מייחס גם לקדמוננו. בקיבוצי למדתי פרק בשאלות של ניהוג קהילה והצגת דרישות מציבור, במצב שבו נדרש גם לשמור על ליכוד ומשמעת מרצונם החופשי של כל המשתתפים. חיים יחדיו, של בעלי תפישות, שכולן מכוונות לעבודתו של בורא עולם, אך רוחשים בהם גישות ונתיבי התנהגות שונים.",
+   "en": "My kibbutz, the home of Kvutzat Yavne, which constitutes for me a second home, and also a laboratory for the life of an observant community. Communal sensitivity is part of the religious consciousness that I attribute to our ancestors as well. In my kibbutz I learned a lesson in matters of leading a community and presenting demands to a public, in a situation where it is also necessary to maintain cohesion and discipline out of the free will of all the participants—living together among people of differing perspectives, all of which are directed toward the service of the Creator of the world, yet within which different approaches and paths of conduct stir.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Niddah, Introduction 14",
+   "he": "ואחרון חביב הוא הבית השלישי הוא בית בר אילן שבו לימדתי ועדיין אני מלמד. שם פיתחתי את הגישה המדעית.",
+   "en": "And last but not least is the third home, the home of Bar-Ilan [University], where I have taught and still teach. There I developed my scientific approach.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Niddah, Introduction 15",
+   "he": "מעל כולם חב אני תודה עמוקה לבורא עולם. \"החונן לאדם דעת\". תודה מיוחדת שזכיתי לכך שעבודתי היא גם אורח חיי, וכל היום היא שיחתי. ואשרי שזכיתי לכך.",
+   "en": "Above all, I owe deep gratitude to the Creator of the world, \"who graciously bestows knowledge upon man.\" A special thanks that I have been privileged that my work is also my way of life, and all the day it is my meditation [cf. Ps 119:97]. Happy am I to have merited this.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Niddah, Introduction 16",
+   "he": "זאב ספראי",
+   "en": "Ze'ev Safrai",
+   "notes": {}
+  }
+ ]
+}

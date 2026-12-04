@@ -1,0 +1,855 @@
+{
+ "unit": "taanit-introduction",
+ "kind": "tractate-introduction",
+ "tractate": "Taanit",
+ "section_en": "Preface",
+ "section_he": "מבוא",
+ "title": "Mishnat Eretz Yisrael on Mishnah Taanit",
+ "heTitle": "משנת ארץ ישראל על משנה תענית",
+ "versionTitle": "Mishnat Eretz Yisrael, Seder Moed, Jerusalem, 2008-2012",
+ "license": "CC-BY",
+ "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002634378/NLI",
+ "gs_path": "gs://sefaria-export/json/Mishnah/Modern Commentary on Mishnah/Mishnat Eretz Yisrael/Seder Moed/Mishnat Eretz Yisrael on Mishnah Taanit/Hebrew/Mishnat Eretz Yisrael, Seder Moed, Jerusalem, 2008-2012.json",
+ "translation_models": [
+  "google/gemini-4-argon"
+ ],
+ "segments_translated": 121,
+ "segments_total": 121,
+ "translation_note": "Machine translation (OpenRouter), not reviewed. Source CC-BY (Sefaria).",
+ "segments": [
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 1:1",
+   "he": "התעניות מתוארות במקרא, אך בדרך כלל אין הן מופיעות במסגרת של צו מסודר אלא כתיאור מאורע, והפרטים מתגלים רק כבדרך אגב. על כן לא הבאנו את הפסוקים, ואלו ישולבו במהלך הדיון להלן ובפירוש המשניות.",
+   "en": "Fasts are described in the Bible, yet generally they do not appear within the framework of an orderly commandment, but rather as the description of an event, with the details emerging only incidentally. Therefore, we have not presented the verses [separately], and they will be integrated into the course of the discussion below and in the commentary on the Mishnah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 1:2",
+   "he": "**תעניות בימי בית שני ובתקופת המשנה והתלמוד**{fn 1: ראו אנציקלופדיה מקראית, ערך תענית. לתענית בתקופת התנאים והאמוראים ראו לוין, תענית.}",
+   "en": "**Fasts in the Second Temple Period and in the Mishnah and Talmud Period**{fn 1: See *Encyclopaedia Biblica* [Entziklopedyah Mikra'it], s.v. \"Ta'anit\". For fasting in the period of the Tannaim and Amoraim, see Levine, *Ta'anit*.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 1:3",
+   "he": "מסכת תענית עוסקת בהלכות תענית ובסדרי ההתכנסות והתפילה בימי התענית. בתורה אין חובת תענית נזכרת אלא ביום הכיפורים בלבד, ואף זאת לא במפורש. בספר ויקרא (טז כט) נאמר: \"בחֹדש השביעי בעשור לחֹדש תענו את נפשֹתיכם וכל מלאכה לא תעשו\", ובהמשך (כג לב) נאמר: \"שבת שבתון הוא לכם ועניתם את נפשֹתיכם בתשעה לחֹדש מערב עד ערב\". מסכת תענית רק מזכירה את יום הכיפורים כיום צום בזיקה להלכה בנשיאת כפיים (משנה, פ\"ד מ\"א). גם תשעה באב וי\"ז בתמוז נזכרים רק כבדרך אגב{fn 2: להלן, פ\"ד מ\"ו-מ\"ז.}. נוהגי התענית ביום הכיפורים נידונים בהרחבה במסכת בפני עצמה, מסכת יומא. משנת תענית עוסקת בעיקרה בתעניות אשר בית הדין או הנשיא מכריזים עליהן על צרות שמתרגשות ובאות לעולם.",
+   "en": "Tractate Ta'anit deals with the laws of fasting and the orders of assembly and prayer on fast days. In the Torah, an obligation to fast is mentioned only on Yom Kippur, and even that is not explicit. In the book of Leviticus (16:29) it is said: \"In the seventh month, on the tenth day of the month, you shall afflict your souls, and you shall do no manner of work,\" and further on (23:32) it is said: \"It shall be a Sabbath of complete rest unto you, and you shall afflict your souls; on the ninth day of the month at evening, from evening unto evening.\" Tractate Ta'anit only mentions Yom Kippur as a fast day in connection with the halakhah regarding the Priestly Blessing [nesiat kapayim] (Mishnah, 4:1). The Ninth of Av and the Seventeenth of Tammuz are likewise mentioned only in passing.{fn 2: Below, 4:6–7.} The practices of fasting on Yom Kippur are discussed at length in a tractate of their own, Tractate Yoma. Mishnah Ta'anit deals primarily with fasts proclaimed by the beit din or the Nasi over troubles that loom and come upon the world.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 1:4",
+   "he": "רובה של המשנה עוסקת בעצירת גשמים, בסדרי התענית ובסדרי התפילה, ובחלקה עוסקת בתעניות הקבע שנהגו לאחר חורבן בית ראשון ובתעניות אחרות שהונהגו בהמשך הדורות של ימי הבית השני. ברקעם של סדרי התעניות ניתן לגלות את נוהגם של רבים מן הציבור להתענות בימי שני וחמישי, נוהג שידוע לנו בבירור ממקורות תלמודיים וחיצוניים שונים של ימי הבית.",
+   "en": "Most of the Mishnah deals with the withholding of rain, the procedures of the fast, and the orders of prayer, while part of it deals with the fixed fasts practiced after the destruction of the First Temple and with other fasts instituted over the course of the generations of the Second Temple period. In the background of the fast procedures, one can discern the practice of many among the public to fast on Mondays and Thursdays—a practice known to us clearly from various talmudic and external sources from the Second Temple period.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 1:5",
+   "he": "בימי הבית, ובמיוחד בימי התנאים, קיימות אפוא שלוש צורות של תעניות:",
+   "en": "In the Second Temple period, and especially in the days of the Tannaim, there existed, therefore, three forms of fasts:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 1:6",
+   "he": "א. תעניות שבית הדין מכריז עליהן על כל צרה שלא תבוא (כולל התעניות בימי שני וחמישי).",
+   "en": "A. Fasts proclaimed by the beit din for any trouble that may come (including the fasts on Mondays and Thursdays).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 1:7",
+   "he": "ב. תעניות בימים קבועים לזכר מאורעות שאירעו לעם ישראל. לתעניות אלו מן הדין לצרף את התעניות הקבועות לאנשי המעמדות בשבוע המשמרת שלהם.",
+   "en": "B. Fasts on fixed days in memory of events that befell the people of Israel. To these fasts it is proper to add the fixed fasts of the men of the *ma'amadot* [stationary divisions of lay Israelites] during the week of their priestly watch.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 1:8",
+   "he": "ג. תעניות שאדם או חוג מסוים מקבל על עצמו להתענות בהן במשך כל ימות השבוע, או רק בשני ובחמישי.",
+   "en": "C. Fasts that an individual or a particular circle takes upon itself to observe during all the days of the week, or only on Mondays and Thursdays.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 2:1",
+   "he": "**א. תעניות שבית הדין מכריז עליהן**",
+   "en": "**A. Fasts Proclaimed by the Beit Din**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 2:2",
+   "he": "מעדויות קדומות במקרא, מימי המלוכה ומימים שלפניהם, אנו למדים על הכרזת צום והתכנסות לתפילה בשעת צרה. בספר במדבר (יא) נצטווה משה להתקין שתי חצוצרות אשר תשמשנה להקהלת ראשי העדה או כל העדה. החצוצרות נועדו אף לשעת מלחמה: \"וכי תבֹאו מלחמה בארצכם על הצר הצֹרר אתכם והרעֹתם בחצֹצרֹת ונזכרתם לפני ה' אלהיכם\" (פסוק ט). בספרי במדבר מלמדנו רבי עקיבא: \"אין לי אלא מלחמה, שדפון וירקון ואשה מקשה לילד וספינה המטרפת בים מנין תלמוד לומר על הצר הצורר אתכם, על כל צרה וצרה שלא תבוא על הצבור והרעותם בחצוצרות וגו' \" (ספרי במדבר, עו, עמ' 20). ואמנם, התרועה בחצוצרות נזכרת במשנה בתיאורי ההתכנסות והתפילה במקדש. במשנתנו, בתיאור התפילה, נזכר שבסיום הברכה מכריזים: \"תקעו הכהנים תקעו\" ובברכה שלאחריה: \"הריעו בני אהרן הריעו\"{fn 3: להלן, פ\"ב מ\"ה.}, אך לא נאמר שמריעים בחצוצרות בדווקא, אולם במשנת ראש השנה נאמר על סדרי התקיעות: \"בתעניות בשל זכרים כפופין ופיהן מצופה כסף ושתי חצוצרות שופר מקצר וחצוצרות מאריכות שמצות היום בחצוצרות\"{fn 4: משנה, ראש השנה פ\"ג מ\"ד, וראו פירושנו לה.} (איור 1, איור 2).",
+   "en": "From early testimonies in the Bible, from the days of the monarchy and from the days preceding them, we learn of the proclamation of a fast and assembly for prayer in a time of trouble. In the book of Numbers (11)⚠1 Moses was commanded to make two trumpets to be used for assembling the heads of the congregation or the entire congregation. The trumpets were also intended for a time of war: \"And when you go to war in your land against the adversary that oppresses you, then you shall sound an alarm with the trumpets; and you shall be remembered before the Lord your God\" (verse 9). In Sifre Numbers, R. Akiva teaches us: \"I have [in the verse] only war; from where [do I know to include] blasting and mildew, a woman having difficulty in childbirth, and a ship tossed at sea? Scripture says: 'against the adversary [ha-tzar] that oppresses you'—for each and every trouble [tzarah] that may come upon the public, 'you shall sound an alarm with the trumpets,' etc.\" (Sifre Numbers, 76, p. 20)⚠2. And indeed, sounding an alarm with trumpets is mentioned in the Mishnah in descriptions of the assembly and prayer in the Temple. In our Mishnah, in the description of the prayer, it is mentioned that at the conclusion of the blessing they proclaim: \"Sound a *teki'ah*, O priests, sound a *teki'ah*!\" and at the following blessing: \"Sound a *teru'ah*, O sons of Aaron, sound a *teru'ah*!\"{fn 3: Below, 2:5.}—yet it is not stated that they sound the alarm specifically with trumpets; however, in Mishnah Rosh Hashanah it is stated regarding the order of the blasts: \"On fasts, [they used] curved rams' horns whose mouthpieces were overlaid with silver, and two trumpets in the middle; the shofar blown short and the trumpets blown long, for the mitzvah of the day is with the trumpets\"{fn 4: Mishnah Rosh Hashanah 3:4, and see our commentary there.} (Fig. 1, Fig. 2).",
+   "notes": {
+    "1": {
+     "he": "בספר במדבר (יא)",
+     "note": "The commandment to make two silver trumpets is in Numbers 10 (vv. 1–10), not Numbers 11."
+    },
+    "2": {
+     "he": "ספרי במדבר, עו, עמ' 20",
+     "note": "In Horovitz's edition of Sifre Numbers, section 76 is on p. 70 (not p. 20)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 2:3",
+   "he": "בספרי המקרא, מן הימים שלפני המלוכה ועד ימי המלוכה ובימים שלאחר חורבן בית ראשון, מסופר רבות על הכרזת תענית, תפילה וקרבנות בשעת צרה. בספר שופטים פרק כ, בסיפור מלחמת שבטי ישראל בשבט בנימין, נאמר: \"ויעלו כל בני ישראל וכל העם ויבֹאו בית אל... ויצומו ביום ההוא עד הערב ויעלו עֹלות ושלמים לפני ה' \" (פסוק כו). התכנסות וצום של העם המלווה בתפילה עולה אף מן המסופר על מעשי שמואל המקבץ את כל ישראל המצפתה (שמואל א ז א-ה). הנביא ירמיה מוסר בנבואתו: \"כי יצֻמו אינני שֹמע אל רִנתם וכי יעלו עֹלה ומנחה אינני רֹצָם\" (יד יב). בספר יונה מתואר כיצד המלך נוהג כשנודעת לו הרעה העומדת לבוא על נינוה: \"ויזעק ויאמר בנינוה מטעם המלך... האדם והבהמה הבקר והצאן אל יטעמו מאומה... ויתכסו שקים... ויקראו אל אלהים בחזקה\" (ג ז-ח). מציאות זו עולה גם ממגילת אסתר (ט לא): \"וכאשר קימו על נפשם ועל זרעם דברי הצומות וזעקתם\". רבו הפירושים לכתוב{fn 5: ראו פירושו של אבן עזרא ודבריו של הרמב\"ם בהלכות תעניות פ\"ה ה\"ה.}, שהרי אין להניח כי התכוון הכתוב לומר שישראל קיבלו עליהם לדורות דברי צומות וזעקה בימי הפורים, אך על כל פנים יש בכך עדות נוספת לזעקה המצטרפת לצום.",
+   "en": "In the books of the Bible, from the days before the monarchy until the days of the monarchy and in the days after the destruction of the First Temple, much is told of the proclamation of fasting, prayer, and sacrifices in a time of trouble. In the book of Judges, chapter 20, in the story of the war of the tribes of Israel against the tribe of Benjamin, it is said: \"Then all the children of Israel, and all the people, went up, and came to Bethel... and fasted that day until evening; and they offered burnt-offerings and peace-offerings before the Lord\" (verse 26). An assembly and fast of the people accompanied by prayer also emerges from what is told of the deeds of Samuel gathering all Israel to Mizpah (1 Sam 7:1–5). The prophet Jeremiah reports in his prophecy: \"When they fast, I will not hear their cry; and when they offer burnt-offering and meal-offering, I will not accept them\" (14:12). In the book of Jonah, it is described how the king acts when he learns of the evil about to come upon Nineveh: \"And he caused it to be proclaimed and published through Nineveh by the decree of the king... Let neither man nor beast, herd nor flock, taste anything... But let them be covered with sackcloth... and let them cry mightily unto God\" (3:7–8). This reality also emerges from the Scroll of Esther (9:31): \"and as they had ordained for themselves and for their seed, the matters of the fastings and their cry.\" Commentaries on this verse abound,{fn 5: See the commentary of Ibn Ezra and the words of Maimonides in *Hilkhot Ta'aniyot* 5:5.} for one cannot assume that Scripture meant to say that Israel accepted upon themselves for all generations matters of fastings and crying on the days of Purim; in any event, however, there is in this further evidence of the crying [in prayer] that accompanies a fast.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 2:4",
+   "he": "עדות נרחבת על קריאה לצום ולתפילה, לשימת שקים על הגוף ולנתינת אפר בראשיהם, כהלכות הסדורות במשנת תענית, מצויה בספר יהודית. לפי המסופר בספר קרבה סכנת מלחמה על ירושלים והכוהן הגדול יהויקים מצווה עליהם כיצד לקדם את האויב, אך גם \"ויזעקו כל איש ישראל אל האלהים בחזקה רבה ויענו את נפשותם בצום גדול... שמו שקים במתניהם וכל איש ישראל ואשה ונער היושבים בירושלם נפלו לפני ההיכל ויתנו אפר על ראשיהם\" (ד ח-יא). נתינת האפר על הראש בזמן ההתכנסות והתפילה נזכרת במשנה, בראש פרק ב: \"סדר תעניות כיצד מוציאין את התיבה לרחובה של עיר ונותנין אפר מקלה על גבי התיבה ובראש הנשיא ובראש אב בית דין וכל אחד ואחד נותן בראשו\". נתינת שקים אינה נזכרת לא במשנה ולא בברייתות, אולם הגמרא בפירושה למשנה שואלת \"ולמה מתכסין בשקים\" (בבלי, טז ע\"א). השאלה נשאלה מתוך המציאות שמתכסים בשקים באותו מעמד{fn 6: העמידונו על כך הר\"ן בפירושו על הרי\"ף והריטב\"א עמ' קלח.}.",
+   "en": "Extensive testimony regarding a call to fasting and prayer, putting sackcloth on the body, and placing ashes on their heads—like the halakhot set forth in Mishnah Ta'anit—is found in the book of Judith. According to what is told in the book, the danger of war approaches Jerusalem and the High Priest Joakim commands them how to confront the enemy, yet also: \"And every man of Israel cried to God with great fervor, and they humbled their souls with great fasting... they put sackcloth upon their loins, and every man and woman and child of Israel dwelling in Jerusalem fell before the sanctuary and put ashes upon their heads\" (4:8–11). Placing ashes on the head at the time of assembly and prayer is mentioned in the Mishnah, at the beginning of chapter 2: \"What is the order of fasts? They bring out the ark into the town square and place burnt ashes upon the ark, and on the head of the Nasi, and on the head of the Av Beit Din, and each and every person places [ashes] on his head.\" Putting on sackcloth is mentioned neither in the Mishnah nor in the baraitot, yet the Gemara in its commentary on the Mishnah asks: \"And why do they cover themselves with sackcloth?\" (Bavli, 16a). The question was asked out of the reality that they covered themselves with sackcloth at that gathering.{fn 6: R. Nissim of Gerona [Ran] in his commentary on R. Isaac Alfasi [Rif] and R. Yom Tov ibn Asevilli [Ritva], p. 138, called our attention to this.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 2:5",
+   "he": "המקור המקראי האחרון שנעלה הוא ספר יואל, כי המציאות שעולה הימנו קרובה לעולה ממשנתנו. הנביא מתאר צרה המתרגשת לבוא, ארבה הפושט בשדה ובעיר, והוא קורא: \"קדשו צום קראו עצרה אספו... כל יֹשבי הארץ בית ה'... וזעקו אל ה' \" (א יד); \"וקרעו לבבכם... ושובו אל ה' \" (ב יג). פסוקים אלו מספר יואל נזכרים גם במשנה; במשנה נאמר ו\"הזקן שבהן אומר לפניהם דברי כיבושים\" (פ\"ב מ\"א), ולפי המשך המשנה דברים אלו כוללים את ציטוט הפסוקים מספר יואל. אף התקיעה בשופר, אשר המשנה מפרטת את סדריה{fn 7: פ\"ב מ\"ח ומשנת ראש השנה פ\"ג מ\"ד.}, נזכרת כבר בספר יואל (א טו). בתיאור של הנביא ההתכנסות היא בבית ה' (א יד), והקוראים אל ה' הם הכוהנים: \"בין האולם ולמזבח יבכו הכהנים\" (ב יז) ו\"חגרו וספדו הכהנים\" (א יג). בחגירה הכתוב מתכוון לחגירת שק, וכן הוא אומר \"אלי כבתולה חגֻרת שק על בעל נעוריה\" (שם ח). במשנת תענית ההתכנסות היא בערים השונות והמתכסים בשקים הם כל ישראל, ולא הכוהנים בלבד, אולם במשנה מסופר אף על התכנסות בהר הבית בימי קיום הבית. קרוב לומר שבימים קדומים של ימי הבית השני היה מוקד ההתכנסות בהר הבית, ומשם פשט אף לערים. בפרק ג משנה ו מסופר על \"מעשה שירדו זקנים מירושלם לעריהם וגזרו תענית על שנראה כמלוא פי תנור שדפון באשקלון\", ויש להניח שהכרזה זו לא הייתה בירושלים ובמקדש אלא באשקלון. התענית אמנם איננה במקדש, אך לפחות התיאור הספרותי משאיר את המקדש ברקע ההחלטה. בתיאור מעמד ההתכנסות בתעניות אין הכוהנים נזכרים. לא הם השמים על ראשם את האפר ולא הם האומרים דברי כיבושים, אולם נשארו בידי הכוהנים התקיעות בשופר. בפרק ב משנה ה מפורטים סדרי הברכות: \"מעשה בימי רבי חלפתה ובימי רבי חנניה בן תרדיון\", ושם נזכר כי הכריזו: \"תקעו הכהנים תקעו\" ו\"הריעו בני אהרן הריעו\".",
+   "en": "The last biblical source we shall bring up is the book of Joel, for the reality that emerges from it is close to that which emerges from our Mishnah. The prophet describes an impending trouble, locusts spreading through field and city, and he calls out: \"Sanctify a fast, call a solemn assembly, gather... all the inhabitants of the land into the house of the Lord... and cry unto the Lord\" (1:14); \"and rend your heart... and turn unto the Lord\" (2:13). These verses from the book of Joel are also mentioned in the Mishnah; in the Mishnah it is stated: \"and the elder among them addresses them with words of admonition [divrei kibushin]\" (2:1), and according to the continuation of the Mishnah these words include the citation of the verses from the book of Joel. Even the blowing of the shofar, whose procedures the Mishnah details,{fn 7: 2:8⚠1 and Mishnah Rosh Hashanah 3:4.} is already mentioned in the book of Joel (1:15)⚠2. In the prophet's description, the assembly is in the house of the Lord (1:14), and those who call unto the Lord are the priests: \"Let the priests, the ministers of the Lord, weep between the porch and the altar\" (2:17), and \"Gird yourselves, and lament, you priests\" (1:13). By \"girding,\" Scripture means girding with sackcloth, and thus it says: \"Lament like a virgin girded with sackcloth for the husband of her youth\" (ibid. 8). In Mishnah Ta'anit, the assembly takes place in the various towns and those who cover themselves with sackcloth are all Israel, and not the priests alone; however, the Mishnah also tells of an assembly on the Temple Mount during the days when the Temple stood. It is plausible to say that in the early days of the Second Temple period the focal point of the assembly was on the Temple Mount, and from there it spread to the towns as well. In chapter 3, mishnah 6, it is told of \"an incident where elders went down from Jerusalem to their towns and decreed a fast because blasting the size of an oven's mouth was seen in Ashkelon,\" and one may assume that this proclamation did not take place in Jerusalem and in the Temple, but rather in Ashkelon. The fast is indeed not in the Temple, yet at least the literary description leaves the Temple in the background of the decision. In the description of the assembly ceremony on fasts, the priests are not mentioned. It is not they who put the ashes on their heads, nor is it they who speak words of admonition; however, the blasts of the shofar remained in the hands of the priests. In chapter 2, mishnah 5, the orders of the blessings are detailed: \"An incident in the days of R. Ḥalafta and in the days of R. Ḥananiah ben Teradyon,\" and there it is mentioned that they proclaimed: \"Sound a *teki'ah*, O priests, sound a *teki'ah*!\" and \"Sound a *teru'ah*, O sons of Aaron, sound a *teru'ah*!\"",
+   "notes": {
+    "1": {
+     "he": "פ\"ב מ\"ח",
+     "note": "Mishnah Ta'anit 2:5 describes the blowing of the shofar/trumpets (or 3:8 where they blow the shofar for alarms); chapter 2 has only 10 mishnayot and 2:8 deals with fasting dates from Megillat Ta'anit, not shofar procedures."
+    },
+    "2": {
+     "he": "יואל (א טו)",
+     "note": "Blowing the shofar in Joel is mentioned in 2:1 and 2:15 (\"Blow the shofar in Zion, sanctify a fast, call a solemn assembly\"), not 1:15."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 2:6",
+   "he": "בספר מכבים א (ג מו-ס) מסופר על הכרזת צום ותפילה לנוכח המלחמה עם היוונים. יהודה המכבי מכריז על צום והם מתכנסים במקום קדוש, \"במצפה מול ירושלים כי מקום תפילה היה במצפה לפנים בישראל\" (פסוק מו), ואף שמים שק על גופם ואפר על ראשיהם. המעשה של יהודה המכבי קרוב למדי מבחינת הזמן למעשה המסופר בפרק ג משנה ח על תפילתו של חוני המעגל לירידת גשמים. חוני המעגל פעל בימי ינאי או שלומציון, בראשיתה של המאה הראשונה לפני ספירתם.",
+   "en": "In the book of 1 Maccabees (3:46–60), it is told of the proclamation of a fast and prayer in the face of the war with the Greeks. Judah Maccabee proclaims a fast and they assemble in a holy place, \"at Mizpah, opposite Jerusalem, because Israel formerly had a place of prayer at Mizpah\" (verse 46), and they also put sackcloth on their bodies and ashes on their heads. The incident of Judah Maccabee is quite close in time to the incident told in chapter 3, mishnah 8, regarding the prayer of Ḥoni the Circle-Drawer for the falling of rain. Ḥoni the Circle-Drawer was active in the days of Yannai [Alexander Jannaeus] or Salome Alexandra [Shelomtzion], at the beginning of the first century BCE.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 2:7",
+   "he": "תיאור התעניות במסכת תענית, בעיקר בפרקים ב-ד, ספוג אף הוא באווירת המקדש. אמנם הדיון העיקרי הוא על תעניות בערים השונות, אבל מניה וביה מדובר על התענית במקום מרכזי. כך, למשל, המשנה מדברת על הוצאת התיבה לרחובה של עיר (פ\"ב מ\"א) ורואה לפניה יישוב רגיל, אבל נזכר גם אב בית הדין והנשיא שוודאי פעלו רק במרכז. במשנה ה באותו פרק מדובר על העברת סדרי המקדש לערי ישראל. רבי חלפתא ורבי חנניה בן תרדיון הנהיגו במקומם (סכנין שבגליל) מעין הנוהג שבמקדש, וחכמים מתנגדים להרחבת כל פרטי הנוהג לעיירות ישראל. בפירוש המשנה נראה שלא ברור לְמה בדיוק התנגדו חכמים: \"וכשבא דבר אצל חכמים ואמרו לא היו נוהגים כן אלא בשערי מזרח [ובהר הבית]\". משנה ו באותו פרק עוסקת גם היא בנוהגי התענית במקדש ובמצוות תענית החלה על הכוהנים (אנשי משמר ואנשי בית אב), וכפי שנראה בפירושנו המקורות המקבילים מעבירים מרכיבים מנוהג זה לאחרי החורבן. פרק ג עוסק רובו בתעניות בעיירות ישראל, אך גם מספר על תענית שעליה החליטו זקנים שירדו מירושלים לעריהם. משנה ח באותו פרק עוסקת שוב בתענית שהייתה במקדש ומשנה ט בתענית בלוד, עירו של רבי טרפון.",
+   "en": "The description of the fasts in tractate Ta'anit, mainly in chapters 2–4, is likewise steeped in the atmosphere of the Temple. Although the main discussion concerns fasts in the various towns, in and of itself it speaks of the fast in a central place. Thus, for example, the Mishnah speaks of taking out the ark into the open square of the town (2:1) and envisions an ordinary settlement, yet the *av beit din* [head of the court] and the Nasi, who certainly operated only in the center, are also mentioned. Mishnah 5 in the same chapter speaks of transferring the orders of the Temple to the towns of Israel. R. Ḥalafta and R. Ḥananiah ben Teradyon instituted in their locale (Sakhnin in the Galilee) something akin to the practice in the Temple, and the Sages oppose extending all the details of the practice to the towns of Israel. In the commentary on the Mishnah we shall see that it is not clear to what precisely the Sages objected: \"And when the matter came before the Sages, [and] they said: They did not practice thus except at the Eastern Gates [and on the Temple Mount].\" Mishnah 6 in the same chapter also deals with the practices of the fast in the Temple and with the obligation of fasting that applies to the priests (the men of the *mishmar* [priestly watch] and the men of the *beit av* [paternal house]), and as we shall see in our commentary, the parallel sources transfer elements of this practice to the post-destruction period. Chapter 3 deals mostly with fasts in the towns of Israel, yet it also tells of a fast decided upon by elders who went down from Jerusalem to their towns. Mishnah 8 in the same chapter deals once again with a fast that took place in the Temple, and mishnah 9 with a fast in Lod, the town of R. Tarfon.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 2:8",
+   "he": "פרק ד ממשיך באותה מגמה. הוא מתחיל בדיון בנשיאת כפיים במקדש בימי תענית, ובתענית של אנשי מעמד שהיו במקדש (פ\"ד מ\"ב), לאחר מכן בסדרי קרבן עצים ובזיקתם לימי תענית (מ\"ה) ומסיים בהילולת ט\"ו באב שנהגה בירושלים. עיקר הפרק עוסק אפוא במקדש ובנוהגיו.",
+   "en": "Chapter 4 continues in the same trend. It begins with a discussion of the priestly blessing [lifting of the hands] in the Temple on fast days, and with the fast of the men of the *ma'amad* [lay division] who were in the Temple (4:2), followed by the orders of the wood-offering and their connection to fast days (mishnah 5), and concludes with the festivities of the Fifteenth of Av that were practiced in Jerusalem. The bulk of the chapter thus deals with the Temple and its practices.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 2:9",
+   "he": "במקביל, חלק מהלכות תענית נקבע בזיקה למקדש. כך, למשל, זמן שאלת גשמים והתחלת תעניות גשמים נקשר לזמן החזרה מעלייה לרגל. אמנם אין כאן קשר ישיר בין המקדש לזמן תענית, אבל לפחות מבחינה ספרותית הדברים מוצגים כקשורים, והקורא מתרשם שזמן התענית נקבע כעשרה ימים (או שבועיים) לאחר סיום העלייה לרגל.",
+   "en": "Concurrently, part of the halakhot of fasting was established in connection with the Temple. Thus, for example, the time for requesting rain and the beginning of the fasts for rain is linked to the time of returning from the festival pilgrimage. Although there is no direct connection here between the Temple and the time of the fast, at least from a literary standpoint the matters are presented as connected, and the reader gets the impression that the time of the fast was set some ten days (or two weeks) after the conclusion of the pilgrimage.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 2:10",
+   "he": "מן הראוי להדגיש שהתוספתא, שעריכתה צמודה למשנה, מדגישה פחות את ההיבט המקדשי. שתי הלכות שבמשנה עוסקות רק במקדש מוסבות ומיושמות בתוספתא לתקופה שלאחר החורבן (משנה פ\"ב מ\"ד, העוסקת בתענית ביום העבודה במקדש, לעומת תוספתא פ\"ב ה\"ב, ומשנה פ\"ד מ\"ה, העוסקת ביום קרבן עצים במקדש, מוסבת לימים שלאחר החורבן בתוספתא פ\"ג ה\"ו). בתוספתא ההיבט המקדשי מודגש פחות ומתוארת התענית הנוהגת בימיהם של חכמים.",
+   "en": "It is worth emphasizing that the Tosefta, whose redaction is closely tied to the Mishnah, places less emphasis on the Temple aspect. Two halakhot that in the Mishnah deal only with the Temple are adapted and applied in the Tosefta to the post-destruction period (Mishnah 2:4⚠1, which deals with fasting on the day of service in the Temple, as opposed to Tosefta 2:2; and Mishnah 4:5, which deals with the day of the wood-offering in the Temple, is adapted to the days after the destruction in Tosefta 3:6). In the Tosefta the Temple aspect is less emphasized, and the fast practiced in the days of the Sages is described.",
+   "notes": {
+    "1": {
+     "he": "משנה פ\"ב מ\"ד",
+     "note": "Mishnah Ta'anit 2:4 contains the text of the blessings; the fasts of the אנשי משמר and אנשי בית אב (on their days of Temple service) and their parallel in Tosefta 2:2 are in Mishnah 2:6–7."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 2:11",
+   "he": "לפי התמונה המוצגת במשנת תענית נמצאנו למדים שתענית הציבור צומחת מתוך המקדש ומתפשטת לכל ערי ישראל. במקדש מילאו הכוהנים תפקיד מפתח, טבעי, בכל פרטי התענית, אבל המקורות התנאיים כמעט אינם מזכירים את הכוהנים. לא הם עוברים לפני התיבה, לא הם מתכסים בשקים, וודאי שלא הם האומרים דברי כיבושין לפני הציבור. אפילו התקיעה שנותרה בידי הכוהנים איננה נזכרת במפורש, אלא כבדרך אגב, אגב סיפור מקרי (איור 3).",
+   "en": "According to the picture presented in the Mishnah of Ta'anit, we learn that the public fast grows out of the Temple and spreads to all the towns of Israel. In the Temple the priests played a natural key role in all the details of the fast, yet the tannaitic sources scarcely mention the priests. It is not they who pass before the ark, not they who cover themselves in sackcloth, and certainly not they who recite words of admonition [*divrei kibushin*] before the public. Even the blowing of the trumpets, which remained in the hands of the priests, is not mentioned explicitly, but only in passing, by way of an incidental story (fig. 3).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 2:12",
+   "he": "צמצום תפקידם של הכוהנים איננו מקרי. זו מגמה בספרות חז\"ל לצמצם את תפקידי הכוהנים, לעמעם את יוקרתם ולהעביר את תפקידיהם לידי חכמים. שאלה זו של תפקיד החכמים בתענית ומקומם בה תידון להלן.",
+   "en": "The reduction of the role of the priests is not accidental. This is a trend in rabbinic literature to reduce the roles of the priests, to dim their prestige, and to transfer their roles into the hands of the Sages. This question of the role of the Sages in the fast and their place in it will be discussed below.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 3:1",
+   "he": "**התעניות בשני ובחמישי**",
+   "en": "**The Fasts on Monday and Thursday**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 3:2",
+   "he": "בכל המעשים שהבאנו מימי הבית אין רמז לכך כי ההכרזה על התענית וההתכנסות הייתה ביום מסוים בשבוע, או שקיימו סדרה של תעניות. במשנה הכרזת התעניות להורדת גשמים היא בסדרה של שלוש תעניות המתחילה ביום שני, והסדר הוא שני, חמישי ושני. כשלא נענו חוזרים על כך שוב בשלוש תעניות של שני חמישי ושני, וכשלא נענו פותחים בסדרה של שבע תעניות, ואף באלו מתחילים ביום שני בשבוע ומתענים בשני ובחמישי (פ\"ב, מ\"ד-מ\"ו).",
+   "en": "In all the incidents we have cited from the days of the Temple, there is no hint that the proclamation of the fast and the gathering took place on a specific day of the week, or that a series of fasts was held. In the Mishnah, the proclamation of the fasts for bringing down rain is in a series of three fasts beginning on Monday, and the order is Monday, Thursday, and Monday. When they were not answered, they repeat this again with three fasts of Monday, Thursday, and Monday, and when they were not answered, they begin a series of seven fasts, and in these too they begin on Monday of the week and fast on Monday and Thursday (2:4–6⚠1).",
+   "notes": {
+    "1": {
+     "he": "פ\"ב, מ\"ד-מ\"ו",
+     "note": "The series of three, three, and seven fasts on Mondays and Thursdays is in Mishnah Ta'anit 1:4–6 (and 2:9), not 2:4–6."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 3:3",
+   "he": "גם המשנה מונה דברים ש\"מתריעים עליהם מיד\" (משנה, פ\"ג מ\"א), אך בתפילות ובתעניות לירידת גשמים עוצב סדר קבוע של סדרי תעניות כאשר בכל סדרה יש חומרות נוספות. הרעיונות והנוהגים הקדמוניים עוצבו בדמות סדרים ונוהגים קבועים. בחירת הימים שני וחמישי היא, כפי שמסתבר, מפני שהיה מנהג רווח בארץ ישראל להתענות בימי שני וחמישי כל השנה. המקורות התלמודיים המעידים על כך הם מימים שלאחר החורבן ומתקופות מאוחרות יותר, אולם ממקורות חיצוניים יש ללמוד שנוהג זה היה קיים בימי הבית. לכאורה משתמע שהיה זה נוהג מקובל על כל הציבור, אך הבחנה מדוקדקת יותר מלמדתנו כי היה זה אמנם נוהג רווח, אך נוהג רווח בחוגים מסוימים בלבד, נוהג של \"תלמידים\" בימי התלמוד, ושל \"פרושים\" מסוימים בימי הבית{fn 8: ראו גינצבורג, גנזי שכטר א, עמ' 483; אלון, מחקרים ב, עמ' 127-120.}. בסופה של מגילת הצומות{fn 9: הלכות גדולות, מהדורת הילדסהיימר עמ' 398, ומקורות נוספים.} אנו קוראים: \"ועוד גזרו רבותינו שיהו מתענין בשני ובחמישי מפני שלשה דברים על חרבן הבית ועל התורה שנשרפה ועל חרפת השם\"{fn 10: הפיסקא כולה חסרה במקורות אחרים של מגילה זו. היא חסרה בקטע גניזה 235/10 T.S.N.S. אשר נדפס אצל מרגליות, הלכות ארץ-ישראל, עמ' קמג, וכיוצא בו בקטע שנתפרסם \"מסדר תפלה ישן מנהג רומא\" בהחלוץ, יג (1889), עמ' 102, ועוד.}. במסכת סופרים ההלכה קובעת שאין מתענים בחודש ניסן אולם \"התלמידים מתענין בו בשני ובחמישי\" (פכ\"א ה\"א, עמ' 354), ואין פירושו אלא ש\"התלמידים\" המתענים כל השנה בשני ובחמישי רשאים להתענות אף בחודש ניסן{fn 11: במהדורת היגער כתוב \"בשני ובחמישי ושני\", וטעות היא. כך הכריע הבית יוסף בפירושו לטור אורח חיים סימן תכט, וראו אלון שם.}. בתנחומא אנו קוראים: \"ומנין סמכו הדורות שיהו מתענין בשני ובחמישי\" וכו'{fn 12: תנחומא, פרשת וירא, מהד' בובר עמ' 94.}. מנהג רווח אפוא, לפי מדרש זה, להתענות בשני ובחמישי, והמנהג איננו מוגבל לתלמידים בלבד{fn 13: רבים מן הראשונים מביאים מדרש זה בשם התנחומא. ראו בהערותיו של בובר שם הערה ר. ספר הרוקח סוף סימן רט מביאו בשם התנחומא ובשם מדרש \"ויכולו\" בפרשת בהעלותך.}.",
+   "en": "The Mishnah too enumerates things \"for which one sounds the alarm immediately\" (Mishnah 3:1), yet in the prayers and fasts for rainfall a fixed order of series of fasts was shaped, with additional stringencies in each series. The ancient ideas and practices were shaped in the form of fixed orders and practices. The choice of the days Monday and Thursday is, as seems likely, because there was a widespread custom in Eretz Yisrael to fast on Mondays and Thursdays all year round. The talmudic sources attesting to this are from the days after the destruction and from later periods, yet from external sources one may learn that this practice existed in the days of the Temple. Ostensibly it is implied that this was a practice accepted by the entire public, yet a more precise distinction teaches us that while it was indeed a widespread practice, it was widespread in certain circles only—a practice of \"disciples\" [*talmidim*] in the days of the Talmud, and of certain \"Pharisees\" in the days of the Temple.{fn 8: See Ginzberg, *Ginzei Schechter* [Schechter Genizah Studies] 1, p. 483; Alon, *Meḥkarim* [Studies in Jewish History] 2, pp. 120–127.} At the end of *Megillat ha-Ẓomot* [The Scroll of Fasts]{fn 9: *Halakhot Gedolot*, ed. Hildesheimer, p. 398, and additional sources.} we read: \"And furthermore our Rabbis decreed that they should fast on Monday and on Thursday on account of three things: for the destruction of the Temple, and for the Torah that was burned, and for the desecration of the Name.\"{fn 10: The entire passage is missing in other sources of this scroll. It is missing in Genizah fragment T.S.N.S. 235/10, which was printed in Margalioth, *Hilלkhot Eretz Yisrael min ha-Genizah* [The Halakhot of Eretz Yisrael from the Genizah], p. 143, and likewise in a fragment published \"from an old order of prayer of the Roman rite\" in *He-Ḥalutz* 13 (1889), p. 102, and more.} In Tractate Soferim the halakhah states that one does not fast in the month of Nisan, however \"the disciples fast in it on Monday and on Thursday\" (21:1, p. 354), and this means nothing other than that \"the disciples\" who fast all year on Monday and Thursday are permitted to fast even in the month of Nisan.{fn 11: In Higger's edition it is written \"on Monday and on Thursday and Monday,\" and it is an error. So ruled the *Beit Yosef* in his commentary on *Tur*, *Oraḥ Ḥayyim* 429, and see Alon, ibid.} In the *Tanḥuma* we read: \"And on what did the generations rely to fast on Monday and on Thursday,\" etc.{fn 12: *Tanḥuma*, Vayera, ed. Buber, p. 94.} It is thus a widespread custom, according to this midrash, to fast on Monday and Thursday, and the custom is not limited to disciples alone.{fn 13: Many of the Rishonim [medieval rabbinic authorities] cite this midrash in the name of the *Tanḥuma*. See Buber's notes ibid., n. 200. *Sefer ha-Rokeaḥ*, end of sec. 209, cites it in the name of the *Tanḥuma* and in the name of Midrash *Vayekhullu* on Parashat Beha'alotekha.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 3:4",
+   "he": "מקורות אלו מפורשים וברורים אך הם בתר-תלמודיים, אלא שניתן ללמוד זאת אף ממקורות תלמודיים ותנאיים. מגילת תענית מונה את כל הימים שאסור להתענות בהם ומסיימת במשפט: \"להן כל אינש דאתי עלוהי מקדמת דנא ייסר בצלו\" (לכן כל אדם שבאה עליו [צרה] מזמן קדום יתייסר בתפילה). ברייתא בתלמוד הבבלי מוסיפה על כך: \"דתניא במגילת תענית... כיצד יחיד שקיבל עליו שני וחמישי (ושני) של כל השנה כולה ואירעו בם ימים טובים הכתובין במגילת תענית אם נדרו קודם\" וכו' (יב ע\"א). לפי פירושה של הברייתא כבר מגילת תענית, שנכתבה בימי הבית, מתייחסת למציאות שאדם מקבל עליו להתענות בשני ובחמישי כל השנה. אולם במגילת תענית גופה אין הדבר כתוב. לא מן הנמנע כי במגילה נאמר רק מה דינו של אדם שקיבל עליו תעניות, לפי כל מתכונת שהיא, לפני שמחברי המגילה סיכמו אילו מן הימים אסור להתענות בהם.",
+   "en": "These sources are explicit and clear, but they are post-talmudic; however, one can learn this even from talmudic and tannaitic sources. *Megillat Ta'anit* [The Scroll of Fasting] enumerates all the days on which it is forbidden to fast and concludes with the sentence: \"להן כל אינש דאתי עלוהי מקדמת דנא ייסר בצלו\" (Therefore, any person upon whom [trouble] has come from before this shall bind himself in prayer). A baraita in the Babylonian Talmud adds to this: \"As it was taught in *Megillat Ta'anit*... How so? An individual who took upon himself Monday and Thursday (and Monday) of the entire year, and festival days written in *Megillat Ta'anit* fell on them: if his vow was prior,\" etc. (12a). According to the explanation of the baraita, *Megillat Ta'anit*, which was written in the days of the Temple, already relates to a reality in which a person takes upon himself to fast on Monday and Thursday all year round. However, in *Megillat Ta'anit* itself this is not written. It is not impossible that the scroll stated only what the law is for a person who took fasts upon himself, according to whatever pattern it might be, before the authors of the scroll summed up on which of the days it is forbidden to fast.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 3:5",
+   "he": "בתלמוד הירושלמי אנו קוראים: \"נשייא דנהגין דלא למיעבד עובדא... בתרייא ובחמשתא אינו מנהג עד דיתפני תעניתא מנהג\" (פ\"א ה\"ו, סד ע\"ג; פסחים פ\"ד ה\"א, ל סע\"ג){fn 14: = נשים הנוהגות שלא לעשות מלאכה בשני ובחמישי אינו מנהג, עד שתתפנה התענית מנהג.}, ופירשו חכמים שנשים הנוהגות שלא לעשות מלאכה בימי תענית של שני וחמישי אין זה מנהג, אולם כשהן נמנעות מלעשות מלאכה עד גמר התפילות של התענית הרי זה מנהג ראוי{fn 15: כך פירש המאירי במגן אבות העניין העשרים (עמ' צט), וראו אלון שם, וליברמן, ירושלמי כפשוטו, עמ' 430.}.",
+   "en": "In the Jerusalem Talmud we read: \"נשייא דנהגין דלא למיעבד עובדא... בתרייא ובחמשתא אינו מנהג עד דיתפני תעניתא מנהג\" (1:6, 64c; Pesaḥim 4:1, 30c bottom){fn 14: = Women who are accustomed not to do work on Monday and Thursday—it is not a custom; until the fast is over—it is a custom.}, and the Sages explained that when women are accustomed not to do work on fast days of Monday and Thursday, this is not a custom, however when they refrain from doing work until the completion of the prayers of the fast, this is a proper custom.{fn 15: Thus explained the Meiri in *Magen Avot*, topic 20 (p. 99), and see Alon, ibid., and Lieberman, *Yerushalmi ki-Feshuto* [The Yerushalmi according to its plain meaning], p. 430.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 3:6",
+   "he": "מציאות זו עולה אף מברייתא של רבי אושעיא בבבלי, שבת כד ע\"א: \"ימים שיש בהן קרבן מוסף... ימים שאין בהן קרבן מוסף כגון שני וחמישי (ושני){fn 16: אינה בכל הנוסחאות העיקריות, וכן מחקה המהרש\"ל.} ותעניות ומעמדות... ואומר מעין המאורע בשומע תפלה\". התלמוד שואל: \"שני וחמישי מאי עבידתייהו\" (לזוכרם ולחלקם משאר ימות השנה – רש\"י) ומשיב: \"אלא שני וחמישי ושני של תעניות\" (שהיו גוזרים תעניות על הגשמים שני וחמישי ושני – רש\"י). התלמוד אינו יודע מה הטעם לנוסח תפילה מיוחד \"מעין המאורע\" בשני ובחמישי ומצרף את שני הכינויים \"שני וחמישי\" ו\"תענית\" שגוזרים בהם לעניין אחד. הוא מגיה ומנסח את הברייתא כאילו הייתה עוסקת בשני ובחמישי של תעניות שגוזרים על הציבור, אלא שבארץ ישראל היה מנהג רווח להתענות כל ימות השנה בשני ובחמישי, וצמד מילים זה שימש לציון נוהג זה. בבבל לא פשט, כפי המשתמע, נוהג זה.",
+   "en": "This reality also emerges from a baraita of R. Oshaiah in Bavli Shabbat 24a: \"Days on which there is an additional offering [*korban musaf*]... days on which there is no additional offering, such as Monday and Thursday (and Monday){fn 16: It is not in all the principal textual witnesses, and so Maharshal deleted it.} and fasts and *ma'amadot*... and he recites something corresponding to the occasion [*me'ein ha-me'ora*] in *Shome'a Tefillah* [Who hears prayer].\" The Talmud asks: \"Monday and Thursday, what is their business here?\" (to mention them and to distinguish them from the rest of the days of the year — Rashi) and answers: \"Rather, Monday and Thursday and Monday of fasts\" (that they used to decree fasts for rain on Monday, Thursday, and Monday — Rashi). The Talmud does not know what the reason is for a special prayer formula \"corresponding to the occasion\" on Monday and Thursday, and combines the two terms \"Monday and Thursday\" and \"a fast\" that is decreed on them into a single matter. It emends and formulates the baraita as though it were dealing with the Monday and Thursday of fasts decreed upon the public; however, in Eretz Yisrael there was a widespread custom to fast all the days of the year on Monday and Thursday, and this pair of words served to designate this practice. In Babylonia, as is implied, this practice did not spread.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 3:7",
+   "he": "ממקורות חיצוניים יש ללמוד כי הנוהג להתענות בשני ובחמישי היה נפוץ כבר בימי הבית. אחד ממתנגדי היהדות אומר: \"אך אל יהיו תעניותיכם עם החנפים כי הם צמים בשני וחמישי אבל אתם צומו ברביעי ובערב שבת\"{fn 17: מעשי השליחים פח 1; מהדורת לאב, עמ' 320.}. הדעות חלוקות על מקום חיבורה של תורת שנים עשר השליחים וזמנה. אך בין אם נתחברה בסוף המאה הראשונה ובין אם נתחברה במאה השנייה, בין אם נכתבה במצרים ובין אם נתחברה בסוריה או בארץ ישראל, אין ספק בדבר כי הדברים על תענית \"החנפים\" מכוונים למנהג של בני ארץ ישראל בימי הבית, שהרי עיקרה של \"תורה\" זו יסודה בחוגי הנוצרים היהודיים שבארץ ישראל. \"החנפים\" שבאותו ספר הם הפרושים, כשימוש מילה זו בספרי הברית החדשה. אב הכנסייה אפיפניוס{fn 18: אפיפניוס, נגד המינים טו 1.} אומר על הפרושים בימיו של ישו כי נהגו לצום פעמיים בשבת, בשני ובחמישי. אף הפרושי המעיד על עצמו, תוך תחושת התנשאות, כי הוא צם פעמיים בשבוע{fn 19: לוקס יח 12.} מתכוון, כפי המשתמע, לתעניות בימים שני וחמישי.",
+   "en": "From external sources one may learn that the custom of fasting on Monday and Thursday was already widespread in the days of the Temple. One of the opponents of Judaism says: \"But let not your fasts be with the hypocrites, for they fast on Monday and Thursday; rather, you fast on Wednesday and on the eve of the Sabbath\"{fn 17: *Ma'asei ha-Sheliḥim* [Acts of the Apostles] 88:1⚠1; Loeb edition, p. 320.}. Opinions are divided regarding the place and time of the composition of the *Teaching of the Twelve Apostles* [*Didache*]. Yet whether it was composed at the end of the first century or in the second century, whether it was written in Egypt or in Syria or in Eretz Yisrael, there is no doubt that the statement about the fast of \"the hypocrites\" refers to the custom of the people of Eretz Yisrael in the days of the Temple, for the core of this \"Teaching\" has its foundation in Judeo-Christian circles in Eretz Yisrael. \"The hypocrites\" in that book are the Pharisees, in accordance with the usage of this word in the books of the New Testament. The Church Father Epiphanius{fn 18: Epiphanius, *Panarion* [Against Heresies] 15:1⚠2.} says of the Pharisees in the days of Jesus that they used to fast twice a week, on Monday and on Thursday. The Pharisee, too, who testifies about himself with a sense of arrogance that he fasts twice a week{fn 19: Luke 18:12.} is referring, as is implied, to fasts on Mondays and Thursdays.",
+   "notes": {
+    "1": {
+     "he": "מעשי השליחים פח 1",
+     "note": "The quotation is from the *Didache* (Teaching of the Twelve Apostles, תורת שנים עשר השליחים, as named in the body text) 8:1, not Acts of the Apostles; פח 1 is a corruption of פ\"ח 1 (ch. 8:1)."
+    },
+    "2": {
+     "he": "נגד המינים טו 1",
+     "note": "In Epiphanius's *Panarion* (Against Heresies), the section on the Pharisees is Heresy 16 (16.1), not 15."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 3:8",
+   "he": "תעניות שני וחמישי נזכרות, אפוא, בימי הבית ובימי המשנה והתלמוד בארץ ישראל, אך נראה כי לא היה זה נוהג כללי ובוודאי לא נוהג מחייב אלא נוהג של יחידים, אם כי מקורות מאוחרים נוקטים בלשון כאילו היה זה נוהג מקובל בכלל ישראל.",
+   "en": "Fasts on Monday and Thursday are mentioned, therefore, in the days of the Temple and in the days of the Mishnah and the Talmud in Eretz Yisrael, but it appears that this was not a general custom and certainly not an obligatory custom, but rather a custom of individuals, although later sources use language as though it were an accepted custom among all of Israel.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 3:9",
+   "he": "במשנה ובתוספתא לא נאמר דבר על התפילות שנערכו בתעניות הראשונות או בסדרה השנייה של התעניות. בפרק ב המשנה פותחת בתיאור נרחב של סדר ההתכנסות בתעניות וסדרי התפילה. התוספתא אף מוסיפה דברים לתיאור המעמד. ברייתא בתלמוד הבבלי קובעת כי מעמד זה נערך רק בשבע התעניות האחרונות, ובשתי קבוצות התעניות \"נכנסים לבית הכנסת ומתפללין כדרך שמתפללין כל השנה\" (טו ע\"ב). הברייתא באה ללמדנו כי בתעניות הראשונות והשניות אין מתכנסים לתפילה \"ברחובה של עיר\" ואין עורכים אותו מעמד של התעטפות בשקים ונתינת אפר על ראשם ושאר המעשים שנזכרו במשנה, אך גם בתפילה בבית הכנסת מסתבר שיש אף דברים מיוחדים. מן הדברים שהבאנו מן הירושלמי פסחים אנו למדים כי נשים לא עשו מלאכה עד שנסתיימה התפילה בימי תעניות של שני וחמישי, ובוודאי היו תפילות בתעניות שני וחמישי שהכריזו עליהן בימי עצירת גשמים ועל כל צרה שלא תבוא. גם מן הברייתא משמו של רבי אושעיא אנו למדים על תוספת בתפילת שמונה עשרה בימי תענית שקיבלו על עצמם אנשים מישראל כל השנה, ויש להניח שהיו תוספות ואולי תפילות מיוחדות בימי שני וחמישי שהוכרזו כימי תענית. כללו של דבר: \"ומתפללין כדרך שמתפללין כל השנה\" אינו מוסב על התפילה גופה אלא על המקום, מתפללים בבית הכנסת כדרך שמתפללים כל ימות השנה.",
+   "en": "In the Mishnah and the Tosefta nothing is said about the prayers that were held on the first fasts or in the second series of fasts. In Chapter 2, the Mishnah opens with an extensive description of the order of assembly on fast days and the orders of prayer. The Tosefta even adds details to the description of the ceremony. A baraita in the Babylonian Talmud establishes that this ceremony was held only on the last seven fasts, whereas on the [first] two groups of fasts \"they enter the synagogue and pray in the manner that they pray all year round\" (15b). The baraita comes to teach us that on the first and second [series of] fasts they do not assemble for prayer \"in the town square\" and do not hold that ceremony of wrapping themselves in sackcloth and placing ashes on their heads and the other actions mentioned in the Mishnah; however, even in the prayer in the synagogue it stands to reason that there are also special elements. From what we cited from Yerushalmi Pesaḥim we learn that women did not do work until the prayer was concluded on the fast days of Monday and Thursday, and there were certainly prayers on the fasts of Monday and Thursday that were proclaimed in times of drought and for any trouble that might come upon the community. From the baraita in the name of R. Oshaiah, too, we learn of an addition to the Eighteen Benedictions on fast days that individuals from Israel took upon themselves throughout the year, and one may assume that there were additions and perhaps special prayers on Mondays and Thursdays that were proclaimed as fast days. In sum: \"and they pray in the manner that they pray all year round\" does not refer to the prayer itself, but rather to the place—they pray in the synagogue in the manner that they pray all the days of the year.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 4:1",
+   "he": "**מי היו המכריזים על תעניות הציבור**",
+   "en": "**Who Were the Ones Who Proclaimed Public Fasts**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 4:2",
+   "he": "המשנה משתמשת בלשון \"בית דין גוזרין שלוש תעניות... בית דין גוזרים עוד שבע\" (פ\"א מ\"ה-מ\"ו). אף התלמוד הירושלמי משתמש בלשון זו: \"כל תענית שבין דין גוזרין\" (פ\"א ה\"ה, סד ע\"ג), והתמונה מצטיירת כאילו חכמים הם המחליטים על כך, אם כי אפשר גם שבית הדין הנזכר איננו בית דין של חכמים. המשנה מדגישה את הקשר בין הכרזת התענית והזקנים (חכמים), כגון הסיפור על הזקנים שירדו מעריהם וגזרו תעניות מיוחדות (פ\"ג מ\"ו). ברם אלו תעניות מיוחדות, ולא סדרת התעניות בשל מחסור בגשמים. סיפור תנאִי אחר מספר על סדרת תעניות שנגזרה על ידי הציבור של ברצון חכמים (תוס', פ\"ב מ\"ה). כל יתר העדויות התנאיות הן על חכמים שהנחו כיצד יש לערוך את התענית, האם יש להשלימה ומה הם סדריה, אבל אין פירוט מי הם המכריזים על התענית. מתקופת האמוראים מצויות עדויות על הכרזת התעניות בידי הנשיא. בבבלי (יד ע\"א) מסופר שבימי רבי יהודה נשיאה \"הוה צערא\" והוא גזר שלוש עשרה תעניות, כלומר כל סדרי התעניות המנויות במשנה, אך לא נענה וביקש לגזור תעניות נוספות, ורבי אמי התנגד לכך בטענה ש\"אין מטריחין את הצבור יותר מדאי\" (שם ע\"ב). המעשה הוא ברבי יהודה נשיאה השני, ורבי אמי, ראש בית המדרש או ראש בית הדין הגדול בטבריה, מתנגד לכך. בהמשך הבבלי (כד ע\"א) ערוכה רשימה של נשיאים בארץ ישראל ושל חכמים בבבל שגזרו תעניות. נזכרת שם שוב תענית שגזר רבי יהודה נשיאה{fn 20: אין לקבוע אם זה רבי יהודה נשיאה הראשון או רבי יהודה נשיאה השני.}, ולאחר מכן מסופר על דבי נשיאה שגזרו תענית ולא הודיעו לרבי יוחנן ולריש לקיש אלא למחרת בבוקר. בימי רבי יוחנן עדיין ישב בית הנשיא בציפורי ובית המדרש הגדול כבר נמצא בטבריה. דבי נשיאה אלו הם רבי יהודה נשיאה הראשון. עוד מסופר שם על רבי שגזר תענית ולפני התיבה ירד אילפא, ואין זה אלא רבי יהודה נשיאה הראשון, שהרי אילפא, בן דורו של רבי יוחנן, לא היה עדיין בוגר בימי רבי. במעשה אחר נזכר חכם בשם אושעיא זעירא דמין חברייא, כמי שהתריס נגד דבי נשיאה שגזרו תענית. אין לדעת מתי חי חכם זה. בבבלי נזכר \"מעשה ברבי אליעזר שגזר שלש עשרה תעניות על הצבור\" (כה ע\"ב), אולם במקבילה בירושלמי נאמר שהוא \"עבד תעני\" (פ\"ג ה\"ד, סו סע\"ג), עשה תענית, כלומר ירד לפני התיבה ולא נענה.",
+   "en": "The Mishnah uses the phrasing \"the beit din decrees three fasts... the beit din decrees another seven\" (1:5–6). The Jerusalem Talmud, too, uses this phrasing: \"every fast that the beit din⚠1 decrees\" (1:5, 64c), and the picture is painted as though the Sages are the ones who decide upon this, although it is also possible that the beit din mentioned is not a beit din of Sages. The Mishnah emphasizes the connection between the proclamation of the fast and the elders (Sages), such as the story about the elders who went down from their towns and decreed special fasts (3:6). However, these are special fasts, and not the series of fasts on account of a lack of rain. Another Tannaitic story tells of a series of fasts that was decreed by the public against⚠2 the will of the Sages (Tosefta 2:5⚠3). All the remaining Tannaitic testimonies are about Sages who instructed how the fast should be conducted, whether it must be completed, and what its procedures are, but there is no specification of who the ones proclaiming the fast are. From the period of the Amoraim there are testimonies about the proclamation of fasts by the Nasi. In the Bavli (14a) it is told that in the days of R. Judah Nesi'ah \"there was distress\" and he decreed thirteen fasts, that is, all the series of fasts enumerated in the Mishnah, yet he was not answered and sought to decree additional fasts, and R. Ammi objected to this with the argument that \"we do not trouble the public overly much\" (ibid. 14b). The incident involves R. Judah Nesi'ah II, and R. Ammi, head of the beit midrash or head of the Great Beit Din in Tiberias, objects to this. Further on in the Bavli (24a) a list is drawn up of Nesi'im in Eretz Yisrael and of Sages in Babylonia who decreed fasts. Mentioned there again is a fast that R. Judah Nesi'ah decreed{fn 20: It cannot be determined whether this is R. Judah Nesi'ah I or R. Judah Nesi'ah II.}, and afterward it is told of the household of the Nasi [*de-vei Nesi'ah*] that they decreed a fast and did not inform R. Yoḥanan and Resh Lakish until the next morning. In the days of R. Yoḥanan the house of the Nasi still sat in Ẓippori while the great beit midrash was already located in Tiberias. This \"household of the Nasi\" is R. Judah Nesi'ah I. It is further told there of Rabbi that he decreed a fast and Ilfa went down before the ark, and this is none other than R. Judah Nesi'ah I, for Ilfa, a contemporary of R. Yoḥanan, was not yet an adult in the days of Rabbi. In another incident a Sage by the name of Oshaiah Ze'ira de-min Ḥavraya [the Younger of the Fellows] is mentioned as one who spoke out against the household of the Nasi who had decreed a fast. It cannot be known when this Sage lived. In the Bavli there is mentioned \"an incident involving R. Eliezer, who decreed thirteen fasts upon the public\" (25b), whereas in the parallel in the Yerushalmi it is said that he \"*avad ta'ani*\" (3:4, 66c at the end), held a fast, that is to say, went down before the ark and was not answered.",
+   "notes": {
+    "1": {
+     "he": "שבין דין",
+     "note": "Typo in the Hebrew source for שבית דין ('that the beit din')."
+    },
+    "2": {
+     "he": "של ברצון",
+     "note": "Typo in the Hebrew source for שלא ברצון ('against the will of')."
+    },
+    "3": {
+     "he": "תוס', פ\"ב מ\"ה",
+     "note": "Tosefta passages are cited by halakhah (ה\"ה), not mishnah (מ\"ה); moreover, the story of the people of Lydda decreeing a fast against the will of the Sages is in Tosefta Ta'anit 2:4."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 4:3",
+   "he": "בבבל לעולם הגוזרים את התענית הם החכמים ראשי הישיבות כרב, רב נחמן, רבה, רב יהודה, רבא ורב פפא (בבלי, כד ע\"א-ע\"ב). אין רמז במקורות שראשי הגולה היו מעורבים בדרך כלשהי בקביעת התענית. המציאות בבבל השפיעה על ניסוח המסורת הארץ-ישראלית על מעשיו של רבי אליעזר שהוא הוא שגזר על התענית{fn 21: על שיטה זו של \"עדכון\" ברייתות לפי מציאות בבלית ראו במבוא הכללי לפירוש המשניות.}.",
+   "en": "In Babylonia, those who decree the fast are always the Sages, the heads of the yeshivot, such as Rav, Rav Naḥman, Rabbah, Rav Judah, Rava, and Rav Papa (Bavli, 24a–b). There is no hint in the sources that the Exilarchs were involved in any way in establishing the fast. The reality in Babylonia influenced the formulation of the Eretz Yisrael tradition regarding the actions of R. Eliezer, [making it state] that it was he who decreed the fast{fn 21: On this method of \"updating\" baraitot according to Babylonian reality, see the General Introduction to the commentary on the Mishnah.}.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 4:4",
+   "he": "חכמי בבל היו קובעים את התעניות, אך היו מודעים לכך שאין להן אותו תוקף כתעניות המוכרזות בארץ ישראל ואין חלות עליהן החומרות של איסור מלאכה, רחיצה וסיכה, תשמיש המיטה וחליצת הסנדל שנהגו כבר בקבוצת התעניות השנייה. כך אמורים הדברים מפי חכמים בבליים: \"אין תענית ציבור בבבל אלא תשעה באב בלבד\" (בבלי, יא ע\"ב; יב ע\"ב), ופירש הגאון: \"ואין בנו כח לאסור מלאכה מפני שאין נשיא ואין אב בית דין שהמקום גרם להם\"{fn 22: תשובות הגאונים הרכבי, סימן רנט עמ' 133.}. בתלמוד הירושלמי: \"אמר רבי יוסה הדא אמרה אילין תענייתא דאנן עבדין לית אינון תעניין למה דלית נשייא עמן\" (פ\"ב ה\"א, סה ע\"א){fn 23: אלו התעניות שאנו עושים אינן תעניות, למה, שאין הנשיא עמנו.}.",
+   "en": "The Sages of Babylonia would establish the fasts, yet they were aware that these did not have the same validity as the fasts proclaimed in Eretz Yisrael, and that the stringencies of the prohibition of work, bathing and anointing, marital relations, and wearing sandals—which were practiced already in the second group of fasts—did not apply to them. Thus the matter is stated by Babylonian Sages: \"There is no public fast in Babylonia except for the Ninth of Av alone\" (Bavli, 11b; 12b), and the Gaon explained: \"And we do not have the power to prohibit work, because there is no Nasi and no Av Beit Din, for it is the place [Eretz Yisrael] that confers [this authority] upon them\"{fn 22: *Teshuvot ha-Geonim*, ed. Harkavy, no. 259, p. 133.}. In the Jerusalem Talmud: \"R. Yose said: This implies that these fasts that we hold are not fasts; why? Because the Nasi is not with us\" (2:1, 65a){fn 23: These fasts that we hold are not fasts; why, because the Nasi is not with us.}.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 4:5",
+   "he": "לפי הנוסח שלפנינו החכם מדבר על ארץ ישראל, וכפי שפירש חכם אחד{fn 24: רבינוביץ, שערי תורת ארץ ישראל, עמ' 291.} שרבי יוסה ישב בציפורי ובזמנו עברה כבר הנשיאות לטבריה ואין הנשיא משתתף בכנס ברחובה של עיר, כאמור במשנה בראש פרק ב. פירוש זה מוקשה: וכי יעלה על דעתנו שרק במקום מושבו של הנשיא חלו החומרות של תענית הציבור?! באותה תשובת גאון מצוטט אף הירושלמי ונוסחו: \"ובני ארץ ישראל אומרים אמר רבי יוסה הדה אמרה אילין תעניאתא דאינין (קביעין) קבעין לאו תעניאתא אינין משום דלית בהון נשיאה\"{fn 25: זאת אומרת, אלו התעניות שהם קובעים אינן תעניות שאין אצלם נשיא.}.",
+   "en": "According to the text before us, the Sage is speaking of Eretz Yisrael, and as one scholar explained{fn 24: Rabinovitz, *Sha'arei Torat Eretz Yisrael* [Gates of the Torah of Eretz Yisrael], p. 291.}, R. Yose sat in Ẓippori and in his time the patriarchate had already moved to Tiberias, and the Nasi did not participate in the assembly in the town square, as stated in the Mishnah at the beginning of Chapter 2. This explanation is difficult: could it enter our minds that only in the place of the Nasi's residence did the stringencies of a public fast apply?! In that same Geonic responsum the Yerushalmi is also quoted, and its text reads: \"And the people of Eretz Yisrael say: R. Yose said: This implies that these fasts that they establish are not fasts, because the Nasi is not among them\"{fn 25: That is to say, these fasts that they establish are not fasts, because there is no Nasi among them.}.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 4:6",
+   "he": "לפי נוסח זה רבי יוסה קובע שאין תעניות ציבור בבבל מפני שאין הנשיא מכריז עליהם. כנוסח המובא בדברי הגאון מובא אף בדבריהם של ראשונים אחדים{fn 26: ראו אהבת ציון וירושלים, עמ' 71-70.}, אך יש שגורסים כנוסח שלפנינו וכן בשרידי ירושלמי כ\"י אשכנז{fn 27: זוסמן, כתב יד, עמ' 46, וכרגיל מצויים אף נוסחי ביניים. ראו אהבת ציון וירושלים, שם.}.",
+   "en": "According to this version, R. Yose establishes that there are no public fasts in Babylonia because the Nasi does not proclaim them. The version cited in the words of the Gaon is also cited in the words of several Rishonim [early medieval authorities]{fn 26: See *Ahavat Ẓiyyon vi-Yerushalayim* [Love of Zion and Jerusalem], pp. 70–71.}, but there are some who read according to the version before us, and so too in the fragments of the Yerushalmi, MS Ashkenaz{fn 27: Sussmann, \"Ketav Yad\" [Manuscript], p. 46, and as usual, intermediate versions are also found. See *Ahavat Ẓiyyon vi-Yerushalayim*, ibid.}.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 4:7",
+   "he": "נמצאנו למדים שבפועל אפשר היה, לפחות בראשית תקופת התנאים, שהציבור יכריז על תענית שלא בהנהגת חכמיו, ואף בניגוד לדעתם ולהלכה. המקורות שציינו לעיל מתארים כנראה בעיקר את שחכמים ראו כרצוי ונכון, אך בפועל לא תמיד הצליחו חכמים לשלוט על כל פעולות הציבור, מה עוד שהמעשה מספר על ראשית ימי התנאים. בצדק מסכם לוין שחכמים היו חלק מהגורמים שקבעו את התענית בפועל{fn 28: לוין, תעניות, עמ' 96.}.",
+   "en": "We thus learn that in practice it was possible, at least at the beginning of the Tannaitic period, for the public to proclaim a fast without the leadership of its Sages, and even contrary to their opinion and to the halakhah. The sources we noted above apparently describe mainly what the Sages saw as desirable and proper, yet in practice the Sages did not always succeed in controlling all the actions of the public, all the more so since the incident tells of the beginning of the days of the Tannaim. Levine rightly sums up that the Sages were [only] part of the factors that established the fast in practice{fn 28: Levine, \"Ta'aniyyot\" [Fasts], p. 96.}.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 5:1",
+   "he": "**הנשיא, חכמים ותענית**",
+   "en": "**The Nasi, the Sages, and the Fast**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 5:2",
+   "he": "הנשיא ובית הדין גזרו על התענית, ובמקום מושבו של הנשיא אף הנשיא יוצא אל הרחבה להתפלל ולהשתתף בדרשה הנשמעת מפי הזקן שאומר לפניהם \"דברי כיבושין\". על ראש הנשיא שמים ראשונה את האפר, כפי שמתואר בראש פרק ב. הנשיא אינו יכול להשתתף אלא במקום אחד; לשאר ערי הארץ או למקומות מסוימים בלבד נשלחו חכמים כדי לערוך את סדרי התעניות. המסורות מימי תנאים ואמוראים על חכמים שסודרים את מעמד התענית הן מרובות. במשנה גופה מסופר על רבי חלפתא ורבי חנניה בן תרדיון שהנהיגו סדרי תעניות (פ\"ב מ\"ה), ובתוספתא נאמר שרבי חלפתא הנהיג בציפורי ורבי חנניה בן תרדיון בסיכני (סוף פ\"א). ברם כאמור אין כאן ביטוי ברור לארגון התענית, אלא לעיצוב עקרוני של סדריה בלבד. בתלמוד הירושלמי (פ\"ג ה\"ד, סו סע\"ג) מסופר \"על רבי ליעזר עבד תעני ולא איתנחת מיטרא{fn 29: רבי אליעזר עשה תענית ולא ירדו גשמים.}. עבד רבי עקיבא תאני ונחת מיטרא\". מעשה מעין זה מסופר על בני הדור הראשון של אמוראים: רבי חנינא עשה תענית בציפורי ולא ירדו גשמים, ולעומתו רבי יהושע בן לוי עשה תענית בלוד ונענה (ירו', פ\"ג ה\"ד, סו ע\"ג).",
+   "en": "The Nasi and the beit din decreed the fast, and in the place of the Nasi's residence, the Nasi himself goes out to the town square to pray and to participate in the homily heard from the mouth of the elder who speaks \"words of admonition\" before them. Upon the head of the Nasi they place the ashes first, as is described at the beginning of chapter 2. The Nasi can participate in only one place; to the rest of the cities of the land, or to certain places only, sages were sent in order to conduct the order of the fasts. The traditions from the days of the Tannaim and Amoraim regarding sages who arrange the gathering of the fast are numerous. In the Mishnah itself it is told of R. Ḥalafta and R. Ḥananiah ben Teradyon who instituted fast-day procedures (2:5), and in the Tosefta it is said that R. Ḥalafta instituted [them] in Ẓippori and R. Ḥananiah ben Teradyon in Sikhni (end of chapter 1). However, as stated, there is no clear expression here of the organization of the fast, but only of a principled shaping of its procedures. In the Talmud Yerushalmi (3:4, end of 66c) it is told \"of R. Liezer that he held a fast and rain did not fall.{fn 29: R. Eliezer held a fast and rains did not fall.} R. Akiva held a fast and rain fell.\" An incident of this sort is told of the members of the first generation of Amoraim: R. Ḥanina held a fast in Ẓippori and rains did not fall, whereas R. Joshua ben Levi held a fast in Lod and was answered (Yerushalmi 3:4, 66c).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 5:3",
+   "he": "מימי האמוראים מסופר על רבי בא בר זבדא, רבי תנחום בר עילאי ורבי יאשיה שיצאו לתענית (ירו', שם), ובירושלמי ברכות אמור: \"בשעה שישראל באין לידי עבירה ומעשים רעים הגשמים נעצרין. הן מביאין להן זקן אחד, כגון רבי יוסי הגלילי, והוא מפגיע בעדם והגשמים יורדין\" (פ\"ה ה\"ב, ט ע\"ב).",
+   "en": "From the days of the Amoraim it is told of R. Ba bar Zavda, R. Tanḥum bar Ilai, and R. Josiah that they went out to a fast (Yerushalmi, ibid.), and in Yerushalmi Berakhot it is said: \"When Israel comes to transgression and evil deeds, the rains are withheld. They bring for themselves an elder, such as R. Yose the Galilean, and he intercedes on their behalf and the rains fall\" (5:2, 9b).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 5:4",
+   "he": "ליד המסורות המרובות על פניות לחכמים ידועים בתורתם ובמעשיהם מצויות מסורות רבות בתלמודים על פניות לבני אדם אשר אינם ידועים לא כיודעי תורה ולא כבעלי מעשים טובים. על פי רוב המסורות מספרות על התגלות בחלום לחכם או לחכמים כי פלוני מן הראוי שירד לפני התיבה להתפלל, וכשהחכם מבקש לתהות על קנקנו מתגלים המעשים המופלאים בחסידותם של אותו אדם, או מעשה מופלא אחד המעלה אותו לדרגת חסיד וצדיק. בירושלמי ערוכה מחרוזת של סיפורים מעין אלו, ובכל סיפור ישנה הפתעה גדולה יותר באשר לטיבו של האיש אשר נראה בחלום לחכם כי יפנו אליו שיתפלל על הגשמים (פ\"א ה\"ד, סד ע\"ב-ע\"ג). במעשה האחרון נראה לרבי אבהו שפנטקקה יתפלל, וכשהוא שואלו על מעשיו הוא מסביר שהוא בעל חמש עברות (פירוש המילה היוונית – חמש רעות) בעבודותיו היום יומיות בתאטרון - בית זונות, ופעם אחת ראה אישה אחת עומדת בין העמודים ובוכה, וכששאלה למה היא בוכה היא סיפרה לו שבעלה חבוש בבית האסורים והיא באה להרוויח כסף כדי לפדות את בעלה. אותו פנטקקה, שאף הוא היה אביון ולא הייתה בידו פרוטה, מכר את מיטתו ואת כלי המיטה, נתן לאישה את הכסף ואמר לה לכי ושחררי את בעלך ואל תזדקקי לחטא. יש שההבחנה בין הפנייה לחכם מובהק ובין הפנייה לחסיד אינה ברורה. קשה להכריע אם הפנייה לרבי יוסי הגלילי היא מפני שהוא נמנה עם ראשי חכמי יבנה או מחמת חסידותו המופלגת, אשר אף עליה מסופר במקורות{fn 30: ראו ירושלמי כתובות פי\"א ה\"ג, לד ע\"ב; בראשית רבה, פי\"ז עמ' 153. עם זאת, במקורות הללו אין מיוחסים לו מעשי נסים אלא מעשי צדקה אישיים. מעניין שבימי הביניים המוקדמים נחשב קברו של רבי יוסי הגלילי כקבר הקדוש החשוב ביותר וייחסו לו מעשי נסים (בעיקר פקידת נשים עקרות). בנספח למסכת ברכות נקדיש לכך דיון.}, או איזה מרכיב באישיותו הכריע בפנייה אליו (איור 4).",
+   "en": "Alongside the numerous traditions regarding appeals to sages known for their Torah and their deeds, there are found many traditions in the Talmuds regarding appeals to people who are known neither as Torah scholars nor as men of good deeds. For the most part, the traditions tell of a revelation in a dream to a sage or to sages that so-and-so is worthy to go down before the ark to pray, and when the sage seeks to ascertain his character, the wondrously pious deeds of that person are revealed, or one wondrous deed that elevates him to the level of a pious and righteous man. In the Yerushalmi a string of stories of this sort is arranged, and in each story there is a greater surprise as to the nature of the man regarding whom it appeared in a dream to the sage that they should turn to him to pray for the rains (1:4, 64b–c). In the last incident, it appeared to R. Abbahu that Pentakaka should pray, and when he asks him about his deeds, he explains that he commits five transgressions (the meaning of the Greek word is \"five evils\") in his daily work in the theater—a brothel—and once he saw a certain woman standing between the pillars and weeping, and when he asked her why she was weeping, she told him that her husband was imprisoned in the prison house and she had come to earn money in order to ransom her husband. That Pentakaka, who was himself destitute and did not have a *perutah* in his hand, sold his bed and the bedding, gave the woman the money, and said to her: Go and free your husband and do not resort to sin. Sometimes the distinction between turning to an eminent sage and turning to a pious man is not clear. It is difficult to decide whether the appeal to R. Yose the Galilean is because he was counted among the heads of the sages of Yavneh or on account of his extraordinary piety, about which it is also told in the sources,{fn 30: See Yerushalmi Ketubot 11:3, 34b; Genesis Rabbah, parashah 17, p. 153. Nevertheless, in these sources miraculous deeds are not attributed to him, but rather personal acts of charity. It is interesting that in the early Middle Ages the grave of R. Yose the Galilean was considered the most important holy grave, and miraculous deeds were attributed to it (primarily the remembering of barren women). In the appendix to tractate Berakhot we will devote a discussion to this.} or which component of his personality was decisive in the appeal to him (figure 4).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 5:5",
+   "he": "כללו של דבר: התעניות הוכרזו בידי הנשיא ובית הדין ורק לעתים נעשה מעמד ההתכנסות במקומות השונים בידי החכמים, חכמים שגרו באותם המקומות או אף שנשלחו לשם כך. יש להניח שלא תמיד היו נוכחים חכמים במעמד זה. תפקידם העיקרי של חכמים הוא לקבוע את סדרי התענית, ובעיקר מי יתפלל לפני הציבור. עם זאת אנו שומעים גם על תעניות שהכריז עליהן הציבור, וחכמים נזקקים להם רק בדיעבד. כזאת היא התענית בלוד שהוכרזה בחנוכה, למורת רוחם של חכמים (תוס', פ\"ב ה\"ח; ירו', פ\"ב ה\"ח, סו ע\"א). לא ברור מי הכריז על תעניות לפני שכוננה משרת הנשיאות. מן הסתם בימי הבית עסקה הנהגת המקדש גם בכך, אך לכך אין בידינו עדויות.",
+   "en": "In sum: the fasts were proclaimed by the Nasi and the beit din, and only at times was the gathering ceremony in the various places conducted by the sages—sages who lived in those places or who were even sent for that purpose. It is to be assumed that sages were not always present at this gathering. The main role of the sages was to establish the procedures of the fast, and primarily who should pray before the public. Nevertheless, we also hear of fasts that the public proclaimed, and the sages attended to them only after the fact. Such was the fast in Lod that was proclaimed on Ḥanukkah, to the displeasure of the sages (Tosefta 2:8 ⚠1; Yerushalmi 2:8 ⚠2, 66a). It is not clear who proclaimed fasts before the office of the Nasi was established. Presumably, in the days of the Temple, the leadership of the Temple dealt with this as well, but for this we have no evidence in our possession.",
+   "notes": {
+    "1": {
+     "he": "תוס', פ\"ב ה\"ח",
+     "note": "In standard editions of Tosefta Ta'anit (Lieberman, Zuckermandel), the story of the fast in Lod on Ḥanukkah is in Tosefta Ta'anit 2:5."
+    },
+    "2": {
+     "he": "ירו', פ\"ב ה\"ח",
+     "note": "In standard editions of Yerushalmi Ta'anit, this passage is in 2:12 (66a)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 5:6",
+   "he": "יש להניח שבפועל נהנו חכמים מסמכות ומיוקרה, אך בוודאי לא בכל יישוב יכולים היו לקבוע את התעניות, ולא לכל יישוב היה חכם שנהנה מיוקרה מספקת. מסתבר שהלכה למעשה הייתה לציבור עצמה מספקת להנהיג תעניות, אלא שחכמים מציגים את עצמם כמובילי התענית, ובכך מבטאים גם את שאיפתם שהתממשה רק בצורה חלקית. נראה גם שתעניות פרי יזמתו של הציבור נהגו בעיקר בתקופת התנאים, ובתקופת האמוראים איננו שומעים על תופעה זו. זהו חלק מתהליך כללי של התעצמות מעמדם של חכמים בציבוריות היהודית בתקופת האמוראים, תהליך שלא כאן המקום לברר את מרכיביו{fn 31: ראו המבוא למסכת שקלים, ואם יזכנו החונן לאדם דעת נעסוק בכך גם במבוא למסכת נדרים.}.",
+   "en": "It is to be assumed that in practice the sages enjoyed authority and prestige, but they certainly could not determine the fasts in every settlement, and not every settlement had a sage who enjoyed sufficient prestige. It stands to reason that in actual practice the public had sufficient power to institute fasts, except that the sages present themselves as the leaders of the fast, and thereby also express their aspiration, which was realized only in a partial manner. It also appears that fasts initiated by the public were practiced mainly in the period of the Tannaim, and in the period of the Amoraim we do not hear of this phenomenon. This is part of a general process of the strengthening of the status of the sages in Jewish public life in the period of the Amoraim, a process whose components this is not the place to clarify.{fn 31: See the introduction to tractate Shekalim, and if He Who graciously grants knowledge to man privileges us, we will deal with this also in the introduction to tractate Nedarim.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 6:1",
+   "he": "**מסקנות**",
+   "en": "**Conclusions**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 6:2",
+   "he": "נושא זה, של השתתפות החכמים בניהול חיי הציבור וטקסיו, יידון במפורט במבוא למסכת נדרים, ומתוך ראייה כללית של התהליכים ניתן לסכם את הדברים באופן כזה: בימי התנאים חכמים אינם מנהלים את התעניות הלכה למעשה. הם קובעים אמנם את סדרי התענית{fn 32: ואולי הם רק המנסחים בפועל את הנוהגים המקובלים.}, אך אין הם מנהלים אותה הלכה למעשה. זאת כשם שהם קבעו את חוקי האוטונומיה היהודית המקומית אך לא היוו את שכבת הפרנסים, וכשם שקבעו את דיני הממונות וסדרי הדין אך לא היו בעלי זכות השיפוט המעשית{fn 33: ראו ספראי, גבוה; ספראי וספראי, חכמים בקהילה.}. עם זאת, במשנה באה לידי ביטוי השאיפה שחכמים יהיו קובעי התענית ומארגניה. השאיפה לשלוט על התענית מתחזקת בתקופת האמוראים וחכמים מציגים את עצמם כמארגני התענית. בפועל הם היו לכל היותר אחד הגורמים שניהלו את התענית. לעתים הם קבעוה ולעתים גורמים אחרים (הציבור או הנשיא), ולעתים הם \"הסתפקו\" במינוי שליח הציבור ובנשיאת הדרשה.",
+   "en": "This subject, of the participation of the sages in the administration of public life and its rituals, will be discussed in detail in the introduction to tractate Nedarim, and from a general view of the processes one may summarize matters in the following manner: In the days of the Tannaim, the sages do not administer the fasts in actual practice. They indeed establish the procedures of the fast,{fn 32: And perhaps they are in practice only the formulators of the accepted customs.} but they do not administer it in actual practice. This is just as they established the laws of local Jewish autonomy but did not constitute the class of *parnasim* [community leaders], and just as they established the civil laws and judicial procedures but did not possess the practical right of adjudication.{fn 33: See Safrai, \"Gavoah\"; Safrai and Safrai, \"Ḥakhamim ba-Kehillah\" [Sages in the Community].} Nevertheless, in the Mishnah the aspiration finds expression that the sages should be the determiners of the fast and its organizers. The aspiration to control the fast grows stronger in the period of the Amoraim, and the sages present themselves as the organizers of the fast. In practice, they were at most one of the factors that administered the fast. At times they established it and at times other factors (the public or the Nasi), and at times they \"sufficed\" with appointing the prayer leader and delivering the homily.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 7:1",
+   "he": "**פנייה לחסידים שיתפללו על הגשמים**",
+   "en": "**Turning to Pious Men to Pray for the Rains**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 7:2",
+   "he": "שלושה מתוך ארבעת הפרקים של המסכת סודרים את סדרי התעניות הציבוריות. עדויות רבות בספרות התנאית והאמוראית, ואף בגופה של משנתנו, מוסרות פרטים שונים על גזרות של הנשיא ובית הדין לעריכת התעניות ומעשים שונים שנעשו בשעות התכנסות אלו. עדויות רבות מוסרות על מעשים אלו אף בתקופת האמוראים ועד לימי הגאונים. אולם ליד העדויות של התכנסות ותפילה של הציבור מצויות אף מסורות על פניות לחסיד המוכר לציבור כאדם שתפילתו נשמעת כדי שיתפלל להורדת גשמים. אותו חסיד אינו יורד לפני התיבה ומתפלל כשליח ציבור יחד עם הציבור, אלא עומד בביתו או במקום כלשהו ומתפלל, ותפילתו נענית.",
+   "en": "Three out of the four chapters of the tractate arrange the procedures of the public fasts. Many testimonies in Tannaitic and Amoraic literature, and even in the body of our Mishnah, transmit various details regarding decrees of the Nasi and the beit din for holding the fasts and various deeds that were done during these hours of gathering. Many testimonies report on these deeds even in the period of the Amoraim and down to the days of the Geonim. However, alongside the testimonies of the gathering and prayer of the public, there are also found traditions regarding appeals to a pious man (*ḥasid*) known to the public as a person whose prayer is heard, so that he might pray for the bringing down of rains. That pious man does not go down before the ark and pray as a prayer leader together with the public, but rather stands in his house or in some place and prays, and his prayer is answered.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 7:3",
+   "he": "מעשה מעין זה נזכר במשנתנו: \"מעשה שאמרו לחוני המעגל התפלל שירדו גשמים\"{fn 34: להלן, פ\"ג מ\"ה.}. הוא אינו עורך תפילה בציבור אלא \"עג עוגה ועמד בתוכה ואמר רבונו [של עולם]...\". המעשה הוא מסורת מימי הבית, וכפי שיתפרש במקומו הוא מימי מלחמת האחים אריסטובלוס והורקנוס, והוא מן המסורות הקדומות ביותר במשנה שניתן לקבוע להן שעה ומקום.",
+   "en": "An incident of this sort is mentioned in our Mishnah: \"It happened that they said to Ḥoni the Circle-Drawer: Pray that rains may fall.\"{fn 34: Below, 3:5 ⚠1.} He does not conduct a prayer in public, but rather \"he drew a circle and stood within it and said: Master [of the Universe]...\" The incident is a tradition from the days of the Temple, and as will be explained in its place, it is from the days of the civil war between the brothers Aristobulus and Hyrcanus, and it is among the earliest traditions in the Mishnah for which a time and place can be determined.",
+   "notes": {
+    "1": {
+     "he": "פ\"ג מ\"ה",
+     "note": "In standard printed editions of Mishnah Ta'anit, the story of Ḥoni is in 3:8 (it is 3:5 in the authors' numbering of the mishnayot in chapter 3)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 7:4",
+   "he": "בתוספתא ובשני התלמודים מצויה שורה של מסורות נוספות על פניות לחסידים שיתפללו על הגשמים. בתוספתא נזכר: \"מעשה בחסיד אחד שאמרו לו התפלל וירדו גשמים\" (פ\"ב [ג] הי\"ג), והוא כפי המשתמע נוסח מקביל למעשה במשנה. בירושלמי (פ\"א ה\"ד, סד ע\"ב) מסופר כי נראה ש\"חסידא דכפר אימי יצלי ומיטרא נחת\"{fn 35: החסיד שבכפר אימי יתפלל והמטר ינחת.}.",
+   "en": "In the Tosefta and in the two Talmuds there is found a series of additional traditions regarding appeals to pious men to pray for the rains. In the Tosefta it is mentioned: \"An incident involving a certain pious man to whom they said: Pray that rains may fall\" (2[3]:13), and this is, as is implied, a parallel version to the incident in the Mishnah. In the Yerushalmi (1:4, 64b) it is told that it appeared [in a dream] that \"the pious man of Kefar Imi should pray and the rain will fall.\"{fn 35: The pious man who is in Kefar Imi will pray and the rain will fall.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 7:5",
+   "he": "מעשה זה מסופר בתלמוד הבבלי ושם הוא מיוחס ל\"אבא חלקיה בר בריה דחוני המעגל\" (כג ע\"א). שם נוסף שבשעה שהעולם נצרך לגשם היו שולחים אליו חכמים והוא ביקש רחמים ונענה. החסיד מכפר אימי, או אבא חלקיה בן בנו של חוני המעגל, התפלל בעליית ביתו יחד עם אשתו. בהמשך הסוגיה הבבלי מספר על חנן הנחבא, בן בתו של חוני המעגל, שהחכמים היו משלחים אליו את התינוקות והם נאחזו בשיפולי בגדו וביקשו הימנו \"אבא אבא הב לן מיטרא\" (תן לנו גשם).",
+   "en": "This incident is told in the Talmud Bavli, and there it is attributed to \"Abba Ḥilkiah the son of the son of Ḥoni the Circle-Drawer\" (23a). There it is added that when the world was in need of rain, the sages would send to him, and he beseeched mercy and was answered. The pious man from Kefar Imi, or Abba Ḥilkiah the grandson of Ḥoni the Circle-Drawer, prayed in the upper chamber of his house together with his wife. In the continuation of the sugya, the Bavli tells of Ḥanan ha-Neḥba, the son of the daughter of Ḥoni the Circle-Drawer, to whom the sages would send the schoolchildren, and they took hold of the hem of his garment and asked of him: \"*Abba, Abba, hav lan mitra*\" (Give us rain).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 7:6",
+   "he": "חסידים אלו הם קבוצה מיוחדת שנדונה כבר במחקר. הם מתוארים כאנשי נס, מרפאי חולים ומורידי גשמים. יש להם מעט הלכות מיוחדות, אך בדרך כלל הם מקורבים לחוגי בית המדרש. עם זאת, יש מעין תחרות סמויה בינם לבין חכמים. חכמים, לעומת זאת, ממעטים להציג את עצמם כמחוללי נסים וכמורידי גשמים. בתקופת האמוראים מובאים מעט סיפורים כאלו (חלקם על תנאים, אך הסיפור עצמו אמוראי). דומה, אפוא, שחכמים מיעטו להדגיש פן זה, אך לפחות בציבור ציפו מחכמים להיות פעילים גם בתחום זה של מעשי מופת{fn 36: שאלה זו מחייבת הרחבה שלא כאן מקומה.}.",
+   "en": "These pious men are a special group that has already been discussed in scholarship. They are described as men of miracles, healers of the sick, and bringers of rain. They have a few special halakhot, but generally they are close to the circles of the beit midrash. Nevertheless, there is a sort of covert competition between them and the sages. The sages, by contrast, rarely present themselves as miracle-workers and as bringers of rain. In the period of the Amoraim, a few such stories are brought (some of them about Tannaim, though the story itself is Amoraic). It seems, therefore, that the sages minimized emphasizing this aspect, though at least among the public it was expected of the sages to be active in this sphere of miraculous deeds as well.{fn 36: This question requires an elaboration for which this is not the place.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 7:7",
+   "he": "חכמים מציגים את עצמם כמי שאחראים על הפנייה לחסיד, וכך הם מציגים את עצמם כמי שקרובים אל החסידים מחד גיסא, ומנהיגים את הציבור מאידך גיסא. לאור דברינו הקודמים סביר להניח שבתחום זה חלקו של הציבור היה גדול יותר, ומכריע משל חכמים.",
+   "en": "The sages present themselves as the ones responsible for approaching the pious man [ḥasid], and thus they present themselves as close to the pious on the one hand, and as leading the public on the other hand. In light of our preceding remarks, it is reasonable to assume that in this sphere the part played by the public was greater, and more decisive than that of the sages.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 8:1",
+   "he": "**ב. תעניות בימים קבועים לזכר מאורעות שאירעו לעם ישראל**",
+   "en": "**B. Fasts on Fixed Days in Memory of Events that Befell the People of Israel**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 8:2",
+   "he": "בפרק הרביעי נידונו סדרי התעניות לימים שנקבעו במהלך הדורות. בספר זכריה (ז א-ו) עולה השאלה האם יש להמשיך בצום החמישי, הוא חודש אב, \"כאשר עשיתי זה כמה שנים\" (פסוק ג). הנביא בתשובתו מזכיר את הצום בחמישי ובשביעי, הוא חודש תשרי, שבו נקבע צום גדליה בשלושה בחודש. בפרק ח פסוק יט נזכרים \"צום הרביעי וצום החמישי וצום השביעי וצום העשירי\". רבי שמעון בר יוחאי מוסר בשם רבי עקיבא: \"היה רבי עקיבא דורש... צום הרביעי זה שבעה עשר בתמוז... צום החמישי זה תשעה באב... צום השביעי זה שלשה בתשרי... צום העשירי זה עשרה בטבת\"{fn 37: תוס', סוטה פ\"ו ה\"ו-ה\"י; ספרי דברים, ו, 51-50; ירו', פ\"ד ה\"ו, סח ע\"ג; בבלי, ראש השנה יח ע\"ב.}.",
+   "en": "In the fourth chapter, the orders of the fasts for the days established over the generations are discussed. In the Book of Zechariah (7:1–6), the question arises whether one should continue the fast of the fifth [month], which is the month of Av, \"as I have done these so many years\" (v. 3). The prophet in his reply mentions the fast in the fifth and in the seventh, which is the month of Tishrei, in which the Fast of Gedaliah was fixed on the third of the month. In chapter 8, verse 19, \"the fast of the fourth, and the fast of the fifth, and the fast of the seventh, and the fast of the tenth\" are mentioned. R. Simeon bar Yoḥai transmits in the name of R. Akiva: \"R. Akiva used to expound... The fast of the fourth—this is the seventeenth of Tammuz... The fast of the fifth—this is the ninth of Av... The fast of the seventh—this is the third of Tishrei... The fast of the tenth—this is the tenth of Tevet.\"{fn 37: Tosefta Sotah 6:6–10; Sifre Devarim 6, pp. 50–51; Yerushalmi Taanit 4:6, 68c; Bavli Rosh Hashanah 18b.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 8:3",
+   "he": "המשנה בפרק ד אינה מזכירה כלל את צום השלישי, הוא צום גדליה, ואת עשירי בטבת, והיא דנה רק בצום של שבעה עשר בתמוז ובתשעה באב. לשני צומות אלו צירפו התנאים בלימודם מעשים מן העבר: \"בשבעה עשר בתמוז נשתברו הלוחות\" ו\"בתשעה באב נגזר על אבותינו שלא יכנסו לארץ\", ובצירוף הדברים שאירעו בעבר שנתה המשנה: \"חמשה דברים ארעו את אבותינו בשבעה עשר בתמוז וחמשה בתשעה באב\"{fn 38: להלן, פ\"ד מ\"ו.}. כפי שהזכרנו, מספר זכריה עולה כי כבר בראשית בית שני נהגו לצום בצום הרביעי ובצום החמישי{fn 39: על אי ההתאמה בין יום השבעה בתמוז לבין יום השבעה עשר בו ראו להלן בפירושנו למשנה.}.",
+   "en": "The Mishnah in chapter 4 makes no mention at all of the fast of the third [of the month]⚠1, which is the Fast of Gedaliah, and the tenth of Tevet, and discusses only the fast of the seventeenth of Tammuz and the ninth of Av. To these two fasts the Tannaim joined in their study events from the past: \"On the seventeenth of Tammuz the tablets were broken,\" and \"On the ninth of Av it was decreed upon our fathers that they should not enter the Land,\" and together with the things that occurred in the past the Mishnah taught: \"Five things befell our fathers on the seventeenth of Tammuz and five on the ninth of Av.\"{fn 38: Below, 4:6.} As we have mentioned, from the Book of Zechariah it emerges that already at the beginning of the Second Temple [period] they were accustomed to fast on the fast of the fourth and the fast of the fifth.{fn 39: On the discrepancy between the ninth [lit. seventh]⚠2 of Tammuz and the seventeenth thereof, see below in our commentary on the Mishnah.}",
+   "notes": {
+    "1": {
+     "he": "צום השלישי",
+     "note": "In Zechariah 8:19 the Fast of Gedaliah is called 'the fast of the seventh [month]' (צום השביעי); the authors here write 'the fast of the third' (צום השלישי), referring either to the third of Tishrei or by a slip for צום השביעי."
+    },
+    "2": {
+     "he": "יום השבעה בתמוז",
+     "note": "The Hebrew reads 'the seventh of Tammuz' (השבעה בתמוז); the well-known discrepancy with the biblical date of the breach of the wall (2 Kgs 25:3–4; Jer 39:2, 52:6–7) is with the ninth of Tammuz (התשעה בתמוז)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 8:4",
+   "he": "בספר זכריה נשאלה השאלה האם יש להמשיך בצומות שנקשרו לימי חורבן בית ראשון לאחר בניין המקדש. הנביא אינו עונה תשובה חד משמעית, ואין לדעת מן הכתוב האם הוא הורה להפסיק את הצומות או להמשיך בהם, כשם שאין ללמוד מן הכתובים איך נהג העם או השואלים בימי זכריה או בימים שלאחר מכן. חכם גדול אחד{fn 40: אפשטיין, מבוא, עמ' 1014-1012.} ביקש ללמדנו כי בימי בית שני, לפחות בדורות האחרונים, נהגו להתענות בתשעה באב. במשנת ראש השנה שנינו: \"על ששה חדשים השלוחין יוצאין על ניסן מפני הפסח על אב מפני התענית... וכשהיה בית המקדש קיים יוצאין [אף] על אייר מפני פסח קטן\" (פ\"א מ\"ג). המילה \"אף\" אינה בנוסחאות עיקריות כגון כ\"י קופמן (אך נוספה בצד), לו (מל), בדפוס ראשון (מנ) ובראשונים, אולם היא נמצאת בנוסחאות רבות אחרות{fn 41: ראו פירושנו לראש השנה שם.}. אותו חכם סבור שיש לקבלה, ופירושה של המשנה הוא שכאשר בית המקדש היה קיים יצאו על כל החודשים שנמנו במשנה ואף על אייר, מפני פסח שני. המסקנה מפירוש זה היא שבימי הבית היו שלוחי ראש חודש יוצאים להודיע על יום קידוש החודש בחודש \"אב מפני התענית\". אולם, אף אם נקבל את המילה \"אף\" כטקסט הקובע בפירוש המשנה, אין ללמוד מכאן, לדעתנו, כי התענו בתשעה באב. המשנה סודרת את החודשים שבהם יצאו לאחר החורבן בימיהם של התנאים ומוסיפה שבימי הבית יצאו אף על חודש אייר, ואין ללמוד מכאן כי בימי הבית יצאו על כל החודשים שנמנו לפני כן במשנה{fn 42: בעל טורי אבן מחק את ה\"אף\", ואין הכרח בכך. הרמב\"ם בפירושו כותב כי השליחים לא יצאו בחודש טבת ותמוז כיוון שלפי האמור בתלמוד אין תעניות אלו מחייבות ואם לא רצו אין מתענים, אך בימי הבית יצאו השלוחים בחודש אב בגלל חומרתו של תשעה באב. ראו עוד להלן, פ\"ד מ\"ח.}.",
+   "en": "In the Book of Zechariah the question was asked whether one should continue the fasts that were connected to the days of the destruction of the First Temple after the building of the [Second] Temple. The prophet does not give an unequivocal answer, and one cannot know from the text whether he instructed to cease the fasts or to continue them, just as one cannot learn from the verses how the people or the questioners conducted themselves in the days of Zechariah or in the days thereafter. One great scholar{fn 40: Epstein, *Mavo* [*Mavo le-Nusaḥ ha-Mishnah*, Introduction to the Text of the Mishnah], pp. 1012–1014.} sought to teach us that in the days of the Second Temple, at least in the last generations, they were accustomed to fast on the ninth of Av. In the Mishnah of Rosh Hashanah we have learned: \"For six months the messengers go forth: for Nisan because of the Passover, for Av because of the fast... and when the Temple was standing they go forth [also] for Iyyar because of the Lesser Passover\" (1:3). The word אף [also] is not in the principal textual witnesses such as MS Kaufmann (though it was added in the margin), לו (מל), in the first printed edition (מנ), and in the Rishonim [early medieval commentators], but it is found in many other textual witnesses.{fn 41: See our commentary on Rosh Hashanah, ibid.} That scholar holds that it should be accepted, and the meaning of the Mishnah is that when the Temple was standing they went forth for all the months enumerated in the Mishnah and also for Iyyar, because of the Second Passover. The conclusion from this interpretation is that in the days of the Temple the New Moon messengers used to go forth to announce the day of the sanctification of the month in the month of \"Av because of the fast.\" However, even if we accept the word אף as the determinative text in the interpretation of the Mishnah, one cannot learn from here, in our opinion, that they fasted on the ninth of Av. The Mishnah sets in order the months in which they went forth after the destruction in the days of the Tannaim and adds that in the days of the Temple they went forth also for the month of Iyyar, and one cannot learn from here that in the days of the Temple they went forth for all the months enumerated previously in the Mishnah.{fn 42: The author of *Turei Even* deleted the word אף, and there is no necessity for this. Maimonides in his commentary writes that the messengers did not go forth in the month of Tevet and Tammuz because according to what is stated in the Talmud these fasts are not obligatory, and if they did not wish they do not fast, whereas in the days of the Temple the messengers went forth in the month of Av because of the severity of the ninth of Av. See further below, 4:8.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 8:5",
+   "he": "עוד סיוע לדבריו העלה אותו חכם מן הברייתא השנויה בשני התלמודים ובמדרש: \"כל מחוייבי טבילות טובלין כדרכן בתשעה באב וביום הכיפורים. אמר רבי חנניה סגן הכהנים כדיי הוא ביתו שלאלהינו שיאבדו עליו הכהנים טבילה אחת\"{fn 43: ירו', ביצה פ\"ב ה\"ב, סא ע\"ב; בבלי, יא ע\"א; פסיקתא רבתי, ראש פי' כט, קלז ע\"ב.}. וכך נטען: רבי חנניה סגן הכוהנים חי בימי הבית, ואף נאמר במשנה: \"שלש עשרה השתחויות היו במקדש, של בית רבן גמליאל ושל בית רבי חנניה סגן הכהנים היו משתחוין ארבע עשרה\" (שקלים פ\"ו מ\"א). אכן, רבי חנניה סגן הכוהנים היה בימי הבית, כפי שמעידות העדויות הרבות שהוא מוסר מחיי המקדש{fn 44: משנה, עדויות פ\"ב מ\"א-מ\"ב; בבלי, יומא כא ע\"ב ועוד. לתולדותיו של רבי חנניה ראו בפירושנו לפסחים פ\"א מ\"ו.}, אך הוא חי אף לאחר החורבן. הוא מכונה לעולם בכינוי \"רבי\", כינוי שמשתמשים בו רק לאחר החורבן; הוא מוסר על נוהגי המקדש בלשון עבר, באותה לשון שרבי עקיבא מוסר בה באותה משנה (עדויות פ\"ב מ\"א), ושם בפרק ב משנה ג בהמשך דבריו נאמר: \"אף הוא העיד על כפר קטן שהיה בצד ירושלם והיה בו זקן אחד והיה מלוה לכל בני הכפר\" וכו'. הוא מעיד על נוהגי המקדש והעיר כרבים אחרים שחיו בימי הבית אך האריכו ימים לאחר החורבן ומוסרים מחיי המקדש והעיר ירושלים. אדרבה, נראה שיש ללמוד בדרך של הכרע כי בימי הבית לא נהגו להתענות בתשעה באב.",
+   "en": "That scholar brought further support for his words from the baraita taught in both Talmuds and in the midrash: \"All those obligated to immerse immerse in their usual manner on the ninth of Av and on Yom Kippur. R. Ḥanina Segan ha-Kohanim [the Deputy High Priest] said: Worthy is the House of our God that the priests should lose one immersion on its account.\"{fn 43: Yerushalmi Beitzah 2:2, 61b; Bavli [Taanit] 11a⚠1; *Pesikta Rabbati*, beginning of Piska 29, 137b.} And thus it was argued: R. Ḥanina Segan ha-Kohanim lived in the days of the Temple, and it is even stated in the Mishnah: \"There were thirteen prostrations in the Temple; those of the house of Rabban Gamaliel and of the house of R. Ḥanina Segan ha-Kohanim used to prostrate fourteen [times]\" (Shekalim 6:1). Indeed, R. Ḥanina Segan ha-Kohanim lived in the days of the Temple, as attested by the many testimonies that he transmits from the life of the Temple,{fn 44: Mishnah Eduyot 2:1–2; Bavli Yoma 21b, and more. For the biography of R. Ḥanina, see our commentary on Pesaḥim 1:6.} but he lived also after the destruction. He is always called by the title \"Rabbi,\" a title used only after the destruction; he transmits the practices of the Temple in the past tense, in the same phrasing in which R. Akiva transmits in that same mishnah (Eduyot 2:1), and there in chapter 2, mishnah 3, in the continuation of his words, it is stated: \"He also testified concerning a small village that was beside Jerusalem, in which there was a certain old man who used to lend to all the inhabitants of the village,\" etc. He testifies about the practices of the Temple and the city like many others who lived in the days of the Temple but lived long after the destruction and transmit from the life of the Temple and the city of Jerusalem. On the contrary, it seems that one should learn conclusively that in the days of the Temple they were not accustomed to fast on the ninth of Av.",
+   "notes": {
+    "1": {
+     "he": "בבלי, יא ע\"א",
+     "note": "In the Bavli this baraita appears in Taanit 13a (not 11a, nor Beitzah 11a)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 8:6",
+   "he": "בפירושנו לפרק ד משנה ה ניווכח כי מן המשנה בתענית, מהתוספתא בביכורים ומעדות נוספת יש להסיק בבירור כי תשעה באב היה המועד הקדום להבאת קרבן עצים של הכוהנים והעם. הבאת קרבן עצים הייתה יום שמחה, יום מועד ולא תענית ציבור.",
+   "en": "In our commentary on chapter 4, mishnah 5, we shall see that from the Mishnah in Taanit, from the Tosefta in Bikkurim, and from additional testimony, one must clearly conclude that the ninth of Av was the ancient appointed time for bringing the wood-offering of the priests and the people. The bringing of the wood-offering was a day of joy, a festival day, and not a public fast.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 8:7",
+   "he": "בראש פרק ד של מסכת פסחים בתלמוד הירושלמי (ל ע\"ג){fn 45: ובמקבילות, מגילה פ\"א ה\"ד, ע ע\"ג; חגיגה פ\"א ה\"ד, עח ע\"א.} נאמר: \"דתני להן כל אינש דיהוי עלוהי אעין וביכורין{fn 46: וכך כל אדם שיהיה עליו עצים וביכורים.}. האומר הרי עלי עצים למזבח וגיזירים למערכה אסור בהספד ותענית ומלעשות מלאכה בו ביום\". כל המביא קרבן אסור בהספד ותענית, ואף המביא עצים אסור בתענית{fn 47: הדברים מצוטטים בברייתא למגילת תענית (ליכטנשטיין, עמ' 332). לביאור טיבו של המועד ט\"ו באב, אשר רק הוא נזכר במגילה, ראו פירושנו לסוף המסכת.}. אף לאחר החורבן חגגו המשפחות שהיו מביאות את קרבן העצים את אותו היום ולא התענו בו. כך שנינו בתוספתא: \"אותן ימים (של העלאת עצים למזבח) אסורין בהספד ובתענית בין משחרב הבית ובין עד שלא חרב הבית... אמר רבי לעזר בי רבי צדוק אני הייתי מבני סנואה בן בנימן (שמועד הבאת העצים של משפחתו הוא בעשירי באב) וחל תשעה באב להיות בשבת ודחינוהו לאחר שבת והיינו מתענין ולא משלימין\" (תוס', פ\"ג ה\"ו). כללו של דבר: לאחר החורבן עמדו וחידשו את נוהג ארבעת הצומות הנזכרים בספר זכריה, ובמשנה נמנו המאורעות שאירעו בבית ראשון ובבית שני. בשלושה בתשרי ובעשירי בטבת לא אירעו דברים בימי בית שני, אבל בתמוז ובאב, בחודש הרביעי ובחודש החמישי, אירעו האסונות גם בימי בית ראשון וגם בחורבן בית שני. לא כל המקורות שווים בקביעה מדויקת של הימים, ובשני התלמודים העלו פירושים להתאמת הימים כפי שנציעם בפירושנו למשנה{fn 48: להלן, פ\"ד מ\"ו.} המונה את האירועים בימי בית ראשון ובחורבן בית שני.",
+   "en": "At the beginning of chapter 4 of tractate Pesaḥim in the Jerusalem Talmud (30c){fn 45: And in the parallels: Megillah 1:4, 70c; Ḥagigah 1:4, 78a.} it is stated: \"For it was taught for them: 'Every man who has upon him [to bring] wood and first-fruits.'{fn 46: That is: and so every person who has upon him [an obligation of] wood and first-fruits.} One who says, 'Behold, I take upon myself [to bring] wood for the altar and logs for the pyre,' is forbidden to eulogize, to fast, and to do work on that very day.\" Everyone who brings an offering is forbidden to eulogize and to fast, and even one who brings wood is forbidden to fast.{fn 47: The words are quoted in the baraita to *Megillat Taanit* (Lichtenstein, p. 332). For an explanation of the nature of the festival of the fifteenth of Av, which alone is mentioned in the *Megillah*, see our commentary at the end of the tractate.} Even after the destruction, the families that used to bring the wood-offering celebrated that day and did not fast on it. Thus we have learned in the Tosefta: \"Those days (of bringing up wood for the altar) are forbidden for eulogizing and fasting, both after the Temple was destroyed and before the Temple was destroyed... R. Eleazar be-R. Ẓadok said: I was of the sons of Senaah ben Benjamin (whose family's appointed time for bringing the wood is on the tenth of Av), and the ninth of Av fell on the Sabbath, and we postponed it to after the Sabbath, and we fasted but did not complete [the fast]\" (Tosefta [Taanit] 3:6). The sum of the matter is: after the destruction they arose and renewed the practice of the four fasts mentioned in the Book of Zechariah, and in the Mishnah the events that occurred in the First Temple and in the Second Temple were enumerated. On the third of Tishrei and on the tenth of Tevet nothing occurred in the days of the Second Temple, whereas in Tammuz and in Av, in the fourth month and in the fifth month, the calamities occurred both in the days of the First Temple and in the destruction of the Second Temple. Not all the sources agree in the precise fixing of the days, and in both Talmuds explanations were raised to harmonize the days, as we shall present them in our commentary on the mishnah{fn 48: Below, 4:6.} that enumerates the events in the days of the First Temple and in the destruction of the Second Temple.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 9:1",
+   "he": "**ג. תעניות שאדם מקבל על עצמו להתענות בהן במשך כל ימות השבוע, או רק בשני וחמישי **",
+   "en": "**C. Fasts that a Person Takes Upon Himself to Fast Throughout All the Days of the Week, or Only on Monday and Thursday**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 9:2",
+   "he": "הנוהג של אנשים ונשים לקבל על עצמם תעניות לתקופה ממושכת, או רק לימי שני וחמישי, לתקופה קצרה או לתקופה ארוכה, אינו נזכר במפורש במשנת תענית, אולם מציאות זו מורגשת לכל אורך המסכת. היא מצויה ברקע להלכות מרובות במשנה. כבר הזכרנו כי ההלכות הקובעות את תעניות הציבור לימי שני וחמישי הן התאמה לנוהגי התענית של אנשים מישראל שצמו בשני ובחמישי, ולאחר שהציבור כולו סיים את כל מחזורי התעניות חוזרים היחידים ומתענים בשני ובחמישי{fn 49: להלן, פ\"ב מ\"ז, וראו בפירושנו למשנה זו.}.",
+   "en": "The practice of men and women taking upon themselves fasts for a prolonged period, or only for Mondays and Thursdays, for a short period or for a long period, is not mentioned explicitly in the Mishnah of Taanit, yet this reality is felt throughout the entire tractate. It lies in the background of numerous halakhot in the Mishnah. We have already mentioned that the halakhot fixing the public fasts for Mondays and Thursdays are an adaptation to the fasting practices of individuals of Israel who fasted on Monday and Thursday, and after the entire public has concluded all the cycles of fasts, the individuals return to fasting on Monday and Thursday.{fn 49: Below, 2:7, and see our commentary on this mishnah.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 9:3",
+   "he": "המציאות הזו, של קבלת תעניות בידי אנשים ונשים, חוזרת ועולה בדיונים בתלמודים. בספרות הקדומה של ימי הבית השני אין רמז לתעניות בימי שני וחמישי בדווקא. הנוהג של יחידים מישראל לקבל על עצמם תעניות נזכר פעמים רבות בספרות ימי הבית השני לדורותיה. ספר טוביה (יב ח) מדגיש את חשיבותו של הצום המלווה בתפילה עם מעשי צדקה וחסד, רעיון המודגש בדבריו של רבי אלעזר בן פדת כי \"תפילה וצדקה ותשובה... מבטלין את הגזירה\" (ירו', פ\"ב ה\"א, סה ע\"ב, ומקבילות).",
+   "en": "This reality, of the undertaking of fasts by men and women, comes up repeatedly in the discussions in the Talmuds. In the early literature of the Second Temple days there is no hint of fasts specifically on Mondays and Thursdays. The practice of individuals of Israel taking fasts upon themselves is mentioned many times in the literature of the Second Temple days throughout its generations. The Book of Tobit (12:8) emphasizes the importance of fasting accompanied by prayer along with deeds of charity and kindness, an idea emphasized in the words of R. Eleazar ben Pedat that \"prayer, charity, and repentance... annul the decree\" (Yerushalmi Taanit 2:1, 65b, and parallels).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 9:4",
+   "he": "ספר יהודית מספר על צדקותה של יהודית ועל כך שהיא צמה כל ימי אלמנותה מלבד שבת וערב שבת וימים טובים וערבי ימים טובים{fn 50: יהודית ח ו.}. בעל ספר צוואות השבטים מספר על אבות האומה שצמו, מי תקופה קצרה ומי תקופה ארוכה יותר, לכפר על חטאים או כדי להינצל מחטא. ראובן צם שבע שנים{fn 51: צוואת ראובן א ט.}, שמעון התענה שנתיים על חטאו במכירת יוסף{fn 52: צוואת שמעון ג ה.}, יוסף צם שבע שנים כדי שלא ייפול בחטא{fn 53: צוואת יוסף ג ד.}, ובהמשך צוואתו הוא מספר כי הרבה לצום ולהתפלל כדי להינצל מן החטא{fn 54: שם ד ז.} ואף מצווה לבניו כי ינהגו באורך רוח, בתפילה ובצום{fn 55: שם י א.}.",
+   "en": "The Book of Judith relates Judith's righteousness and that she fasted all the days of her widowhood, except for the Sabbath and the eve of the Sabbath, and festivals and the eves of festivals{fn 50: Judith 8:6.}. The author of the *Testaments of the Twelve Patriarchs* tells of the forefathers of the nation who fasted, some for a short period and some for a longer period, to atone for sins or in order to be saved from sin. Reuben fasted seven years{fn 51: Testament of Reuben 1:9.}, Simeon fasted two years for his sin in the sale of Joseph{fn 52: Testament of Simeon 3:5.}, Joseph fasted seven years so that he would not fall into sin{fn 53: Testament of Joseph 3:4.}, and later in his testament he relates that he fasted and prayed much in order to be saved from sin{fn 54: Ibid. 4:7.} and even commands his sons to conduct themselves with patience, in prayer and in fasting{fn 55: Ibid. 10:1.}.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 9:5",
+   "he": "לוקס{fn 56: לוקס ב 38-36.} מספר על אישה אחת בשם חנה בת פנואל משבט אשר שלא משה מן המקדש בירושלים ועבדה את ה' בצום ובתחנונים. המסורת התלמודית מספרת על גדולי חכמי ישראל שהרבו בתעניות מפני שחשו שלא נהגו כהלכה. על רבי יהושע בן חנניה מסופר שהכיר בכך שתקף שלא כהלכה את דעתם של בית שמאי: \"הלך רבי יהושע ונשתטח על קברי בית שמאי אמר נעניתי לכם עצמות בית שמאי... אמרו כל ימיו הושחרו שיניו מפני תעניותיו\" (בבלי, חגיגה כב ע\"ב){fn 57: בתוס', אהלות פ\"ה הי\"ב, מסופרת אותה מסורת בלי התוספת על התעניות.}.",
+   "en": "Luke{fn 56: Luke 2:36–38.} tells of a certain woman named Anna daughter of Phanuel, of the tribe of Asher, who did not depart from the Temple in Jerusalem and served the Lord with fasting and supplications. Talmudic tradition tells of the great sages of Israel who engaged in many fasts because they felt they had not acted properly. Regarding R. Joshua ben Ḥananiah, it is told that he recognized that he had improperly attacked the opinion of Beit Shammai: \"R. Joshua went and prostrated himself upon the graves of Beit Shammai. He said: I apologize to you, O bones of Beit Shammai... They said: All his days his teeth were blackened because of his fasts\" (Bavli, Ḥagigah 22b){fn 57: In Tosefta Ohalot 5:12, the same tradition is related without the addition about the fasts.}.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 9:6",
+   "he": "מעין דברים אלו נמסרים על רבי שמעון שדן שלא בכבוד הראוי בדברי רבי עקיבא. רבי צדוק התענה ארבעים שנה כדי שהמקדש לא יחרב (בבלי, גיטין נו ע\"א; איכה רבה, פ\"א עמ' 68). במדרש לא נזכר מספר השנים אלא שהיה כחוש מפני תעניותיו. אף על רבי אלעזר בן עזריה נאמר ש\"השחירו שיניו מפני הצומות\" משום שעשה מעשה שלא ברצון החכמים (ירו', שבת פ\"ה ה\"ד, ז ע\"ג).",
+   "en": "Similar things are transmitted regarding R. Simeon, who discussed the words of R. Akiva without the proper respect. R. Ẓadok fasted forty years so that the Temple would not be destroyed (Bavli, Gittin 56a; Lamentations Rabbah, ch. 1, p. 68). In the midrash the number of years is not mentioned, only that he was emaciated because of his fasts. Regarding R. Eleazar ben Azariah as well, it was said that \"his teeth were blackened because of the fasts\" because he did a deed against the will of the sages (Yerushalmi, Shabbat 5:4, 7c).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 9:7",
+   "he": "בבבלי מסופר שרבי זירא צם מאה תעניות כדי שישכח את תורת הבבליים, ובירושלמי נאמר שצם שלוש מאות תעניות ולפי גרסה אחרת תשע מאות. לא נאמרה כל סיבה לכך (בבלי, בבא מציעא פה ע\"א; ירו', נדרים פ\"ח ה\"ז, מ ע\"ד). נשמעות אמנם דעות נגד כל סגפנות ונגד צומות, ובמיוחד נגד תלמידי חכמים הצמים{fn 58: ספרי, נשא פיס' ל, עמ' 36; בבלי, יא ע\"א-ע\"ב; ירו', נדרים פ\"א ה\"א, לו ע\"ד; שם, פ\"ח ה\"ז, מ סע\"ד ועוד. אם יזכנו החונן לאדם דעת נרחיב בכך במסכת נדרים.}, אך הנוהג היה רווח בימי הבית, בימי המשנה ובימי התלמוד. מן המקורות הקדומים והמאוחרים שהעלינו, ואחרים שלא הבאנום, מוברר כי המתענים הם גברים ונשים כאחד. במקור תלמודי מאוחר אנו קוראים: \"רבי יעקב בר אחא מפקד לספריא אין אתת איתא מישאלינכון אומרון לה בכל מתענין חוץ משבתות וימים טובים וראשי חדשים וחולו שלמועד וחנוכה ופורים\" (ירו', פ\"ב הי\"ב, סו ע\"א; נדרים פ\"ח ה\"א, מ ע\"ד; מגילה פ\"א ה\"ד, ע ע\"ד){fn 59: הורה לסופרים (מלמדי תינוקות) אם באה אשה לשאלכם אמרו לה...}. דומה שהנוהג להרבות בצומות היה אפוא נוהג חסידות עממי ופרטי, לא תמיד ברצון חכמים. באופן טבעי היו גם מהחכמים שנהגו בו.",
+   "en": "In the Bavli it is told that R. Zeira fasted one hundred fasts so that he would forget the Torah of the Babylonians, and in the Yerushalmi it is said that he fasted three hundred fasts, and according to another version nine hundred. No reason was stated for this (Bavli, Bava Metzia 85a; Yerushalmi, Nedarim 8:7, 40d). Opinions are indeed heard against all asceticism and against fasts, and especially against Torah scholars who fast{fn 58: Sifre, Naso, sec. 30, p. 36; Bavli, [Taanit] 11a–b; Yerushalmi, Nedarim 1:1, 36d; ibid., 8:7, 40d (end), and more. If He who grants knowledge to man grants us the merit, we will expand on this in tractate Nedarim.}, but the custom was widespread in the days of the Temple, in the days of the Mishnah, and in the days of the Talmud. From the early and late sources that we have brought up, and others that we have not brought, it is clear that those who fasted were men and women alike. In a late talmudic source we read: \"R. Jacob bar Aḥa instructed the scribes: If a woman comes to ask you, tell her: One may fast on any day except for Sabbaths, festivals, New Moons, the intermediate days of a festival, Ḥanukkah, and Purim\" (Yerushalmi, [Taanit] 2:12, 66a; Nedarim 8:1, 40d ⚠1; Megillah 1:4, 70d){fn 59: He instructed the scribes (teachers of young children): If a woman comes to ask you, tell her...}. It seems that the custom of multiplying fasts was thus a popular and private custom of piety, not always in accordance with the will of the sages. Naturally, there were also some among the sages who practiced it.",
+   "notes": {
+    "1": {
+     "he": "נדרים פ\"ח ה\"א, מ ע\"ד",
+     "note": "Fol. 40d in Yerushalmi Nedarim is 8:3 (or 8:2 in some printings); the source itself wrote פ\"ח ה\"ז, מ ע\"ד a few lines earlier."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 9:8",
+   "he": "לעולם סגפני זה שייכת גם \"מגילת הצומות\"{fn 60: המגילה מופיעה בסוף חלק מדפוסי מגילת תענית, בספרי הלכה של ראשונים ובסדרת כתבי יד.}. לא נעסוק במגילה במפורט ונסתפק בקביעה כי היא מכילה יותר מעשרים ימי צום, חלקם במועדים האסורים בצום כמו בראש חודש. לא ברור ממתי הרשימה, אך היא משקפת קבוצה, בשולי בית המדרש, שהרבתה בצומות. לחוג זה שייכות גם העדויות על צום בימי ראש חודש ובשבתות{fn 61: על כך בפירוט מה במבוא למסכת שבת.}. ההלכה הפורמלית אסרה זאת, אך היה זרם שהעדיף לבלות את ימי הקודש בצום, ובכך להאדיר קדושה. זהו זרם בתוך בית המדרש, ולא כך היה הנוהג ההלכתי המקובל{fn 62: לא השתמשנו במינוח \"לא כך נפסקה ההלכה\" משום שכל מושג זה של \"פסיקת הלכה\" ציבורית היה עמום עד סוף ימי האמוראים.} (איור 5).",
+   "en": "To this ascetic world belongs also *Megillat ha-Ẓomot* [The Scroll of Fasts]{fn 60: The scroll appears at the end of some printed editions of *Megillat Taanit* [The Scroll of Fasting], in halakhic works of the Rishonim, and in a series of manuscripts.}. We will not deal with the scroll in detail and will suffice with stating that it contains more than twenty fast days, some of them on appointed times when fasting is forbidden, such as on the New Moon. It is not clear from when the list dates, but it reflects a group, on the margins of the beit midrash, that multiplied fasts. To this circle belong also the testimonies regarding fasting on the days of the New Moon and on Sabbaths{fn 61: On this in some detail in the introduction to tractate Shabbat.}. Formal halakhah forbade this, but there was a stream that preferred to spend the holy days in fasting, and thereby to magnify holiness. This was a stream within the beit midrash, and such was not the accepted halakhic practice{fn 62: We did not use the terminology \"the halakhah was not decided thus\" because this entire concept of public \"halakhic decision-making\" was vague until the end of the days of the Amoraim.} (fig. 5).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 10:1",
+   "he": "**זמנה של משנת תענית וסדריה**",
+   "en": "**The Date of Mishnah Taanit and Its Orders**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 10:2",
+   "he": "שם המסכת בכתבי היד של המשנה, בירושלמי ובדפוסיכם ראשונים הוא \"תעניות\", ובדפוסים מאוחרים: \"תענית\".",
+   "en": "The name of the tractate in the manuscripts of the Mishnah, in the Yerushalmi, and in early printed editions ⚠1 is \"Taaniyot,\" and in late printed editions: \"Taanit.\"",
+   "notes": {
+    "1": {
+     "he": "ובדפוסיכם ראשונים",
+     "note": "Typo in source for ובדפוסים ראשונים (\"and in early printed editions\")."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 10:3",
+   "he": "במשנת תענית משוקעות מסורות רבות קדומות מימי הבית. המסורת הקדומה ביותר אשר ניתן לקבוע את זמנה היא תיאור הפנייה לחוני המעגל, והמשך הסיפור על פנייתו של שמעון בן שטח אל חוני{fn 63: להלן, פ\"ג מ\"ח.}. כפי שיתברר לנו בביאורנו למשנה היה המעשה בימי מלחמת האחים אריסטובלוס והורקנוס, בשנת 64 לפני ספירתם. באותו פרק במשנה ו מסופר על זקנים שירדו מירושלים לעריהם וגזרו תענית באשקלון ובעבר הירדן. כמובן מאליו זו מסורת מימי הבית. בפרק ב ממשנה א עד משנה ד המשנה מציעה את \"סדר תעניות כיצד\". בהצעת הדברים משוקעות במידה רבה סדרי התענית של ימי הבית, שכן במשנה ה נאמר כי \"בימי רבי חלפתה ובימי רבי חנניה בן תרדיון\" עבר אחד לפני התיבה ונהג כמתואר במשנה \"וכשבא דבר אצל חכמים אמרו לא היו נוהגים כן אלא בשערי מזרח [ובהר הבית]\". במשנה נסדרו סדרי הברכות במשנה ד, אחר כך בא המעשה שאירע בימי רבי חלפתא ורבי חנניא (ראש משנה ה) ואחר כך נפרטים סדרי התקיעות והתרועות ונאמר שבא הדבר אצל חכמים. ניתן היה לאמר כי סדרי הברכות הם רק מימי התנאים וסדרי התקיעות הם רק מימי הבית, אולם בתוספתא ערוך כל הסדר על תיאור התקיעות והתרועות \"עד שיגמור את כולם\" (פ\"א הי\"ב) ואחר כך בא \"וכך הנהיג רבי חלפתא בצפורי ורבי חנניא בן תרדיון בסיכני\", הרי שהתיאור בכללותו מעלה את המציאות מימי הבית. מהרי\"ן אפשטיין{fn 64: אפשטיין, מבואות, עמ' 46-45.} סבור כי כל פרק ב החל מראשיתו הוא מזמן הבית ומחיי בית הכנסת שהיה בהר הבית. דבר זה קשה לקבלו, שכן בראשית הפרק נאמר ש\"מוציאין את התיבה לרחובה של עיר ונותנין אפר מקלה על גבי התיבה ובראש הנשיא ובראש אב בית דין\", וכל אלה הם דברים שלא היו במקדש. תיבת הספרים אינה נזכרת בזיקה למקדש. ספר תורה שבמקדש נזכר במסורות שונות מחיי הבית (משנה, יומא פ\"ז מ\"א; סוטה פ\"ז מ\"ח), אך לא מצינו תיבה של ספרים. אין במקדש רחובה של עיר, כשם שאין עדיין משרת נשיא ואב בית דין בימי הבית{fn 65: ראו להלן בפירושנו למשנה זו ובפירושנו לחגיגה פ\"ב מ\"ב.}. עם זאת, כפי שנעלה בפירושנו, ההלכה בדבר תענית ברחובה של עיר נוסחה בסוף ימי בית שני, או מעט לאחר מכן.",
+   "en": "In Mishnah Taanit are embedded many early traditions from the days of the Temple. The earliest tradition whose date can be determined is the description of the appeal to Ḥoni ha-Me'aggel [the Circle-Drawer], and the continuation of the story regarding Simeon ben Shetaḥ's appeal to Ḥoni{fn 63: Below, 3:8.}. As will become clear to us in our commentary on the Mishnah, the incident took place in the days of the civil war between the brothers Aristobulus and Hyrcanus, in the year 64 BCE. In the same chapter, in mishnah 6, it is told of elders who went down from Jerusalem to their cities and decreed a fast in Ashkelon and in Transjordan. Self-evidently, this is a tradition from the days of the Temple. In chapter 2, from mishnah 1 to mishnah 4, the Mishnah presents \"What is the order of fasts?\" In the presentation of the matters, the orders of the fast from the days of the Temple are embedded to a large extent, for in mishnah 5 it is said that \"in the days of R. Ḥalafta and in the days of R. Ḥananiah ben Teradyon\" a certain person passed before the ark and acted as described in the mishnah, \"and when the matter came before the sages, they said: They used to practice thus only at the Eastern Gates [and on the Temple Mount].\" In the Mishnah, the orders of the blessings are arranged in mishnah 4, afterward comes the incident that occurred in the days of R. Ḥalafta and R. Ḥananiah (the beginning of mishnah 5), and afterward the orders of the *teki'ot* [sustained blasts] and the *teru'ot* [staccato blasts] are detailed and it is said that the matter came before the sages. One could have said that the orders of the blessings are only from the days of the Tannaim and the orders of the blasts are only from the days of the Temple; however, in the Tosefta the entire order is arranged including the description of the *teki'ot* and the *teru'ot* \"until he finishes them all\" (1:12), and afterward comes \"and thus R. Ḥalafta instituted in Ẓippori and R. Ḥananiah ben Teradyon in Sikhni,\" which shows that the description as a whole presents the reality from the days of the Temple. J. N. Epstein{fn 64: Epstein, *Mevo'ot* [Introductions], pp. 45–46.} holds that all of chapter 2, starting from its beginning, is from the time of the Temple and from the life of the synagogue that was on the Temple Mount. This is difficult to accept, for at the beginning of the chapter it is said that \"they take the ark out to the town square and place burnt ashes upon the ark and on the head of the Nasi and on the head of the Av Beit Din [head of the court],\" and all these are things that were not in the Temple. The ark for scrolls is not mentioned in connection with the Temple. A Torah scroll in the Temple is mentioned in various traditions from the life of the Temple (Mishnah, Yoma 7:1; Sotah 7:8), but we have not found an ark of scrolls. There is no town square in the Temple, just as there is not yet the office of Nasi and Av Beit Din in the days of the Temple{fn 65: See below in our commentary on this mishnah and in our commentary on Ḥagigah 2:2.}. Nevertheless, as we will bring up in our commentary, the halakhah regarding a fast in the town square was formulated at the end of the Second Temple period, or shortly thereafter.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 10:4",
+   "he": "קשה, אפוא, לקבל את דעת אפשטיין שכל סדר תעניות שבפרק ב הוא מזמן הבית, אבל עיקרו של סדר התענית על הברכות הנוספות וסדרי התקיעות והתרועות הוא מימי הבית, אך הוא נוסח כנראה בסוף ימי הבית או בראשית דור יבנה. בפירושנו לפרקים הדגשנו את אופיים המיוחד שהוא שילוב בין דברי הלכה לבין סידור הדברים בעל האופי הסיפורי המקובל בכמה פרקים המתארים את ימי הבית.",
+   "en": "It is difficult, therefore, to accept Epstein's view that the entire order of fasts in chapter 2 is from the time of the Temple; rather, the core of the order of the fast, with the additional blessings and the orders of the *teki'ot* and the *teru'ot*, is from the days of the Temple, though it was apparently formulated at the end of the days of the Temple or at the beginning of the Yavneh generation. In our commentary on the chapters we emphasized their special character, which is a combination of statements of halakhah and the arrangement of matters of a narrative character that is customary in several chapters describing the days of the Temple.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 10:5",
+   "he": "במשנת ראש השנה מתוארות התקיעות בראש השנה ובתעניות: \"שופר של ראש השנה של יעל פשוט ופיו מצופה זהב ושתי חצוצרות מן הצדדין... בתעניות בשל זכרים כפופין ופיהן מצופה כסף\" (פ\"ג מ\"ג-מ\"ד). כל התיאור הוא של התקיעות בראש השנה ובתעניות במקדש.",
+   "en": "In Mishnah Rosh Hashanah, the blasts on Rosh Hashanah and on fasts are described: \"The shofar of Rosh Hashanah was of a wild goat, straight, and its mouthpiece was overlaid with gold, and two trumpets were at the sides... On fasts, [they used] curved rams' horns, and their mouthpieces were overlaid with silver\" (3:3–4). The entire description is of the blasts on Rosh Hashanah and on fasts in the Temple.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 10:6",
+   "he": "משניות א-ה של פרק ד מעלות את סדרי המעמדות של ישראל בעבודת המקדש. להלכות אלו מתקשרות המסורות על קרבן העצים, כי ביום הבאת העצים לא היה מעמד, לא התכנסו לתפילה ולקריאה בתורה במנחה, או לפי דעה אחרת בנעילה. ימי המעמדות הם ימי תענית לאנשי המעמד, ומשום כך נסדרו בסופה של מסכת תענית. הלכות אלו הן מימי הבית, ובפרט אחד שהזכרנו חלוקים רבי עקיבא ובן עזאי, או ליתר דיוק כיצד היה רבי יהושע שונה. ההלכות הן מימי הבית אלא שספק רב אם המשנה נשנתה בימי הבית, ומן הסתם לא נערכה בתקופה כה מוקדמת. ניתן אף לומר כי משניות אלו מצטרפות למשניות ופרקים רבים במשנה המעלים את זכרה של ירושלים ואת זכרו של המקדש, אולם עיקרם נסדר בדור הראשון לאחר החורבן. דוגמאות מובהקות הן משנת תמיד, שהיא משנתו של רבי שמעון איש המצפה אשר חי בימי הבית (משנה, פאה פ\"ב מ\"ו), אך האריך ימים לאחר החורבן וסידר את המשנה המעלה את סדר התמיד (ירו', יומא פ\"ב ה\"ב, לט ע\"ד){fn 66: אם יזכנו בורא העולם, בפרשנו את מסכת תמיד נראה שלא כל המסכת נאמרה על ידו, וודאי שלא נערכה על ידו אלא הוא רק עמוד התווך שלה, כדברי \"רבי יעקב בר אחא ולא כולה, אלא מילין צריכין לרבנן\" (ירו', יומא פ\"ב ה\"ב, לט ע\"ד).}.",
+   "en": "Mishnahs 1–5 of chapter 4 present the orders of the *ma'amadot* [divisions of lay representatives] of Israel in the Temple service. Connected to these halakhot are the traditions regarding the wood offering, because on the day of bringing the wood there was no *ma'amad*—they did not gather for prayer and the reading of the Torah at *minḥah* [the afternoon service], or according to another opinion at *ne'ilah* [the concluding service]. The days of the *ma'amadot* were fast days for the men of the *ma'amad*, and therefore they were arranged at the end of tractate Taanit. These halakhot are from the days of the Temple, and regarding one detail that we mentioned R. Akiva and Ben Azzai disagree—or more precisely, regarding how R. Joshua used to teach it. The halakhot are from the days of the Temple, except that it is very doubtful whether the Mishnah was taught in the days of the Temple, and presumably it was not edited in such an early period. One can even say that these mishnahs join the many mishnahs and chapters in the Mishnah that bring up the memory of Jerusalem and the memory of the Temple, whose core, however, was arranged in the first generation after the destruction. Clear examples are Mishnah Tamid, which is the mishnah of R. Simeon of Mitzpah, who lived in the days of the Temple (Mishnah, Pe'ah 2:6), but lived long after the destruction and arranged the Mishnah that presents the order of the daily offering (Yerushalmi, Yoma 2:2, 39d){fn 66: If the Creator of the world grants us the merit, when we comment on tractate Tamid we will show that not all of the tractate was stated by him, and certainly was not edited by him; rather, he is only its central pillar, in accordance with the words of \"R. Jacob bar Aḥa: And not all of it, but only matters needed by the rabbis\" (Yerushalmi, Yoma 2:2, 39d).}.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 10:7",
+   "he": "כיוצא בה משנת מדות המיוחסת לרבי אליעזר בן יעקב{fn 67: כך מקובל במחקר, כנראה ללא ביסוס. ראו בן ארי, תחומי קדושה.}. אף הוא ראה את הבית בבניינו וראהו אף בחורבנו, ושימר את המסורות מהימים הסמוכים לחורבן, את כל מערך הבית על חצרותיו ושעריו{fn 68: משנה, תמיד פ\"ה מ\"ד; ירו', יומא פ\"ב ה\"ב, לט ע\"ד; בבלי, שם טז ע\"א. ראו המבוא למסכת חגיגה, שם הסתייגנו מהקישור המלא שבין רבי אליעזר בן יעקב ומשנת מדות, ואף במקרה זה יש להעדיף את פרשנותו ההיסטורית של רבי יעקב בר אחא ולפיה רבי אליעזר בן יעקב סידר רק חלק מהמסכת.}.",
+   "en": "Similar to it is Mishnah Middot, which is attributed to R. Eliezer ben Jacob.{fn 67: So it is accepted in scholarship, apparently without foundation. See Ben-Ari, *Teḥumei Kedushah* [Areas of Sanctity].} He too saw the Temple when it stood and saw it also in its destruction, and preserved the traditions from the days close to the destruction, the entire layout of the Temple with its courtyards and gates.{fn 68: Mishnah Tamid 5:4⚠1; Yerushalmi Yoma 2:2, 39d; Bavli ibid. 16a. See the introduction to Tractate Chagigah, where we expressed reservations about the full linkage between R. Eliezer ben Jacob and Mishnah Middot, and in this case too one should prefer the historical interpretation of R. Jacob bar Aḥa, according to which R. Eliezer ben Jacob arranged only part of the tractate.}",
+   "notes": {
+    "1": {
+     "he": "משנה, תמיד פ\"ה מ\"ד",
+     "note": "Mishnah Tamid 5:4 does not mention R. Eliezer ben Jacob or Middot; the reference intended is probably Middot 5:4 (or 2:5)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 10:8",
+   "he": "מסכת תענית היא מסכת סדורה ומגובשת בתכניה מתחילתה ועד סופה. אין בה קבצים שונים או משניות שעניינן בנושאי הלכה אחרים ושנקבעו במשנתנו מחמת מסגרות חיצוניות או הלכות משותפות כבמסכתות רבות אחרות.",
+   "en": "Tractate Taanit is an orderly and cohesive tractate in its contents from beginning to end. It contains no distinct collections or mishnayot whose subject matter belongs to other areas of halakhah and which were placed in our Mishnah because of external frameworks or shared halakhot, as in many other tractates.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 10:9",
+   "he": "בניגוד למשנת תמיד ומדות ופרקים כיוצא בהם אשר המסורת התלמודית שמרה על שמות מסדריהם הראשונים, לא הגיע לידינו כל ייחוס של משנת תענית או של המשניות המשוקעות בה. משניות רבות במשנת תענית, במיוחד אלו המתארות את הנוהג בימי הבית, הן ללא שם התנא השונה אותן. משנה ח בפרק ד חותמת את המסכת בדברי אגדה ונחמה של רבן שמעון בן גמליאל: \"ביום חתונתו\" (של שלמה, הוא הכינוי לקדוש ברוך הוא) – זה מתן תורה, \"וביום שמחת לבו\" – זה בניין בית המקדש שייבנה במהרה בימינו (אמן). משנה זו פותחת: \"אמר רבן שמעון בן גמליאל\", צורה המעידה כנראה שהוא הוא המסדר, התנא האחרון ששנה משנה זו והוסיף את דברי האגדה{fn 69: אפשטיין, מבואות, עמ' 46, וראו דבריו שם בעמ' 37 לסיומה של משנת יומא.}.",
+   "en": "In contrast to Mishnah Tamid and Middot and similar chapters for which Talmudic tradition preserved the names of their early arrangers, no attribution has reached us for Mishnah Taanit or for the mishnayot embedded within it. Many mishnayot in Mishnah Taanit, especially those describing the practice during the days of the Temple, are without the name of the Tanna who teaches them. Mishnah 8 in Chapter 4 concludes the tractate with words of aggadah and consolation by Rabban Simeon ben Gamaliel: \"'On the day of his wedding' [Song 3:11] (of Solomon, which is an epithet for the Holy One, blessed be He) – this is the Giving of the Torah; 'and on the day of the gladness of his heart' [Song 3:11] – this is the building of the Temple, may it be rebuilt speedily in our days (Amen).\" This mishnah opens with \"Rabban Simeon ben Gamaliel said,\" a form which apparently indicates that he himself is the arranger, the last Tanna who taught this mishnah and added the words of aggadah.{fn 69: Epstein, *Mevo'ot* [Introductions to Tannaitic Literature], p. 46, and see his words there on p. 37 regarding the conclusion of Mishnah Yoma.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 10:10",
+   "he": "שני הפרקים הראשונים עוסקים בסדרי התעניות והתפילות על עצירת הגשמים. המשנה פותחת בהלכות המבארות ממתי מזכירים את הגשמים בתפילה וממתי שואלים על הגשמים. הגיעה השעה לירידת גשמים ולא ירדו – מתחילים בתעניות, תחילה רק היחידים מתענים וכשלא ירדו גשמים בית דין גוזרים תעניות (פ\"א מ\"ה) וממשיכים בתעניות{fn 70: לאמצעי השרשור ראו שטיינפלד, סדרן, עמ' 163-161.}, תחילה תעניות קלות ולאחר מכן חמורות, עד שלוש עשרה תעניות (פ\"א מ\"ו), ולאחר מכן שוב רק היחידים מתענים עד שיצא ניסן (שם מ\"ז). הפרק השני מוקדש רובו לסדרי התפילה בימי התענית, כיצד מוציאים את התיבה לרחובה של עיר וכיצד מתפללים. פרק ב הוא המשך לפרק ראשון העוסק בנוהגים של עצירת הגשמים. עצירת הגשמים נרמזת בסדרי התפילה: \"ומורידין לפני התיבה זקן ורגיל ויש לו בנים וביתו ריקם\". אולם סדרים אלו הם אף בתעניות על כל צרה שבאה. במשנה ג ו-ד של הפרק ערוך נוסח התפילה, או ביתר דיוק נושאן של שש הברכות, ונוסח חתימת הברכה. במשנה ה ערוכים סדרי התקיעות והתרועות המלוות את הברכות. באותה משנה אף נמסר על התנגדותם של החכמים להעתיק את סדרי הברכות והתקיעות שהיו במקדש בשלמותם לסדרי התפילות בימיהם{fn 71: לאיזה מן הסדרים ראו בפירושנו למשנה ה.}.",
+   "en": "The first two chapters deal with the order of fasts and prayers over the withholding of rain. The Mishnah opens with halakhot explaining from when one mentions rain in prayer and from when one petitions for rain. If the time for rainfall arrives and rain has not fallen, they begin fasting: at first only individuals fast, and when rain still does not fall, the beit din decrees fasts (1:5) and they continue fasting,{fn 70: On the device of chaining [sorites], see Steinfeld, \"Sidran,\" pp. 161–163.} at first light fasts and afterward severe ones, up to thirteen fasts (1:6), and afterward again only individuals fast until Nisan has passed (ibid. 1:7). The second chapter is devoted mostly to the order of prayer on fast days: how they take the ark out to the town square and how they pray. Chapter 2 is a continuation of the first chapter, which deals with the practices for the withholding of rain. The withholding of rain is alluded to in the order of prayer: \"and they bring down before the ark an elder who is fluent [in prayer] and has children and whose house is empty\" [Taanit 2:2]. However, these procedures apply also to fasts over any trouble that comes. In Mishnah 3 and 4 of the chapter, the text of the prayer is set out—or more precisely, the themes of the six blessings and the text of the concluding formula of the blessing. In Mishnah 5, the order of the *teki'ot* [plain blasts] and *teru'ot* [tremolo blasts] accompanying the blessings is set out. In that same mishnah, the opposition of the Sages to copying the order of blessings and blasts as practiced in the Temple in its entirety into the order of prayers in their own days is also reported.{fn 71: As to which of the orders, see our commentary on Mishnah 5.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 10:11",
+   "he": "במשנה ו מפורט כיצד נהגו בתעניות השונות הכוהנים אנשי המשמר אשר עבדו את עבודת הקודש באותו שבוע, וכיצד נהגו אנשי בית האב שעבדו באותו יום ממש. אגב הלכות אלו נשנו במשנה ז נוהגיהם של אנשי המשמר ואנשי בית אב בשתית יין, ונוהגים אחרים שאינם קשורים לתעניות.",
+   "en": "In Mishnah 6 it is detailed how the priests, the men of the *mishmar* [priestly watch] who performed the sacred service during that week, conducted themselves on the various fasts, and how the men of the *beit av* [clan, daily division of the watch] who served on that very day conducted themselves. Tangentially to these halakhot, Mishnah 7 teaches the practices of the men of the *mishmar* and the men of the *beit av* regarding the drinking of wine, and other practices unrelated to fasts.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 10:12",
+   "he": "שלוש המשניות האחרונות של הפרק, משניות ח-י, דנות בשאלה באילו ימים מותר לגזור תעניות ציבור או להתענות. תחילה (משנה ח) באה מחלוקת תנאים בדבר הימים הרשומים במגילת תענית. ימים אלו נחשבים כימי מועד, והשאלה היא האם אין להתענות גם לפניהם ולאחריהם. התנאים חלוקים בשאלה ומבדילים בין הימים הרשומים שאין להתענות בהם ובין ימים שאסור אף להספיד בהם. החולקים הם רבי יוסי וחכמים, כלומר ימי דור אושא. בימיהם שמרו עדיין על כל המועדים הרשומים במגילת תענית{fn 72: לביטול מגילת תענית ראו פירושנו לפ\"ב מ\"ה.}. במשנה ט חלוקים חכמים בקביעת הימים לסדרת התעניות, האם לעולם יש לשמור על הסדרה שני, חמישי ושני או שמא בהמשך התעניות ניתן להתחיל בחמישי ויתענו לפי הסדר חמישי, שני וחמישי. המשנה האחרונה בפרק, משנה י, דנה בשאלות באילו ימים אין להכריז תענית ציבור, ואם התחילו וחל ראש חודש, חנוכה או פורים, האם יש להפסיק את הסדרה, ואם אין מפסיקים – האם יש להשלים את התענית באותו יום.",
+   "en": "The last three mishnayot of the chapter, Mishnayot 8–10, discuss the question of on which days it is permitted to decree public fasts or to fast. First (Mishnah 8) comes a dispute among Tannaim regarding the days listed in *Megillat Taanit* [The Scroll of Fasting]. These days are considered festival days, and the question is whether one must refrain from fasting before them and after them as well. The Tannaim are divided on this question and distinguish between the listed days on which one may not fast and days on which it is forbidden even to deliver eulogies. The disputants are R. Yose and the Sages, that is, the days of the generation of Usha. In their days they still observed all the festivals listed in *Megillat Taanit*.{fn 72: On the nullification of *Megillat Taanit*, see our commentary on 2:5⚠1.} In Mishnah 9 the Sages disagree over fixing the days for a series of fasts: whether one must always keep the sequence of Monday, Thursday, and Monday, or whether in the continuation of the fasts one may begin on Thursday and fast according to the sequence of Thursday, Monday, and Thursday. The final mishnah in the chapter, Mishnah 10, discusses the questions of on which days one may not proclaim a public fast, and if they had already begun and Rosh Ḥodesh, Ḥanukkah, or Purim fell, whether they must interrupt the series, and if they do not interrupt it, whether they must complete the fast on that day.",
+   "notes": {
+    "1": {
+     "he": "לפ\"ב מ\"ה",
+     "note": "*Megillat Taanit* is discussed in Mishnah 2:8 (not 2:5); 2:8 is probably meant."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 10:13",
+   "he": "הפרק השלישי מוקדש לדיני התענית על כל צרה אחרת שבאה על הציבור, בין אם זו ירידת גשמים שלא כתִקנה ובין אם פשטה מחלה קשה בצמחים – \"צמחים ששנו\", או כל צרה אחרת. משניות א-ג בפרק עוסקות בירידת גשמים שלא כתִקנם ומשניות ד-ה על צרות אחרות שבאות על הציבור. בכל אלה \"מתריעים עליהם מיד\". משנה ו מוסרת על מעשים שאירעו, והם מעשים מימי הבית. משנה ז מונה את הצרות שמתריעים עליהן מיד, אפילו בשבת, כגון עיר שהקיפוה גיס{fn 73: כך יש לגרוס, ראו בפירושנו.} או נהר וספינה המיטרפת בים. משנה ח מלמדתנו שמתריעים על כל צרה שבאה על הציבור חוץ מרוב גשמים, ובזיקה להלכה זו מובא המעשה בחוני המעגל אשר אמנם התפלל על רוב גשמים אך כל מעשיו יש בהם ייחוד פנים. כל מערכת ההלכות על עצירת הגשמים וצרות אחרות מסתיימת בדיון הלכתי (משנה ט) בשאלה האם יש להשלים את התענית אם ביום התענית ירדו גשמים. גם בדיון זה מובא מעשה שגזרו תענית בלוד וירדו להם גשמים קודם חצות, ורבי טרפון הורה כי יפסיקו את התענית ויעשוהו יום טוב.",
+   "en": "The third chapter is devoted to the laws of fasting over any other trouble that comes upon the public, whether it is rainfall that is not in its proper manner or whether a severe disease has spread among the plants—\"plants that have changed\"—or any other trouble. Mishnayot 1–3 in the chapter deal with rainfall that is not in its proper manner, and Mishnayot 4–5 with other troubles that come upon the public. In all these cases, \"they sound the alarm over them immediately.\" Mishnah 6 reports incidents that occurred, which are incidents from the days of the Temple. Mishnah 7 lists the troubles over which they sound the alarm immediately, even on the Sabbath, such as a city surrounded by troops{fn 73: So one should read; see our commentary.} or a river, and a ship storm-tossed at sea. Mishnah 8 teaches us that they sound the alarm over every trouble that comes upon the public except for an excess of rain; and in connection with this halakhah, the incident of Ḥoni the Circle-Drawer is brought, who indeed prayed regarding an excess of rain, though all his actions had a unique character. The entire system of halakhot regarding the withholding of rain and other troubles concludes with a halakhic discussion (Mishnah 9) on the question of whether one must complete the fast if rain falls on the fast day itself. In this discussion too an incident is brought in which they decreed a fast in Lod and rain fell for them before midday, and R. Tarfon ruled that they should stop the fast and make it a festival day.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 10:14",
+   "he": "הפרק הרביעי מוקדש לתעניות קבע בימי הבית ובימים שלאחר חורבן בית שני. משניות א-ה דנות בתעניתם של אנשי המעמד. הכוהנים אנשי המשמרות אינם מתענים. הם אף אינם מתענים אם גזרו תענית מחמת עצירת גשמים או מחמת כל צרה אחרת שבאה על הציבור. אולם אנשי המעמדות, קבוצה של אנשים מערי ישראל המייצגים בעמידתם על הקרבנות את העם, מתכנסים ארבע פעמים ביום לקריאה בתורה ולתפילה. משנה א מלמדתנו כי בתעניות ובמעמדות וביום הכיפורים מתקיימות ארבע תפילות, ובכל אחת מהן הכוהנים נושאים את כפיהם. משנה ב מסבירה מה טיבם של המעמדות. משנה ג מונה את סדרי קריאת התורה בכינוסיהם של אנשי המעמדות. משנה ד מפרטת באילו ימים נדחה המעמד ואינו מתקיים במוסף, במנחה או בנעילה. בין המעשים שבגללם נדחה מעמד זה או אחר נמנה גם יום הבאת קרבן עצים, ובזיקה לכך בא במשנה ה פירוט הימים שבהם התקיים מעמד קרבן העצים. המשנה מסתיימת בהלכה כי באחד בטבת לא התקיים כל מעמד, זאת משום שאחד בטבת קראו בו הלל, שהרי הוא חל בימי החנוכה והלל דוחה את המעמד בשחרית, ויש בו קרבן מוסף, כי הרי הוא ראש חודש ויום שיש בו קרבן מוסף ואף קרבן עצים, ושני אירועים אלו דוחים את המעמדות של מוסף, מנחה ונעילה. משנה ו מונה את חמשת הדברים שאירעו את אבותינו בשבעה עשר בתמוז ובתשעה באב. המשנה שלאחריה, משנה ז, מונה את נוהגי האבל בשבוע שחל בו תשעה באב ובערב תשעה באב.",
+   "en": "The fourth chapter is devoted to fixed fasts in the days of the Temple and in the days after the destruction of the Second Temple. Mishnayot 1–5 discuss the fasting of the men of the *ma'amad* [lay division attending the Temple service or gathering in their towns]. The priests, the men of the *mishmarot*, do not fast. They do not fast even if a fast was decreed because of the withholding of rain or because of any other trouble that came upon the public. However, the men of the *ma'amadot*, a group of people from the towns of Israel who represent the people by standing over the sacrifices, gather four times a day for the reading of the Torah and for prayer. Mishnah 1 teaches us that on fasts, at *ma'amadot*, and on Yom Kippur, four prayers are held, and at each of them the priests lift their hands [in the priestly blessing]. Mishnah 2 explains the nature of the *ma'amadot*. Mishnah 3 lists the order of the Torah reading at the gatherings of the men of the *ma'amadot*. Mishnah 4 details on which days the *ma'amad* is pushed aside and not held at Musaf, Minḥah, or Ne'ilah. Among the events because of which one *ma'amad* or another is pushed aside is also the day of the bringing of the wood-offering, and in connection with this Mishnah 5 gives a detailed list of the days on which the *ma'amad* of the wood-offering took place. The mishnah concludes with the halakhah that on the first of Tevet no *ma'amad* at all took place; this is because on the first of Tevet they recited Hallel—since it falls during the days of Ḥanukkah, and Hallel pushes aside the *ma'amad* at Shaḥarit—and there is a Musaf sacrifice on it, since it is Rosh Ḥodesh, a day that has both a Musaf sacrifice and a wood-offering, and these two events push aside the *ma'amadot* of Musaf, Minḥah, and Ne'ilah. Mishnah 6 lists the five things that befell our ancestors on the Seventeenth of Tammuz and on the Ninth of Av. The mishnah following it, Mishnah 7, lists the practices of mourning during the week in which the Ninth of Av falls and on the eve of the Ninth of Av.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 10:15",
+   "he": "המשנה חותמת בדברי שמחה שלא היו ימים טובים לישראל כחמישה עשר באב וכיום הכיפורים שבהם בנות ירושלים יוצאות בכלי לבן וחולות בכרמים. למסורת זאת מתקשרים דברי אגדה ונחמה על מתן תורה ו\"בנין בית המקדש שיבנה במהרה בימינו (אמן)\".",
+   "en": "The Mishnah concludes with joyous words: that Israel had no days as festive as the Fifteenth of Av and Yom Kippur, on which the daughters of Jerusalem would go out in borrowed white garments and dance in the vineyards. Linked to this tradition are words of aggadah and consolation regarding the Giving of the Torah and \"the building of the Temple, may it be rebuilt speedily in our days (Amen).\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 10:16",
+   "he": "בראייה כוללת, משנת תענית היא משנה מגובשת ומסודרת בסדר \"הגיוני\", תוך שילובם של מרכיבים אסוציאטיביים כמקובל בעריכת המשניות.",
+   "en": "In an overall view, Mishnah Taanit is a cohesive Mishnah arranged in a \"logical\" order, while incorporating associative elements as is customary in the editing of the mishnayot.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 11:1",
+   "he": "**התנאים במשנת תענית**",
+   "en": "**The Tannaim in Mishnah Taanit**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 11:2",
+   "he": "מסכת תענית מתייחדת בהזכרת שמות חכמים מימים ראשונים, מימי הבית ומן הדור הסמוך לחורבן, מהם שמות הנזכרים רק במשנתנו. חוני המעגל, החכם או החסיד, נזכר רק במשנתנו (פ\"ג מ\"ח). הוא נזכר בשני התלמודים במסורות שונות המתקשרות למעשה שבמשנתנו, אולם במשנה אינו נזכר אלא במשנתנו. בן דורו שמעון בן שטח, הנזכר במשנתנו, אינו נזכר במשנה אלא עוד שלוש פעמים בלבד{fn 74: משנה, אבות פ\"א מ\"ט; חגיגה פ\"ב מ\"ב; סנהדרין פ\"ו מ\"ד.}.",
+   "en": "Tractate Taanit is distinctive in mentioning the names of Sages from early times, from the days of the Temple and from the generation close to the destruction, some of which are names mentioned only in our Mishnah. Ḥoni the Circle-Drawer, the Sage or the pietist, is mentioned only in our Mishnah (3:8). He is mentioned in both Talmuds in various traditions connected to the incident in our Mishnah, but in the Mishnah he is mentioned nowhere except in our Mishnah. His contemporary Simeon ben Shetaḥ, who is mentioned in our Mishnah, is mentioned in the Mishnah only three other times.{fn 74: Mishnah Avot 1:9; Chagigah 2:2; Sanhedrin 6:4.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 11:3",
+   "he": "רבי חלפתא, בן דור יבנה, אינו נזכר במשנה אלא במשנתנו (פ\"ב מ\"ה). רבי חנינא בן תרדיון, הנזכר יחד עם רבי חלפתא, אינו נזכר אלא פעם אחת נוספת, במשנת אבות (פ\"ג מ\"ב). בן דורם רבי שמעון התימני, הנזכר בפ\"ג מ\"ז, אינו נזכר במשנה אלא פעמיים נוספות (יבמות פ\"ד מי\"ג; ידים פ\"א מ\"ג).",
+   "en": "R. Ḥalafta, of the generation of Yavneh, is mentioned in the Mishnah only in our Mishnah (2:5)⚠1. R. Ḥanina ben Teradyon, who is mentioned together with R. Ḥalafta, is mentioned only one other time, in Mishnah Avot (3:2). Their contemporary R. Simeon the Temanite, who is mentioned in 3:7, is mentioned in the Mishnah only twice more (Yevamot 4:13; Yadayim 1:3).",
+   "notes": {
+    "1": {
+     "he": "אינו נזכר במשנה אלא במשנתנו (פ\"ב מ\"ה)",
+     "note": "R. Ḥalafta (of Kefar Ḥananiah) is also mentioned in Mishnah Avot 3:6."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 11:4",
+   "he": "בני אותו דור נוספים שנזכרים במשנה הם רבי יהושע{fn 75: להלן, פ\"א מ\"א; פ\"ב מ\"ו.}, רבי אליעזר{fn 76: להלן, פ\"א מ\"א; פ\"ג מ\"ט.}, רבן גמליאל{fn 77: להלן, פ\"א מ\"ג; פ\"ב מ\"י.}, רבי עקיבא{fn 78: להלן, פ\"ג מ\"ד; פ\"ד מ\"ה.}, רבי טרפון{fn 79: להלן, פ\"ג מ\"ט.} ושמעון בן עזאי{fn 80: להלן, פ\"ד מ\"ה.}. רק מעטים מבני דור אושא נזכרים בתענית. מן הדור שלאחריו איש אינו נזכר. הווה אומר, החומרים שהמסכת הורכבה מהם הם בעיקרם קדומים והעריכה הסופית מאוחרת, מימי דור רבי, כמקובל במשניות רבות.",
+   "en": "Other members of that generation mentioned in the Mishnah are R. Joshua,{fn 75: Below, 1:1; 2:6.} R. Eliezer,{fn 76: Below, 1:1; 3:9.} Rabban Gamaliel,{fn 77: Below, 1:3; 2:10.} R. Akiva,{fn 78: Below, 3:4; 4:5.} R. Tarfon,{fn 79: Below, 3:9.} and Simeon ben Azzai.{fn 80: Below, 4:5.⚠1} Only a few members of the generation of Usha are mentioned in Taanit. From the following generation, no one is mentioned. That is to say, the materials from which the tractate was composed are primarily early, and the final redaction is late, from the days of the generation of Rabbi, as is standard in many mishnayot.",
+   "notes": {
+    "1": {
+     "he": "ושמעון בן עזאי{fn 80: להלן, פ\"ד מ\"ה.}",
+     "note": "Simeon ben Azzai is not mentioned in Taanit 4:5 (which mentions R. Eleazar ben Azariah and R. Akiva) or anywhere else in Mishnah Taanit; the authors may have meant R. Eleazar ben Azariah, who is mentioned in 4:5."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 12:1",
+   "he": "**עדי הנוסח (דפוסים וכתבי יד) למסכת **",
+   "en": "**Textual Witnesses (Printed Editions and Manuscripts) for the Tractate**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 12:2",
+   "he": "כמו במסכתות האחרות השתמשנו במאגר חילופי הנוסח שבמכון הש\"ס השלם. תודתנו לרב הוטנר ז\"ל שניהל בשעתו את המוסד על הרשות להשתמש במאגר הערוך והמסודר, ולעובדי המכון על הסיוע שהוגש ועל הסבלנות שבה נענו לבקשותינו.",
+   "en": "As in the other tractates, we made use of the database of variant readings at the Institute for the Complete Israeli Talmud [Makhon ha-Shas ha-Shalem]. Our thanks go to the late Rabbi Hutner, of blessed memory, who directed the institution at the time, for permission to use the edited and organized database, and to the staff of the Institute for the assistance rendered and for the patience with which they responded to our requests.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:1",
+   "he": "**רשימת קיצורי הדפוסים וכתבי היד**",
+   "en": "**List of Abbreviations for Printed Editions and Manuscripts**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:2",
+   "he": "דו – דפוס ונציה רפ\"א",
+   "en": "דו – Venice printed edition, 5281 [1521]",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:3",
+   "he": "א – אוקספורד 366",
+   "en": "א – MS Oxford 366",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:4",
+   "he": "מ – מינכן 95",
+   "en": "מ – MS Munich 95",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:5",
+   "he": "מב – מינכן 140",
+   "en": "מב – MS Munich 140",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:6",
+   "he": "ר – רומי, וטיקן 134 (יצא לאור בהוצאת מקור)",
+   "en": "ר – Rome, MS Vatican 134 (published by Makor Publishing)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:7",
+   "he": "דפ – דפוס פיזארו רע\"א",
+   "en": "דפ – Pesaro printed edition, 5271 [1511]",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:8",
+   "he": "דס – דפוס ספרד – גוואדלחרה רמ\"ב (עד כד ע\"א)",
+   "en": "דס – Spanish printed edition – Guadalajara, 5242 [1482] (up to 24a)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:9",
+   "he": "אגדה",
+   "en": "Aggadah",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:10",
+   "he": "עי – עין יעקב דפוס ראשון שלוניקי רע\"ה",
+   "en": "עי – *Ein Yaakov* [Well of Jacob], first printed edition, Salonika, 5275 [1515]",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:11",
+   "he": "פא – פרמא 3010",
+   "en": "פא – MS Parma 3010",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:12",
+   "he": "לא – לונדון בר\"מ 406",
+   "en": "לא – London, British Museum 406",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:13",
+   "he": "ת – תימני מספריית מימון",
+   "en": "ת – Yemenite manuscript from the Maimon Library",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:14",
+   "he": "ה6 – ניו יורק, אדלר 84",
+   "en": "ה6 – New York, Adler 84",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:15",
+   "he": "משנה",
+   "en": "Mishnah",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:16",
+   "he": "מל – קמברידג' 470.1 (לו)",
+   "en": "מל – MS Cambridge 470.1 (Lowe)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:17",
+   "he": "מפ – פרמא 138",
+   "en": "מפ – MS Parma 138",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:18",
+   "he": "מק – כתב יד קאופמן, מופיע אצלנו בגוף הטקסט",
+   "en": "מק – MS Kaufmann, which appears in the body of our text",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:19",
+   "he": "מת – ניו יורק ענלאו 270",
+   "en": "מת – New York, Enelow 270",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:20",
+   "he": "מנ – דפוס נפולי רנ\"ב",
+   "en": "מנ – Naples printed edition, 5252 [1492]",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:21",
+   "he": "מיל – ליידן 4720 (תלמוד ירושלמי)",
+   "en": "מיל – MS Leiden 4720 (Jerusalem Talmud)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:22",
+   "he": "מדק – דפוס קושטא רע\"ו",
+   "en": "מדק – Constantinople printed edition, 5276 [1516]",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:23",
+   "he": "מז – ניו יורק זלצבורגר 138",
+   "en": "מז – New York, Sulzberger 138",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:24",
+   "he": "מרא – אוקספורד 393 (עם פירוש הרמב\"ם בערבית)",
+   "en": "מרא – MS Oxford 393 (with Maimonides' commentary in Arabic)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:25",
+   "he": "מרש – ששון 72 (עם פירוש הרמב\"ם בערבית)",
+   "en": "מרש – Sassoon 72 (with Maimonides' commentary in Arabic)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:26",
+   "he": "מרב – ברלין 567 (עם פירוש הרמב\"ם בערבית)",
+   "en": "מרב – Berlin 567 (with Maimonides' commentary in Arabic)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:27",
+   "he": "מפי – פינצ'י, ניו יורק סמינר 934",
+   "en": "מפי – Finzi, New York Seminary 934",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:28",
+   "he": "מרת4 – חולון, י\"ל נחום (תימני)",
+   "en": "מרת4 – Holon, Y. L. Nahum (Yemenite)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:29",
+   "he": "כ – פריס 328 (עם פרוש הרמב\"ם בערבית)",
+   "en": "כ – Paris 328 (with Maimonides' commentary in Arabic)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:30",
+   "he": "מיל – ליידן 4720 (משנה שבירושלמי, ראו מיל)",
+   "en": "מיל – MS Leiden 4720 (the Mishnah in the Yerushalmi, see מיל)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:31",
+   "he": "ת – תימני מספריית מימון (ראו לעיל)",
+   "en": "ת – Yemenite manuscript from the Maimon Library (see above)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:32",
+   "he": "ג – קטעי גמרא גניזה (כולל כריכות)",
+   "en": "ג – Genizah Gemara fragments (including bindings)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Taanit, Preface 13:33",
+   "he": "הקטעים מוספרו, והמפתח מצוי בגנזי מכון הש\"ס השלם.",
+   "en": "The fragments were numbered, and the key is found in the archives of the Institute for the Complete Israeli Talmud.",
+   "notes": {}
+  }
+ ]
+}
