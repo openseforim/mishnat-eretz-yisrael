@@ -9,13 +9,13 @@ Safrai), *Mishnat Eretz Yisrael*, a commentary on the Mishnah. Read it at
   `data/json/*.json`. The volumes without an open licence are not used.
 - **English.** Gemini 4 Argon (Google), from a brief written by Claude (Anthropic), directed by Ezra Brand. The
   prompt is `pipeline/intros_prompt.txt`; the runner is `pipeline/intros.py`; every call, its tokens and its cost are
-  in `data/RUN_LOG.md` and `data/ledger.jsonl` (186 calls, $14.40, 04-Dec-2026).
+  in `data/RUN_LOG.md` and `data/ledger.jsonl` (340 calls, $26.72 in two runs, 04-Dec-2026).
 - **Notes.** ⚠ marks a doubtful rendering or a reference in the Hebrew that looks wrong. The Hebrew is never corrected
   silently.
 - **Forewords.** Only the forewords of Demai, Ma'aserot, Ketubot and Niddah are given; the others hold only thanks
   and the history of the project.
-- **State.** 20 tractates: the introductions to Zeraim and Moed, Ketubot paragraphs 1–84 of 349, the Niddah foreword.
-  Not yet translated: the rest of Ketubot, Nedarim, Nazir, Gittin, Niddah, Tamid-Middot, the general Preface.
+- **State.** All 24 tractate introductions of the CC BY volumes, and 13 sections of the general Preface (2023);
+  the last three chunks of Preface section 13 are not yet translated.
 
 ## Build
 

@@ -1,0 +1,451 @@
+{
+ "unit": "general-preface-06-the-historical-reliability-of-rabbinic-literature",
+ "kind": "general-preface",
+ "tractate": "General Preface",
+ "section_en": "The Historical Reliability of Rabbinic Literature",
+ "section_he": "אמינותה ההיסטורית של ספרות חז\"ל",
+ "title": "Mishnat Eretz Yisrael, Preface",
+ "heTitle": "משנת ארץ ישראל, מבוא",
+ "versionTitle": "Alon Shevut, 2023",
+ "license": "CC-BY",
+ "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH997012689650005171/NLI",
+ "gs_path": "gs://sefaria-export/json/Mishnah/Modern Commentary on Mishnah/Mishnat Eretz Yisrael/Mishnat Eretz Yisrael, Preface/Hebrew/Alon Shevut, 2023.json",
+ "translation_models": [
+  "google/gemini-4-argon"
+ ],
+ "segments_translated": 63,
+ "segments_total": 63,
+ "translation_note": "Machine translation (OpenRouter), not reviewed. Source CC-BY (Sefaria).",
+ "segments": [
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 1",
+   "he": "אמינותה ההיסטורית של ספרות חז\"ל",
+   "en": "The Historical Reliability of Rabbinic Literature",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 2",
+   "he": "**החברה היהודית לפי ספרות חז\"ל**",
+   "en": "**Jewish Society according to Rabbinic Literature**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 3",
+   "he": "ספרות חז\"ל אינה מתכוונת לתאר את החברה היהודית. היא עוסקת בהלכה ומציעה דרשות, הנחיות וסיפורי מוסר. היא כל כולה ספרות \"מגמתית\" קלאסית שמטרתה לחנך את האדם לשמירת מצוות. לשם דוגמה לכלל ידוע זה נסתפק בסיפור מעשה אחד, המספר על רבי אלעזר ברבי שמעון שבא ממגדל עדר או מגדל גדור והיה \"מטייל על שפת הים\" ופגש איש מכוער והעליבו. אותו מכוער ענה לו \"לך ואמור לאומן שעשאני כמה מכוער כלי זה שעשית\". רבי אלעזר מבקש מ\"המכוער חסר השם\" שיסלח לו, אך הלה מסרב. כאשר בא החכם לעיר יוצאים בני העיר לכבד את החכם הבא אליה. לאחר שבני העיר שומעים את המעשה הם מבקשים מ\"המכוער\" שיסלח לחכם, והמכוער נענה לבקשה. רבי אליעזר ברבי שמעון נכנס [לבית המדרש]{fn 238: מילים אלו אינן מצויות בנוסח הבבלי; ב\"ספרות יראת חטא\" נוסף \"בית המדרש הגדול\".} ודרש: \"לעולם יהא אדם רך כקנה ולא קשה כארז\", ולא ברור האם הוא נוזף בעצמו, או אולי ב\"מכוער\", או בשניהם.{fn 239: בבלי, תענית כ ע\"א-ע\"ב; אבות דרבי נתן, נו\"א פ\"א, סו א. סיפור זה איננו באבות דרבי נתן נו\"ב, ומכאן שאיננו ב\"גזע\" אבות דרבי נתן אלא רק בתוספות שהוסיפו עורכי (מגלגלי) אבות דרבי נתן בארץ ישראל. הסיפור חוזר בספרות \"יראת חטא\" כגון כלה רבתי, פרק ז; פרקי בן עזאי, פ\"ב ה\"א; פרקי רבנו הקדוש, פי\"א, ועוד.}",
+   "en": "Rabbinic literature does not intend to describe Jewish society. It deals with halakhah and offers homilies, instructions, and moral tales. It is altogether a classic \"tendentious\" literature whose goal is to educate a person to observe the mitzvot. As an example of this well-known rule, we shall suffice with one incident, which tells of R. Eleazar b. R. Simeon who came from Migdal Eder or Migdal Gedor and was \"strolling along the seashore\" and met an ugly man and insulted him. That ugly man answered him: \"Go and say to the craftsman who made me: How ugly is this vessel that You have made!\" R. Eleazar asks the \"nameless ugly man\" to forgive him, but the latter refuses. When the sage comes to the city, the townspeople come out to honor the sage who is coming to it. After the townspeople hear of the incident, they ask the \"ugly man\" to forgive the sage, and the ugly man accedes to the request. R. Eliezer⚠1 b. R. Simeon entered [the beit midrash]{fn 238: These words are not found in the text of the Bavli; in the \"fear of sin literature\" [sifrut yir'at ḥet], \"the great beit midrash\" was added.} and expounded: \"A person should always be pliable as a reed and not hard as a cedar,\" and it is not clear whether he is rebuking himself, or perhaps the \"ugly man,\" or both of them.{fn 239: Bavli, Ta'anit 20a–b; Avot de-Rabbi Natan, Version A, ch. 1⚠2, 66a. This story is not in Avot de-Rabbi Natan, Version B, and from this it follows that it is not in the \"stem\" [geza] of Avot de-Rabbi Natan, but only in the additions added by the editors (transmitters) of Avot de-Rabbi Natan in Eretz Yisrael. The story recurs in the \"fear of sin\" literature, such as Kallah Rabbati, ch. 7; Pirkei Ben Azzai, 2:1; Pirkei Rabbenu ha-Kadosh, ch. 11, and others.}",
+   "notes": {
+    "1": {
+     "he": "רבי אליעזר ברבי שמעון",
+     "note": "Earlier in the paragraph the authors write R. Eleazar b. R. Simeon; in Bavli Ta'anit 20a the printed text has R. Eleazar b. R. Simeon (though MSS vary between Eleazar and Eliezer)."
+    },
+    "2": {
+     "he": "אבות דרבי נתן, נו\"א פ\"א, סו א",
+     "note": "In Avot de-Rabbi Natan, Version A (ed. Schechter, p. 66a), this story is in ch. 41 (פמ\"א), not ch. 1 (פ\"א)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 4",
+   "he": "הסיפור מתאר הווי שבו חכמים נחשבים לעילית החברה. כאשר החכם בא לעיר בני העיר יוצאים לקראתו (מי הודיעם שהוא בא?), ומקבלים אותו בקריאות כבוד. בבואו לעיר הוא יושב ודורש, והציבור שומע את לקחו. ברור שהסיפור \"מגויס\"; תיאור הכבוד לרב הוא משני, ומה שחשוב הוא הצורך לא להתגאות, ולדעת לבקש סליחה ולהביע חרטה. עושה רושם שמטרת הסיפור היא ביקורת עצמית של חכמים על גילויי גאווה וחינוך לענווה. ייתכן גם שהסיפור בא להדגיש את החובה (של ה\"מכוער\") לסלוח. מעניין שלמרות העובדה שהסיפור מגמתי, הרקע הגאוגרפי הגיוני. החכם בא ממגדל גדר או מגדל גדור,{fn 240: במקורות מצויים חילופי נוסחאות: מגדל עדר, גדר או גדור.} הטיול על \"שפת הים\" הוא על שפת ים טבריה, והעיר היא טבריה, אף שאיננה נזכרת בשמה. ואכן בין חמת גדר לטבריה היה יישוב בשם מגדל גדר המופיע במסורת הלכתית־גאוגרפית (תוספתא, עירובין פ\"ד הט\"ז). יש לזהות את היישוב עם חרבת דוויר שנחפרה וטרם פורסמה.",
+   "en": "The story describes a way of life in which sages are considered the elite of society. When the sage comes to the city, the townspeople come out to meet him (who informed them that he was coming?), and receive him with greetings of honor. Upon his arrival in the city, he sits and expounds, and the public hears his lesson. It is clear that the story is \"mobilized\" [for a purpose]; the description of the honor shown to the rabbi is secondary, and what is important is the need not to be haughty, and to know how to ask for forgiveness and express remorse. It gives the impression that the purpose of the story is self-criticism by the sages regarding displays of pride, and education toward humility. It is also possible that the story comes to emphasize the obligation (of the \"ugly man\") to forgive. It is interesting that despite the fact that the story is tendentious, the geographical background is logical. The sage comes from Migdal Gader or Migdal Gedor,{fn 240: In the sources there are textual variants: Migdal Eder, Gader, or Gedor.} the stroll along \"the seashore\" is along the shore of the Sea of Tiberias, and the city is Tiberias, even though it is not mentioned by name. And indeed, between Ḥammat Gader and Tiberias there was a settlement by the name of Migdal Gader, which appears in a halakhic-geographical tradition (Tosefta, Eruvin 4:16). The settlement should be identified with Khirbet Duweir, which has been excavated and not yet published.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 5",
+   "he": "סיפור מעשה זה, שניתן לדון עוד הרבה במבנהו הספרותי, מתאר אגב אורחא חברה שבה לחכם מקום של כבוד. מי ששומע סיפור זה, כמו גם דרשות אחרות, מתרשם ממקומו החשוב של הרב בחברה.",
+   "en": "This story of an incident, whose literary structure could be discussed much further, describes in passing a society in which the sage has a place of honor. Anyone who hears this story, as well as other homilies, is impressed by the important place of the rabbi in society.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 6",
+   "he": "מבחינתה של ספרות חז\"ל, החכם או החכמים הם האנשים החשובים בחברה. הם מנהיגי הקהל, הם המתווים את הדרך שבה ילך הציבור, לא רק בקיום מצוות אלא גם בעסקי חול, כגון כאשר באה צרה לעיר בני העיר מתייעצים עם הרב, והרב מורה ומרשה למצוא דרך להיפטר מהחובות לשלטון.{fn 241: ירושלמי, מועד קטן פ\"ב ה\"ד, פא ע\"ב; סנהדרין פ\"ח ה\"ב, כו ע\"ב; תנחומא, מסעי; לוין, מעמד החכמים, עמ' 69. לדעת לוין מציאות זו התהוותה רק במאות השלישית-רביעית. \"קהילת\" קפדוקיה ביקשה את עצת הרב כיצד להפקיר את פירות שביעית כך שאחרים לא יזכו בהם (ירושלמי, שביעית פ\"ט ה\"ה, לט ע\"א). העצה היא על גבול ההלכה, זו עצה משפטית־הלכתית. עצות משפטיות כאלה מופיעות בעוד מקורות. דוגמה יפה מהמאה השנייה היא הנהגה כלכלית שקבע רבי טרפון בלוד (משנה, בבא מציעא פ\"ד מ\"ג). רבי טרפון הורה, והתגרים מקבלים את ההלכה המחודשת. לאחר הלכה שנייה התגרים מנהלים משא ומתן עם הרב, ובסופו של דבר נקבע שיחזור המנהג ליושנו. דברי רבי טרפון אולי אינם בבחינת \"צו מלכותי\", אך הם מתקבלים כהוראה מחייבת. ריש לקיש מורה לאנשי בוצרה כיצד לנהוג בנימפיאון.}",
+   "en": "From the perspective of rabbinic literature, the sage or the sages are the important people in society. They are the leaders of the community; they are the ones who chart the course that the public will follow, not only in the fulfillment of mitzvot, but also in secular affairs—for example, when trouble comes to a city, the townspeople consult with the rabbi, and the rabbi instructs and permits them to find a way to be rid of their obligations to the government.{fn 241: Yerushalmi, Mo'ed Katan 2:4, 81b; Sanhedrin 8:2, 26b; Tanḥuma, Masei; Levine, *Ma'amad ha-Ḥakhamim* [The Rabbinic Class], p. 69. In Levine's opinion, this reality came into being only in the third–fourth centuries. The \"community\" of Cappadocia asked the rabbi's advice on how to declare Sabbatical-year produce ownerless so that others would not acquire it (Yerushalmi, Shevi'it 9:5, 39a). The advice is on the borderline of halakhah; it is legal-halakhic advice. Such pieces of legal advice appear in additional sources. A fine example from the second century is an economic practice instituted by R. Tarfon in Lod (Mishnah, Bava Metzia 4:3). R. Tarfon issued a ruling, and the merchants accept the innovative halakhah. After a second halakhah, the merchants conduct negotiations with the rabbi, and in the end it is decided that the custom should revert to its former state. The words of R. Tarfon are perhaps not in the nature of a \"royal decree,\" but they are accepted as a binding instruction. Resh Lakish instructs the people of Bostra how to conduct themselves regarding the nymphaeum.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 7",
+   "he": "מבחינתם של חכמים החברה מתחלקת לחכמים, חברים, ולעמי הארץ שהם רוב הקהילה. גורמים שלטוניים אחרים אינם קיימים, להוציא את החכמים. חכמים זוכים כמובן לכבוד רב: \"הצדיק שבעיר הוא זיווה [הוא הדרה] והוא שבחה, פינה משם פינה זיווה הדרה ושבחה\" (בראשית רבה, סח ו, עמ' 775). בבית הכנסת הזקנים יושבים ופניהם אל הקהל (תוספתא, מגילה פ\"ג הכ\"א). בממצא הארכאולוגי אכן נמצאו מושבי כבוד בבית הכנסת, ולחכמים ברור שזה המקום שנועד לחכם. מבחינתם הקתדרה היא \"קתדרא דמשה\", רמז ברור לכך שזה מקומו הרגיל של החכם (פסיקתא דרב כהנא, ויהי ביום כלות ז, עמ' 12) חכמים הם הקובעים את חוקי העיר, והם המתירים לבני הקהילה להנהיג סדרים וחוקים.{fn 242: כגון תוספתא, בבא מציעא פי\"א הכ\"ג; בבלי, בבא בתרא ח ע\"א. כמובן בפועל אכן יש הלכות רבות על המסגרת שבה הקהילה רשאית לפעול, כגון משנה, בבא בתרא פ\"ב מ\"ז, ועוד רבות.} פרנסי העיר אינם בהכרח חכמים, אך חכמים הם הממנים את פרנסי העיר. ניתן לפרש שמינוי זה בא להם כנציגי הנשיאות, אבל זה אינו כתוב במפורש. מה שכתוב הוא שהחכם היה ממונה למנות פרנסים.{fn 243: ירושלמי, פאה פ\"ח ה\"ו, כא ע\"א, שם מובאת סדרת סיפורים על חכמים שהיו ממנים את הפרנסים, וכן בבלי, בבא בתרא ח ע\"ב; תוספתא, תענית פ\"א ה\"ז; ירושלמי, ראש השנה פ\"א ה\"ג, נז ע\"ב; בבלי, שם כב ע\"א.} הבבלי מרמז לכך שהחכם הוא בעצמו פרנס, אך לא כאן המקום לברר את המסגרת הקהילתית בבבל שהייתה שונה מזו של ארץ ישראל.",
+   "en": "From the perspective of the sages, society is divided into sages, *ḥaverim* [associates], and *ammei ha-aretz* [the common people], who are the majority of the community. Other governing bodies do not exist, except for the sages. Sages, of course, win great honor: \"The righteous man in the city is its splendor, [he is its majesty,] and he is its praise; when he departs from there, its splendor, its majesty, and its praise depart\" (Genesis Rabbah 68:6, p. 775). In the synagogue, the elders sit with their faces toward the congregation (Tosefta, Megillah 3:21). In the archaeological findings, seats of honor have indeed been found in the synagogue, and to the sages it is clear that this is the place intended for the sage. From their perspective, the *cathedra* [seat of honor] is the \"Chair of Moses\" (*katedra de-Moshe*), a clear hint that this is the regular place of the sage (*Pesikta de-Rav Kahana*, Va-Yehi be-Yom Kallot 7, p. 12). Sages are the ones who establish the laws of the city, and they are the ones who permit the members of the community to institute regulations and laws.{fn 242: Such as Tosefta, Bava Metzia 11:23; Bavli, Bava Batra 8a. Of course, in practice there are indeed many halakhot regarding the framework within which the community is permitted to act, such as Mishnah, Bava Batra 2:7, and many others.} The *parnasim* [public administrators] of the city are not necessarily sages, but sages are the ones who appoint the *parnasim* of the city. One can interpret that this appointment came to them as representatives of the Patriarchate, but this is not written explicitly. What is written is that the sage was appointed to appoint *parnasim*.{fn 243: Yerushalmi, Pe'ah 8:6, 21a, where a series of stories is brought about sages who used to appoint the *parnasim*, and likewise Bavli, Bava Batra 8b; Tosefta, Ta'anit 1:7; Yerushalmi, Rosh Hashanah 1:3, 57b; Bavli, ibid. 22a.} The Bavli hints that the sage is himself a *parnas*, but this is not the place to clarify the communal framework in Babylonia, which was different from that of Eretz Yisrael.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 8",
+   "he": "חכמים אינם מובילים את התפילה, אך זה תפקיד בלתי חשוב. כל אחד יכול להיות שליח ציבור, וזה איננו תפקיד חברתי. החכם גם איננו \"חזן\" או מתורגמן, אך כל אלו תפקידים זניחים (מבחינה חברתית והשכלתית). התפקיד החשוב הוא הדרשה, ורק החכם מופיע כדרשן.",
+   "en": "Sages do not lead the prayer, but that is an unimportant role. Anyone can be a prayer leader (*sheliaḥ tzibbur*), and it is not a social role. The sage is also not a *ḥazzan* [synagogue attendant] or a *meturgeman* [translator-expositor], for all of these are negligible roles (socially and intellectually). The important role is the homily, and only the sage appears as a preacher (*darshan*).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 9",
+   "he": "חכמים כמובן שופטים את העם ומפעילים מערכת ענישה וכפייה. אומנם יש רק מעט פרטים על הכפייה בפועל, אך משתיקת הדברים משמע שהוראותיהם מתקבלות כמעט ללא עוררין. הם \"כופים\" למשל לתת גט, ומשתמע שההחלטה הכפויה מתבצעת, אם כי מכמה סיפורים אפשר גם להבין שלא אחת נתקלה הפסיקה בקשיי ביצוע.",
+   "en": "Sages, of course, judge the people and operate a system of punishment and coercion. True, there are only few details about coercion in practice, but from the silence of the sources it is implied that their instructions are accepted almost without challenge. They \"compel,\" for example, the giving of a bill of divorce (*get*), and it is implied that the coerced decision is carried out, although from several stories one can also understand that not infrequently the ruling encountered difficulties in execution.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 10",
+   "he": "ספרות חז\"ל מתארת בגלוי תחומים מספר שבהם שמירת המצוות איננה נחלת הציבור הכללי. התחומים העיקריים הם טהרה, כולל שמירת הטהרה של התרומה, הפרשת מעשר ראשון, ריבית, ומאוחר יותר, מלאחר מרד בר כוכבא, שמירת שביעית. לכל אחת מההלכות הללו היה הסבר תאולוגי שמזער את העבריינות (להוציא את נטילת הריבית). לגבי טהרה, לפי התפיסה הפרושית טהרה הוטלה רק על הכוהנים, ממילא הציבור הרחב בעצם איננו חייב במצווה. בבואו אל הקודש הוא נדרש להיות טהור, אך המקדש חרב. לגבי ימי המקדש, חכמים מניחים שעמי הארץ (הציבור הרחב) שומרים על טהרת הקודש,{fn 244: משנה, חגיגה פ\"ג מ\"ד ועוד רבות. לעיל הוזכרה הלכה זו.} אולם הנחה זו מבוססת יותר על תפיסה פוליטית מאשר על עובדות קונקרטיות: \"אמר רבי נחמיה, מפני מה הכל נאמנין על החטאת ואין הכל נאמנין על הקודש ולא על התרומה? שלא יהא כל אחד אומר הריני בונה מזבח לעצמי, הריני שורף פרה לעצמי\" (תוספתא, חגיגה פ\"ג הי\"ט). אבל בפועל הם נאמנים, ולכן רשאים להיכנס למקדש{fn 245: כנראה בכניסה למקדש ניצבו שומרים ש\"בדקו\" את שמירת הטהרה, אך בדיקה זו הייתה למעשה טקסית בלבד. הנשאל התבקש להצהיר שטבל, ולא הייתה אפשרות לבדוק את ההצהרה ולאמתה. ראו ספראי וספראי, פפירוס אוקסירינכוס 840, בעקבות ביכלר, פפירוס 840.} ולאכול מבשר קודשים קלים. עמי הארץ אף שומרים על עיקרי דיני טהרה, על הכשר טומאה (\"שעמי הארץ נאמנין על הכשירות\" – ירושלמי, דמאי פ\"ב ה\"ג, כב ע\"ד), ועל טומאת מת (בבלי, חגיגה כב ע\"ב).",
+   "en": "Rabbinic literature openly describes a number of areas in which the observance of the mitzvot is not the province of the general public. The main areas are ritual purity, including preserving the purity of terumah, the separation of first tithe (*ma'aser rishon*), interest (*ribbit*), and later, after the Bar Kokhba revolt, the observance of the Sabbatical year (*shevi'it*). For each of these halakhot there was a theological explanation that minimized the transgression (except for the taking of interest). Regarding purity, according to the Pharisaic conception, purity was imposed only on the priests; consequently, the general public is actually not obligated in the mitzvah. Upon coming to the sacred precinct, one is required to be pure, but the Temple is destroyed. Regarding the days of the Temple, the sages assume that the *ammei ha-aretz* (the general public) observe the purity of consecrated things (*kodesh*),{fn 244: Mishnah, Ḥagigah 3:4, and many others. This halakhah was mentioned above.} however, this assumption is based more on a political conception than on concrete facts: \"R. Nehemiah said: Why is everyone trusted regarding the purification water (*ḥattat*), while not everyone is trusted regarding consecrated things or regarding terumah? So that each one should not say: 'Behold, I am building an altar for myself; behold, I am burning a [red] heifer for myself'\" (Tosefta, Ḥagigah 3:19). But in practice they are trusted, and therefore are permitted to enter the Temple{fn 245: Apparently, at the entrance to the Temple stood guards who \"checked\" the observance of purity, but this check was in practice merely ceremonial. The person questioned was asked to declare that he had immersed, and there was no possibility of checking the declaration and verifying it. See Safrai and Safrai, \"Papyrus Oxyrhynchus 840,\" following Büchler, \"Papyrus 840.\"} and to eat of the flesh of offerings of lesser sanctity (*kodashim kallim*). The *ammei ha-aretz* even observe the basic laws of purity, the susceptibility of foodstuffs to impurity (*hekhsher tum'ah*) (\"for the *ammei ha-aretz* are trusted regarding susceptibility\" – Yerushalmi, Demai 2:3, 22d), and corpse impurity (*tum'at met*) (Bavli, Ḥagigah 22b).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 11",
+   "he": "לפיכך עוונם של עמי הארץ איננו חמור, אין הם נחשדים על אכילת תרומה. לגבי הפרשת מעשר ראשון לפי ההלכה הרווחת מעשר ראשון מותר באכילה גם על ידי מי שאיננו לוי, אכילתו איננה דורשת טהרה,{fn 246: זו ההלכה הכללית והרווחת, אבל בעצם היא שנויה במחלוקת תנאים. היו מי שדרשו חובת טהרה, לפחות טהרה \"קלה\", ראו פירושנו למעשרות, עמ' 21-20.} ומותר לישראלי לאוכלו. לפי דרישת חז\"ל עמי הארץ הרימו מעשרות ו\"רק\" לא העבירום ללוי. נותר חוב כספי אמורפי בינם לבין \"הלוויים\", אך \"הלוויים\" אינם גוף משפטי וממילא אין כאן תובעים. מובן שהסדר זה הוא הערמה, אך בצורה זו העוון של עמי הארץ קטן.",
+   "en": "Therefore, the iniquity of the *ammei ha-aretz* is not severe; they are not suspected of eating terumah. Regarding the separation of first tithe, according to the prevailing halakhah, first tithe is permitted for consumption even by one who is not a Levite, its consumption does not require purity,{fn 246: This is the general and prevailing halakhah, but in fact it is a subject of dispute among the Tannaim. There were those who required an obligation of purity, at least \"light\" purity; see our commentary on Ma'aserot, pp. 20–21.} and an Israelite is permitted to eat it. According to the requirement of the sages, the *ammei ha-aretz* separated tithes and \"only\" did not transfer them to the Levite. An amorphous monetary debt remained between them and \"the Levites,\" but \"the Levites\" are not a legal entity, and consequently there are no claimants here. Naturally, this arrangement is a legal fiction (*ha'aramah*), but in this way the iniquity of the *ammei ha-aretz* is small.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 12",
+   "he": "לגבי שביעית, הלחץ הכלכלי, החל מהימים שלאחר מרד בר כוכבא, גרם לרבים לצמצם את איסורי שביעית. חכמים פעלו להקלת דיני שביעית (התירו רבות מההחמרות שהם אלו שהטילו), ובראש ובראשונה צמצמו את \"תוספת שביעית\" ואת איסור אכילת ספיחים,{fn 247: \"תוספת שביעית\" היא תוספת של חצי שנה שבה אין לחרוש, ראו משנה, שביעית פ\"א מ\"א; פ\"ב מ\"א. איסור ספיחים הוא איסור לאכול ממה שצמח מעצמו בשדה בשביעית. לכל התפתחות הלכות שביעית ושינויי המגמות ראו מבואנו למסכת שביעית.} עד שלבסוף התירו למעשה לזרוע בשביעית.",
+   "en": "Regarding the sabbatical year, the economic pressure, beginning from the days after the Bar Kokhba revolt, caused many to restrict the prohibitions of the sabbatical year. The sages acted to ease the laws of the sabbatical year (they permitted many of the stringencies that they themselves had imposed), and first and foremost they restricted the \"addition to the sabbatical year\" [*tosefet shevi'it*] and the prohibition of eating aftergrowths [*sefiḥim*],{fn 247: The \"addition to the sabbatical year\" is an addition of half a year during which one may not plow; see Mishnah, Sheviit 1:1; 2:1. The prohibition of aftergrowths is a prohibition against eating from what grew on its own in the field during the sabbatical year. For the entire development of the laws of the sabbatical year and the changes in trends, see our introduction to Tractate Sheviit.} until finally they permitted, in practice, sowing during the sabbatical year.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 13",
+   "he": "לאיסור ריבית אין \"תירוץ\" הלכתי. האיסור איסור תורה, וחכמים נאבקו נגדו דווקא על ידי החמרה בדיני ריבית. ברם, קשה מאוד לאסור הסכם כלכלי הנעשה מרצון מתוך אינטרס כלכלי משותף של הלווה ללוות (אפילו תמורת תשלום) ושל המלווה להלוות (בתשלום). מה עוד שניתן להסתיר את הריבית בתוך השטר (לרשום הלוואה של 100 דינר ולספק רק 80 דינר).",
+   "en": "For the prohibition of interest there is no halakhic \"excuse.\" The prohibition is a Torah prohibition, and the sages fought against it specifically by making the laws of interest more stringent. However, it is very difficult to forbid an economic agreement made willingly out of a shared economic interest of the borrower to borrow (even in exchange for payment) and of the lender to lend (for payment). All the more so since it is possible to hide the interest within the deed (to record a loan of 100 dinars and provide only 80 dinars).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 14",
+   "he": "נמצאנו למדים שבספרות חז\"ל הציבור העבריין בעצם איננו ממש עבריין. כמובן איננו יודעים האם הסדרי ההערמה (במעשרות) נוצרו לאור המציאות הרווחת, או להפך, גרמו למציאות הרווחת. כך או כך, לפי ספרות חז\"ל רוב הציבור שומר על רוב מניין ובניין של המצוות. יהודי איננו נחשד על כשרות, שבת, שמירת דיני נישואין, תפילה, השבת אבדה, ומצוות נוספות כיוצא באלו. מעט מצוות אינן נשמרות, ואלו אינם איסורים חמורים (חוץ מריבית).",
+   "en": "We thus learn that in rabbinic literature the transgressing public is in fact not really transgressing. Of course, we do not know whether the arrangements of legal circumvention (in tithes) were created in light of the prevailing reality, or on the contrary, caused the prevailing reality. Either way, according to rabbinic literature most of the public observes the vast majority of the mitzvot. A Jew is not suspected regarding dietary laws [kashrut], Sabbath, observance of marriage laws, prayer, returning lost property, and other similar mitzvot. Few mitzvot are not observed, and these are not severe prohibitions (except for interest).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 15",
+   "he": "**שלב הביקורת המדעית**",
+   "en": "**The Stage of Scientific Criticism**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 16",
+   "he": "שלב הביקורת המדעית קשור בשמו של יעקב ניוסנר ומורטון סמית. ניוסנר טען (בקצרה) שעדות חז\"ל איננה מהימנה מבחינה היסטורית. חז\"ל הם קבוצה סגורה, מבודדת ומבוצרת בבתי המדרש, איננה מכירה ואיננה מבטאת את רוב הציבור. לא נסכם כאן את תולדות הוויכוח; הדבר נעשה בסדרת מאמרים, ואין כמעט חוקר שעסק בתקופה שלא הביע את דעתו בנושא. גם מחבר חיבור זה השתתף בדיון בסדרת מאמרים והביע את דעתו שספרות חז\"ל מהווה מקור היסטורי טוב לתיאור התקופה.{fn 248: ראו בעיקר ספראי וספראי, שכבת עילית; ספראי וספראי, תהליך השתלטותם.}",
+   "en": "The stage of scientific criticism is tied to the names of Jacob Neusner and Morton Smith. Neusner argued (briefly) that the testimony of the sages is not historically reliable. The sages are a closed group, isolated and entrenched in the houses of study, which neither knows nor expresses the majority of the public. We will not summarize the history of the debate here; this has been done in a series of articles, and there is almost no scholar who dealt with the period who did not express his opinion on the subject. The author of this work also participated in the discussion in a series of articles and expressed his opinion that rabbinic literature constitutes a good historical source for describing the period.{fn 248: See mainly Safrai and Safrai, \"Shikhvat Ilit\" [An Elite Stratum]; Safrai and Safrai, \"Tahalikh Hishtaltutam\" [The Process of Their Gaining Control].}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 17",
+   "he": "עם זאת, כל המשתתפים בוויכוח מסכימים שספרות חז\"ל היא \"מגויסת\" או \"מגמתית\". היא מאירה את חיי שכבת החכמים ופחות את הציבור בכללותו. כך למשל בספרות חז\"ל מתוארות חתונות בודדות, וכמעט בכולן הנישאים הם חכמים, או שהם משתתפים בחתונה; מתוארים לוויות והספדים בודדים ותמיד המת הוא חכם או בנו של חכם. האם סתם תושבים לא מתו, או לא נקברו? אין זאת אלא שחכמים מתארים את חברתם ואת חייהם המשותפים, ולא את כלל הציבור. על כן השאלה היא לא האם ספרות חז\"ל מגויסת, אלא האם למרות זאת ניתן להסיק ממנה מסקנות על הריאליה ההיסטורית של התקופה. מסקנתנו, בכרכים ובמאמרים קודמים,{fn 249: ראו ההערה הקודמת.} הייתה שלמרות המגמות המגויסות מתחת לתיאור הקנוני, זה שהוצג לעיל בקצרה, אפשר ללמוד על מרכיבים ריאליים של החברה היהודית.",
+   "en": "Nevertheless, all participants in the debate agree that rabbinic literature is \"enlisted\" or \"tendentious.\" It illuminates the life of the stratum of the sages and less so the public as a whole. Thus, for example, in rabbinic literature only a few weddings are described, and in almost all of them those getting married are sages, or they participate in the wedding; a few funerals and eulogies are described, and the deceased is always a sage or the son of a sage. Did ordinary residents not die, or were they not buried? It can only be that the sages describe their own society and their shared life, and not the general public. Therefore, the question is not whether rabbinic literature is enlisted, but whether despite this it is possible to draw conclusions from it about the historical reality of the period. Our conclusion, in previous volumes and articles,{fn 249: See the previous note.} was that despite the enlisted tendencies beneath the canonical description—that which was presented briefly above—it is possible to learn about realistic components of Jewish society.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 18",
+   "he": "כך במבוא למסכתות נזיקין (בבא קמא) וסנהדרין עמדנו על כך שחכמים לא שלטו על מערכת השיפוט. אומנם ספרות חז\"ל מתארת את השיפוט (כולל דיני ממונות) כעיסוק המרכזי של חכמים, אך עיון מפורט במקורות מגלה שמערכת השיפוט האוטונומית הונהגה בידי בתי דין עירוניים שפעלו לפי תחוקה יהודית כלשהי. להלכה של חכמים הייתה השפעה על בתי הדין הללו, אך ודאי שהדיינים לא היו בקיאים דיים לשפוט לפי הלכת חז\"ל המדוקדקת. לתחום זה היו שייכות גם הלכות כתובה – תחום שבעינינו נראה דתי מובהק – וכן הלכות ירושה. בנוסף, חכמים לא שלטו על בית הכנסת, אך הצליחו במהלך השנים למצב לעצמם את תפקיד נשיאת הדרשה, ואולי גם סממני כבוד. עיצוב התפילות וזמני התפילה, וכנראה גם ניהול הטקסים, לא היו בידם, ומכל מקום הם אינם נחוצים לניהול הטקס, בניגוד לתפילה הנוצרית.{fn 250: לוין, בית הכנסת, עמ' 470-440.}",
+   "en": "Thus, in the introduction to Tractates Nezikin (Bava Kamma) and Sanhedrin, we pointed out that the sages did not control the judicial system. Although rabbinic literature describes adjudication (including monetary laws) as the central occupation of the sages, a detailed examination of the sources reveals that the autonomous judicial system was led by municipal courts that operated according to some sort of Jewish legislation. The halakhah of the sages had an influence on these courts, but the judges were certainly not sufficiently versed to judge according to the meticulous halakhah of the sages. To this sphere also belonged the laws of the marriage contract [*ketubbah*]—a sphere that in our eyes appears distinctly religious—as well as the laws of inheritance. In addition, the sages did not control the synagogue, but succeeded over the years in positioning for themselves the role of delivering the sermon, and perhaps also marks of honor. The shaping of the prayers and the times of prayer, and probably also the conduct of the ceremonies, were not in their hands, and in any case they are not necessary for conducting the ceremony, in contrast to Christian prayer.{fn 250: Levine, *Beit ha-Keneset* [The Ancient Synagogue], pp. 440–470.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 19",
+   "he": "עם זאת, לחכם הייתה השפעה רבה ובסך הכול הקהילה הייתה שומרת מצוות, ושומרת אותן לפי הפרשנות שנתנו להן חכמים.",
+   "en": "Nevertheless, the sage had great influence, and on the whole the community was observant of mitzvot, and observed them according to the interpretation given to them by the sages.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 20",
+   "he": "**ספרות חז\"ל כמקור היסטורי**",
+   "en": "**Rabbinic Literature as a Historical Source**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 21",
+   "he": "השאלה האם ספרות חז\"ל מייצגת את המציאות הרווחת, ונאמנה כמקור היסטורי, מתחלקת לשתי שאלות שונות. הראשונה היא האם חכמים זכרו במדויק פרטים מימי בית שני, והשנייה האם הם הכירו היטב את תקופת הפעילות שלהם. או בסגנון \"מודרני\" יותר: האם תפיסת המציאות של חז\"ל אמינה מבחינה היסטורית, או שהיא מוטית כל כך עד שאיננה משקפת את ההתנהגות הרווחת של הציבור היהודי.",
+   "en": "The question of whether rabbinic literature represents the prevailing reality, and is reliable as a historical source, is divided into two different questions. The first is whether the sages accurately remembered details from the Second Temple period, and the second is whether they knew the period of their own activity well. Or in a more \"modern\" style: whether the sages' perception of reality is historically reliable, or whether it is so biased that it does not reflect the prevailing behavior of the Jewish public.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 22",
+   "he": "**זיכרון המקדש ותקופתו**",
+   "en": "**The Memory of the Temple and Its Period**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 23",
+   "he": "חז\"ל מספרים רבות על המקדש, על הבאת קורבנות, על שרפת פרה אדומה ועל הנזירות. שיטת הלימוד המסורתית הניחה כמובן מאליו שחז\"ל משקפים את הריאליה של ימי בית שני ללא כחל ושרק, ללא סטייה וטעות. אומנם גם פרשנים קדומים היו ערים למחלוקות בין תנאים לבין עצמם ובין אמוראים לבין עצמם על סדרי המקדש. מחלוקות אלו פורשו ככשל מקומי ונקודתי של שכחה שאיננו מעיד על התופעה כולה. גם משפט כמו \".. מערבית דרומית, אמר רבי אליעזר בן יעקב שכחתי מה היתה משמשת. אבא שאול אומר, שם היו נותנין יין ושמן, היא היתה נקראת לשכת בית שמניה\" (משנה, מידות פ\"ב מ\"ה) לא פגע באמונה באמינות המסורת של חז\"ל. השכחה נתפסה כמקרה יוצא דופן בלבד.",
+   "en": "The sages tell a great deal about the Temple, about the bringing of sacrifices, about the burning of the red heifer, and about naziriteship. The traditional method of study took it for granted that the sages reflect the reality of the Second Temple period without embellishment, without deviation or error. Indeed, early commentators were also aware of disputes among Tannaim themselves and among Amoraim themselves regarding the arrangements of the Temple. These disputes were interpreted as a local and specific failure of forgetfulness that does not testify to the phenomenon as a whole. Even a sentence such as \"... the southwestern one, R. Eliezer ben Jacob said: I forgot what it served for. Abba Shaul says: There they used to put wine and oil; it was called the Chamber of the House of Oils\" (Mishnah, Middot 2:5) did not harm the belief in the reliability of the tradition of the sages. The forgetfulness was perceived as an exceptional case only.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 24",
+   "he": "במחקר המודרני הוטלו ספקות בכל השיטה, ורוב החוקרים מניחים שמסורת חז\"ל איננה מסורת קדומה אלא עיבוד מאוחר.{fn 251: סקירת הספרות עצמה עשויה לכלול כרך שלם. לסיכום ראו רגב, הצדוקים, עמ' 31-14.}",
+   "en": "In modern scholarship, doubts have been cast on the entire system, and most scholars assume that the tradition of the sages is not an early tradition but a late reworking.{fn 251: A review of the literature itself could fill an entire volume. For a summary see Regev, *Ha-Ẓedukim* [The Sadducees], pp. 14–31.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 25",
+   "he": "נפתח בכך שאין כל סיבה להניח שחז\"ל זכרו פרטים מימי בית ראשון. כל התיאורים שלהם משקפים את ימיהם. כך למשל דוד מתואר בדמותו של חכם אוטופי, ולא כזיכרון ריאלי. הזיכרונות הקדומים ביותר שייכים כנראה לשלהי התקופה הפרסית (משנה, תענית פ\"ד מ\"א, וראו פירושנו לה). מהחשמונאים יש להם זיכרונות עמומים החל מימי יוחנן הורקנוס בערך וינאי, אם כי אלו כבר מעורבים בחומר אגדי. זיכרונות רבים יותר יש משלהי ימי הבית השני, הורדוס ובניו ואגריפס הראשון, המכונה \"אגריפס סבא\" (מכילתא דרשב\"י, כ ה, עמ' 147). לדעתנו באופן כללי ודאי שמסורת חז\"ל איננה משקפת את כל אשר אירע בימי בית שני, ויש לדחות את הגישה הטוטלית המסורתית. עם זאת אנו מגלים שלעיתים קרובות חז\"ל משמרים מסורות ריאליות, או שגרעין המסורת הריאלית נשמר למרות לבושו האגדי. כך, למשל, נזכרים ניקנור עושה הדלתות ואריסטון מאפמיאה, וקבריהם התגלו בירושלים של בית שני. באופן כללי נשמרו בספרות חז\"ל רק מעט שמות של אישים מימי בית שני, רובם מוכרים לנו בזכות הכתובות או ממקורות אחרים מהתקופה, כגון ישמעאל בן פיאבי, בר קתרוס, נקדימון בן גוריון, רבן שמעון בן גמליאל, אלעזר בן חנניה בן חזקיה איש גרון ושמאי. עם זאת רק שלושת האחרונים היו חכמים, ויתר האישים אינם חכמים. חכמי בית שני כריב\"ז או הלל ושמאי אינם מוכרים אלא ממקורות חז\"ל.",
+   "en": "Let us begin with the fact that there is no reason to assume that the sages remembered details from the First Temple period. All of their descriptions reflect their own days. Thus, for example, David is described in the image of a utopian sage, and not as a realistic memory. The earliest memories probably belong to the late Persian period (Mishnah, Taanit 4:1,⚠1 and see our commentary there). From the Hasmoneans they have vague memories beginning from roughly the days of John Hyrcanus and Yannai [Alexander Jannaeus], although these are already mixed with aggadic material. There are many more memories from the end of the Second Temple period, Herod and his sons and Agrippa I, who is called \"Agrippa the Elder\" [*Agrippa Sava*] (Mekhilta de-R. Simeon bar Yoḥai, 20:5, p. 147). In our opinion, in general, the tradition of the sages certainly does not reflect everything that occurred in the Second Temple period, and the totalistic traditional approach must be rejected. Nevertheless, we discover that frequently the sages preserve realistic traditions, or that the kernel of the realistic tradition is preserved despite its aggadic garb. Thus, for example, Nicanor the maker of the doors and Ariston of Apamea are mentioned, and their tombs were discovered in Second Temple Jerusalem. In general, only a few names of figures from the Second Temple period were preserved in rabbinic literature, most of whom are known to us thanks to inscriptions or from other sources from the period, such as Ishmael ben Phiabi, Bar Katros, Nakdimon ben Gurion, Rabban Simeon ben Gamaliel, Eleazar ben Ḥananiah ben Ḥizkiyah of Garon, and Shammai.⚠2 However, only the last three were sages, and the rest of the figures are not sages. Second Temple sages such as Rabban Yoḥanan ben Zakkai or Hillel and Shammai are known only from rabbinic sources.",
+   "notes": {
+    "1": {
+     "he": "תענית פ\"ד מ\"א",
+     "note": "The list of wood-offering families from the Persian period is in Taanit 4:5 (not 4:1)."
+    },
+    "2": {
+     "he": "רבן שמעון בן גמליאל, אלעזר בן חנניה בן חזקיה איש גרון ושמאי",
+     "note": "The sentence says these figures are known from inscriptions or non-rabbinic sources from the period, but Shammai (immediately below said to be known only from rabbinic sources) and Eleazar ben Ḥananiah ben Ḥizkiyah of Garon (though Eleazar ben Ḥananiah appears in Josephus) are problematic in this list."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 26",
+   "he": "עלינו להבין שבתקופה זו חכמים אינם מנהיגים את עם ישראל, ולכן יוספוס עובר עליהם בשתיקה. הוא מזכיר באופן כללי את כוחם של הפרושים, אך איננו מפרט.",
+   "en": "We must understand that in this period the sages are not leading the people of Israel, and therefore Josephus passes over them in silence. He mentions in general the power of the Pharisees, but does not elaborate.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 27",
+   "he": "דוגמאות רבות נוספות נדונו בספרות המחקר. יחד עם זאת, לעיתים ברור שמסורת חז\"ל \"שיפצה\" את הזיכרון ההיסטורי והתאימה אותו לתפיסות או להלכות מאוחרות. דוגמה לכך היא משנת שקלים פ\"ו מ\"ה המונה את השופרות (הקופות) שהיו במקדש. משנה אחרת (שקלים פ\"ז מ\"א) עוסקת במעות שנמצאו בין שופר השקלים ושופר הנדבה, ולפי הסדר שבמשנה שופר השקלים רחוק משופר הנדבה, על כן התלמוד מסביר שהקופות ניצבו במעין \"כוכלין\", כלומר בצורת ספירלה. ההסבר התלמודי שהקופות עמדו כספירלה בא לפתור בעיה הלכתית, וספק אם הוא מסורת היסטורית.",
+   "en": "Many additional examples have been discussed in the scholarly literature. At the same time, it is sometimes clear that the tradition of the sages \"renovated\" the historical memory and adapted it to later conceptions or halakhot. An example of this is Mishnah Shekalim 6:5, which enumerates the *shofarot* (the collection chests) that were in the Temple. Another mishnah (Shekalim 7:1) deals with coins that were found between the *shofar* of the shekels and the *shofar* of freewill-offerings, and according to the order in the Mishnah the *shofar* of the shekels is far from the *shofar* of freewill-offerings; therefore the Talmud [Yerushalmi Shekalim 7:1, 50c] explains that the chests stood in a sort of *kokhlin*, that is, in the shape of a spiral. The talmudic explanation that the chests stood as a spiral comes to solve a halakhic problem, and it is doubtful whether it is a historical tradition.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 28",
+   "he": "הבעיה המרכזית היא שלְרוב המידע על ימי בית שני המשוקע בספרות חז\"ל אין מקבילות. יתר על כן, להלכות קורבנות או מנחות מעט מאוד מקבילות, והטענה שהן קדומות או שהן מאוחרות אין לה על מה שתסמוך. לפנינו מקרה של ספק שהטיל שיתוק מה במחקר, מאין יכולת לפתור את שאלת האמינות.",
+   "en": "The central problem is that for most of the information about the Second Temple period embedded in rabbinic literature there are no parallels. Furthermore, for the laws of sacrifices or meal-offerings there are very few parallels, and the claim that they are early or that they are late has nothing to rely upon. Before us is a case of doubt that has cast a certain paralysis on scholarship, for lack of ability to resolve the question of reliability.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 29",
+   "he": "בסיום המבוא למסכת שקלים עמדנו על המרכיבים המרכזיים שבמסורת חז\"ל באשר למקדש:",
+   "en": "At the end of the introduction to Tractate Shekalim, we pointed out the central components in the tradition of the sages regarding the Temple:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 30",
+   "he": "א. דיונים דיאלקטיים תאורטיים המשקפים את הלימוד בבית המדרש בלבד.",
+   "en": "a. Theoretical dialectical discussions that reflect study in the beit midrash alone.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 31",
+   "he": "ב. מסורות ריאליות שנמסרו כלשונן, או בעיבוד אגדי קל.",
+   "en": "b. Realistic traditions that were transmitted verbatim, or with light aggadic reworking.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 32",
+   "he": "ג. מסורות שנשכחו במהלך הגלגול הספרותי, עוצבו בצורה סיפורית, ואפשר (או אי אפשר) לשחזר את מוצאן.",
+   "en": "c. Traditions that were forgotten during the course of literary transmission, were shaped in a narrative form, and whose origin it is possible (or impossible) to reconstruct.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 33",
+   "he": "ד. מסורות שעובדו בהתאם להשקפת עולמם והלכותיהם של תנאים לאחר החורבן, או למציאות שתנאים הכירו, ושיערו שכך היה גם במקדש. לעיתים מסורות אלו כבר השתנו לבלי הכר, והן משקפות רק את ימי התנאים ולא את ימי הבית.",
+   "en": "d. Traditions that were reworked in accordance with the worldview and halakhot of Tannaim after the destruction, or with the reality that Tannaim knew, and they conjectured that it was thus in the Temple as well. Sometimes these traditions have already changed beyond recognition, and they reflect only the days of the Tannaim and not the days of the Temple.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 34",
+   "he": "ה. תיאורים שבאו לעצב את הזיכרון ההיסטורי המגויס של העבר המפואר. תיאורים אלו עשויים להיות שייכים לסוג הראשון, השני, השלישי או הרביעי. אבל ניתוח המגמות המעצבות את הזיכרון ההיסטורי חשוב להבנת ספרות חז\"ל.",
+   "en": "e. Descriptions intended to shape the enlisted historical memory of the glorious past. These descriptions may belong to the first, second, third, or fourth type. However, analyzing the tendencies that shape historical memory is important for understanding rabbinic literature.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 35",
+   "he": "אי אפשר לצפות לכך שנוכל לקבוע על כל עדות ועדות לאיזו סוגה היא שייכת, ולפיכך גם אי אפשר לקבוע במדויק מה היחס הכמותי בין סוגי העדויות השונות.",
+   "en": "We cannot expect to be able to determine for each and every testimony to which genre it belongs, and therefore it is also impossible to determine precisely the quantitative ratio between the different types of testimonies.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 36",
+   "he": "**סוגת זיכרון המקדש**",
+   "en": "**The Genre of Temple Memory**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 37",
+   "he": "בסדרת מבואות עסקנו בשאלה זו של זיכרון המקדש. במבוא למסכת ביכורים הקדשנו דיון נרחב לנושא. עמדנו שם על סגנון מיוחד שבו נכתבו זיכרונות המקדש (סוגת זיכרון המקדש), ובחנו כמה מהנושאים המתוארים במשניות. ראינו שתיאורי העלייה לרגל למשל נראים ריאליים, והוא הדין לתיאור המקדש עצמו (המבוא למסכתות תמיד-מידות). במבוא למסכת שקלים בחנו את זיכרון המקדש באופן כללי וראינו שספרות חז\"ל משמרת זיכרון לאומי של המקדש, זיכרון מגמתי המתאר מקדש אוטופי למחצה, מופת ליופי ופאר, זיכרון המשכיח בעיות לאומיות שהתעוררו במקדש. עם זאת ודאי שבני דורות התנאים שימרו גם זיכרונות ריאליים על המקדש. בכלל \"זיכרון לאומי\" הוא בדרך כלל מגמתי, מוגזם, מדחיק טראומות, \"מפרש\" ומתאם (ומצטדק לעיתים), אך הוא איננו משקר, ודאי שלא בכוונת מכוון.",
+   "en": "In a series of introductions we dealt with this question of the memory of the Temple. In the introduction to Tractate Bikkurim we devoted an extensive discussion to the subject. There we noted a special style in which memories of the Temple were written (the genre of Temple memory), and examined several of the subjects described in the mishnayot. We saw that the descriptions of the pilgrimage, for example, appear realistic, and the same applies to the description of the Temple itself (the introduction to Tractates Tamid–Middot). In the introduction to Tractate Shekalim we examined the memory of the Temple in general and saw that rabbinic literature preserves a national memory of the Temple, a tendentious memory describing a semi-utopian Temple, a model of beauty and splendor, a memory that causes national problems that arose in the Temple to be forgotten. Nevertheless, the generations of the Tannaim certainly also preserved realistic memories of the Temple. In general, \"national memory\" is usually tendentious, exaggerated, represses traumas, \"interprets\" and harmonizes (and at times justifies itself), yet it does not lie, certainly not intentionally.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 38",
+   "he": "במבוא למסכת זבחים עמדנו על כך שתיאורי המקדש בסדר זה (להוציא את מסכת תמיד-מידות) לא נכתבו בסוגה הספרותית של \"זיכרון המקדש\", ועמדנו גם על סתירות מהותיות בתיאור העבודה. עם זאת יש במשנה גם פרטים מהימנים רבים. כך למשל התיאור של החלוקה למשמרות כהונה זוכה לאישור ארכאולוגי, בזכות כתובות המזכירות את המשמרות, ולמקורות היסטוריים מקבילים (יוספוס). גם תיאורי שמירת הטהרה זוכים באופן כללי לאישור ארכאולוגי, אם כי הממצא מלמד גם על נוהגים של צדקנות מעבר להלכה (שימוש נרחב בכלי אבן, מקוואות ליד קברים). במסכת סוטה התחבטנו במידת הזיכרון ההיסטורי, נושא שבו עסק גם רוזן־צבי.{fn 252: רוזן־צבי, הטקס.} רוזן־צבי מכתיר את ספרו בכותרת הפרובוקטיבית \"הטקס שלא היה\", אך מודה שבעצם אין שום סיבה לפקפוק זה. לדעתנו המעמד נהג למעשה, אם כי חלק מהפרטים ההלכתיים המתוארים נוספו מאוחר יותר ואינם היסטוריה, אלא תוספת של חז\"ל. בחלק מהם אפשר להבחין בזכות העובדה שיש בהם מחלוקות, או שהם משרתים תפיסות המקובלות בבית המדרש הרבני התנאי.",
+   "en": "In the introduction to Tractate Zevaḥim we noted that the descriptions of the Temple in this Order (excluding Tractate Tamid–Middot) were not written in the literary genre of \"Temple memory,\" and we also noted substantive contradictions in the description of the Temple service. Nevertheless, there are also many reliable details in the Mishnah. Thus, for example, the description of the division into priestly watches (*mishmarot*) receives archaeological confirmation, thanks to inscriptions mentioning the watches, and from parallel historical sources (Josephus). The descriptions of the observance of purity also generally receive archaeological confirmation, although the findings also teach of practices of piety beyond the halakhah (widespread use of stone vessels, ritual baths [*mikva'ot*] near graves). In Tractate Sotah we grappled with the extent of historical memory, a subject with which Rosen-Zvi also dealt.{fn 252: Rosen-Zvi, *Ha-Tekes* [The Rite that Was Not].} Rosen-Zvi entitles his book with the provocative title *The Rite that Was Not*, yet admits that in fact there is no reason for this doubt. In our opinion, the ceremony was practiced in actual fact, although some of the halakhic details described were added later and are not history, but rather an addition of the sages. Some of them can be discerned thanks to the fact that there are disputes concerning them, or that they serve conceptions accepted in the rabbinic tannaitic beit midrash.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 39",
+   "he": "**זיכרונות הנזיר**",
+   "en": "**Memories of the Nazirite**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 40",
+   "he": "בתוך המכלול הגדול של תיאורי המקדש דומה שהלכות נזיר מאפשרות להציץ מעט מעבר לפרגוד הספק. אין ספק שהלכות אלו נהגו בשלהי ימי הבית השני, לכך יש מספיק עדויות חוץ־תלמודיות. מצד שני, ככל העולה מספרות חז\"ל לא נהגה נזירות לאחר החורבן, לכל היותר נותרו נזירים שנשארו \"לכודים\" בסבך התחייבויות נזיריות שלא יכלו לממשן או להשתחרר מהן. חז\"ל משמרים זיכרונות על נזירים אף שהסתייגו, באופן כלל, מהנזירות, בגלל מרכיבי הסיגוף שבה. הם אף הסתייגו מהנזירות בהיותה חלק מתרבות הנדרים, תרבות שהייתה לצנינים בעיניהם (אם כי לא נאסרה).",
+   "en": "Within the great corpus of descriptions of the Temple, it seems that the laws of the nazirite allow us to peek slightly beyond the curtain of doubt. There is no doubt that these laws were practiced at the end of the Second Temple period; for this there is sufficient extra-talmudic evidence. On the other hand, as far as emerges from rabbinic literature, naziriteship was not practiced after the Destruction; at most, there remained nazirites who were left \"trapped\" in a tangle of nazirite obligations that they could neither fulfill nor be released from. The sages preserve memories of nazirites even though they had reservations, in general, about naziriteship because of the elements of asceticism in it. They even had reservations about naziriteship as being part of the culture of vows, a culture that was a thorn in their side (even though it was not forbidden).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 41",
+   "he": "בספרות חז\"ל מצויה סדרה ארוכה יחסית של סיפורים ריאליים על נזירים. קשה להניח שאלו אינם זיכרונות היסטוריים (סוגה ב ברשימה שבסעיף הקודם). בספרות חז\"ל שבעה מעשים, מהם ארבעה מיוחסים לגברים:",
+   "en": "In rabbinic literature there is a relatively long series of realistic stories about nazirites. It is difficult to assume that these are not historical memories (genre b in the list in the previous section). In rabbinic literature there are seven incidents (*ma'asim*), four of which are attributed to men:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 42",
+   "he": "1. פ\"א מ\"ז – \"אמר רבי יהודה מעשה היה כיוון{fn 253: \"כיוון\" בעברית החדשה היא מילת סיבה, אבל בראשיתה משמעה, כנראה, מייד. כך מציעה הגמרא כדי שבצק לא יחמיץ: \"יעשנה בדפוס ויקבענה כיון\" (בבלי, פסחים לז ע\"א). כמעט כל המשניות מתפרשות יפה לפי פירוש זה, וכן משנתנו.} שהשלים מת\". נזיר אנונימי שנדר כמניין \"ימות החמה\".",
+   "en": "1. [Nazir] 1:7 – \"R. Judah said: There was an incident where as soon as{fn 253: *Keivan* in modern Hebrew is a causal conjunction [\"since\"], but originally its meaning was, apparently, \"immediately.\" Thus the Gemara suggests, so that dough will not leaven: \"Let him make it in a mold and set it immediately (*keivan*)\" (Bavli Pesachim 37a). Almost all the mishnayot are explained well according to this interpretation, and so too our mishnah.} he completed [his naziriteship], he died.\" An anonymous nazirite who vowed as the number of \"the days of the solar year.\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 43",
+   "he": "2. פ\"ב מ\"ג – \"מעשה באשה אחת שהיתה שיכורת ומזגו לה את הכוס ואמרה שהריני נזירה ממנו\".",
+   "en": "2. [Nazir] 2:3 – \"There was an incident involving a certain woman who was intoxicated, and they poured a cup for her, and she said: 'Behold, I am a nazirite from it.'\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 44",
+   "he": "3. פ\"ג מ\"ו – מעשה בהיליני המלכה שבסוף נזירותה באה לארץ.",
+   "en": "3. [Nazir] 3:6 – An incident involving Queen Helena, who at the end of her naziriteship came to Eretz [Yisrael].",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 45",
+   "he": "4. תוספתא, נזיר פ\"ד ה\"ז – מעשה הנזיר מהדרום שבא לשמעון הצדיק: \"אמר שמעון הצדיק: מימיי לא אכלתי אשם נזיר חוץ מאחד בלבד. מעשה באחד שבא אלי מן הדרום, וראיתיו יפה עינים, וטוב רואי, וקווצותיו תלתלים. נמתי לו בני מה ראית לשחת שער זה נאה? נם לי רועה הייתי בעירי, ובאתי למלאות מן הנהר מים. ונסתכלתי בבבואה שלי, ופחז יצרי עלי, וביקש להעבירני מן העולם. נמתי לו רשע לא היה לך להתגרות אלא בדבר שאינו שלך, בדבר שעתיד לעשות עפר רמה ותולעה, הרי עלי לגלחך לשמים. המכתי את ראשו ונשקתיו, ואמרתי בני כמותך ירבו עושי רצון מקום בישראל. עליך נתקיים זה שנאמר 'איש או אשה כי יפליא לנדור נדר נזיר להזיר לה' ' \".",
+   "en": "4. Tosefta Nazir 4:7 – The incident of the nazirite from the South who came to Simeon the Just: \"Simeon the Just said: In all my days I never ate the guilt-offering of a nazirite except for one alone. There was an incident involving a certain man who came to me from the South, and I saw that he had beautiful eyes, was of handsome appearance, and his locks were curled. I said to him: 'My son, what reason did you see to destroy this lovely hair?' He said to me: 'I was a shepherd in my town, and I came to draw water from the river. I looked at my reflection, and my [evil] inclination surged over me and sought to drive me from the world. I said to it: Wicked one! Did you have nothing in which to take pride except in something that is not yours, in something that is destined to become dust, maggot, and worm? Behold, it is incumbent upon me to shave you for the sake of Heaven.' I bowed his head and kissed him, and said: 'My son, may those who do the will of the Omnipresent in Israel multiply like you. Through you is fulfilled that which is said: \"When a man or a woman utters a nazirite's vow, to set himself apart for the Lord\" [Num 6:2].'\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 46",
+   "he": "5. תוספתא, נדה פ\"ה הט\"ו, עמ' 646 – \"מעשה ברבי חנניה בן חנניה שהדירו אביו בנזיר, והביאו אביו לפני רבן גמליאל, והיה רבן גמליאל בודקו שמא בא לכלל סימנין. [רבי יוסי ברבי יהודה אמר שמא בא לעונת נדרים{fn 254: המשפט בסוגריים הוא תוספת הסבר של התנא המאוחר למעשה הקדום, ואיננו חלק מהסיפור עצמו. ייתכן שההסבר מתחיל כבר במילים \"שמא בא לכלל סימנים\". ואכן במסורת התנאית שתי דעות, האחת שהגדרת בוגר לעניין נדרים תלויה בגיל, והאחרת שהוא תלוי בסימנים (ראו פירושנו לנדה פ\"ה מ\"ו, חגיגה פ\"א מ\"א, תרומות פ\"א מ\"א ועוד). הדעות שוות מבחינה מעשית, אבל שונות בתפיסה המשפטית שלהן. בדיוננו בחגיגה ובתרומות הראינו (בעקבות גילת) שההלכה הקדומה לא נזקקה לשתי ההגדרות הללו, והסתפקה בכך שהקטן מבין את הנדר ומבין את משמעות ההתחייבות. עורך התוספתא הבליע את המחלוקת בתוך הסיפור, אבל בסיפור עצמו ננקטה אחת הדעות, או שמא המספר הסתפק ב\"היה רבן גמליאל בודקו\", ודרך הבדיקה לא נמסרה משום שרבן גמליאל בדק את הבנת הילד, כדעה הרווחת בהלכה התנאית הקדומה.}] אמר לו למה אתה מצטער? אם ברשות אבא אני, הרי רשות אבא עלי והרני נזיר. ואם ברשות עצמי אני, הריני נזיר מעכשיו. עמד ונשקו על ראשו, אמר מובטח אני בזה שאין נפטר מן העולם עד שמורה הוראות. ולא נפטר מן העולם עד שהורה הוראות בישראל. אמר רבי אלעזר ברבי צדוק אני ראיתי שהיה מורה הוראות בישראל\".",
+   "en": "5. Tosefta Niddah 5:15, p. 646 – \"There was an incident involving R. Ḥananiah ben Ḥananiah, whose father imposed a nazirite vow upon him, and his father brought him before Rabban Gamaliel, and Rabban Gamaliel was examining him [to see] whether he had produced signs [of puberty]. [R. Yose bar R. Judah said: Whether he had reached the age of vows.{fn 254: The sentence in brackets is an explanatory addition by the later Tanna to the early incident, and is not part of the story itself. It is possible that the explanation begins already with the words \"whether he had produced signs [of puberty].\" And indeed, in the tannaitic tradition there are two opinions: one that the definition of an adult with regard to vows depends on age, and the other that it depends on bodily signs (see our commentary on Niddah 5:6, Chagigah 1:1, Terumot 1:1, and elsewhere). The opinions are equivalent in practical terms, but differ in their legal conception. In our discussion in Chagigah and in Terumot we showed (following Gilat) that the early halakhah did not require these two definitions, and sufficed with the minor understanding the vow and understanding the meaning of the obligation. The editor of the Tosefta wove the dispute into the story, while in the story itself one of the opinions was adopted, or perhaps the narrator sufficed with \"Rabban Gamaliel was examining him,\" and the manner of examination was not transmitted because Rabban Gamaliel examined the child's understanding, in accordance with the prevailing view in early tannaitic halakhah.}] He [the boy] said to him: 'Why are you troubled? If I am under father's authority, then father's authority is upon me and behold, I am a nazirite; and if I am under my own authority, behold, I am a nazirite from now.' He stood up and kissed him on his head, [and] said: 'I am certain of this one that he will not depart from the world before he renders halakhic decisions.' And he did not depart from the world before he rendered halakhic decisions in Israel. R. Eleazar bar R. Ẓadok said: 'I saw that he was rendering halakhic decisions in Israel.'\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 47",
+   "he": "6. פ\"ו מי\"א – \"מעשה במרים התדמורית שניזרק עליה אחד מן הדמים ובאו ואמרו לה על ביתה שהיא מסכנת והלכה ומצאתה שמיתה\".",
+   "en": "6. [Nazir] 6:11 – \"There was an incident involving Miriam of Tadmor [Palmyra], on whose behalf one of the bloods had been dashed, and they came and told her concerning her daughter that she was in mortal danger, and she went and found that she had died.\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 48",
+   "he": "7. בראשית רבה, צא, ד ה, (עמ' 1115){fn 255: וכן ירושלמי, פ\"ה ה\"ד, נד ע\"ב; קהלת רבה, ז יא.} – \"שלש מאות נזירים עלו בימי שמעון בן שטח, ק\"נ (150) מצא להם פתח, וק\"נ לא מצא להן פתח, סלק לגבי ינאי מלכא אמר לו: שלש מאות נזירים עלו ובען תשע מאה קורבנין (עלו והם זקוקים לתשע מאות קורבנות), הב להון את פלגא ואנה פלגא (תן להם אתה מחצה ואני מחצה), יהב להון יניי פלגא (נתן להם ינאי מחצית), אזל לישנה בישא אמרו: לא יהב שמעון כלום (יצאה לשון הרע ואמרו ששמעון לא נתן כלום), שמע וערק (שמע [שמעון] וברח)..\". סיפור זה כמובן לבוש מעטה אגדה אך גרעינו היסטורי (להלן), והוא מעלה בעיה מציאותית.",
+   "en": "7. Bereishit Rabbah 91:3 (p. 1115)⚠1{fn 255: And similarly Yerushalmi [Nazir] 5:4, 54b; Kohelet Rabbah 7:11.} – \"Three hundred nazirites went up [to Jerusalem] in the days of Simeon ben Shetaḥ; for 150 he found an opening [to release their vows], and for 150 he did not find an opening. He went up to King Yannai [and] said to him: 'Three hundred nazirites have come up and require nine hundred sacrifices (they have come up and are in need of nine hundred sacrifices); give them half yourself and I [will give] half (you give them half and I half).' Yannai gave them half (Yannai gave them half). Evil talk went forth [and] they said: 'Simeon gave nothing' (evil talk went out and they said that Simeon gave nothing). He heard and fled ([Simeon] heard and fled)...\" This story is of course clothed in a mantle of aggadah, yet its kernel is historical (below), and it raises a realistic problem.",
+   "notes": {
+    "1": {
+     "he": "בראשית רבה, צא, ד ה, (עמ' 1115)",
+     "note": "In standard printings this passage is in Bereishit Rabbah 91:3; in the Theodor–Albeck edition (p. 1115) it is on Gen 42:5 (ד\"ה [ה] ויבאו בני ישראל)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 49",
+   "he": "בנוסף לכך מצויים שלושה סיפורים ריאליים על נזירים ממקורות לא רבניים: יוספוס מספר על ברניקי, אחותו של אגריפס (מלח', ב 314-313). במעשי פאולוס יש סדרה של התייחסויות לנזירות. הוא נוסע עם עקילס הנזיר, עקילס מגלח את ראשו בדרך, וכפי שנראה לא הייתה חובה לגלח בירושלים (להלן).{fn 256: מעשי השליחים יח 18.} המשפט מבטא גם את התפיסה שתיתכן נזירות בחוץ לארץ, אבל את הקורבן יש להביא בארץ. בבואו לירושלים גם הוא מקבל עליו לממן ארבעה נזירים.{fn 257: מעשי השליחים כא 27-23.} עוד נזכיר שמסורת נוצרית מאוחרת מספרת שיעקב אחי ישו היה נזיר.{fn 258: הגסיפוס אצל אווסביוס, היסטוריה כנסייתית, ב כג.}",
+   "en": "In addition to this, there are three realistic stories about nazirites from non-rabbinic sources: Josephus tells of Berenice, the sister of Agrippa (*Jewish War* 2.313–314). In the Acts of Paul [in the Book of Acts] there is a series of references to naziriteship. He travels with Aquila the nazirite, Aquila shaves his head on the way,⚠1 and as we shall see there was no obligation to shave in Jerusalem (below).{fn 256: Acts of the Apostles 18:18.} The sentence also expresses the conception that naziriteship is possible outside of Eretz [Yisrael], but the sacrifice must be brought in Eretz [Yisrael]. Upon his arrival in Jerusalem, he too undertakes to fund four nazirites.{fn 257: Acts of the Apostles 21:23–27.} We may further mention that a late Christian tradition relates that James, the brother of Jesus, was a nazirite.{fn 258: Hegesippus in Eusebius, *Ecclesiastical History* 2.23.}",
+   "notes": {
+    "1": {
+     "he": "עקילס הנזיר, עקילס מגלח את ראשו בדרך",
+     "note": "In Acts 18:18 the syntax is ambiguous, and the vow and head-shaving at Cenchreae are usually understood as Paul's own rather than Aquila's."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 50",
+   "he": "מבין החיבורים הלא־יהודיים ראוי להזכיר את פלוטרך,{fn 259: פלוטרך, שאלות 4.6.2; שטרן, סופרים, א, עמ' 553, 558.} המזכיר נוהג יהודי של הימנעות יחידים משתיית יין לתקופה מסוימת, ומקובל במחקר להניח שהכוונה לנזירים. תיאורו של פלוטרך מאוד לא מדויק והמידע שבידיו היה עמום, אבל הוא מכיר את התופעה, או שמע עליה, אם כן הרי שהייתה זו תופעה בולטת בחברה היהודית.{fn 260: ראו עוד צ'יפי, נזירות, עמ' 191: השערות הארוכות של הנזירים מבליטות אותם, אבל בחודש ימים אין לכך ביטוי חיצוני. על ברניקי מסופר שכנזירה הלכה יחפה (אולי רק בעת העלייה לרגל, ככל עולה רגל רגיל). אולי נזירים גם לא חפפו ולא הסתרקו כחלק מן הביטוי המוקצן וההתבלטות.}",
+   "en": "Among non-Jewish works it is worth mentioning Plutarch,{fn 259: Plutarch, *Quaestiones Convivales* [Table-Talk] 4.6.2; Stern, *Greek and Latin Authors on Jews and Judaism*, 1, pp. 553, 558.} who mentions a Jewish practice of individuals abstaining from drinking wine for a certain period, and it is accepted in scholarship to assume that the reference is to nazirites.⚠1 Plutarch's description is very inaccurate and the information at his disposal was vague, but he is familiar with the phenomenon, or heard about it; if so, this was a prominent phenomenon in Jewish society.{fn 260: See further Chepey, *Nazirites*, p. 191: The long hair of the nazirites makes them stand out, but in a month's time this has no external expression. Of Berenice it is told that as a nazirite she walked barefoot (perhaps only at the time of the pilgrimage, like every ordinary pilgrim). Perhaps nazirites also did not wash or comb their hair as part of the extreme expression and standing out.}",
+   "notes": {
+    "1": {
+     "he": "פלוטרך ... המזכיר נוהג יהודי של הימנעות יחידים משתיית יין לתקופה מסוימת",
+     "note": "Plutarch (*Quaestiones Convivales* 4.6.2) actually associates the Jews with Dionysus and wine-drinking; the remark on temporary abstinence from wine (on fast days) is in Stern's commentary (vol. 1, p. 558), or else the authors may have in mind another Greco-Roman passage."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 51",
+   "he": "הסיפורים ממסורות חז\"ל משמרים מסורות ריאליות, אם כי בעיבוד אגדי. כך, למשל, הסיפור על רבי חנניה בן חנניה (מס' 5). אין סיבה לפקפק בסיפור, אם כי לתוכו שולבה מחלוקת תנאית ממתי עונת נדרים, מגיל מסוים או מהשלמת סימני בגרות.",
+   "en": "The stories from the traditions of the sages preserve realistic traditions, albeit in an aggadic reworking. Thus, for example, the story about R. Ḥananiah ben Ḥananiah (no. 5). There is no reason to doubt the story, even though a tannaitic dispute was integrated into it as to when the age of vows begins—from a certain age or from the completion of signs of puberty.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 52",
+   "he": "דוגמה מעניינת היא הסיפור האגדי על שלוש מאות נזירים שלא היה להם כסף להביא את קורבנותיהם. מסורת האגדה מספרת כמצוטט לעיל ששמעון בן שטח הסתכסך עם ינאי על רקע תמיכה בנזירים. הסיפור בצורתו, כמות שהוא לפנינו, הוא אמוראי, ואגדי בטיבו. אך הבעיה של הקשיים לממן את קורבנות הנזיר היא בעיה ריאלית־היסטורית. בפירושנו לנזיר (פ\"ב מ\"ו ומ\"ז) נעמוד על כך, ואפילו הפתרון של גילוח חצי נזיר נזכר במפורש במשנה כדרך לצמצם את הבעיה (נזיר פ\"ב מ\"ו). כך גם עולה מסיפורו של פאולוס העולה לירושלים ומקבל עצה כיצד להוכיח את נאמנותו לתורת ישראל{fn 261: פאולוס מנצל את תופעת הנזירות על מנת ליצור סביבו אווירת אמון. לפי תומנו למדנו שנזירים ניכרים בעיר ובולטים בה.}: \"הנה ארבעה אנשים אתנו אשר נזירות עליהם, ואתה קח אותם והוצא עליהם את הוצאת התגלחת (δαπάνησον ἐπ’ αὐτοῖς) וידעו כלם..\"{fn 262: מעשה השליחים כא 24.}. יוספוס מספר שאגריפס המלך סייע בידי נזירים להביא את קורבנות הנזירות שלהם,{fn 263: קד', יט 294. ראו אפרון, התקופה החשמונאית, עמ' 133; עמ' 176-175 הע' 31-17.} אם כן זהו סיפור בלבוש אגדי המשקף את ההיסטוריה החברתית של ירושלים במיטבה.",
+   "en": "An interesting example is the aggadic story of the three hundred Nazirites who did not have the money to bring their sacrifices. The aggadic tradition relates, as quoted above, that Simeon ben Shetaḥ came into conflict with Jannaeus against the background of supporting the Nazirites. The story in its form as it stands before us is Amoraic, and aggadic in character. Yet the problem of the difficulties in financing the Nazirite sacrifices is a realistic-historical problem. In our commentary to Nazir (2:6 and 7)⚠1 we shall dwell upon this, and even the solution of shaving half a Nazirite offering is explicitly mentioned in the Mishnah as a way of reducing the problem (Nazir 2:6).⚠2 The same also emerges from the story of Paul, who goes up to Jerusalem and receives advice on how to prove his loyalty to the Torah of Israel{fn 261: Paul exploits the phenomenon of Naziriteship in order to create an atmosphere of trust around himself. Incidentally, we learn that Nazirites were recognizable in the city and prominent in it.}: \"We have four men who have a vow of Naziriteship upon them; take them and pay for them the expenses of shaving (δαπάνησον ἐπ’ αὐτοῖς), and all will know...\"{fn 262: Acts 21:24.}. Josephus relates that King Agrippa assisted Nazirites in bringing their Nazirite sacrifices.{fn 263: *Antiquities* 19.294. See Efron, *Ha-Tekufah ha-Ḥashmona'it* [The Hasmonean Period], p. 133; pp. 175–176 nn. 17–31.} Thus, this is a story in aggadic garb that reflects the social history of Jerusalem at its best.",
+   "notes": {
+    "1": {
+     "he": "פ\"ב מ\"ו ומ\"ז",
+     "note": "In standard editions of the Mishnah, financing the sacrifices of another Nazirite is in Nazir 2:5–6 (in Kaufmann/Albeck numbering, 2:5–6; in some printings 2:5–6)."
+    },
+    "2": {
+     "he": "נזיר פ\"ב מ\"ו",
+     "note": "In standard editions of the Mishnah, the case of undertaking half the offerings of a Nazirite is in Nazir 2:5."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 53",
+   "he": "במשנה נזיר (פ\"ד מ\"ו) מתוארת מעורבות הקרובים במימון הנדר ובהתרתו. כפי שראינו בפירושנו קרוב להניח שזו הלכה קדומה, מהתקופה שבה למשפחה המורחבת היה מקום וזכות אמירה בנושא, וגם זו הלכה שלא יכולה הייתה לצמוח במציאות החברתית שלאחר החורבן.",
+   "en": "In Mishnah Nazir (4:6), the involvement of relatives in financing the vow and in its annulment is described. As we saw in our commentary, it is likely that this is an early halakhah, from the period when the extended family had a place and a say in the matter, and this too is a halakhah that could not have grown out of the social reality after the destruction.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 54",
+   "he": "בסיפורי הנזירים משתקפת הערצה לנזירים הקדומים, וההסתייגויות של התנאים מעצם הנזירות כמעט אינן עולות. רק בסיפור שמעון הצדיק יש רמז להסתייגות כללית, אך היא (ההסתייגות) מתוארת כמעשה צדיקות מיוחד ולא כביקורת על הנזירים. הווה אומר, הסיפורים משמרים את היחס הקדום לנזירים ולא את עמדותיהם של חכמים עצמם. לו היו אלו סיפורים מאוחרים היינו מוצאים לפחות סיפור אחד שיצדיק את רתיעתם של חכמים מנזירי שווא.",
+   "en": "In the stories of the Nazirites, admiration for the early Nazirites is reflected, and the reservations of the Tannaim regarding Naziriteship itself almost never surface. Only in the story of Simeon the Just is there a hint of a general reservation, yet it (the reservation) is described as a special act of piety and not as a criticism of the Nazirites. That is to say, the stories preserve the early attitude toward Nazirites and not the positions of the Sages themselves. Had these been late stories, we would have found at least one story justifying the Sages' recoil from vain Nazirites.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 55",
+   "he": "קשה לדבר על תוצאות סטטיסטיות הנובעות משבעה סיפורים, ברם ריבוי סיפורי הנזירוֹת בולט. מקומן של נשים בסיפורי חז\"ל בכלל מוצנע הרבה יותר. אומנם יש סיפורי צדקה וחסד גם עליהן, ועוד הרבה פחות סיפורי לימוד תורה,{fn 264: התמונה הכללית טרם זכתה לניתוח הוגן על רקע מלא של כלל הספרות הקדומה. ראו לעת עתה ולר, נשים.} אך ודאי שחלקן של הנשים במעשים הלכתיים איננו מתקרב אפילו לשליש. לעומת זאת סיפורי הנזירוֹת הם כמעט חצי מהסיפורים, והנשים הן נשים נכבדות המופיעות בשמן. יש להניח כי אילו היו סיפורי הנזירוֹת יצירה ספרותית בלבד הם היו משקפים את החברה היהודית ה\"רגילה\", שסיפורי גברים הם המרכיבים את תרבותה. ריבוי סיפורי הנשים מעיד על מסורת היסטורית אמינה מחד גיסא, ומאידך גיסא הם מהווים עדות לתופעה מיוחדת זו של ריבוי נשים שבחרו בדרך הנזירות כביטוי ליראת השמיים שלהן, כאשר הדרכים המסורתיות של לימוד תורה ופעילות ציבורית לא היו פתוחות לפניהן.{fn 265: אבל ראו צ'יפי, נזירות, עמ' 185.}",
+   "en": "It is difficult to speak of statistical results deriving from seven stories, yet the abundance of stories about female Nazirites is striking. The place of women in rabbinic stories in general is much more modest. True, there are stories of charity and kindness about them as well, and far fewer stories of Torah study,{fn 264: The general picture has not yet received a fair analysis against the full background of all ancient literature. See for the time being Valler, *Nashim* [Women].} but certainly the share of women in halakhic precedents does not even approach a third. By contrast, stories about female Nazirites make up almost half of the stories, and the women are prominent women who appear by name. It may be assumed that had the stories of female Nazirites been merely a literary creation, they would have reflected \"ordinary\" Jewish society, whose culture is made up of stories about men. The abundance of stories about women attests to a reliable historical tradition on the one hand, and on the other hand they constitute testimony to this special phenomenon of many women who chose the path of Naziriteship as an expression of their fear of Heaven, when the traditional paths of Torah study and public activity were not open to them.{fn 265: But see Chepey, *Nazirites*, p. 185.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 56",
+   "he": "עוד מהראוי להעיר שאין לפנינו סיפורים על נזירים מבני שכבת החכמים, בניגוד לכל תחום סיפורי אחר שסיפורי חכמים על עצמם מהווים רוב מוחלט וטבעי בו. הנזירות משקפת את יראת השמיים של מי שדרכים אחרות חסומות לפניו, ושוב לפנינו פן קדום וריאלי. במסכת גם מצינו שימוש בלשון ארכאית,{fn 266: ראו, למשל, דיוננו במונח \"לסלסל\" במסכת נזיר פ\"א מ\"א.} ואף זו מצטרפת לזיכרונות ההיסטוריים שבמסכת.",
+   "en": "It is further worth noting that we have before us no stories about Nazirites from the class of the Sages, in contrast to every other narrative sphere, in which stories of Sages about themselves constitute an absolute and natural majority. Naziriteship reflects the fear of Heaven of those before whom other paths are blocked, and once again we have before us an early and realistic aspect. In the tractate we also find the use of archaic language,{fn 266: See, for example, our discussion of the term *lesalsel* in Tractate Nazir 1:1.} and this too joins the historical memories in the tractate.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 57",
+   "he": "איננו באים לטעון שכל הדיונים ההלכתיים במסכת נזיר משקפים דיונים הלכתיים קדומים, ואפילו לא שכולם ראשיתם בריאליה הלכתית היסטורית. כך, למשל, המחלוקת (נזיר פ\"ו מ\"ח) על האפשרות לגלח את השער במדינה מעידה על היעדר מסורת ריאלית. מוסדות המקדש (וחז\"ל) אִפשרו לגלח במדינה בתנאים מסוימים, אבל גם מהמשנה משמע שבדרך כלל רצה הנזיר לגלח במקדש{fn 267: משנה, מידות פ\"ב מ\"ה, וראו דיוננו במשנת נזיר פ\"ו מ\"ח.} ולהביא את קורבנותיו בעצמו (ולזכות ברגע ה\"תהילה\" שבהתייצבות בשער המזרח לפני כל הציבור). עם זאת, המחלוקת למי מותר לגלח במדינה היא מן הסתם מאוחרת. כינויי הנזיר הנמנים במשנה (פ\"א מ\"א) הם מן הסתם כינויים שצמחו בבית המדרש המאוחר, המנותק מהמציאות. כמוהם הכינויים שבמסכת נדרים (פ\"א מ\"א). אבל המינוח \"קרבן\" הנזכר במשנה (פ\"ב מ\"ג) הוא קדום, כפי שהראינו במבוא למסכת נדרים.",
+   "en": "We do not mean to claim that all the halakhic discussions in Tractate Nazir reflect early halakhic discussions, or even that all of them originated in a historical halakhic reality. Thus, for example, the dispute (Nazir 6:8) over the possibility of shaving the hair in the province [*ba-medinah*, outside the Temple] attests to the absence of a realistic tradition. The institutions of the Temple (and the Sages) permitted shaving in the province under certain conditions, but even from the Mishnah it is implied that ordinarily the Nazirite wished to shave in the Temple{fn 267: Mishnah Middot 2:5, and see our discussion on Mishnah Nazir 6:8.} and to bring his sacrifices himself (and to merit the moment of \"glory\" in standing at the Eastern Gate before the entire public). Nevertheless, the dispute over who is permitted to shave in the province is presumably late. The substitute expressions [*kinnuyim*] for Nazirite vows enumerated in the Mishnah (1:1) are presumably expressions that grew up in the late beit midrash, detached from reality. Like them are the substitute expressions in Tractate Nedarim (1:1). But the term *korban* mentioned in the Mishnah (2:3)⚠1 is early, as we showed in the introduction to Tractate Nedarim.",
+   "notes": {
+    "1": {
+     "he": "פ\"ב מ\"ג",
+     "note": "The term korban as a vow formula appears in Nedarim 1:2–4 (and Nazir 2:1–2 discusses korban in relation to Naziriteship), not Nazir 2:3."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 58",
+   "he": "כנגד זה, בדיוננו במסכת נזיר פ\"ו מ\"ט טענו ששינוי המגמה ביחס להנפת נזירה ולהעמדתה בפתח שער המזרח הוא עדות לאמינות מסורת חז\"ל; עדות לכך שהיא משקפת זיכרון של לחצים חברתיים ממשיים ולא דיון תאורטי של בית המדרש.",
+   "en": "Over against this, in our discussion on Tractate Nazir 6:9 we argued that the change of trend regarding the waving [of the offering] of a female Nazirite and having her stand at the entrance of the Eastern Gate is testimony to the reliability of the rabbinic tradition; testimony that it reflects a memory of real social pressures and not a theoretical discussion of the beit midrash.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 59",
+   "he": "מסובכת יותר היא העדות הבאה, שנראה לנו לדחותה. אגב הדיון אנו שומעים בתלמוד הבבלי דיון בדינו של מי שבא לבקש היתר בידיים לא נקיות, לאחר שלא קיים את נדרו. בלשונו הנקייה של הבבלי: \"מי שנזר ועבר על נזירותו אין נזקקין לו, עד שינהוג בו איסור כימים שנהג בהן היתר, דברי רבי יהודה; אמר רבי יוסי: במה דברים אמורים – בנזירות מועטת, אבל בנזירות מרובה דיו שלשים יום\" (נזיר לב ע\"א; נדרים כ ע\"א). המשנה אינה מעלה היבט זה. המשנה דנה במי שנדר נדר מתחכם, שעונשים אותו ותו לא, ואילו הבבלי מרחיב זאת על מי שנהג שלא כהלכה בנדר נזירות. לכאורה דיון כזה עולה רק לאור מציאות שבה יש גם עבריינים. ברם, בתוספתא הנוסח הוא: \"נדר ועבר על נדרו, אין נשאלין לו עד שינהוג אסור כימים שנהג בהן היתר, דברי רבי מאיר. אמר רבי יוסה במי דברים אמורים בזמן שנדרו לזמן מרובה, אבל בזמן שנדרו לזמן מועט דיו שלשים יום\" (נדרים פ\"א ה\"ו), וכן מצטט את המימרה בעל אליהו זוטא.{fn 268: פט\"ז, עמ' 7. בנוסח זה רבי אלעזר במקום רבי מאיר.} אם כן, אזכור הנזירות הוא רק פרי גלגול ספרותי, ובמקורו דובר על נדר בלבד.",
+   "en": "More complicated is the following testimony, which we see fit to reject. In the course of the discussion, we hear in the Babylonian Talmud a discussion of the law of one who comes to request annulment with unclean hands, after not having fulfilled his vow. In the clean phrasing of the Bavli: \"One who took a Nazirite vow and transgressed his Naziriteship, one does not attend to him until he observes the prohibition in it for as many days as he practiced permissibility in them, the words of R. Judah; R. Yose said: In what case are these words said? In a short Naziriteship, but in a long Naziriteship thirty days are enough for him\" (Nazir 32a; Nedarim 20a). The Mishnah does not raise this aspect. The Mishnah discusses one who took a clever vow, whom we punish and nothing more, whereas the Bavli expands this to one who acted improperly in a vow of Naziriteship. Ostensibly, such a discussion arises only in light of a reality in which there are also transgressors. However, in the Tosefta the text reads: \"One who took a vow and transgressed his vow, one does not entertain his request [for annulment] until he observes the prohibition for as many days as he practiced permissibility in them, the words of R. Meir. R. Yose said: In what case are these words said? When his vow is for a long time, but when his vow is for a short time thirty days are enough for him\" (Nedarim 1:6),⚠1 and so too the author of *Eliyahu Zuta* quotes the statement.{fn 268: Ch. 16, p. 7. In this version, R. Eleazar appears instead of R. Meir.} Thus, the mention of Naziriteship is only the fruit of a literary development, and originally it spoke of a vow alone.",
+   "notes": {
+    "1": {
+     "he": "בזמן שנדרו לזמן מרובה, אבל בזמן שנדרו לזמן מועט",
+     "note": "In standard editions of Tosefta Nedarim 1:6 (ed. Lieberman), \"short time\" (לזמן מועט) and \"long time\" (לזמן מרובה) are in the reverse order (as in the Bavli); the authors quote it in this inverted order."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 60",
+   "he": "**אמינות המשנה (וספרות חז\"ל) כמקור היסטורי לתקופתם**",
+   "en": "**The Reliability of the Mishnah (and Rabbinic Literature) as a Historical Source for Their Own Period**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 61",
+   "he": "גם בנושא זה קיימת מחלוקת מחקרית עזה שתוארה לעיל. בתחום זה יורשה לי וידוי אישי. אבי מורי ז\"ל היה ממשיכו המובהק של אלון, ומזוהה עם האסכולה הירושלמית. זה לא מנע ממנו להגדיר את המסורת הבאה כאגדית, וא־היסטורית:",
+   "en": "On this subject too there is a fierce scholarly controversy, which was described above. In this sphere, may I be permitted a personal confession. My father and teacher of blessed memory was the preeminent continuator of Alon, and is identified with the Jerusalem school. This did not prevent him from defining the following tradition as aggadic and ahistorical:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 62",
+   "he": "שלש שנים נחלקו בית שמאי ובית הלל, הללו אומרים הלכה כמותנו והללו אומרים הלכה כמותנו. יצאה בת קול ואמרה: אלו ואלו דברי אלקים חיים הן, והלכה כבית הלל. וכי מאחר שאלו ואלו דברי אלקים חיים, מפני מה זכו בית הלל לקבוע הלכה כמותן? מפני שנוחין ועלובין היו, ושונין דבריהן ודברי בית שמאי. ולא עוד אלא שמקדימין דברי בית שמאי לדבריהן (בבלי, עירובין יג ע\"ב). אבא מרי שלל את כל פרטי הסיפור. המחלוקת נמשכה זמן רב הרבה יותר, לא הייתה כלל הכרזה אלוקית כפי מי ההלכה, והסיבה לפסיקת ההלכה איננה הסיבה האמיתית. עם זאת, האגדה משקפת עמדה תאולוגית של תרבות המחלוקת (אלו ואלו דברי אלוקים חיים), תרבות ששררה בספרות חז\"ל. הנימוק \"ושונים דבריהן ודברי בית שמאי..\" משקף את עריכת המשנה והברייתות, אבל הכרעה שיטתית כבית הלל לא הייתה.{fn 269: ספראי, הכרעה כבית הלל.} הוא (אבא מרי) לא היסס לקבוע שסיפור המעשה בהלל שלא היה לו לשלם דמי כניסה לבית המדרש, ושכב על פי הארובה, לא היה ולא נברא, או שסיפור עקיבא ורחל הוא אגדה יפה ובלתי היסטורית. הוא עשה כן מפני שעמדו לרשותו מקבילות שגרמו לפקפק בסיפור כמות שהוא לפנינו. הוא אף שם לב שהבבלי נוטה יותר לספר סיפורים אגדיים ברמה ספרותית מפותחת. הפיתוח הספרותי מקצין את המסר הספרותי והתאולוגי, ומטשטש את הרקע ההיסטורי. הוא הפעיל את שיקול דעתו מתי עדות היא היסטורית ומתי היא דמיונית, אך לדעתו סתם עדות שהיא הגיונית ומשתלבת בספרות התקופה, גם אם אין לה מקבילות, היא אמינה.",
+   "en": "\"For three years Beit Shammai and Beit Hillel were in dispute, these saying the halakhah is according to us and these saying the halakhah is according to us. A heavenly voice [*bat kol*] went forth and said: Both these and those are the words of the living God, and the halakhah is according to Beit Hillel. And since both these and those are the words of the living God, why did Beit Hillel merit to have the halakhah established according to them? Because they were agreeable and forbearing, and they taught their own words and the words of Beit Shammai. And not only that, but they placed the words of Beit Shammai before their own words\" (Bavli Eruvin 13b). My father and teacher rejected all the details of the story. The dispute lasted much longer, there was no divine pronouncement at all as to whom the halakhah follows, and the reason for deciding the halakhah is not the true reason. Nevertheless, the aggadah reflects a theological stance of the culture of dispute (both these and those are the words of the living God), a culture that prevailed in rabbinic literature. The reasoning \"and they taught their own words and the words of Beit Shammai...\" reflects the redaction of the Mishnah and the baraitot, but there was no systematic decision in favor of Beit Hillel.{fn 269: Safrai, \"Hakhra'ah ke-Veit Hillel\" [The Decision in Favor of Beit Hillel].} He (my father and teacher) did not hesitate to determine that the story of the incident of Hillel, who did not have the means to pay the entrance fee to the beit midrash and lay upon the skylight, never happened and never existed, or that the story of Akiva and Rachel is a beautiful and non-historical aggadah. He did so because he had at his disposal parallels that caused one to doubt the story as it stands before us. He even noticed that the Bavli tends more to tell aggadic stories on a developed literary level. The literary development radicalizes the literary and theological message, and blurs the historical background. He exercised his judgment as to when a testimony is historical and when it is imaginary, yet in his view an ordinary testimony that is logical and fits into the literature of the period, even if it has no parallels, is reliable.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Historical Reliability of Rabbinic Literature 63",
+   "he": "כשהתחלנו לעבוד יחדיו הגעתי עם גישה ביקורתית יותר מאשר זו של אבא, הקצנתי יותר את המונח \"הגיוני\" והייתי נכון לפסול בקלות מסורות (לפסול אותן כעדות היסטורית). כך למשל כתבתי שחז\"ל לא ניהלו את מערכת המשפט,{fn 270: ספראי, גבוה.} ובתי הדין העיקריים היו בתי דין של הקהילה. בתחילה כתבתי שחז\"ל הנהיגו את הקהילה,{fn 271: ספראי, הקהילה, עמ' 302-298; ספראי וספראי, תהליך השתלטותם.} ובשלב שני כתבתי שהם קבעו אומנם את מערכת הערכים והחוקים אך לא ניהלו את הקהילה בפועל. במהלך הלימוד חידדנו שנינו את כלי הביקורת, והגענו לגישה משותפת שהיא יותר ביקורתית מזו של אלון, והתוצאה מונחת לפני הקוראים. עם זאת אנו מניחים שבאופן כללי הציבור נשמע לדברי חכמים במגבלות מסוימות. חכמים לא הנהיגו את הציבור, אך הם היו שכבת עילית אינטלקטואלית ודתית, ועיצבו את מודל ההתנהגות ה\"יהודי\" האוטופי הראוי. זאת בסדרת הסתייגויות שכבר רמזתי להן (תחומים שבהם פעלו קבוצות עילית אחרות ככוהנים, פרנסים, ראשי הקהילה [\"ראשים\"], חזני בתי הכנסת, וכמובן העשירים משתפי הפעולה עם השלטונות).",
+   "en": "When we began working together, I came with a more critical approach than that of Father; I took the term \"logical\" further to an extreme and was ready to easily disqualify traditions (to disqualify them as historical testimony). Thus, for example, I wrote that the Sages did not administer the judicial system,{fn 270: Safrai, \"Gavoah.\"} and the main courts were courts of the community. At first I wrote that the Sages led the community,{fn 271: Safrai, *Ha-Kehillah* [The Community], pp. 298–302; Safrai and Safrai, \"Tahalikh Hishtaltutam.\"} and in a second stage I wrote that although they determined the system of values and laws, they did not actually administer the community. In the course of studying, both of us sharpened our critical tools, and we arrived at a shared approach that is more critical than that of Alon, and the result lies before the readers. Nevertheless, we assume that in general the public heeded the words of the Sages within certain limitations. The Sages did not lead the public, but they were an intellectual and religious elite stratum, and they shaped the proper utopian \"Jewish\" model of behavior. This is with a series of reservations at which I have already hinted (areas in which other elite groups operated, such as priests, *parnasim* [community administrators], heads of the community [\"*rashim*\"], synagogue attendants [*ḥazzanim*], and of course the wealthy who collaborated with the authorities).",
+   "notes": {}
+  }
+ ]
+}

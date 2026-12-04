@@ -37,6 +37,28 @@ SEDARIM = [
     ("Seder Kodashim", "סדר קדשים", [("Tamid", "Tamid and Middot", "תמיד ומידות")]),
     ("Seder Toharot", "סדר טהרות", [("Niddah", "Niddah", "נדה")]),
 ]
+# The general Preface (Alon Shevut 2023): unit file stem -> English title
+PREFACE = [
+    ("general-preface-01-preface", "Foreword"),
+    ("general-preface-02-when-and-for-what-purpose-was-the-mishnah-compiled",
+     "When and for What Purpose Was the Mishnah Compiled?"),
+    ("general-preface-03-the-form-of-study", "The Form of Study"),
+    ("general-preface-04-how-did-rebbi-edit-the-mishnah", "How Did Rabbi Edit the Mishnah?"),
+    ("general-preface-05-the-components-of-halakhic-formation", "The Components That Shaped the Halakhah"),
+    ("general-preface-06-the-historical-reliability-of-rabbinic-literature",
+     "The Historical Reliability of Rabbinic Literature"),
+    ("general-preface-07-the-beit-midrash-culture-between-written-and-oral-tradition",
+     "The Culture of the Beit Midrash: Between Writing and Oral Tradition"),
+    ("general-preface-08-the-mishnah-and-parallel-tannaitic-sources", "The Mishnah and Parallel Tannaitic Sources"),
+    ("general-preface-09-the-chronological-process-how-was-the-oral-torah-law-formed",
+     "The Chronological Process: How Was the Halakhah of the Oral Torah Formed?"),
+    ("general-preface-10-the-development-of-the-oral-torah-law", "The Development of the Halakhah of the Oral Torah"),
+    ("general-preface-11-the-mishnah-as-a-halakhic-legal-document", "The Mishnah as a Halakhic and Legal Document"),
+    ("general-preface-12-the-study-of-the-mishnah-in-the-jewish-tradition-and-mishnah-commentaries",
+     "The Study of the Mishnah in Jewish Tradition, and the Commentaries on the Mishnah"),
+    ("general-preface-13-the-method-of-mishnat-eretz-yisrael-commentary",
+     "The Method of the Commentary of Mishnat Eretz Yisrael"),
+]
 HEAD = """<!doctype html>
 <html lang="en">
 <head>
@@ -62,7 +84,8 @@ def page_slug(key: str) -> str:
 def sefaria_url(ref: str) -> str:
     """'Mishnat Eretz Yisrael on Mishnah Berakhot, Preface 3:5' -> Sefaria URL of that segment."""
     book, _, loc = ref.rpartition(" ")
-    return "https://www.sefaria.org/" + book.replace(" ", "_").replace(",", "%2C") + "." + loc.replace(":", ".")
+    from urllib.parse import quote
+    return "https://www.sefaria.org/" + quote(book.replace(" ", "_"), safe="_'") + "." + loc.replace(":", ".")
 
 
 def split_fn(text: str):
@@ -243,6 +266,49 @@ silently. {e(CREDIT)}</p>
     return stats, len(notes), rowno[0]
 
 
+def preface_page(i: int, plist: list) -> tuple:
+    """One section of the general Preface: docs/preface-NN.html. Returns (rows done, rows total), notes, rows."""
+    uid, title = plist[i][1], plist[i][2]
+    s, t = load(uid)
+    notes, rowno = [], [0]
+    USED.clear()
+    h, done, total = section_html(s, t, "pf", "Section", notes, rowno)
+    h = h.replace('<span>Section</span>', f'<span>{e(title)}</span>', 1)
+    note_rows = "\n".join(
+        f'<li id="n{n}"><a href="#r{n}">⚠{n}</a> <span lang="he" dir="rtl" class="he-inline">{e(strip_calls(v.get("he", "")))}</span>'
+        f' — {inline(v.get("note", ""), {}, "x", set())}</li>' for n, v in enumerate(notes, 1))
+    prev = f'<a href="{plist[i - 1][0]}.html" rel="prev">← {e(plist[i - 1][2])}</a>' if i > 0 else ""
+    nxt = f'<a href="{plist[i + 1][0]}.html" rel="next">{e(plist[i + 1][2])} →</a>' if i < len(plist) - 1 else ""
+    pn = f'<span class="pn">{prev}{nxt}</span>'
+    num = int(uid.split("-")[2])
+    page = HEAD.format(title=f"{e(title)}, General Preface, Mishnat Eretz Yisrael") + f"""<header class="chapter">
+<nav class="crumb" aria-label="Sections"><span><a href="index.html">All sections</a> · General Preface</span>{pn}</nav>
+<p class="title-he" lang="he" dir="rtl">משנת ארץ ישראל · מבוא כללי · {e(s["section_he"] or "")}</p>
+<h1>{e(title)}</h1>
+<p class="sub">Ze'ev Safrai, <i>Mishnat Eretz Yisrael</i>: the general Preface to the commentary (Alon Shevut, 2023), section {num} of 13</p>
+<p class="srclink"><a href="{sefaria_url(s["segments"][0]["ref"])}">The Hebrew on Sefaria ↗</a></p>
+<details class="about"><summary>About this text</summary>
+<p class="meta">Hebrew: <i>{e(s["versionTitle"])}</i>, from Sefaria, licence {e(s["license"])}. One row is one paragraph of the
+Sefaria text; a <b>Sefaria</b> mark opens that passage on Sefaria. Footnote numbers are the author's; the footnotes
+follow the text. <a class="warn" href="#notes">⚠</a> marks an uncertain rendering or a probable error in the Hebrew (a
+reference or a number that does not fit), explained at the end of the page; the Hebrew is never corrected silently.
+{e(CREDIT)}</p>
+</details>
+</header>
+<main>
+{h}
+</main>
+<footer id="notes">
+{"<h2>Notes</h2>" + chr(10) + '<ul class="notes">' + chr(10) + note_rows + chr(10) + "</ul>" if notes else ""}
+<nav class="crumb foot" aria-label="Sections"><span><a href="index.html">All sections</a></span>{pn}</nav>
+</footer>
+</body>
+</html>
+"""
+    (DOCS / f"{plist[i][0]}.html").write_text(page, encoding="utf-8")
+    return (done, total), len(notes), rowno[0]
+
+
 def main():
     DOCS.mkdir(exist_ok=True)
     pages = []  # (slug, name, he, seder) with any translated text
@@ -260,9 +326,17 @@ def main():
         stats[slug] = st
         nnotes += nn
         nrows += nr
-    index_page(pages, stats, nrows, nnotes)
-    work_json(pages, stats)
-    print(f"{len(pages)} tractate pages, {nrows} rows, {nnotes} notes")
+    plist = [(f"preface-{uid.split('-')[2]}", uid, title) for uid, title in PREFACE
+             if (MT / "json" / f"{uid}.json").exists()]
+    pstats = {}
+    for i in range(len(plist)):
+        st, nn, nr = preface_page(i, plist)
+        pstats[plist[i][0]] = st
+        nnotes += nn
+        nrows += nr
+    index_page(pages, stats, nrows, nnotes, plist, pstats)
+    work_json(pages, stats, plist, pstats)
+    print(f"{len(pages)} tractate pages, {len(plist)} preface pages, {nrows} rows, {nnotes} notes")
     tool = ROOT.parent / "openseforim-site" / "tools" / "postbuild.py"
     subprocess.run([sys.executable, str(tool), SLUG, str(DOCS)], check=True)
 
@@ -272,11 +346,20 @@ def full(st, kind):
     return t and d == t
 
 
-def index_page(pages, stats, nrows, nnotes):
+def index_page(pages, stats, nrows, nnotes, plist, pstats):
     sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
     import toc
     have = {p[0] for p in pages}
     groups, missing = [], []
+    if plist:
+        items = []
+        for slug, uid, title in plist:
+            d, t = pstats[slug]
+            extra = "" if d == t else f" (in part: {d} of {t} paragraphs)"
+            items.append({"href": f"{slug}.html", "n": uid.split("-")[2].lstrip("0") + ".", "title": e(title) + e(extra),
+                          "he": ""})
+        groups.append({"title": "General Preface (2023)", "desc": "מבוא כללי", "open": True,
+                       "sections": [{"label": "", "items": items}]})
     for seder, seder_he, tracts in SEDARIM:
         items = []
         for key, name, he_name in tracts:
@@ -292,9 +375,14 @@ def index_page(pages, stats, nrows, nnotes):
             items.append({"href": f"{slug}.html", "n": "", "title": e(name) + e(extra), "he": he_name})
         if items:
             groups.append({"title": seder, "desc": seder_he, "open": True, "sections": [{"label": "", "items": items}]})
-    note = ("Not yet translated: the introductions to " + ", ".join(missing) +
-            ", the rest of the Ketubot introduction, and the general Preface to the commentary (2023).")
-    contents = toc.render(groups, note=note)
+    part = [p[1] for p in pages if "introduction" in stats[p[0]] and not full(stats[p[0]], "introduction")
+            and stats[p[0]]["introduction"][0] > 0]
+    todo = (["the introductions to " + ", ".join(missing)] if missing else []) + \
+           [f"the rest of the {n} introduction" for n in part] + \
+           (["the rest of the general Preface"] if len(plist) < len(PREFACE) or
+            any(d < t for d, t in pstats.values()) else [])
+    note = ("Not yet translated: " + "; ".join(todo) + ".") if todo else None
+    contents = toc.render(groups, note=note) if note else toc.render(groups)
     vts = sorted({json.loads(f.read_text(encoding="utf-8"))["versionTitle"] for f in (MT / "json").glob("*.json")})
     page = HEAD.format(title="Mishnat Eretz Yisrael, the tractate introductions: Hebrew and English") + f"""<header class="home">
 <p class="title-he" lang="he" dir="rtl">משנת ארץ ישראל · מבואות למסכתות</p>
@@ -337,14 +425,17 @@ Shmuel Safrai, Ze'ev Safrai and Chana Safrai; the volumes of Seder Nezikin, Koda
     (DOCS / "index.html").write_text(page, encoding="utf-8")
 
 
-def work_json(pages, stats):
+def work_json(pages, stats, plist, pstats):
     nfull = sum(1 for p in pages if full(stats[p[0]], "introduction"))
     w = {"schema": 1, "slug": SLUG, "order": 38, "kind": "translation",
          "title": "*Mishnat Eretz Yisrael*, the Tractate Introductions",
          "short_title": "*Mishnat Eretz Yisrael*",
          "title_he": "משנת ארץ ישראל",
          "author": "Shmuel Safrai and Ze'ev Safrai, with Chana Safrai",
-         "status_label": f"In progress · {nfull} tractate introductions",
+         "status_label": (f"In progress · {nfull} tractate introductions" +
+                          (" and the general Preface" if len(plist) == len(PREFACE) and
+                           all(d == t for d, t in pstats.values()) else
+                           " and most of the general Preface" if plist else "")),
          "start": f"{pages[0][0]}.html", "start_label": f"the introduction to {pages[0][1]}",
          "summary": "The introductions of a modern commentary that reads the Mishnah against the history and realia of the Land of Israel, with an English translation paragraph by paragraph.",
          "base_edition": {"label": "Mishnat Eretz Yisrael (2008–2020), CC BY versions, via Sefaria",

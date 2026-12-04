@@ -1,0 +1,830 @@
+{
+ "unit": "general-preface-03-the-form-of-study",
+ "kind": "general-preface",
+ "tractate": "General Preface",
+ "section_en": "The Form of Study",
+ "section_he": "צורת הלימוד",
+ "title": "Mishnat Eretz Yisrael, Preface",
+ "heTitle": "משנת ארץ ישראל, מבוא",
+ "versionTitle": "Alon Shevut, 2023",
+ "license": "CC-BY",
+ "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH997012689650005171/NLI",
+ "gs_path": "gs://sefaria-export/json/Mishnah/Modern Commentary on Mishnah/Mishnat Eretz Yisrael/Mishnat Eretz Yisrael, Preface/Hebrew/Alon Shevut, 2023.json",
+ "translation_models": [
+  "google/gemini-4-argon"
+ ],
+ "segments_translated": 109,
+ "segments_total": 109,
+ "translation_note": "Machine translation (OpenRouter), not reviewed. Source CC-BY (Sefaria).",
+ "segments": [
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 1",
+   "he": "צורת הלימוד",
+   "en": "The Form of Study",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 2",
+   "he": "**הלימוד עצמו**",
+   "en": "**The Study Itself**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 3",
+   "he": "על צורת הלימוד לפני דור יבנה איננו יודעים הרבה. היו ששיערו שראשית הלימוד היה עיון בכתבי הקודש.{fn 58: אפשטיין, מבוא, עמ' 505-503. רבים חלוקים עליו.} מדור יבנה ואילך שימש כנקודת מוצא טקסט ה\"משנה\",{fn 59: על עריכת המשנה ראו להלן.} כלומר אוסף דברי הלכה ונימוקיהם. לאחר הצעת הדברים התפתח דיון בטעמם של הדברים, המכונה ה\"תשובה\".{fn 60: אפשטיין, מבואות, עמ' 88.} החכמים אשר השתתפו בדיון היו כנראה \"משיבים על דברי חכמים\"{fn 61: \"להשיב\" משמעו להשתתף בדיון. משנה, מכשירין פ\"ו מ\"ח; תוספתא, סנהדרין פ\"ז ה\"ה, עמ' 426; כלאים פ\"ה ה\"ח; שבת פ\"ט ה\"ח; חולין פ\"ו ה\"ג, עמ' 507; כריתות פ\"א הכ\"ב, עמ' 563; כלים בבא קמא פ\"ו ה\"ד, עמ' 575; אבות דרבי נתן, נו\"א לה, עמ' 107.}; אישים אלו הם בכירי התלמידים, או חכמים זוטרים.{fn 62: קטעי דיונים מעין אלו השתמרו במקורות מספר, ראו ההערה הקודמת וכן משנה, ידים פ\"ד מ\"ג; עדיות פ\"א מי\"ב-מי\"ד; פסחים פ\"א מ\"ז; תרומות פ\"ה ה\"ד ופירושנו שם ומקורות נוספים.} מספר המשתתפים היה שונה מחבורה לחבורה, ומן הסתם שונה מדיון לדיון, אך לא מצאנו יותר מארבעה חכמים המשתתפים בדיון.{fn 63: רוזנפלד, הלימוד. לדעתו יש לראות בכך מבנה פורמלי כבר בדור יבנה.} בעקבות הדיון באה החלטה, אם זה היה דיון מעשי, או סיכום, אם זה היה דיון תאורטי. בכך לא הסתיים הוויכוח, ובמקרים אחדים אנו יודעים שלאחר ה\"תשובה\" – המקור מציין \"עד כאן היתה תשובה\" – המשיך הוויכוח.{fn 64: משנה, מכשירין פ\"ו מ\"ח (והשוו משנה, כריתות פ\"ג מ\"ט; יבמות פ\"ח מ\"ג); תוספתא, עירובין פ\"ז הי\"ד (ירושלמי, שם פ\"ט ה\"א, כה ע\"ג); משנה, כלים פ\"ז מ\"א; ספרא, ויקרא דיבורא דנדבה, פרק ב הי\"ב, עמ' 17.} מסתבר, אפוא, שבזמן ה\"תשובה\" היו רק חכמים בעלי עמדה רשאים להשתתף בדיון, ואילו אחר כך ניתנה רשות הדיבור לכול.",
+   "en": "We do not know much about the form of study before the generation of Yavneh. Some have conjectured that the beginning of study was the examination of the Holy Scriptures.{fn 58: Epstein, *Mavo* [Introduction], pp. 503–505. Many disagree with him.} From the generation of Yavneh onward, the text of the “Mishnah” served as the point of departure,{fn 59: On the redaction of the Mishnah, see below.} that is, a collection of statements of halakhah and their justifications. After the presentation of the matters, a discussion developed regarding the rationale of the matters, which is termed the *teshuvah* [rejoinder].{fn 60: Epstein, *Mevo'ot* [Introductions], p. 88.} The sages who participated in the discussion were apparently “responding [*meshivim*] to the words of the sages”;{fn 61: *Lehashiv* [to respond] means to participate in the discussion. Mishnah Makhshirin 6:8; Tosefta Sanhedrin 7:5, p. 426; Kilayim 5:8; Shabbat 9:8; Ḥullin 6:3, p. 507; Keritot 1:22, p. 563; Kelim Bava Kamma 6:4, p. 575; Avot de-Rabbi Natan, Version A, 35, p. 107.} these figures were the senior disciples, or junior sages.{fn 62: Fragments of discussions of this sort have been preserved in a number of sources; see the previous note, as well as Mishnah Yadayim 4:3; Eduyot 1:12–14; Pesaḥim 1:7; Terumot 5:4 and our commentary ibid., and additional sources.} The number of participants differed from fellowship [*ḥavurah*] to fellowship, and presumably differed from discussion to discussion, yet we have not found more than four sages participating in a discussion.{fn 63: Rosenfeld, “Ha-Limmud” [The Study]. In his opinion, one should see in this a formal structure already in the generation of Yavneh.} Following the discussion came a decision, if it was a practical discussion, or a summary, if it was a theoretical discussion. With this the debate did not end, and in several cases we know that after the *teshuvah*—the source notes “up to here was the *teshuvah*”—the debate continued.{fn 64: Mishnah Makhshirin 6:8 (and compare Mishnah Keritot 3:9; Yevamot 8:3); Tosefta Eruvin 7:14 (Yerushalmi ibid. 9:1, 25c); Mishnah Kelim 7:1; Sifra, Vayikra, Dibbura de-Nedavah, Chapter 2:12, p. 17.} It appears, therefore, that during the time of the *teshuvah* only sages of standing were permitted to participate in the discussion, whereas afterward permission to speak was given to all.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 4",
+   "he": "במשנה נמצא תיאור אידאי במקצת של סדרי משפט: \"דיני הטומאות והטהרות מתחילין מן הגדול, דיני נפשות מתחילין מן הצד, הכל כשרין לדון דיני ממונות\" (סנהדרין פ\"ד מ\"ב), ויש לשער שסדרי לימוד וסדרי דין דומים זה לזה, שכן הלימוד מתעסק בפסיקה ופסקי דין הם בבחינת מערך לימודי. כלומר, מבחינה אידאולוגית יש לכל באי בית המדרש זכות להשתתף בדיון, משוחררים מכל לחץ ומורא. ברם, עיון מדוקדק בדברים מבהיר את הפער שבין האידאה לבין המעשה החברתי. בדיני ממונות, טומאות וטהרות ניתנת עדיפות לרב ולבכירי התלמידים בדיונים השגרתיים והנפוצים, ואילו בדיני נפשות, שבפועל היו מופקעים מסמכותו של בית הדין היהודי, נותרה האידאולוגיה של חופש דיבור. התמונה האידאית של המשנה אינה שונה באופן מהותי מזו המצטיירת מן העדויות של דיונים הלכה למעשה שהתרחשו בבית המדרש. הדיון לא היה פתוח לגמרי, וקיים מערך מדורג של בעלי זכות הדיבור והדיון, ועם זאת בתנאים של התקופה העתיקה ניתן להגדיר את בית המדרש כמוסד שבו מתנהלים דיונים פתוחים, שתוצאותיהם אינן מוכתבות מראש.",
+   "en": "In the Mishnah there is a somewhat idealistic description of judicial procedures: “Cases of ritual impurities and purities begin from the greatest [of the judges]; capital cases begin from the side [i.e., the junior judges]; all are eligible to judge monetary cases” (Sanhedrin 4:2), and one may surmise that study procedures and judicial procedures resemble one another, since study deals with halakhic ruling and legal rulings are in the nature of an educational framework. That is to say, from an ideological standpoint all who attend the beit midrash have the right to participate in the discussion, free of all pressure and fear. However, a careful examination of the matters clarifies the gap between the ideal and the social practice. In monetary cases, ritual impurities, and purities, priority is given to the master and to the senior disciples in the routine and common discussions, whereas in capital cases, which in practice had been removed from the authority of the Jewish beit din, the ideology of freedom of speech remained. The idealistic picture of the Mishnah does not differ essentially from that which emerges from the testimonies of actual discussions that took place in the beit midrash. The discussion was not entirely open, and there existed a graded hierarchy of those holding the right to speak and debate; nevertheless, under the conditions of antiquity, the beit midrash can be defined as an institution in which open discussions are conducted, whose outcomes are not dictated in advance.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 5",
+   "he": "בסיומו של הדיון ניתנה אפשרות לכל הרוצה לשאול, כלומר להעלות נושא חדש לבירור. בתוספתא (סנהדרין פ\"ז ה\"ז, עמ' 426) מופיע פירוט סכֵמתי של סדרי העדיפויות בהעלאת נושאים, בכל הנוגע למתדיינים ולנושא כאחד. לחכמים זכות קדימה על פני תלמידים ולתלמידים זכות קדימה על פני עמי הארץ; כן נקבעו סדרי עדיפויות של הנושאים השונים. התוספתא מסכמת: \"שתי הלכות ושתי שאילות ושתי תשובות ושני מעשים – הרשות ביד התורגמן מעתה\". כלומר, אם נשאלו שתי שאלות, או הובאו שני מעשים להכרעה, המתורגמן מחליט מה יידון קודם. מכאן שהנשאל היה פונה למתורגמן, וזה היה מחליט לפי הכללים השונים מתי להעלות כל נושא לדיון.",
+   "en": "At the conclusion of the discussion, an opportunity was given to anyone who wished to ask, that is, to raise a new topic for clarification. In the Tosefta (Sanhedrin 7:7, p. 426) there appears a schematic detailing of the orders of priority in raising topics, with regard to both the disputants and the topic alike. Sages have precedence over disciples, and disciples have precedence over *ammei ha-aretz* [the unlearned]; likewise, orders of priority were established for the various topics. The Tosefta summarizes: “Two halakhot, two questions, two responses [*teshuvot*], and two cases [*ma'asim*]—the authority is henceforth in the hand of the *turgeman* [interpreter/spokesman].” That is to say, if two questions were asked, or two cases were brought for a decision, the *meturgeman* decides what will be discussed first. From here [we learn] that the questioner⚠1 would turn to the *meturgeman*, and the latter would decide according to the various rules when to bring up each topic for discussion.",
+   "notes": {
+    "1": {
+     "he": "שהנשאל",
+     "note": "Literally 'the one asked', but the context (and the parallel in Tosefta Sanhedrin 7:7) requires 'the questioner' (השואל), who approaches the meturgeman to have his question presented."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 6",
+   "he": "תמונה חיה וריאלית של הלימוד בחבורה מופיעה בבבלי: \"לוי ורבי שמעון ברבי יתבי קמיה דרבי וקא פסקי סידרא. סליק ספרא. לוי אמר: לייתו משלי, רבי שמעון ברבי אמר: לייתו תילים. כפייה ללוי ואייתו תילים.. אמר לוי: רבי, נתת לנו רשות לעמוד\" (עבודה זרה יט ע\"א – ישבו לפני רבי ונגמר הסידרא וסולק הספר.{fn 65: סליק ספרא – פירושו המילולי: עלה הספר [הסתלק הספר], ונראה שהכוונה לספר התורה שממנו צוטטו הפסוקים.} לוי אמר יביאו משלי, ורבי שמעון ברבי אמר יביאו תהילים. כפה [רבי שמעון] על לוי והביאו תהילים.. אמר לוי: רבי, נתת לנו רשות לעמוד). לאחר הלימוד הרגיל שהיה סביב התורה (מדרש הלכה), התחולל ויכוח בין בכירי התלמידים מה ללמוד – תהילים או משלי. בוויכוח מנצח בנו של הרב, רבי שמעון ברבי, את רבי לוי. בהמשך הלימוד רבי מרחיב בדרשה על פסוק ודורש \"אין אדם לומד תורה אלא ממקום שלבו חפץ\", זה נותן לרבי לוי בסיס לטעון: \"נתת לנו רשות לעמוד\", כלומר לחדול מלימוד תהילים.",
+   "en": "A vivid and realistic picture of study in a fellowship [*ḥavurah*] appears in the Bavli: “Levi and R. Simeon be-Rabbi were sitting before Rabbi and were concluding the *sidra* [portion]. The scroll was removed. Levi said: Let them bring Proverbs; R. Simeon be-Rabbi said: Let them bring Psalms. He compelled Levi and they brought Psalms... Levi said: Rabbi, you have given us permission to stand up” (Avodah Zarah 19a—they were sitting before Rabbi, the *sidra* was finished, and the scroll was removed.{fn 65: *Salik sifra*—its literal meaning is: the scroll went up [the scroll was removed], and it seems that the reference is to the Torah scroll from which the verses were cited.} Levi said let them bring Proverbs, and R. Simeon be-Rabbi said let them bring Psalms. He [R. Simeon] compelled Levi and they brought Psalms... Levi said: Rabbi, you have given us permission to stand up). After the regular study that revolved around the Torah (halakhic midrash), a debate broke out among the senior disciples as to what to study—Psalms or Proverbs. In the debate, the master's son, R. Simeon be-Rabbi, prevails over R. Levi. In the continuation of the study, Rabbi expands in an exposition on a verse and expounds: “A person learns Torah only from the place that his heart desires”; this gives R. Levi a basis to argue: “You have given us permission to stand up,” that is, to cease from the study of Psalms.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 7",
+   "he": "תיאור חי נוסף למעמד דומה השתמר במסורת האמוראית המתארת את הדחת רבן גמליאל. רבן גמליאל דרש ודן עד ש\"העם\" (תלמידי החכמים) דרשו מהמתורגמן לסיים שלב זה של הדיון. לאחר מכן המתורגמן אמר \"התחילו\", ואז החל הדיון בנושא שהעלו החכמים עצמם – הדחתו של הנשיא (ירושלמי, ברכות פ\"ד ה\"א, ז ע\"ד; תענית פ\"ד ה\"א, סז ע\"ד). המינוח לסיום הלימוד היה \"עמודו\", או \"עמד\". לעיתים אחרי העמידה המשיך הלימוד בצורה בלתי פורמלית ובשיחות אישיות (כגון תוספתא, אהלות פ\"ה הי\"א-הי\"ב, עמ' 603-602).",
+   "en": "Another vivid description of a similar occasion has been preserved in the Amoraic tradition describing the deposition of Rabban Gamaliel. Rabban Gamaliel expounded and discussed until “the people” (the Torah scholars) demanded of the *meturgeman* to conclude this stage of the discussion. Afterward the *meturgeman* said “Begin,” and then the discussion began on the topic that the sages themselves had raised—the deposition of the Nasi (Yerushalmi Berakhot 4:1, 7d; Ta'anit 4:1, 67d). The terminology for concluding the study was “Stand up” [*amodu*], or “He stood up” [*amad*]. At times, after the standing up, the study continued in an informal manner and in personal conversations (such as Tosefta Ohalot 5:11–12, pp. 602–603).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 8",
+   "he": "צורת הלימוד בבית הדין או בבית המדרש הגדול היא פורמלית, וכוללת סדרי טקס ומעמד, ועדיין יש לשאול אילו מן הרכיבים היו קיימים גם בבתי המדרש הקטנים ובחבורות. מן המקורות שבהם עסקנו ניתן לומר שבבית מדרשו של רבי עקיבא אכן נהגו ב\"הצעת משנה\" ו\"תשובה\", ויש להניח שזהו הנוהג המקובל בחבורות, לפחות בחבורות החשובות. שאלת השתתפותו ומעמדו של המתורגמן בעייתית יותר. המתורגמן נזכר פעמים מספר בספרות ארץ ישראל, אך בכל המקרים מדובר בדרשה הציבורית, להוציא, כאמור, שני המקרים בבית המדרש ביבנה (לעיל), ועליהם ניתן להוסיף גם את המתורגמן הממלא את תפקידו בבית המדרש של מעלה.{fn 66: ראו תנא דבי אליהו זוטא, ב (כא), עמ' 32; היכלות רבתי, לב ג, עמ' קיח; מ ב, עמ' קלד, ועוד. במקורות אמוראיים המתורגמן מכונה \"אמורא\".} לעומת זאת בבבל מילא האמורא תפקיד בישיבה. כשהמתורגמן נקרא לעמוד, זה היה האות למעבר מדיון חופשי לחלקו הפורמלי של הלימוד ולשלב סיכום הדין.{fn 67: לאוסף מקורות ראו קוסובסקי, המתורגמן.}",
+   "en": "The form of study in the beit din or in the great beit midrash is formal, and includes rules of ceremony and status, and one must still ask which of the components existed also in the small batei midrash and in the fellowships [*ḥavurot*]. From the sources with which we have dealt, it can be said that in the beit midrash of R. Akiva they indeed practiced the “presentation of the Mishnah” and *teshuvah*, and one may assume that this was the accepted custom in the fellowships, at least in the important fellowships. The question of the participation and status of the *meturgeman* is more problematic. The *meturgeman* is mentioned several times in the literature of Eretz Yisrael, but in all the cases the reference is to the public sermon, except, as stated, for the two cases in the beit midrash in Yavneh (above), and to them one may also add the *meturgeman* who fulfills his role in the heavenly beit midrash.{fn 66: See Tanna debei Eliyahu Zuta 2 (21), p. 32; *Heikhalot Rabbati* 32:3, p. 118; 40:2, p. 134, and more. In Amoraic sources the *meturgeman* is termed *amora*.} By contrast, in Babylonia the *amora* fulfilled a role in the yeshiva. When the *meturgeman* was called to stand, this was the signal for the transition from free discussion to the formal part of the study and to the stage of summarizing the law.{fn 67: For a collection of sources, see Kosovsky, “Ha-Meturgeman” [The Meturgeman].}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 9",
+   "he": "קשה להאמין שבחבורה היה מקום למתורגמן ולכללי טקס כה נוקשים, אך בהיעדר נתונים במקורותינו לא נוכל לברר נושא זה.{fn 68: מתורגמן נזכר גם בבית מדרשו של רבי ברכיה, ראו ירושלמי, ברכות פ\"ז ה\"ה, יא ע\"ג. המתורגמן שם איננו ממלא את תפקידו הרגיל, אך הוא נזכר במסגרת תיאור הווי חייה של חבורת הלומדים.}",
+   "en": "It is difficult to believe that in a fellowship [*ḥavurah*] there was room for a *meturgeman* and for such rigid rules of ceremony, yet in the absence of data in our sources we cannot clarify this matter.{fn 68: A *meturgeman* is also mentioned in the beit midrash of R. Berekhiah; see Yerushalmi Berakhot 7:5, 11c. The *meturgeman* there does not fulfill his regular role, but he is mentioned within the framework of a description of the way of life of the fellowship of learners.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 10",
+   "he": "**שינון**",
+   "en": "**Memorization [*Shinnun*]**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 11",
+   "he": "במהלך ה\"שיעור\" ולאחריו (ירושלמי, ברכות פ\"ד ה\"א, ז ע\"ד; תענית פ\"ד ה\"א, סז ע\"ד) הוקדש זמן ניכר לשינון החומר הנלמד. השינון הוא חלק מהותי מלימוד התורה שאיננה כתובה; את החומר הנלמד והנידון יש לשמר באמצעות הזיכרון של חבורת הלומדים. לא ייפלא אפוא שהוא חלק מדרכי הלימוד היסודיות בבית המדרש. יתרה מזו, חכמים הפכו את השינון לחלק מן האידאולוגיה של הלימוד. השינון נעשה בקול רם ובנעימה, ובזאת הוא הופך לטקסי בחלקו: \"מנין כשאדם יגע בתורה צריך להשמיע לאזנו? שנאמר והאזנת למצוותיו\", וכן: \"כל הקורא בלא נעימה ושונה בלא זמרה עליו הכתוב אומר{fn 69: דברים רבתי, נצבים ו, עמ' 120; השוו בבלי, עירובין נד ע\"א; תנחומא, עקב ה; דברים רבה, ח ד. עדויות מאוחרות יותר, מימי הביניים, מוסרות על משניות שהיו בהן טעמים, ואכן בגנזי כתבי היד מצויים כמה עותקים של קטעי משניות עם טעמים (רבינוביץ, משנה), ועדיין אנו זוכרים כתבי יד מעין אלו ששימשו בבתי המדרש של בני עדות תימן בירושלים שלפני מלחמת השחרור. על הלימוד בקול ראו להלן.} 'וגם אני נתתי להם חֻקים לא טובים' וגו'\" (בבלי, מגילה לב ע\"א).{fn 70: ראו רבינוביץ, משנה, עמ' 51.} אם כן, השינון במנגינה היה רכיב מרכזי בלימוד.",
+   "en": "During the “lesson” and after it (Yerushalmi Berakhot 4:1, 7d; Ta'anit 4:1, 67d), considerable time was devoted to memorizing the studied material. Memorization [*shinnun*] is an essential part of the study of the Torah that is not written; the material studied and discussed must be preserved by means of the memory of the fellowship of learners. It is no wonder, therefore, that it is part of the fundamental methods of study in the beit midrash. Moreover, the sages turned memorization into part of the ideology of study. Memorization was done aloud and with a melody, and thereby it becomes partly ceremonial: “From where [do we know] that when a person toils in Torah he must make it heard to his ear? As it is said: ‘And give ear to His mitzvot’ [Exod 15:26],” and likewise: “Anyone who reads [Scripture] without a melody and repeats [Mishnah] without a chant, concerning him Scripture says:{fn 69: Devarim Rabbati, Nitzavim 6, p. 120; compare Bavli Eruvin 54a; Tanḥuma, Ekev 5; Devarim Rabbah 8:4. Later testimonies, from the Middle Ages, report of Mishnah texts that had cantillation marks, and indeed in the repositories of manuscripts there are found several copies of fragments of Mishnah with cantillation marks (Rabinowitz, *Mishnah*), and we still remember manuscripts of this sort that were used in the batei midrash of the members of the Yemenite communities in Jerusalem before the War of Independence. On studying aloud, see below.} ‘Moreover I gave them statutes that were not good,’ etc. [Ezek 20:25]” (Bavli Megillah 32a).{fn 70: See Rabinowitz, *Mishnah*, p. 51.} Thus, memorization with a melody was a central component in study.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 12",
+   "he": "ואכן יש משניות רבות שיש להן מקצב אחיד, וכן מקבילות פנימיות, מקבילות חסרות ותופעות נוספות המאפיינות כתיבה בחצי פרוזה חצי מלודיה.{fn 71: ראו מלמד, עיונים, עמ' 118-94.} כך למשל משנת שבת פ\"כ מ\"ג. המשנה עורכת שלוש הלכות במבנה דומה: \"אין שורין את החילתית.. אבל נותן לתוך החומץ, ואין שורין את הכרשינין.. אבל נותן לתוך הכברה.. אין כוברין את התבן.. אבל נוטל הוא בכברה\". התוספתא שם שונה את ההלכות שבמשנה, מרחיבה אותן ומוסיפה הלכה רביעית: \"אין מזלחין את הבית בכל מיני זלחין, אבל ממלא חבית מים, ושופך ושונה, ואינו חושש\" (פי\"ו ה\"ב-ה\"ג). סגנון ההלכות מאפשר שינון המשנה במנגינה, וכנראה הצורך במנגינה גם הכתיב את המקצב הפנימי במשניות רבות.",
+   "en": "Indeed, there are many mishnayot that have a uniform rhythm, as well as internal parallels, incomplete parallels, and other phenomena that characterize writing that is half prose and half melody.{fn 71: See Melamed, *Iyyunim* [Studies], pp. 94–118.} Such, for example, is the mishnah in Shabbat 20:3. The Mishnah arranges three halakhot in a similar structure: \"One may not soak asafoetida... but one may put it into vinegar; and one may not soak vetches... but one may put them into a sieve...; one may not sift straw... but one may take it in a sieve.\" The Tosefta there repeats the halakhot in the Mishnah, expands them, and adds a fourth halakhah: \"One may not sprinkle a house with any kind of sprinkling, but one may fill a jar of water, and pour it out and repeat, and he need not scruple\" (16:2–3). The style of the halakhot allows the Mishnah to be memorized to a tune, and apparently the need for a tune also dictated the internal rhythm in many mishnayot.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 13",
+   "he": "השינון הרב הוביל לתופעה של ציטוט משניות בלתי מובנות למצטט, כגון דברי רבי טרפון: \"אני שמעתי ולא היה לי לפרש, ואתה דורש ומסכים להלכה\" (תוספתא, זבחים פ\"א ה\"ח, עמ' 480). דברי רבי עקיבא אינם דרשה אלא הבחנה הלכתית שאותה שמע מרבי טרפון עצמו. רבי טרפון שכח את ההסבר אך עדיין זכר את גוף המימרה, ורבי עקיבא הסביר לו את המשפט העמום. ביטוי זה חוזר בעוד נושא (ירושלמי, יומא פ\"א ה\"א, לח ע\"ד; הוריות פ\"ג ה\"ב, מז ע\"ד). מן הסתם אותו משפט נאמר רק פעם אחת והועבר על ידי התלמוד לעניין אחר. ברם, השאלה המהותית איננה האם אמר רבי טרפון משפט כזה, אלא האם התלמוד יכול להביא משפט כזה ולראות בו הסבר.",
+   "en": "Extensive memorization led to the phenomenon of quoting mishnayot that were incomprehensible to the one quoting them, such as the words of R. Tarfon: \"I heard [this teaching] and I was unable to explain it, whereas you expound and arrive at agreement with the halakhah\" (Tosefta Zeraim⚠1 1:8, p. 480). The words of R. Akiva are not an exposition (*derashah*) but a halakhic distinction that he had heard from R. Tarfon himself. R. Tarfon forgot the explanation but still remembered the body of the statement, and R. Akiva explained the obscure sentence to him. This expression recurs in another subject (Yerushalmi Yoma 1:1, 38d; Horayot 3:2, 47d). Presumably, the same sentence was said only once and was transferred by the Talmud to another matter. However, the essential question is not whether R. Tarfon said such a sentence, but whether the Talmud could cite such a sentence and view it as an explanation.",
+   "notes": {
+    "1": {
+     "he": "תוספתא, זבחים פ\"א ה\"ח, עמ' 480",
+     "note": "The Hebrew text reads זבחים (Zevahim), which is correct (Zuckermandel ed., p. 480); translated here as Zevahim: (Tosefta Zevahim 1:8, p. 480)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 14",
+   "he": "כמו כן בתוספתא כלים (בבא מציעא פ\"ב ה\"א, עמ' 579): \"אמר תלמיד אחד מתלמידי גליל העליון לפני רבי אליעזר שמעתי שחולקין בין טבעת לטבעת. אמר לו שמא לא שמעת אלא לענין שבת, שהיוצא בחקוקה חייב ושאין חקוקה פטור\". גם כאן התלמיד זכר משפט (הבחנה משפטית) והרב מסביר לו שהציטוט חל על עניין אחר. בתוספתא שם (ה\"ב) עוד משפט דומה בנושא אחר ובאותו סגנון.",
+   "en": "Similarly, in Tosefta Kelim (Bava Metzia 2:1, p. 579): \"One disciple among the disciples of the Upper Galilee said before R. Eliezer: 'I have heard that they distinguish between one ring and another.' He said to him: 'Perhaps you heard this only with regard to Shabbat, that one who goes out with a ring that has a seal is liable, and with one that does not have a seal is exempt.'\" Here too, the disciple remembered a sentence (a legal distinction), and the master explains to him that the quotation applies to a different matter. In the Tosefta there (2:2), there is another similar sentence on a different subject and in the same style.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 15",
+   "he": "הטקסט היסודי שבו השתמשו תנאי דור יבנה היה, כאמור, בלתי פורמלי ואישי, אם כי לכל חכם היה נוסח מדויק וקבוע. נוסח זה היה גם חומר השינון, בלי התוספות שנדונו במהלך ה\"תשובה\". מימי רבי עקיבא נתגבשו \"משניות\" אישיות – משנת רבי עקיבא, משנת רבי מאיר ואחרות.{fn 72: אפשטיין, מבואות, עמ' 179-96.} מאוחר יותר קבע רבי וערך טופס של \"משנה\", אשר הפך לטקסט בסיסי נהוג, ואולי אף מחייב.{fn 73: פרטי התפתחות המשנה חורגים מתחום דיוננו זה.} מהלך זה הוא חלק מתהליך הפורמליזציה והמיסוד מטקסט חופשי לטקסט נלמד קבוע, וכך הונח נדבך נוסף במיסוד הלימוד.",
+   "en": "The basic text used by the Tannaim of the Yavneh generation was, as stated, informal and personal, even though every sage had an exact and fixed wording. This wording was also the material for memorization, without the additions discussed during the *teshuvah* [rejoinder/debate]. From the days of R. Akiva, personal \"mishnayot\" crystallized—the Mishnah of R. Akiva, the Mishnah of R. Meir, and others.{fn 72: Epstein, *Mevo'ot* [Introductions to Tannaitic Literature], pp. 96–179.} Later, Rabbi established and edited a version of the \"Mishnah,\" which became a customary, and perhaps even binding, basic text.{fn 73: The details of the development of the Mishnah go beyond the scope of our present discussion.} This move is part of the process of formalization and institutionalization from a free text to a fixed studied text, and thus an additional layer was laid in the institutionalization of study.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 16",
+   "he": "לאחר הצעת המשנה היה הלימוד בלתי רשמי, אך במרוצת מאה וחמישים השנים הבאות הפך גם החומר הנלמד לטקסט רשמי עם עריכת התלמוד. יש לשער שלעריכת התלמוד קדמו עריכות חלקיות של דיוני תלמוד, ועדות לכך מצויה בקטעים דמויי תלמוד המצויים במשנה, בתוספתא ובמקורות תנאיים אחרים, וגם בקטעי הסוגיות התלמודיות הקדומות.{fn 74: אפשטיין, מבואות, עמ' 95-88.} תהליך זה הלך והתעצם והגיע לשיאו עם גיבוש טקסט תלמודי מחייב אחד.",
+   "en": "After the presentation of the Mishnah, the study was informal, but over the course of the next hundred and fifty years, the studied material also became an official text with the redaction of the Talmud. It may be surmised that the redaction of the Talmud was preceded by partial redactions of talmudic discussions, and evidence of this is found in Talmud-like passages found in the Mishnah, the Tosefta, and other tannaitic sources, as well as in passages of early talmudic *sugyot*.{fn 74: Epstein, *Mevo'ot*, pp. 88–95.} This process grew increasingly stronger and reached its peak with the crystallization of a single binding talmudic text.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 17",
+   "he": "בבתי המדרש האמוראיים היה תפקיד נוסף של \"תנא\". תפקידו היה להציע את המשנה או את מכלול החומר התנאי לפני הלומדים. אומנם ה\"תנא\" נזכר כבר בסיפור הניסיון להדיח את רבן שמעון בן גמליאל מנשיאותו, ברם, כפי שכבר אמרנו, הסיפור איננו משקף את ההווי בבית המדרש התנאי בארץ ישראל.{fn 75: גודבלאט, הדחה.} התפקיד לפי טבעו שייך לתקופה האמוראית בלבד, ויש לראות בו רכיב נוסף בתהליך מיסוד הלימוד וגידול המנגנון של בית המדרש.",
+   "en": "In the amoraic study houses (*batei midrash*), there was an additional role of the *tanna* [reciter]. His role was to recite the Mishnah or the entirety of the tannaitic material before the students. Although the *tanna* is already mentioned in the story of the attempt to depose Rabban Simeon ben Gamaliel from his office as Nasi, nevertheless, as we have already said, the story does not reflect the reality of the tannaitic beit midrash in Eretz Yisrael.{fn 75: Goodblatt, \"Hadahah\" [Deposition].} By its nature, the role belongs to the amoraic period alone, and it should be seen as an additional component in the process of institutionalizing study and the growth of the apparatus of the beit midrash.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 18",
+   "he": "במקור אמוראי אחד אנו שומעים על שני דרשנים בשכר, הדורשים לפני בואו של הרב עד שהציבור יתכנס.{fn 76: בראשית רבה, צח (צט) יא, עמ' 1261.} מסתבר שרק גדולי החכמים זכו בצוות עזר מעין זה.",
+   "en": "In one amoraic source, we hear of two paid preachers who expound before the arrival of the master until the public gathers.{fn 76: Genesis Rabbah 98(99):11, p. 1261.} It stands to reason that only the greatest of the sages merited an auxiliary staff of this sort.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 19",
+   "he": "בספרות חז\"ל השתמרו כאמור קטעים מעטים המשמרים את ה\"תשובה\", כלומר את הוויכוח התנאי. להלן נצטט שני קטעים מעין אלו ונסתפק בכך להדגמת הלימוד ו\"התשובה\". את הקטע הראשון נצטט כאן, ואת השני להלן בהמשך.",
+   "en": "In rabbinic literature, as stated, a few passages have been preserved that preserve the *teshuvah*, that is, the tannaitic debate. Below we will quote two passages of this sort and suffice with that to illustrate the study and the *teshuvah*. We will quote the first passage here, and the second further on below.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 20",
+   "he": "שומרת יבם, בין יבם אחד בין שני יבמין, רבי ליעזר אומר יפר, רבי יהושע אומר לאחד, ולא לשנים. [רבי עקיבא אומר לא לאחד ולא לשנים].{fn 77: שומרת יבם היא אישה החייבת ייבום או חליצה. בדרך כלל כשאישה נודרת יש לבעל זכות להפר את נדרי אשתו, אך למי שמורה הזכות להפר את נדריה כשהיא שומרת יבם – בזה דנה התוספתא.} אמר רבי לעזר, ומה אם אשה שאין לבה חלק עד שלא באת לרשותי, משבאת לרשותי ניגמרה לי, אשה שיש לי בה חלק עד שלא באת לרשותי, משבאת לרשותי אינו דין שנגמרה לי?! אמר לו רבי עקיבא, לא! אם אמרת באשה שאין לי בה חלק עד שלא באת לרשותי, משבאת לרשותי נגמרה לי, שכשם שאין לי בה חלק כך אין לאחרים בה חלק, תאמר באשה שיש לי בה חלק עד שלא באת לרשותי, ומשבאת לרשותי נגמרה לי, שכשם שיש לי בה חלק כך יש לאחרים בה חלק?! אמר לו רבי יהושע, עקיבא, דבריך בין שני יבמין, מה אתה משיב על יבם אחד? אמר לו כשם שלא חלקת לנו בין יבם אחד לבין שני יבמין, בין שעשה בה מאמר ובין שלא עשה בה מאמר, כך בנדרים ובשבועות לא תחלוק. אמר לו הבל! אילו הייתה בימי רבי לעזר בן ערך והשבת תשובה זו. אמר לו רבי ליעזר, מקוה יוכיח, שמעלה את הטמאים מטומאתן ואינו מציל על הטהורים מלטמא. חזר רבי ליעזר ודנו דין אחר. ומה אם במקום שאין מפר נדרי עצמו (עד שלא ידור), משנדר (מיפר), הרי הוא מיפר נדרי עצמו עד שלא ידור, מקום שמיפר נדרי אשתו משנדרה, אינו דין שיפיר נדרי אשתועד שלא תדור?! אמרו לו, ומה למפר נדרי עצמו עד שלא ידור, שאם רצה להקים מקים, יפר נדרי אשתו עד שלא תדור, שאם רצה להקים אינו יכול?! (תוספתא, נדרים פ\"ו ה\"ה).",
+   "en": "\"A woman awaiting a levir (*shomeret yavam*), whether there is one levir or two levirs—R. Eliezer says: He may annul [her vows]. R. Joshua says: To one, but not to two. [R. Akiva says: Neither to one nor to two].{fn 77: A *shomeret yavam* is a woman who is obligated in levirate marriage (*yibbum*) or *ḥalitzah*. Ordinarily, when a woman makes a vow, the husband has the right to annul his wife's vows, but to whom is the right reserved to annul her vows when she is a *shomeret yavam*—this is what the Tosefta discusses.} R. Eliezer⚠1 said: Now if a woman in whom I⚠2 have no share before she enters my domain, once she enters my domain is completely mine, a woman in whom I have a share before she enters my domain, once she enters my domain, is it not logical that she should be completely mine?! R. Akiva said to him: No! If you said [so] of a woman in whom I have no share before she enters my domain, that once she enters my domain she is completely mine, [that is] because just as I have no share in her, so others have no share in her; will you say [the same] of a woman in whom I have a share before she enters my domain, and once she enters my domain she is completely mine, when just as I have a share in her, so others have a share in her?! R. Joshua said to him: Akiva, your words apply where there are two levirs; what do you reply concerning one levir? He said to him: Just as you did not distinguish for us between one levir and two levirs, whether he performed *ma'amar* [bespoke her] or did not perform *ma'amar* with her, so too regarding vows and oaths you should not distinguish. He said to him: Nonsense! Would that you had been in the days of R. Eleazar ben Arakh and given this reply! R. Eliezer said to him: A ritual bath (*mikveh*) will prove [the matter], for it raises the impure from their impurity, yet it does not save the pure from becoming impure. R. Eliezer went back and argued another argument: Now if in a case where one cannot annul his own vows (before he vows), once he vows (he annuls),⚠3 behold, he annuls his own vows before he vows; in a case where he annuls his wife's vows once she has vowed, is it not logical that he should annul his wife's vows before she vows?! They said to him: Now what is true of one who annuls his own vows before he vows, is that if he wished to confirm them he may confirm them; shall he annul his wife's vows before she vows, when if he wished to confirm them he cannot?!\" (Tosefta Nedarim 6:5).",
+   "notes": {
+    "1": {
+     "he": "רבי לעזר",
+     "note": "Written 'R. Lazar' (usually R. Eleazar), but referring here to R. Eliezer (written רבי ליעזר elsewhere in the passage), as is common in Palestinian orthography."
+    },
+    "2": {
+     "he": "לבה",
+     "note": "Typo in the Hebrew for לי בה ('I have in her'), as appears in the continuation of the passage."
+    },
+    "3": {
+     "he": "משנדר (מיפר)",
+     "note": "The parenthetical restorations in the Tosefta quote are corrupt; the sense of the argument in parallel sources (see Lieberman, Tosefta ki-Feshutah, Nedarim, p. 488) is: in a case where he cannot annul his own vows *after* he has vowed, he can annul them *before* he vows (by stipulating in advance)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 21",
+   "he": "חידוש אמוראי נוסף היה תרגום המשנה לארמית כרכיב בהבנת המשנה והסברתה.{fn 78: ראו פירושנו לשקלים פ\"א מ\"ח; פ\"ג מ\"ד; סוכה פ\"ג מ\"ג; פ\"ד מ\"ה; יומא פ\"א מ\"ח; כלאים פ\"א מ\"א-מ\"ג; שבת פ\"ב מ\"א, וראו נספח ג למסכת שקלים.} העדויות על כך הן מארץ ישראל ומבבל כאחת, כבר מראשית תקופת האמוראים. בתחום זה עלינו להרחיב מעט.",
+   "en": "An additional amoraic innovation was the translation of the Mishnah into Aramaic as a component in understanding and explaining the Mishnah.{fn 78: See our commentary on Shekalim 1:8; 3:4; Sukkah 3:3; 4:5; Yoma 1:8; Kilayim 1:1–3; Shabbat 2:1, and see Appendix 3 to Tractate Shekalim.} The testimonies to this are from Eretz Yisrael and from Babylonia alike, already from the beginning of the amoraic period. In this area we must elaborate somewhat.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 22",
+   "he": "**תרגום המשנה**",
+   "en": "**The Translation of the Mishnah**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 23",
+   "he": "**הקדמה**",
+   "en": "**Introduction**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 24",
+   "he": "כידוע, לתרגום שתי מטרות: א. העברה משפה לשפה; ב. פירוש. במסגרת זו יש להבחין בין מטרתו המוצהרת של התרגום, שיש לה תוצאות מודעות ותוצאות בלתי מודעות, לבין הטכניקה שהמחבר משתמש בה. בדרך כלל המטרה המודעת היא העברה משפה לשפה, והתוצאות הפרשניות הן תוצאה משנית. ככל שהשפה שהתרגום מתבצע בה קרובה יותר למקור כך המרכיב של העברת השפה מדויק יותר, אבל התוצאות וההישגים הפרשניים עלולים להתגלות כדלים יותר. מכל מקום העברת השפה היא מטרת התרגום, והוא נועד לאלו שמתקשים בשפת המקור. עם זאת המרכיב הפרשני עשוי להיות מהותי. כך למשל התרגום הארמי לתנ\"ך המכונה \"פסוידו יונתן\", או תרגום נאופיטי לתורה, הם העברה מעברית לארמית, אך חלק ממטרתו של המתרגם הייתה, ללא ספק, להביא בפני השומע את המורשת של התורה שבעל פה שכללה מדרש והלכה.",
+   "en": "As is well known, translation has two goals: (a) transfer from one language to another; (b) commentary. Within this framework, one must distinguish between the declared goal of the translation, which has conscious results and unconscious results, and the technique that the author uses. Ordinarily, the conscious goal is transfer from one language to another, and the exegetical results are a secondary outcome. The closer the language into which the translation is made is to the source, the more precise the component of language transfer is, but the exegetical results and achievements are liable to turn out to be poorer. In any event, language transfer is the goal of translation, and it is intended for those who have difficulty with the source language. At the same time, the exegetical component may be substantial. Thus, for example, the Aramaic translation of the Bible known as \"Pseudo-Jonathan,\" or Targum Neofiti to the Torah, are a transfer from Hebrew to Aramaic, yet part of the translator's goal was, without doubt, to bring before the listener the heritage of the Oral Torah, which included midrash and halakhah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 25",
+   "he": "מן העבר השני, במורשת ישראל מתקופת הגאונים ואילך מצויה סדרת חיבורים המכנים עצמם \"פירוש\" או \"פירוש מילי דטהרות\" והם אוסף של פירושי מילים קשות, ולמעשה תרגום של מונחים ובעיקר כלים ומושגים טכניים.{fn 79: סדרת קטעים פרסם י\"נ אפשטיין, פירוש הגאונים למסכת טהרות.} חיבורים אלו מכנים את עצמם \"פירושים\" ומצוטטים על ידי ראשונים שונים בלשון \"פירוש הגאונים\" או \"פירוש רב האי גאון\",{fn 80: אפשטיין, שם, עמ' יד ואילך.} והם יותר מילון ותרגום מאשר פירוש. בנוסף לקטעים אלו בידינו תשובות גאונים שהן למעשה תרגומן של מילים קשות, ובעיקר שמות כלים ומונחים לארמית ולערבית.{fn 81: כגון תשובות הגאונים הרכבי מז; תיב; תשובות רב נטרונאי גאון – ברודי (אופק) אורח חיים סימן קג, ותשובות גאונים נוספות.} כאלה הם גם ספר האגור, הערוך, וחיבורים נוספים.{fn 82: כגון פירוש המשניות שהוא למעשה תרגום מונחים מהמשנה והתלמוד ליוונית ביזנטינית, ראו דה לנגה, טקסטים; שנול, גלוסר; אלבוים, פירוש, ושם רשימת מילונים קדומים.} חיבורים אלו הם פירוש המשתמש בטכניקה של תרגום במטרה לפרש מונחים קשים. טכניקת הכתיבה היא של תרגום, אך המטרה המוצהרת היא פירוש, ומבחינתו של המחבר ההישגים המילוניים הם תוצאה משנית.",
+   "en": "On the other hand, in the heritage of Israel from the geonic period onward, there is found a series of compositions that call themselves *Perush* [Commentary] or *Perush Mile de-Taharot* [Commentary on the Words of Taharot], which are a collection of explanations of difficult words, and in practice a translation of terms, and especially vessels and technical concepts.{fn 79: A series of fragments was published by J. N. Epstein, *Perush ha-Geonim le-Masekhet Taharot* [The Geonic Commentary on Seder Taharot].} These compositions call themselves \"commentaries\" (*perushim*) and are quoted by various Rishonim under the title \"Commentary of the Geonim\" or \"Commentary of Rav Hai Gaon,\"{fn 80: Epstein, ibid., p. 14ff.} and they are more dictionary and translation than commentary. In addition to these fragments, we possess geonic responsa that are in practice the translation of difficult words, and especially names of vessels and terms, into Aramaic and Arabic.{fn 81: Such as *Teshuvot ha-Geonim*, ed. Harkavy, 47; 412; *Teshuvot Rav Natronai Gaon*, ed. Brody (Ofek), Oraḥ Ḥayyim, sec. 103, and other geonic responsa.} Such too are *Sefer ha-Egron*,⚠1 the *Arukh*, and other compositions.{fn 82: Such as a commentary on the Mishnah that is in practice a translation of terms from the Mishnah and the Talmud into Byzantine Greek; see De Lange, *Greek Jewish Texts*; Sznol, \"Glossary\"; Elbaum, \"Perush,\" and the list of early dictionaries there.} These compositions are a commentary that uses the technique of translation with the goal of explaining difficult terms. The writing technique is that of translation, but the declared goal is commentary, and from the author's perspective the lexical achievements are a secondary outcome.",
+   "notes": {
+    "1": {
+     "he": "ספר האגור",
+     "note": "The Hebrew reads ספר האגור (*Sefer ha-Agur*, a 15th-century halakhic work by R. Jacob Landau), which is almost certainly a typo for ספר האגרון (*Sefer ha-Egron*, Rav Saadia Gaon's dictionary); translated literally as *Sefer ha-Agur* if left uncorrected, or *Sefer ha-Egron* as intended."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 26",
+   "he": "מטרתה של הקדמה זו איננה לשמש כמבוא לאסכולת התרגום, נושא שהפך לתחום מחקר בפני עצמו, אלא להראות כי נמצאנו למדים שקו התחום שבין תרגום לבין פירוש מטושטש.",
+   "en": "The goal of this introduction is not to serve as an introduction to the school of translation—a subject that has become a field of research in its own right—but to show that we learn that the boundary line between translation and commentary is blurred.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 27",
+   "he": "השאלה שאנו רוצים לבדוק במסגרת זו היא האם יש בידינו עדויות לתרגום סדיר של המשנה לארמית במהלך הלימוד בבית המדרש, והאם עוצבה מסורת תרגומית כזאת. מן הראוי לומר שמורשת ישראל מכירה תרגומים כאלה, שרובם לא עלו על הכתב. כזה הוא התרגום לאידיש למשנה ולתורה, ואולי גם לשפות אחרות; תרגום שהיה חלק מהליך הלימוד של ילדים בבית הספר בגילאי היסוד.{fn 83: על תרגום כזה שמעתי בעל פה מאבי, עוד הרבה לפני ששמחה פטרושקא תרגם את המשנה ליידיש בשנות השישים של המאה הקודמת.}",
+   "en": "The question that we wish to examine in this framework is whether we possess testimonies of a regular translation of the Mishnah into Aramaic during the course of study in the beit midrash, and whether such a translational tradition was shaped. It is proper to say that the heritage of Israel knows of such translations, most of which were not committed to writing. Such is the translation into Yiddish of the Mishnah and of the Torah, and perhaps into other languages as well; a translation that was part of the learning process of children in elementary school.{fn 83: About such a translation I heard orally from my father, long before Symcha Petrushka translated the Mishnah into Yiddish in the sixties of the previous century.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 28",
+   "he": "**1. תרגומי משניות**",
+   "en": "**1. Translations of Mishnayot**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 29",
+   "he": "נפתח בסוגיה המשקפת את עולם הלימוד הבבלי. המשנה ביומא מזכירה את קריאת הגבר (פ\"א מ\"ח). למונח \"קריאת הגבר\" הוצעו בתלמודים שלושה פירושים שונים.{fn 84: בבלי, יומא כ ע\"א; ירושלמי, סוכה פ\"ה ה\"ה, נה ע\"ג; שקלים פ\"ה ה\"א, מח ע\"ד. מבחינה עניינית נראה שדווקא החכם הבבלי הוותיק אך נטול היוקרה צדק. \"גבר\" משמעו, בין השאר, תרנגול, והמונח \"קריאת הגבר\" הוא מונח מקובל לבוקר המאופיין בקריאת השכווי. הבבלי עצמו מביא הוכחה מהברייתא \"היוצא לדרך קודם קריאת הגבר\" (שם כא ע\"א). יש לכך ראיות תנאיות נוספות. המונח היה מקובל בארץ ישראל גם בספרות האמוראית, כגון \"קרא הגבר אומר ברוך חכם הרזים\" (ירושלמי, ברכות פ\"ט ה\"א, יג ע\"ג); וכן \"עד שהיה כל אחד ואחד מגיע לביתו, וממלא לו חבית של מים, ומדליק את הנר, כיון ששקעה החמה קרא הגבר שריין מציקין\" (קרא הגבר החלו המציקים – ירושלמי, כתובות פי\"ב ה\"ג, לה ע\"א), וכמוהם מקורות נוספים.} בתלמודים מסופר שכאשר ירד רב לבבל הוא שימש מתורגמן (אמורא) בבית המדרש של שילה.{fn 85: מתורגמן היה מי שהציע את המשנה בקול רם, וחזר ואמר בקול רם את דברי הרב והסבירם. מן הסיפור משמע שהמשנה בתמיד או ביומא הייתה מוכרת ומקובלת. יתר על כן, נראה שהלימוד היה בארמית.} שילה היה חכם בבלי ותיק, ותורתו היא תורת בבל של סוף תקופת התנאים. הלימוד בישיבה היה בארמית, ורב תרגם את דברי המשנה \"קרא גברא\" (קרא האיש). לפי ההקשר מדובר בקריאת הממונה או הכרוז המכריז על פתיחת השערים ותחילת העבודה. שילה התפלא מדוע אינו מתרגם \"קרא תרנגולא\" (קרא התרנגול), ורב עמד על דעתו בתוקף. הוויכוח הוא עימות בין תורת בבל המקובלת (הבלתי \"ראויה\") ובין סמכותו של רב כמי שבא מארץ ישראל, מחצרו ומבית מדרשו של רבי יהודה הנשיא. בירושלמי סוכה שם הסיפור מופיע פעם אחת בנוסח זה, ובפעם השנייה בירושלמי שקלים שם נאמר שרב תרגם \"אכריז כרוזא\".",
+   "en": "We shall open with a sugya that reflects the Babylonian world of study. The Mishnah in Yoma mentions *keri'at ha-gever* (1:8). For the term *keri'at ha-gever*, three different interpretations were proposed in the Talmuds.{fn 84: Bavli, Yoma 20a; Yerushalmi, Sukkah 5:5, 55c; Shekalim 5:1, 48d. From a substantive standpoint it appears that precisely the veteran yet unprestigious Babylonian sage was right. *Gever* means, among other things, a rooster, and the term *keri'at ha-gever* is an accepted term for the morning characterized by the crowing of the cock. The Bavli itself brings proof from the baraita \"One who sets out on the road before *keri'at ha-gever*\" (ibid. 21a). There are additional Tannaitic proofs for this. The term was accepted in Eretz Yisrael in Amoraic literature as well, such as \"When the *gever* crows he says: Blessed is the Knower of secrets\" (Yerushalmi, Berakhot 9:1, 13c); and likewise \"until each and every one would reach his house, and fill for himself a barrel of water, and light the lamp; once the sun set and the *gever* crowed, *sharyan maẓikin*\" (the *gever* crowed, the tormentors [demons] began – Yerushalmi, Ketubot 12:3, 35a), and like them additional sources.} In the Talmuds it is told that when Rav went down to Babylonia he served as a *meturgeman* (*amora*, interpreter) in the beit midrash of Shila.{fn 85: A *meturgeman* was one who presented the Mishnah aloud, and repeated aloud the words of the master and explained them. From the story it is implied that the Mishnah in Tamid or in Yoma was familiar and accepted. Moreover, it appears that the study was in Aramaic.} Shila was a veteran Babylonian sage, and his Torah is the Torah of Babylonia at the end of the period of the Tannaim. The study in the yeshiva was in Aramaic, and Rav translated the words of the Mishnah as *kera gavra* (the man called). According to the context, this refers to the call of the appointed official or the herald announcing the opening of the gates and the beginning of the service. Shila wondered why he did not translate *kera tarnegola* (the rooster crowed), and Rav stood firmly by his opinion. The debate is a confrontation between the accepted (the \"unworthy\") Torah of Babylonia and the authority of Rav as one who came from Eretz Yisrael, from the court and beit midrash of R. Judah the Prince. In Yerushalmi Sukkah ibid. the story appears once in this wording, and the second time in Yerushalmi Shekalim ibid. it is said that Rav translated *akhriz karoza* [the herald announced].",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 30",
+   "he": "כבדרך אגב נמצאנו למדים על נוהג קבוע של תרגום המשנה לארמית בתור מרכיב במהלך הלימוד. נראה שהרב המלמד נהג, לפחות בבבל, לתרגם את המשנה תרגום רצוף לארמית. נוהג זה קדם לרב, ושילה הכיר את הנוהג, אך הייתה לו מסורת תרגומית אחרת. הסיפור אומנם מופיע בירושלמי ובבבלי, אך משקף את ישיבת בבל. לו היה בידינו רק סיפור זה, היה אפשר להסיק ממנו שלפנינו נוהג בבלי, ורב שלמד בארץ ישראל התקשה לממשו. ברם, כפי שנראה להלן לטיעון זה אין בסיס מוצק.",
+   "en": "In passing, we learn of a fixed practice of translating the Mishnah into Aramaic as a component in the course of study. It appears that the teaching master was accustomed, at least in Babylonia, to translate the Mishnah in a continuous translation into Aramaic. This practice preceded Rav, and Shila knew the practice, though he had a different translational tradition. The story indeed appears in the Yerushalmi and in the Bavli, yet it reflects the yeshiva of Babylonia. Had we possessed only this story, it would have been possible to infer from it that before us is a Babylonian practice, and Rav, who studied in Eretz Yisrael, found it difficult to carry it out. However, as we shall see below, this argument has no solid basis.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 31",
+   "he": "קטע תנאי אחר שזוכה לתרגום היא הבהרה ותוספת למשנת עורלה פ\"א מ\"ה. המשנה דנה בתוצרים משניים של עצים שעליהם לא חל איסור עורלה. והאמוראים מוסיפים על הרשימה של המשנה גם \"ענבים שלקו עד שלא הביאו שליש. אמר ר' יוסי בי ר' בון אפילו לקו משהביאו שליש. אמר רבי חייא בר אדא לשון נוטריקון הוא ענבין דלקי תלתיהון. מה שמכנה רבי יוסי ברבי בון \"לשון נוטריקון\"{fn 86: נראה שנוטריקון בא להסביר שהמימרה עוסקת בנתון מספרי (שליש). בדרך כלל לשון נוטריקון משמשת כתיבה בראשי תיבות (ראו משנת שבת פי\"ב מ\"ה; בבלי, שבת קה ע\"א, ומקורות רבים נוספים).} הוא למעשה תרגום מבהיר (לארמית) של המשפטים \"ענבים שלקו שליש\" והתרגום הוא ענבים ששליש מהם נפגע (לקה). כאן התרגום איננו של משנה אלא של משפט אמוראי קדום.",
+   "en": "Another Tannaitic passage that receives a translation is a clarification and addition to Mishnah Orlah 1:5. The Mishnah discusses secondary products of trees to which the prohibition of orlah does not apply. And the Amoraim add to the list of the Mishnah also \"'grapes that were blighted before they reached a third [of their growth].' R. Yose be-R. Bun said: Even if they were blighted after they reached a third. R. Ḥiyya bar Adda said: It is *leshon notarikon* [shorthand language]: *inavin de-laki tiltehon* [grapes of which a third were blighted].\"⚠1 What R. Yose be-R. Bun⚠2 terms *leshon notarikon*{fn 86: It appears that *notarikon* comes to explain that the statement deals with a numerical datum (a third). Usually *leshon notarikon* serves for writing in acronyms (see Mishnah Shabbat 12:5; Bavli, Shabbat 105a, and many additional sources).} is in fact a clarifying translation (into Aramaic) of the words \"grapes that were blighted a third,\" and the translation is grapes of which a third was damaged (blighted). Here the translation is not of a mishnah, but of an early Amoraic sentence.",
+   "notes": {
+    "1": {
+     "he": "ואמר רבי חייא בר אדא... תלתיהון.",
+     "note": "In the source, the quotation from the Yerushalmi (Orlah 1:5, 61b) has an opening quotation mark at \"ענבים שלקו\" and no closing quotation mark."
+    },
+    "2": {
+     "he": "רבי יוסי ברבי בון",
+     "note": "In the quotation immediately preceding, the phrase \"לשון נוטריקון\" is attributed to R. Ḥiyya bar Adda, not R. Yose be-R. Bun."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 32",
+   "he": "המשנה ביומא מתארת את סדרי המקדש ושונה: \"אמר להם הממונה צאו וראו אם הגיע זמן השחיטה. אם הגיע, הרואה אומר ברקאי. מתתיא בן שמואל אומר האיר פני כל המזרח עד שבחברון, והוא אומר הן\" (יומא פ\"ג מ\"א; תמיד פ\"ג מ\"ב).{fn 87: לא נעסוק כאן בפירוש המשנה, האם מתתיהו בן שמואל הוא חכם המוסר מסורת אחרת או אחד מפקידי המקדש.} בתוספתא נוסח אחר של האמירה הטקסית במקדש: \"אבא יוסי בן חנן אומר ברק בורקי\" (פ\"א הט\"ו), ובירושלמי: \"תמן תנינן 'אמר להן הממונה צאו וראו אם הגיע זמן השחיטה, אם הגיע הרואה אומר בורקי'. מהו **בורקי**, ברקת. תמן אמרי ברק ברקא אנהר מנהרא\" (ראש השנה פ\"ב ה\"א, נז ע\"ד). הירושלמי מתרגם את המילה לארמית, המילה הארמית היא בסך הכול תצורה ארמית לשם העברי, ואין בה תוספת פרשנית. אומנם הסגנון איננו הסגנון המילונאי, אבל התוכן הוא תרגומי.",
+   "en": "The Mishnah in Yoma describes the orders of the Temple and teaches: \"The appointed official said to them: Go out and see whether the time for the slaughter has arrived. If it had arrived, the one who sees says: *Barkai* [It is flashing]! Mattityah ben Samuel says: [He says,] Has the face of the whole east lit up as far as Hebron? And he says: Yes\" (Yoma 3:1; Tamid 3:2).{fn 87: We shall not deal here with the interpretation of the Mishnah, whether Mattityahu ben Samuel is a sage transmitting a different tradition or one of the Temple officials.} In the Tosefta there is another version of the ritual pronouncement in the Temple: \"Abba Yose ben Ḥanan says: *Barak burkai*\" (1:15), and in the Yerushalmi: \"There we have learned: 'The appointed official said to them: Go out and see whether the time for the slaughter has arrived. If it had arrived, the one who sees says: *Burkai*.' What is ***burkai***? *Bareket* [It has flashed / lightning]. There they say: *Barak barka, anhar manhara* [The lightning has flashed, the light has shone]\" (Rosh Hashanah 2:1, 57d). The Yerushalmi translates the word into Aramaic;⚠1 the Aramaic word is altogether an Aramaic formation of the Hebrew noun, and there is no interpretive addition in it. Indeed, the style is not the lexical style, yet the content is translational.",
+   "notes": {
+    "1": {
+     "he": "הירושלמי מתרגם את המילה לארמית, המילה הארמית היא בסך הכול תצורה ארמית לשם העברי",
+     "note": "The authors say the Yerushalmi translates the word into Aramaic, whereas in the next segment (7) they write that בורקאי is in Aramaic and ברקת is in Hebrew."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 33",
+   "he": "התלמוד נעזר בתרגום אחר שמקורו ב\"תמן אמרי\" (שם אומרים). מונח זה מוסב על ישיבה שונה, סוגיה אחרת, או תיאור למידע שמקורו בבבל. מכל מקום \"שם\" במקום ברק הבריק (בארמית) אומרים האור האיר, הווה אומר ש\"שם\" (יהא מקומו אשר יהא) מתרגמים את המשפט שבתוספתא לארמית. כמו \"קרא הגבר\" גם כאן אין מדובר על פירוש מילה קשה, כמו ברוב הדוגמאות האחרות, אלא על תרגום של הברייתא, או לפחות של קטעים טקסיים ממנה. אי אפשר לטעון שבמשנה מונח קשה להבנה. \"בורקאי\" הוא בארמית ו\"ברקת\" בעברית והמילים קרובות זו לזו, ואין בתרגומן חידוש משמעותי.",
+   "en": "The Talmud makes use of another translation whose source is *taman amrei* (there they say). This term refers to a different yeshiva, another sugya, or a designation for information whose source is in Babylonia. At any rate, \"there,\" instead of \"the lightning flashed\" (in Aramaic), they say \"the light shone\"; that is to say, \"there\" (wherever its place may be) they translate the sentence in the Tosefta into Aramaic. Like *kera ha-gever*, here too it is not a matter of interpreting a difficult word, as in most of the other examples, but of translating the baraita, or at least ritual passages from it. One cannot argue that in the Mishnah there is a term difficult to understand. *Burkai* is in Aramaic and *bareket* is in Hebrew, and the words are close to one another, and there is no significant innovation in their translation.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 34",
+   "he": "**2. תרגומי סדרות של מונחים (צמחים, חומרים, כלים) – יצירות בעלות אופי מילוני־תרגומי**",
+   "en": "**2. Translations of Series of Terms (Plants, Substances, Vessels) – Works of a Lexical-Translational Character**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 35",
+   "he": "תרגומם של קטעים תנאיים נפוץ בעיקר בקטעים הכוללים שמות של צמחים, חיות, ואף שמות גאוגרפיים. המשנה הראשונה במסכת כלאים (פ\"א מ\"א) מונה את סוגי הדגנים, ובבבלי: \"כוסמין – גולבא, שיפון – דישרא, שיבולת שועל – שבילי תעלא\" (פסחים לה ע\"א). ייתכן שהיה צורך פרשני להציג זיהוי לשיבולת השועל שהייתה נדירה, אבל קשה להניח שהיה מי שלא הכיר דגן מקובל ככוסמין. יתר על כן, \"שבילי תעלא\" הוא תרגום מילולי של \"שבולת שועל\", וכל מי שמכיר קצת את שתי השפות יציע תרגום כזה. תלמידי בבל, גם מי שלא הכיר עברית על בורייה, ודאי ידע להציע תרגום פשטני כזה. המקבילה הארץ־ישראלית מדגישה פן זה ביתר שאת: \"רבי יוסי בשם רבי חייא בר ווא, אשכחון כתיב על פינקסיה דרבי הלל בירבי וולס (אלס). רבי יונה בשם רבי חייא בר ווא, אשכחון כתיב על כותלא דרבי הלל בירבי אלס, פילה – פישונה, גילבונה – מילותה, סרפוונה – פסילתה\" (ירושלמי, כלאים פ\"א ה\"א, כז ע\"א) [= מצאו כתוב על פנקסו של רבי הלל בן רבי וולס, מצאו כתוב על כותלו של רבי הלל בן רבי אלס, פילה (פול בארמית) – פישונה (ספיר ביוונית), גילבונה (פורקדן) – מילותה (טופח), סרפוונה (פול לבן) – פסילתא (היא שעועית)]. כל השמות היווניים הם תרגומים־זיהויים לשמות העבריים שבמשנה (כלאים פ\"א מ\"א), והחכם רשם את תרגומם ליוונית של המונחים הארמיים המחליפים את המונחים העבריים. לפנינו אפוא תרגום כפול. תרגום של הנוסח העברי של המשנה לארמית, ותרגומו ליוונית המקומית, או כפי שהם מכונים בצורה יוונית. ה\"מילון\" היה רשום על הפנקס או על הכותל.",
+   "en": "The translation of Tannaitic passages is common mainly in passages that include names of plants, animals, and even geographical names. The first mishnah in Tractate Kilayim (1:1) lists the kinds of grains, and in the Bavli: \"*Kusmin* [spelt] – *gulba*; *shipon* [rye/oats] – *dishra*; *shibbolet shu'al* [oats/two-rowed barley] – *shibbulei ta'ala*\" (Pesaḥim 35a). It is possible that there was an interpretive need to present an identification for *shibbolet shu'al*, which was rare, but it is hard to assume that there was anyone who did not know a common grain like *kusmin*. Moreover, *shibbulei ta'ala* [literally: fox-ears] is a literal translation of *shibbolet shu'al* [fox-ear], and anyone who knows a little of the two languages would propose such a translation. The students of Babylonia, even one who did not know Hebrew thoroughly, would certainly have known to propose such a simplistic translation. The Eretz-Yisrael parallel emphasizes this aspect all the more: \"R. Yose in the name of R. Ḥiyya bar Va: They found written on the notebook (*pinkas*) of R. Hillel be-R. Vallas (Allas). R. Yonah in the name of R. Ḥiyya bar Va: They found written on the wall of R. Hillel be-R. Allas: *pilah* – *pishonah*, *gilbonah* – *milotah*, *serafvanah* – *pesiltah*\" (Yerushalmi, Kilayim 1:1, 27a) [= They found written on the notebook of R. Hillel ben R. Vallas, they found written on the wall of R. Hillel ben R. Allas: *pilah* (*pol* [broad bean] in Aramaic) – *pishonah* (*sapir* [pea] in Greek), *gilbonah* (*porkedan* [vetchling]) – *milotah* (*tofaḥ* [grass pea]), *serafvanah* (*pol lavan* [white bean]) – *pesilta* (that is, *she'u'it* [cowpea/bean])]. All the Greek names are translations-identifications of the Hebrew names in the Mishnah (Kilayim 1:1), and the sage wrote down the translation into Greek of the Aramaic terms that replace the Hebrew terms. Before us, therefore, is a double translation: a translation of the Hebrew text of the Mishnah into Aramaic, and its translation into the local Greek, or as they are called in a Greek form. The \"dictionary\" was written down on the notebook or on the wall.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 36",
+   "he": "שתי הרשימות, ואלו שנביא בהמשך, בולטות במאפיינים אחדים ההופכים אותן מסתם פירושי מילים קשות ליצירה בעלת אופי תרגומי:",
+   "en": "The two lists, and those we shall bring below, stand out in several characteristics that turn them from mere explanations of difficult words into a work of a translational character:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 37",
+   "he": "א. מתרגמים גם מילים ידועות לכול.",
+   "en": "a. They translate even words known to all.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 38",
+   "he": "ב. התרגומים הם לעיתים העברה לשונית פשוטה, כגון שיבולת שועל – שבילי תעלא, או פול – פולא.",
+   "en": "b. The translations are at times a simple linguistic transfer, such as *shibbolet shu'al* – *shibbulei ta'ala*, or *pol* – *pola*.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 39",
+   "he": "ג. ריכוז התרגומים או הפירושים הוא בבחינת יצירה ספרותית בעלת אופי מגובש משל עצמה. טיעון אחרון זה עלינו עוד להוכיח.",
+   "en": "c. The concentration of translations or explanations constitutes a literary work with a consolidated character of its own. This last argument we must still prove.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 40",
+   "he": "העדות הראשונה שציטטנו (מהבבלי) איננה כלל פירוש של מילה קשה, אלא של מילה בתוך טקסט רצוף. העדות השנייה (מהירושלמי) היא עדות ליצירה של ממש שכתובה על פנקסו של חכם, מעין פנקסי ההלכה הארץ־ישראליים שאנו מכירים משלהי התקופה הביזנטית (ספרות המעשים).",
+   "en": "The first testimony that we cited (from the Bavli) is not at all an explanation of a difficult word, but of a word within a continuous text. The second testimony (from the Yerushalmi) is testimony to a real work written on the notebook of a sage, akin to the Eretz-Yisrael halakhic notebooks that we know from the end of the Byzantine period (the *Ma'asim* literature).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 41",
+   "he": "בשני התלמודים שהבאנו יש זיהויים למינים המנויים במשנה א שבפרק הראשון של מסכת כלאים, חוץ מחיטה, זונין ושעורה, שהם המינים הנפוצים ביותר. בתלמודים למשנה ב באותו פרק מצויים זיהויים בארמית לחזרת, עולשין, טרקסימון ואף ל\"כרישים\", שהיו ירק נפוץ ביותר ממיני הקפלוטות. \"חזרת וחזרת גלים, רבי חנניה אמר הסדיגרון, שמעון בריה דרבי אבי אמר אנטוכין. רבי יוסי בירבי בון אמר יסחלי (יסיחלי).{fn 88: הכתב מטושטש, והקריאה אינה בטוחה.} עולשין – טרוקסימון, עולשי השדה – עולתין, [כרישין{fn 89: איננו בכתב יד ליידן, וזו הצעת תיקון שלנו.}] – כריתין, כרתי שדה – קפלוטין\" (ירושלמי, כלאים פ\"א ה\"ב, כז ע\"א).",
+   "en": "In the two Talmuds that we brought there are identifications for the species listed in Mishnah 1 of the first chapter of Tractate Kilayim, except for wheat (*ḥittah*), *zunin* [darnel], and barley (*se'orah*), which are the most common species. In the Talmuds⚠1 to Mishnah 2 of the same chapter are found identifications in Aramaic for *ḥazeret* [lettuce], *ulshin* [endive/chicory], *troksimon* [wild chicory]⚠2 and even for *kerishin* [leeks], which were a very common vegetable among the kinds of *kaflolot* [headed leeks]. \"*Ḥazeret* and *ḥazeret גלים* [hill-lettuce]: R. Ḥananyah said: *hasdigron*; Simeon the son of R. Abba said: *antukhin*. R. Yose be-R. Bun said: *yisḥalei* (*yesiḥalei*).{fn 88: The script is blurred, and the reading is not certain.} *Ulshin* – *troksimon*; *ulshei ha-sadeh* [field-chicory] – *ulatin*; [*kerishin*{fn 89: It is not in MS Leiden, and this is our proposed emendation.}] – *keritin*; *kartei sadeh* [field-leeks] – *kaflotin*\" (Yerushalmi, Kilayim 1:2, 27a).",
+   "notes": {
+    "1": {
+     "he": "בתלמודים",
+     "note": "Plural \"in the Talmuds,\" though there is no Bavli on Tractate Kilayim and only the Yerushalmi is cited."
+    },
+    "2": {
+     "he": "טרקסימון",
+     "note": "*Troksimon* is itself the Greek/Aramaic identification given in the Yerushalmi for Hebrew *ulshin*, not one of the Hebrew terms in Mishnah Kilayim 1:2."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 42",
+   "he": "השאלה המרכזית שתלווה אותנו לאורך כל הדיון בתרגום המשנה היא האם לפנינו ריכוז של פירושי מילים או יצירה ספרותית מעוצבת (בכתב או בעל פה) של מעין מילון או תרגום לקטעים בעייתיים. לשם כך יש לבחון את הפירושים השונים.",
+   "en": "The central question that will accompany us throughout the discussion of the translation of the Mishnah is whether we have before us a collection of word explanations or a crafted literary work (in writing or oral) of a kind of dictionary or translation for problematic passages. For this purpose we must examine the various explanations.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 43",
+   "he": "לחזרת הגלים הוצעו שלוש הצעות זיהוי: הסדיגרון, אנטוכין ויסיחלי. פליקס מניח ששני השמות האחרונים הם זיהויים לעולשין, הנזכרים בהמשך.{fn 90: פליקס, כלאים, עמ' 62-59.} בירושלמי העוסק במיני מרור מזוהים כל הירקות הללו: \"בחזרת – חסין, בעולשין – טרוקסימון, ובתמכה – גנגידין, בחרחבינה – רבי יוסה בירבי בון אמר יסי חלי\" (פסחים פ\"ב ה\"ה, כט ע\"ג). אם כן יסי חלי הוא זיהוי לחרחבינה, וטרוקסימון לעולש, כמו אצלנו (בהמשך). ייתכן אפוא שדברי הירושלמי כאן הם העברה מסוגיית פסחים, אבל בנוסח שאינו בידינו. באותו נוסח נעלם האנטוכין שבמשנת פסחים הוצע כזיהוי לתמכה. בתלמוד הבבלי סדרת הזיהויים שונה במקצת: \"חזרת – חסא. עולשין – הינדבי. תמכא, אמר רבה בר בר חנה: תמכתא שמה. חרחבינא..\" (פסחים לט ע\"א). יש מקום לזיהוי הינדבי שבבבלי עם אנטוכין שבירושלמי שלנו, ברם אם אנטוכין הוא זיהוי לעולש, קשה להתאים את סדרת הזיהויים שבירושלמי לרשימה שבמשנה. כללו של דבר, עושה רושם ששלושת התלמודים (בבלי וירושלמי לפסחים, והירושלמי לכלאים) משתמשים באותה רשימה מילונית של ירקות; ההקשר שלה חייב להיות סביב משנת כלאים, שהרי יש בה פירות וירקות שאינם קשורים למרור. אלא שהשימוש ברשימה כבר ספרותי, והזיהויים הועברו מרשימה לרשימה בצורה מעט מכנית. ייתכן גם שרשימת הירקות בארמית וביוונית נובעת ממקור ספרותי אחר, שאינו פירוש מילוני למשנה אלא רשימה עצמאית של ירקות ופירות.",
+   "en": "For *ḥazeret ha-galim* [wild lettuce] three identifications have been proposed: *hasdigron*, *antukhin*, and *yasiḥali*. Feliks assumes that the last two names are identifications for *ulshin* [endives], which are mentioned further on.{fn 90: Feliks, *Kilayim*, pp. 59–62.} In the Yerushalmi dealing with the species of *maror* [bitter herbs] all these vegetables are identified: \"With *ḥazeret* – *ḥasin*; with *ulshin* – *teroksimon*; and with *tamkhah* – *gangidin*; with *ḥarḥavinah* – R. Yose b. R. Bun said: *yasi ḥali*\" (Pesaḥim 2:5, 29c). If so, *yasi ḥali* is an identification for *ḥarḥavinah*, and *teroksimon* for *olesh*, as in our passage (further on). It is therefore possible that the words of the Yerushalmi here are a transfer from the sugya of Pesaḥim, but in a version that is not in our hands. In that version *antukhin*, which in Mishnah Pesaḥim was proposed as an identification for *tamkhah*, disappeared. In the Babylonian Talmud the series of identifications is slightly different: \"*Ḥazeret* – *ḥasa*. *Ulshin* – *hindebi*. *Tamkha* – Rabbah bar bar Ḥanah said: *temakhta* is its name. *Ḥarḥavina*...\" (Pesaḥim 39a). There is room to identify *hindebi* in the Bavli with *antukhin* in our Yerushalmi; however, if *antukhin* is an identification for *olesh*, it is difficult to match the series of identifications in the Yerushalmi to the list in the Mishnah. In sum, it gives the impression that the three Talmuds (Bavli and Yerushalmi to Pesaḥim, and the Yerushalmi to Kilayim) use the same lexical list of vegetables; its context must be around Mishnah Kilayim, since it contains fruits and vegetables that are not connected to *maror*. However, the use of the list is already literary, and the identifications were transferred from list to list in a somewhat mechanical manner. It is also possible that the list of vegetables in Aramaic and Greek stems from another literary source, which is not a lexical commentary on the Mishnah but an independent list of vegetables and fruits.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 44",
+   "he": "את השם הראשון הירושלמי מפרש כחסה אגריון, כלומר חסה הגדלה בבר, שכן \"אגריון\" (άγριον) משמעו שדה. חזרת היא חסה, והיא הייתה ירק נפוץ וקשה להניח שהתחבטו בזיהויו, ולשם כך צריך היה להביא את שמו היווני של הירק. שמו העברי נפוץ, ושמו הארמי \"חסה\" נפוץ אף הוא. הזיהויים עולשין – עולתין וכרישים – כריתין אינם אלא תעתיק ארמי של השם העברי, וקשה להניח שבתרגום כזה יש סיוע לזיהוי הצמח. נראה אפוא שלפנינו חלק מאותה מערכת ספרותית כללית המציגה זיהויים של השמות הארמיים לירקות במשנה.",
+   "en": "The first name the Yerushalmi explains as *ḥasah agrion*, that is, lettuce that grows in the wild, since *agrion* (άγριον) means \"field\" [or \"wild\"]. *Ḥazeret* is lettuce, and it was a common vegetable, and it is difficult to assume that they struggled with its identification and for that purpose had to bring the Greek name of the vegetable. Its Hebrew name is common, and its Aramaic name *ḥasah* is also common. The identifications *ulshin* – *ulatin* and *kereshim* – *keritin* are nothing but an Aramaic transcription of the Hebrew name, and it is difficult to assume that such a translation is of help in identifying the plant. It seems, therefore, that before us is part of that general literary system that presents identifications of the Aramaic names for the vegetables in the Mishnah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 45",
+   "he": "רשימה דומה מופיעה כמסורת עצמאית לעניין עירובין: \"שמואל בר שילת בשם רב, פעפועין וגדגדניות וחלוגלוגות מערבין בהן. בעון קומוי אילין אינון? [שאלו אותו אילו הן?] אמר לון קקולי וחנדקוקי ופרפחיניה\" (ירושלמי, עירובין פ\"ג ה\"א, כ ע\"ד; פאה פ\"ח ה\"ד, כא ע\"א). בבבלי עירובין (כח ע\"א) דברי רב שמואל מופיעים ללא התרגום, ובירושלמי התרגום אינו של משנה אלא של מימרה של רב. המימרה של האמורא מבבל הועברה לארץ ישראל, ושם תורגמה. לא נעסוק כאן בפירוש המונחים, שכן הם פחות חשובים לענייננו, חשובה היא תופעת התרגום.",
+   "en": "A similar list appears as an independent tradition regarding eruvin: \"Samuel bar Shilat in the name of Rav: One may make an eruv with *pa'apu'in*, *gadgadaniyot*, and *ḥaloglogot*. They asked before him: Which are they? [They asked him which ones they are?] He said to them: *kakoli*, *ḥandakuki*, and *parpaḥinyah*\" (Yerushalmi Eruvin 3:1, 20d; Pe'ah 8:4, 21a). In Bavli Eruvin (28a) the words of Rav [and] Samuel⚠1 appear without the translation, and in the Yerushalmi the translation is not of a mishnah but of a statement of Rav. The statement of the Amora from Babylonia was transmitted to Eretz Yisrael, and there it was translated. We will not deal here with the explanation of the terms, since they are less important for our matter; what is important is the phenomenon of translation.",
+   "notes": {
+    "1": {
+     "he": "רב שמואל",
+     "note": "Likely a typo for 'Rav' (or 'Samuel bar Shilat in the name of Rav', as cited in the previous sentence; in Bavli Eruvin 28a the statement is cited by Rav Judah in the name of Samuel)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 46",
+   "he": "במקרה זה בידינו עדות נוספת לכך שהשם \"חלוגלוגות\" היה בלתי מוכר. בשני התלמודים מובא סיפור על שלוש מילים בעברית (מהמשנה?) שלא היו מובנות, ואמתו של רבי, שדיברה כנראה עברית, הנהירה אותן ל\"רבנן\". אחת משלוש המילים הללו היא \"חלוגלוגות\", המותרגמת כפרחפחינה.{fn 91: ירושלמי, שביעית פ\"ט ה\"א, לח ע\"ג; מגילה פ\"ב ה\"ב, עג ע\"א; בבלי, מגילה יח ע\"א.}",
+   "en": "In this case we have additional evidence that the name *ḥaloglogot* was unfamiliar. In both Talmuds a story is brought about three words in Hebrew (from the Mishnah?) that were not understood, and the maidservant of Rabbi, who apparently spoke Hebrew, clarified them for \"the rabbis.\" One of these three words is *ḥaloglogot*, which is translated as *parḥapaḥinah*⚠1.{fn 91: Yerushalmi Shevi'it 9:1, 38c; Megillah 2:2, 73a; Bavli Megillah 18a.}",
+   "notes": {
+    "1": {
+     "he": "כפרחפחינה",
+     "note": "Typo in the Hebrew for כפרפחינה (*parpaḥinah*, purslane), as spelled in the previous segment."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 47",
+   "he": "גם למשנה ג בפרק א בכלאים סדרת זיהויים, ושוב המינים הראשונים אינם מזוהים ורק המינים שבהמשך המשנה מזוהים: \"הוסיף רבי עקיבה השום והשומנית – **תומניתה**, הבצל והבצלצול – **פלל גולה, **התורמוס והפלוסלוס – **פרמועה**, ואינן כלאים זה בזה\" (ירושלמי, כלאים פ\"א ה\"ג, כז ע\"א). זיהויים אלו מעניינים, שכן במשנה מנויים זוגות צמחים: \"שום\" ו\"שומניתא\", \"בצל\" ו\"בצלצול\" וכן הלאה. הזיהויים הם רק לבן הזוג השני (שומית, בצלצול ופלוסלוס) ולא לבן הזוג הראשון (שום, בצל ותורמוס). בצלצול (צנון) לא היה נדיר, אבל לפי כמות האזכורים שבספרות חז\"ל היה פחות שכיח מהבצל. הוא הדין בשומנית, השכיחה פחות מהשום. התרגומים ניתנים אפוא למינים שאינם תדירים, אך גם אינם נדירים ביותר ושכיחותם מצויה.",
+   "en": "Mishnah 3 in Chapter 1 of Kilayim also has a series of identifications, and again the first species are not identified and only the species later in the mishnah are identified: \"R. Akiva added: garlic (*shum*) and *shumanit* – **tumanitah**; onion (*baẓal*) and *baẓalẓul* – **palal golah**; lupine (*turmus*) and *peluslus* – **parmu'ah**; and they are not kilayim with one another\" (Yerushalmi Kilayim 1:3, 27a). These identifications are interesting, since in the mishnah pairs of plants are listed: *shum* and *shumanita*, *baẓal* and *baẓalẓul*, and so on. The identifications are only for the second member of the pair (*shumit*⚠1, *baẓalẓul*, and *peluslus*) and not for the first member of the pair (*shum*, *baẓal*, and *turmus*). *Baẓalẓul* (radish)⚠2 was not rare, but according to the number of mentions in rabbinic literature it was less common than the onion. The same applies to *shumanit*, which is less common than garlic. The translations are therefore given for species that are not frequent, yet are also not extremely rare, and their frequency is moderate.",
+   "notes": {
+    "1": {
+     "he": "שומית",
+     "note": "Typo in the Hebrew for שומנית (*shumanit*)."
+    },
+    "2": {
+     "he": "בצלצול (צנון)",
+     "note": "*Baẓalẓul* is a small onion or scallion, not צנון (radish)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 48",
+   "he": "במשנה ד באותו פרק יש זיהוי נוסף: \"פרישין, אמר רבי יונה אספרלגין\" (ירושלמי, שם ה\"ד). אבל זיהוי זה מוצג, מבחינה ספרותית, לא כתרגום לסדרה אלא כפרשנות. להבחנה זו נשוב בהמשך.",
+   "en": "In Mishnah 4 of the same chapter there is an additional identification: \"*Perishin* [quinces] – R. Yonah said: *aspargilin*\" (Yerushalmi, ibid. 1:4). However, this identification is presented, from a literary standpoint, not as a translation in a series but as commentary. We will return to this distinction below.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 49",
+   "he": "בפרק התשיעי של כלאים מופיעה שוב רשימה של מיני בגדים, והתרגום מפרש ומזהה: \"השיריין – מטכסה, והכלך – אגבין קיסריי. אמר רבן שמעון בן גמליאל, חיזרתי על כל מפרשי הים ואמרו כלכה שמו\" (ירושלמי, כלאים פ\"ט ה\"ב, לב ע\"א; שבת פ\"ב ה\"א, ד ע\"ג). כאן מתקבל הרושם שהאמוראים אינם מכירים היטב את הכלך. אבל יש לו שם ארמי (כלכה) שהתנא רבן שמעון בן גמליאל מכיר, ושם יווני המקובל בקיסריה, \"אגבין\". השיריים הם משי, והוא השם היווני. ושוב, המשי לא היה תדיר ביותר, אבל גם לא נדיר, אם כי ייתכן שבציבור רווח השם היווני ולא הצורה העברית הארכאית.{fn 92: שיריין היא מילה עברית, אך שאולה מהיוונית.}",
+   "en": "In the ninth chapter of Kilayim there appears again a list of types of garments, and the translation explains and identifies: \"*Shirayin* – *metakhsah*; and *kalakh* – *agavin* of Caesarea. Rabban Simeon ben Gamaliel said: I went around to all the seafarers and they said its name is *kalkhah*\" (Yerushalmi Kilayim 9:2, 32a; Shabbat 2:1, 4c). Here the impression is received that the Amoraim do not know the *kalakh* well. However, it has an Aramaic name (*kalkhah*) with which the Tanna Rabban Simeon ben Gamaliel is familiar, and a Greek name accepted in Caesarea, *agavin*. *Shirayim* is silk, and that is the Greek name. And again, silk was not very frequent, yet also not rare, although it is possible that among the public the Greek name was current and not the archaic Hebrew form.{fn 92: *Shirayin* is a Hebrew word, but borrowed from Greek.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 50",
+   "he": "המשפט של רבן גמליאל מופיע בסדרה של פירושים למשנת כלאים, אך גם ברשימה אחרת של חומרים שבהם מותר להדליק פתילות בשבת (שבת פ\"ב מ\"א). בשתי הרשימות מופיע הכלך, בתוך רשימה ארוכה, ובתלמוד מובא מילון זיהויים שלתוכו שורבבה מימרתו המפרשת של רבן שמעון בן גמליאל. וזו לשון הירושלמי: \".. אנבין קיסריי. אמר רבן שמעון בן גמליאל, חיזרתי על כל מפרשי ימים ואמרו לי כולכא שמו. ולא ב**פתילת האידן** – עירניתא, ולא ב**פתילת המדבר** – כשמועה, ולא בירוקה שעל פני המים – **כיתן דמיי,**{fn 93: צמר המים, כלומר אצות מים.} ולא בזפת ולא בשעוה\" (שבת פ\"ב ה\"א, ד ע\"ג). את המילים \"**פתילת המדבר**\" לא חשב המחבר שראוי לפרש ופירשה \"כשמועה\", כלומר כולם מכירים ויודעים מהו צמח זה. גם את הזפת והשעווה הוא לא תרגם. עצם הצורך לומר \"כשמועה\" מוכיח שהעורך סבור שמבחינת הז'אנר הספרותי עליו לתרגם את כל המילים, גם אלו שאין לגביהן קושי, והוא מסביר שנמנע מלתרגם כי אין צורך פרשני בכך.",
+   "en": "The statement of Rabban [Simeon ben]⚠1 Gamaliel appears in a series of explanations to Mishnah Kilayim, but also in another list of materials with which it is permitted to light wicks on the Sabbath (Shabbat 2:1). In both lists *kalakh* appears within a long list, and in the Talmud a dictionary of identifications is brought into which the explanatory statement of Rabban Simeon ben Gamaliel was interpolated. And this is the wording of the Yerushalmi: \"... *anavin* of Caesarea. Rabban Simeon ben Gamaliel said: I went around to all the seafarers and they said to me its name is *kulkha*. Nor with **petilat ha-idan** – *iranita*; nor with **petilat ha-midbar** – as it sounds (*ki-shemu'ah*); nor with the green [moss] that is on the surface of the water – **kitan de-may**{fn 93: Wool [or flax] of the water, that is, water algae.}; nor with pitch (*zefet*) nor with wax (*sha'avah*)\" (Shabbat 2:1, 4c). The author did not think it fitting to explain the words \"**petilat ha-midbar**,\" and explained it \"as it sounds,\" that is, everyone is familiar with and knows what this plant is. Pitch and wax he also did not translate. The very need to say \"as it sounds\" proves that the editor holds that in terms of the literary genre he must translate all the words, even those regarding which there is no difficulty, and he explains that he refrained from translating because there is no exegetical need to do so.",
+   "notes": {
+    "1": {
+     "he": "רבן גמליאל",
+     "note": "The source has 'Rabban Gamaliel', a slip for 'Rabban Simeon ben Gamaliel' mentioned later in the same sentence and in the quote."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 51",
+   "he": "במקבילה הבבלית מובאת סדרת תרגומים לאותה משנה עם שינויים, אך היא ערוכה לא כמילון או כתרגום אלא כפירוש.{fn 94: להבחנה בין תרגום מילים קשות לפירוש מילים קשות ראו להלן.} לא מן הנמנע שביסודה של הסוגיה הבבלית מונח היה מילון (שונה מעט מזה של הירושלמי), ולתוך המילון הוכנסו דיונים פרשניים, כנראה מאוחרים. הפירוש, או המילון הבבלי, התחיל בראשית המשנה. התוספות הפרשניות הוכנסו לסוגריים מרובעים:",
+   "en": "In the Babylonian parallel a series of translations for the same mishnah is brought with variations, but it is edited not as a dictionary or a translation, but as a commentary.{fn 94: For the distinction between the translation of difficult words and the explanation of difficult words, see below.} It is not impossible that at the basis of the Babylonian sugya lay a dictionary (slightly different from that of the Yerushalmi), and into the dictionary were inserted exegetical discussions, apparently late. The commentary, or the Babylonian dictionary, began at the beginning of the mishnah. The exegetical additions have been placed in square brackets:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 52",
+   "he": "**לכש **– שוכא דארזא. [שוכא דארזא עץ בעלמא הוא! בעמרניתא דאית ביה.] ולא **בחוסן**. אמר רב יוסף: נעורת של פשתן. [אמר ליה אביי: והכתיב 'והיה החסון לנעורת' (מכלל דחוסן לאו נעורת הוא)! אלא אמר אביי:] כיתנא – דדייק ולא נפיץ. ולא **בכלך**. [אמר שמואל: שאלתינהו לכל נחותי ימא, ואמרי (לה) כולכא שמיה.] רב יצחק בר זעירא אמר: גושקרא. [רבין ואביי הוו יתבי קמיה דרבנא נחמיה אחוה{fn 95: בחלק מעדי הנוסח מילה זו חסרה.} דריש גלותא, חזייה דהוה לביש מטכסא. אמר ליה רבין לאביי: היינו כלך דתנן. אמר ליה: אנן שירא פרנדא קרינן ליה. מיתיבי: השיראים והכלך והסיריקין חייבין בציצית! (תיובתא דרבין) תיובתא. איבעית אימא: שירא לחוד ושירא פרנדא לחוד.] ולא **בפתילת האידן** – אחוינא. [רבין ואביי הוו קאזלו בפקתא דטמרוריתא, חזינהו להנהו ארבתא. אמר ליה רבין לאביי: היינו אידן דתנן. אמר ליה: ההיא עץ בעלמא הוא! קלף ואחוי ליה עמרניתא דביני ביני.] ולא **בפתילת המדבר **– שברא. ולא **בירוקה** שעל כו' [מאי היא? אילימא אוכמתא דחריצי – איפרוכי מפרכן! אלא אמר רב פפא:] אוכמתא דארבא. [תנא, הוסיפו עליהן של צמר ושל שער. ותנא דידן: צמר – מכווץ כוויץ, שער – איחרוכי מיחרך.] ולא בזפת. **זפת** – זיפתא, **שעוה** – קירותא[..] עטרנא – פסולתא דזיפתא, שעוה – פסולתא דדובשא\" (בבלי, שבת כ ע\"ב-כא ע\"א).",
+   "en": "\"**Lekhesh** – *shukha de-arza* [cedar bough]. [*Shukha de-arza* is merely wood! With the woolly substance that is in it.] Nor with **ḥosen**. Rav Yosef said: tow of flax. [Abaye said to him: But is it not written, 'And the strong (*ha-ḥason*) shall become tow' [Isa 1:31] (which implies that *ḥosen* is not tow)! Rather, Abaye said:] *kitana* [flax] – that has been pounded but not combed. Nor with **kalakh**. [Samuel said: I asked all the seafarers, and they said its name is *kulkha*.] Rav Yiẓḥak bar Ze'ira said: *gushkara* [raw silk]. [Ravin and Abaye were sitting before Rabbana Neḥemiah the brother{fn 95: In some textual witnesses this word is missing.} of the Exilarch; he saw that he was wearing *metakhsa*. Ravin said to Abaye: That is the *kalakh* of which we learned in the Mishnah. He said to him: We call it *shira peranda*. They raised an objection: *Shirayim*, *kalakh*, and *sirikin* are obligated in ẓiẓit! (This is a refutation of Ravin.) It is a refutation. If you wish, say: *shira* is one thing and *shira peranda* is another.] Nor with **petilat ha-idan** – *aḥvana* [willow-bast]. [Ravin and Abaye were walking in the valley of Tamrurita; they saw those willows. Ravin said to Abaye: That is the *idan* of which we learned in the Mishnah. He said to him: That is merely wood! He peeled it and showed him the woolly substance that was in between.] Nor with **petilat ha-midbar** – *shabra* [nettles]. Nor with **the green [moss]** that is upon, etc. [What is it? If we say the black [growth] of ditches – it crumbles! Rather, Rav Pappa said:] the black [growth] of a ship. [A Tanna taught: They added to them [wicks] of wool and of hair. And our Tanna? Wool shrinks; hair singes.] Nor with pitch. **Pitch** (*zefet*) – *zifta*; **wax** (*sha'avah*) – *kiruta* [...] *Itrana* [resin] – the refuse of pitch; wax – the refuse of honey\" (Bavli Shabbat 20b–21a).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 53",
+   "he": "רמי בר אבין ממשיך בתרגום, ומתרגם את המילים \"עטר\" ו\"שעוה\". כנראה הוא מתרגם את התוספתא, \"מדליקין בשמן דגים ובעטרן\",{fn 96: תוספתא, שבת פ\"ב ה\"ד; ירושלמי, שם פ\"ב ה\"ב, ד ע\"ב; תנחומא בובר, בהעלותך א, עמ' כג.} או טקסט תנאי דומה שכלל את העטרן והשעווה.",
+   "en": "Rami bar Avin continues with the translation, and translates the words *itar*⚠1 [*itran*, resin] and *sha'avah* [wax]. Apparently he is translating the Tosefta, \"One may light with fish oil and with *itran*,\"{fn 96: Tosefta Shabbat 2:4; Yerushalmi, ibid. 2:2, 4b⚠2; *Tanḥuma* (ed. Buber), Beha'alotekha 1, p. 23.} or a similar tannaitic text that included *itran* and *sha'avah*.",
+   "notes": {
+    "1": {
+     "he": "\"עטר\"",
+     "note": "Typo in the Hebrew for עטרן (*itran*, resin), as spelled later in the sentence."
+    },
+    "2": {
+     "he": "פ\"ב ה\"ב, ד ע\"ב",
+     "note": "In the Venice edition of Yerushalmi Shabbat 2:2, this passage is on fol. 4d (not 4b)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 54",
+   "he": "הבבלי ממשיך: \"ולא בשמן קיק וכו' מאי שמן קיק? אמר שמואל: שאילתינהו לכל נחותי ימא ואמרו לי עוף אחד יש בכרכי הים וקיק שמו. רב יצחק בריה דרב יהודה אמר: משחא דקאזא. ריש לקיש אמר: קיקיון דיונה. אמר רבה בר בר חנה: לדידי חזי לי קיקיון דיונה ולצלוליבא דמי\" (שם כא ע\"א). הצעות התרגומים שונות. הדמיון בין התלמודים הוא בעצם העיסוק התרגומי באותה משנה, וכן הכללת המוטיב של חיפוש הזיהוי הנכון בין יורדי הים המופיע בשני התלמודים (על נושאים שונים). ניכר ששני התלמודים נשענים ומפתחים גזע מפותח של מסורת יצירה תרגומית.",
+   "en": "The Bavli continues: \"'Nor with *kik* oil' etc. What is *kik* oil? Samuel said: I asked all the seafarers and they told me: There is a certain bird in the coastal cities and its name is *kik*. Rav Yiẓḥak the son of Rav Judah said: Cottonseed oil [*משחא דקאזא*]. Resh Lakish said: Jonah's *kikayon* [gourd]. Rabbah bar Bar Ḥanah said: I myself have seen Jonah's *kikayon*, and it resembles the ricinus plant [*צלוליבא*]\" (ibid. 21a). The proposed translations differ. The similarity between the Talmuds lies in the very engagement with translating the same mishnah, as well as the inclusion of the motif of seeking the correct identification among seafarers, which appears in both Talmuds (on different subjects). It is evident that both Talmuds rely upon and develop a well-developed stem of a tradition of translational composition.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 55",
+   "he": "כמו כן: \"דיו – דיותא, סם – סמא, סיקרא – אמר רבה בר בר חנה: סקרתא שמה. קומוס – קומא. קנקנתום – אמר רבה בר בר חנה אמר שמואל: חרתא דאושכפי\" (בבלי, גיטין יט ע\"א).{fn 97: ובשינויים בבלי, שבת קד ע\"ב; גיטין יט ע\"א; מגילה יח ע\"ב-יט ע\"א. במגילה נוסף \"דיפתרא – דמליח וקמיח ולא עפיץ, נייר – מחקא\". מחקא הוא תרגום למילה נייר, ולדיפתרא מוצג פירוש ולא תרגום.} סם או סמא הוא דיו מעורב בזרניך (Arsenic),{fn 98: כך אלבק לאתר.} או דיו מעורב באבקה שככל הנראה צובעת.{fn 99: לוי, מילון, ערך סם, עמ' 539.}",
+   "en": "Likewise: \"*Deyo* [ink] – *deyota*; *sam* [orpiment] – *sama*; *sikra* [reddle] – Rabbah bar Bar Ḥanah said: Its name is *sikarta*; *kumus* [gum] – *kuma*; *kankantum* [vitriol] – Rabbah bar Bar Ḥanah said in the name of Samuel: Shoemakers' blacking [*ḥarta de-ushkafei*]\" (Bavli, Gittin 19a).{fn 97: And with variations in Bavli, Shabbat 104b; Gittin 19a; Megillah 18b–19a. In Megillah there is added: \"*Diftara* [prepared hide] – that which is salted and floured and not treated with gallnuts; *neyar* [papyrus] – *maḥaka* [erased sheet].\" *Maḥaka* is a translation of the word *neyar*, whereas for *diftara* an explanation is presented rather than a translation.} *Sam* or *sama* is ink mixed with arsenic,{fn 98: Thus Albeck ad loc.} or ink mixed with a powder that apparently dyes.{fn 99: Levy, *Wörterbuch* [Dictionary], s.v. *sam*, p. 539.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 56",
+   "he": "כמו כן: \"ים – טלפחא. ממל – אמר רבי אבא בר ממל: מפרכתא. בתולות – אמר רבי יוחנן: כלונסות של ארז שמעמידין בהן את הקורה. עבירים – כבשי. גלגל – חומרתא. קורה – קורה\" (בבלי, בבא בתרא סז ע\"א). טלפחא היא עדשה. רחיים בצורת עדשה היו רגילים בתקופה היוונית. לפנינו אפוא תרגום קדום המתרגם את המונח היווני לארמית. הרקע הריאלי שלו הוא ארץ ישראל ההלניסטית. במקרה זה בירושלמי אין סדרת תרגומים מקבילה. כמו כן: \"האירוס – אירסיה, הקיסוס – קיסוסא, ושושנת המלך – קרינטון\" (ירושלמי, כלאים פ\"ה ה\"ח, ל ע\"א). דומה לכך: \"ולא בשמן קיק – רבי יוסה בשם רבי לייא קיסוסא. רבי יונה רבי זעירה בשם רב יהודה, עוף הוא ושמו קיק\" (ירושלמי, שבת פ\"ב ה\"א, ד ע\"ג). במקרה זה קיימת מחלוקת על התרגום הנכון.",
+   "en": "Likewise: \"*Yam* [receiving-vat] – *talfaḥa*; *memel* [crushing-stone] – R. Abba bar Memel said: *mefarakhta*; *betulot* [uprights] – R. Yoḥanan said: Cedar poles by which the beam is supported; *avirim* [cross-pieces] – *kivshei* [press-boards]; *galgal* [wheel] – *ḥumarta* [winch]; *korah* [beam] – *korah*\" (Bavli, Bava Batra 67a). *Talfaḥa* is a lentil. Millstones in the shape of a lentil were common in the Greek period. Before us, then, is an ancient translation that renders the Greek term into Aramaic. Its realia background is Hellenistic Eretz Yisrael. In this case, there is no parallel series of translations in the Yerushalmi. Likewise: \"*Ha-irus* [the iris] – *irasyah*; *ha-kisus* [the ivy] – *kisusa*; *ve-shoshanat ha-melekh* [and the king's lily] – *krinton*\" (Yerushalmi, Kilayim 5:8, 30a). Similar to this: \"'Nor with *kik* oil' – R. Yose in the name of R. Laya: *kisusa*. R. Yonah, R. Ze'ira in the name of Rav Judah: It is a bird and its name is *kik*\" (Yerushalmi, Shabbat 2:1, 4c). In this case, there is a dispute over the correct translation.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 57",
+   "he": "כמו כן: \"בנירין – ניריא, בקירוס – קירומה\" (ירושלמי, שבת פי\"ג ה\"ב, יד ע\"א). במקרה זה גם בבבלי מפורשים (מתורגמים) אותם שמות, אך במונחים אחרים: \"מאי [בנירין]? אמר אביי: תרתי בבתי נירא, וחדא בנירא. בקירוס. מאי בקירוס? אמר רב: מצוביתא\" (בבלי, שבת קה ע\"א).",
+   "en": "Likewise: \"*Be-nirin* [with heddles] – *nirya*; *be-kirus* [with reed] – *kirumah*\" (Yerushalmi, Shabbat 13:2, 14a). In this case, the same names are also explained (translated) in the Bavli, but in different terms: \"What is [*be-nirin*]? Abaye said: Two in the heddle-loops [*batei nira*], and one in the heddle [*nira*]. '*Be-kirus*.' What is *be-kirus*? Rav said: *Maẓuvita* [weaving-mat]\" (Bavli, Shabbat 105a).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 58",
+   "he": "כך גם מתרגם התלמוד הבבלי את המשנה הראשונה במסכת דמאי המונה את \"הקלין שבדמאי\":",
+   "en": "So too the Babylonian Talmud translates the first mishnah in Tractate Demai, which lists \"the lenient items of *demai*\":",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 59",
+   "he": "'שיתין'– אמר רבה בר בר חנה אמר רבי יוחנן: **מין תאנים**; 'רימין'– **כנדי**; 'העוזרדין' – **טולשי**; 'בנות שוח', אמר רבה בר בר חנה אמר רבי יוחנן: **תאיני חיורתא**; 'בנות שקמה'– אמר רבה בר בר חנה אמר רבי יוחנן: **דובלי**; 'גופנין'– **שילהי גופני**; 'נצפה'– **פרחה**, 'נובלות תמרה'– רבי אילעא ורבי זירא, חד אמר: **בושלי כמרא**, וחד אמר: **תמרי דזיקא**\" (ברכות מ ע\"ב).",
+   "en": "\"'*Shitin*' – Rabbah bar Bar Ḥanah said in the name of R. Yoḥanan: **A kind of figs**; '*rimin*' – ***kandei*** [jujubes]; '*ha-uzradin*' [hawthorns] – ***tulshei***; '*benot shuaḥ*' – Rabbah bar Bar Ḥanah said in the name of R. Yoḥanan: ***Te'einei ḥivarta*** [white figs]; '*benot shikmah*' [sycamore figs] – Rabbah bar Bar Ḥanah said in the name of R. Yoḥanan: ***Duvlei***; '*gufnin*' – ***shilhei gufnei*** [late grapes]; '*niẓpah*' [caper] – ***parḥah***; '*novlot temarah*' [unripe windfall dates] – R. Il'a and R. Zeira, one said: ***Bushlei kamra*** [dates ripened by covering], and one said: ***Tamrei de-zika*** [wind-blown dates]\" (Berakhot 40b).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 60",
+   "he": "ל\"שיתין\" איננו תרגום אלא הסבר. גם הירושלמי מסביר את המונח \"שיתין\", אך אינו מתרגם: \"אילו הן השיתים? .. אילו שהן יוצאות מתחת העלין\" (דמאי פ\"א ה\"א, כא ע\"ג).",
+   "en": "For \"*shitin*\" this is not a translation, but an explanation. The Yerushalmi too explains the term \"*shitin*\", but does not translate it: \"Which are the *shitim*? ... Those that come out from beneath the leaves\" (Demai 1:1, 21c).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 61",
+   "he": "סדרה נוספת היא התרגום לארבעה שמות הצמחים: \"הסיאה – צתרה, אזוב – איזובא, קורנית – קורניתא. מהו **חלביצין **– ביצי נץ חלב{fn 100: אין זה תרגום אלא פירוק השם חלביצין – חלב ביצים.}\" (ירושלמי, שביעית פ\"ז ה\"ב, לז ע\"ב). ברור למדי שלא הייתה תועלת פרשנית בתרגום ה\"קורנית\" כ\"קורניתא\"– כל מי שמכיר את ה\"קורניתא\" הבין שהיא הקורנית שבמשנה (בעברית), וכן האזוב הוא \"איזובא\". התרגום בא כי נהגו לתרגם את המשנה או לפחות את המילים הקשות לארמית בצורה שיטתית, כיצירה ספרותית.",
+   "en": "Another series is the translation of the four names of plants: \"*Ha-si'ah* [savory] – *ẓatrah*; *ezov* [hyssop] – *izova*; *koranit* [thyme] – *koranita*. What is ***ḥalbiẓin***? – *Beẓei neẓ ḥalav* [bulbs of star-of-Bethlehem]{fn 100: This is not a translation, but a decomposition of the name *ḥalbiẓin* – *ḥalav beẓim* [milk-eggs].}\" (Yerushalmi, Shevi'it 7:2, 37b). It is quite clear that there was no exegetical benefit in translating \"*koranit*\" as \"*koranita*\" – anyone familiar with \"*koranita*\" understood that it was the *koranit* of the Mishnah (in Hebrew), and likewise *ezov* is \"*izova*\". The translation was given because they were accustomed to translating the Mishnah, or at least the difficult words, into Aramaic systematically, as a literary composition.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 62",
+   "he": "על איזה טקסט מוסבת רשימה זו? בשביעית פ\"ז מ\"א{fn 101: וכן לעניין זהה במשנה, מעשרות פ\"ג מ\"ט; ולעניין אחר בתוספתא, שבת פי\"ד הי\"א.} מופיע השם נץ חלב, ואגב שם זה הירושלמי מביא את הרשימה, אבל ברור שהרשימה המקורית לא נסובה על משנה זו, שכן השם \"חלביצין\" איננו מופיע בה, אלא דווקא הצורה העברית \"נץ חלב\". במשנת שביעית ובמעשרות מופיעה הסדרה \"סיאה אזוב קורנית\", אך ללא חלביצין. זאת ועוד, המילה \"חלביצין\" היא בעברית או בארמית, ו\"ביצי נץ חלב\" אינם תרגום אלא זיהוי. לעומת זאת אזוב – איזובא הוא תרגום פשוט שאין בו כל חידוש. כנראה במקור כלשהו שלא השתמר הייתה רשימה כזאת שכללה ארבעה שמות. נמצאנו למדים שלא רק המשנה זכתה לתרגום של מונחים ומילים קשות אלא גם טקסטים (תנאיים?) אחרים. כפי שראינו לעיל, גם דברי רב זכו לתרגום כזה.",
+   "en": "To what text does this list refer? In Shevi'it 7:1{fn 101: And likewise for an identical matter in the Mishnah, Ma'aserot 3:9; and for another matter in the Tosefta, Shabbat 14:11.} the name *neẓ ḥalav* appears, and apropos of this name the Yerushalmi cites the list; however, it is clear that the original list did not revolve around this mishnah, since the name \"*ḥalbiẓin*\" does not appear in it, but rather the Hebrew form \"*neẓ ḥalav*\". In the Mishnah of Shevi'it [7:2] and in Ma'aserot [3:9] the series \"*si'ah*, *ezov*, *koranit*\" appears, but without *ḥalbiẓin*. Moreover, the word \"*ḥalbiẓin*\" is in Hebrew or Aramaic, and \"*beẓei neẓ ḥalav*\" is not a translation but an identification. By contrast, *ezov* – *izova* is a simple translation containing nothing novel. Apparently, in some source that has not been preserved there was such a list that included four names. We thus learn that not only the Mishnah was accorded a translation of terms and difficult words, but also other (tannaitic?) texts. As we saw above, the words of Rav too were accorded such a translation.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 63",
+   "he": "גם בבבלי מובא אותו תרגום לרשימה תנאית שונה המצויה בתוספתא: \"חבילי **איזוב**, **הסיאה והקורנית** שהכניסן לעצים, אין אוכל מהן בשבת. למאכל בהמה, אוכל מהן קוטים קוטים, ואוכל ובלבד שלא יקטום בכלי.. וכן **בחמתא** וכן **בפיגם**, וכן בשאר כל התבלין\" (שבת פי\"ד הי\"א). הבבלי (שבת קכח ע\"א) מצטט ברייתא זו:",
+   "en": "In the Bavli too the same translation is brought for a different tannaitic list found in the Tosefta: \"Bundles of ***ezov***, ***ha-si'ah ve-ha-koranit*** that one brought in for firewood – one may not eat of them on the Sabbath. For animal fodder – one may eat of them, plucking bit by bit and eating, provided that he does not pluck with a vessel ... And so too with ***ḥamta***, and so too with ***pigam*** [rue], and so too with all other spices\" (Shabbat 14:11). The Bavli (Shabbat 128a) quotes this baraita:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 64",
+   "he": "חכמים אומרים: מולל בראשי אצבעותיו ואוכל, ובלבד שלא ימלול בידו הרבה, כדרך שהוא עושה בחול. וכן באמיתא, וכן בפיגם, וכן בשאר מיני תבלין. מאי אמיתא? ניניא. סיאה – אמר רב יהודה: צתרי. אזוב – אברתא. קורנית – קורניתא שמה. והא ההוא דאמר להו: מאן בעי קורניתא, ואישתכח חשי? אלא: סיאה – צתרי, אזוב – אברתא, קורניתא – חשי.",
+   "en": "\"The Sages say: One crumbles with the tips of his fingers and eats, provided that he does not crumble much with his hand in the manner that he does on a weekday. And so too with *amita*, and so too with *pigam*, and so too with other kinds of spices. What is *amita*? *Ninya* [mint]. *Si'ah* – Rav Judah said: *Ẓatrei*. *Ezov* – *avarta*. *Koranit* – its name is *koranita*. But there was a certain man who said to them: Who wants *koranita*, and it was found to be *ḥashei* [thyme]? Rather: *si'ah* – *ẓatrei*; *ezov* – *avarta*; *koranit* – *ḥashei*.\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 65",
+   "he": "לפנינו תרגום לארמית של סדרת צמחי תבלין. אמיתא היא המינתא, ומכונה כאן ניניא (נענה בלשון ימינו), וכן בלטינית הצמח מכונה אנטום. בבבלי מובא פירוש תרגומי לתוספתא. במקרה זה הכירו חכמי בבל את הרשימה המתורגמת ובה עסקו, אולי שלא בזיקה לתוספתא עצמה.{fn 102: בתוספתא, כלאים פ\"ג הי\"ב מצויה רשימה הכוללת את החמיתה (אמיתה-אנטום) ואת שלישיית צמחי הבשמים סיאה, אזוב וקורנית. אבל הפיגם איננו ברשימה זו, לכן לא ייתכן שהבבלי העביר את הרשימה מברייתא כלשהי שנאמרה במקורה כפירוש לתוספתא כלאים, שכן בתוספתא כלאים מצוי הפיגם והמתרגם את התוספתא היה מתרגם גם שם זה.} זאת ועוד, הרשימה עמדה מוכנה לפני הבבלי, וכבר היו חילופי נוסח בסדר התרגומים.",
+   "en": "Before us is a translation into Aramaic of a series of spice plants. *Amita* is mint (*minta*), and is called here *ninya* (*na'na* in our contemporary language), and in Latin the plant is called *anethum*⚠1. In the Bavli a translational explanation is brought for the Tosefta. In this case, the Sages of Babylonia knew the translated list and engaged with it, perhaps without connection to the Tosefta itself.{fn 102: In Tosefta, Kilayim 3:12, there is a list that includes *ḥamitah* (*amitah*–*anethum*) and the trio of spice plants *si'ah*, *ezov*, and *koranit*. However, *pigam* is not in this list; therefore, it is not possible that the Bavli transferred the list from some baraita that was originally stated as an explanation of Tosefta Kilayim, since in Tosefta Kilayim *pigam* is found⚠2, and the translator of the Tosefta would have translated this name as well.} Moreover, the list stood ready before the Bavli, and there were already variant readings in the order of the translations.",
+   "notes": {
+    "1": {
+     "he": "אנטום",
+     "note": "Latin anethum (from Greek ἄνηθον) is dill (or anise), whereas mint is mentha. The authors equate אמיתא with both mint (מינתא / ניניא) and Latin anethum."
+    },
+    "2": {
+     "he": "מצוי הפיגם",
+     "note": "The sentence contradicts itself: it first states that pigam is not in the list of Tosefta Kilayim 3:12 ('אבל הפיגם איננו ברשימה זו'), and then gives as the reason 'since in Tosefta Kilayim pigam is found' ('שכן בתוספתא כלאים מצוי הפיגם'). In Tosefta Kilayim 3:12, pigam in fact appears right before ḥamitah; or else the authors meant 'in Tosefta Shabbat pigam is found' (or 'is not found')."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 66",
+   "he": "בסוגיה אחרת מצויים זיהויים דומים. הסוגיה דנה במשנת שבת (פי\"ד מ\"ג) המזכירה את האיזוביון (או איזוב יון). על כך אמר רב יוסף: \"אזוב – אברתה בר המג, איזביון – אברתה בר הינג. עולא אמר: מרוא חיורא{fn 103: מרווה לבנה.}.. מאי יועזר – פותנק.. מאי אבוברואה – חומטריא. מאי חומטריא – חוטרא יחידאה\" (מקל יחיד – בבלי, שבת קט ע\"ב). זה כנראה גוף המסורת, ובתלמוד עצמו מובאת סדרת דיונים נוספים של ה\"סתמא\" שאותם לא ציטטנו.",
+   "en": "In another sugya similar identifications are found. The sugya discusses the Mishnah of Shabbat (14:3), which mentions *ezovyon* (or *ezov yavan* [Greek hyssop]). On this Rav Yosef said: \"*Ezov* – *avarta bar hamag*; *ezovyon* – *avarta bar hinag*. Ulla said: *Marva ḥivara*{fn 103: White sage.} ... What is *yo'ezer* [pennyroyal]? – *Putnak* ... What is *abuvro'ah* [shepherd's flute / knotgrass]? – *Ḥumtarya*. What is *ḥumtarya*? – *Ḥutra yeḥida'ah*\" (a single staff – Bavli, Shabbat 109b). This is apparently the core of the tradition, and in the Talmud itself a series of further discussions of the anonymous layer (*stama*) is brought, which we have not quoted.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 67",
+   "he": "בהמשך הסוגיה מתנהל דיון נוסף בזיהויים אלו. רב יוסף אמר את דבריו בהקשר של טקסט אחר שכלל לפחות שני צמחים – אזוב ואיזביון (איזוב יון). צירוף זה מצוי פעמיים במשנה במסכתות שאין להן תלמוד בבלי (נגעים פי\"ד מ\"ו; פרה פי\"א מ\"ז) ובסדרת ארוכה של מדרשי הלכה. הבבלי הכיר אפוא את הרשימה ממקור כלשהו המפרש משניות אלו, והעבירה לסוגיה בשבת כרשימה מגובשת.",
+   "en": "Later in the sugya a further discussion of these identifications takes place. Rav Yosef stated his words in the context of another text that included at least two plants – *ezov* and *ezovyon* (*ezov yavan*). This pair is found twice in the Mishnah in tractates that have no Babylonian Talmud (Nega'im 14:6; Parah 11:7) and in a long series of halakhic midrashim. The Bavli therefore knew the list from some source explaining these mishnayot, and transferred it to the sugya in Shabbat as a crystallized list.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 68",
+   "he": "כמו כן הירושלמי מפרש שעץ השמן הנזכר במשנה (ראש השנה פ\"ב מ\"ג; תמיד פ\"ב מ\"ג) הוא דדנים (ירושלמי, ראש השנה פ\"ב, נח ע\"א), והוא dadion (δαδίοn) ביוונית, שמובנו אורן. הבבלי מפרש \"אפרסמא\"{fn 104: בבלי, ראש השנה כג ע\"א. הבבלי והירושלמי מסבירים מהו העץ כיוון שבימיהם כבר לא היה שם זה מוכר.}; מובן שאין הכוונה לאפרסמון, שהיה עץ יקר ונדיר וגָדַל רק בארץ ישראל. כמו כן הירושלמי אומר שה**אשכרוע** שבמשנה (יומא פ\"ג מ\"ט) הוא \"פסקינון\" (יומא פ\"ג ה\"ט, מא ע\"א).",
+   "en": "Likewise, the Yerushalmi explains that the *eẓ shemen* [oil-tree] mentioned in the Mishnah (Rosh Hashanah 2:3; Tamid 2:3) is *dadanim* (Yerushalmi, Rosh Hashanah 2:3, 58a), which is *dadion* (δαδίον) in Greek, meaning pine [torchwood]. The Bavli explains it as \"*afarisma*\"{fn 104: Bavli, Rosh Hashanah 23a. The Bavli and the Yerushalmi explain what the tree is because in their days this name was no longer familiar.}; obviously, the reference is not to *afarsimon* [balsam], which was a precious and rare tree that grew only in Eretz Yisrael. Likewise, the Yerushalmi says that the ***eshkaro'a*** [boxwood] in the Mishnah (Yoma 3:9) is \"*paskinon*\" [πύξινον] (Yoma 3:9, 41a).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 69",
+   "he": "וכן מתורגם \"**חומץ האדומי**\" (משנה, פסחים פ\"ג מ\"א) בסימא דרומיה: \"בראשונה שהיו עושין יין בטהרה לנסכים לא היה היין מחמיץ, והוון יהבין בגויה שערין בגין דיחמע, והוו צווחין ליה בסימא דרומיה\" (ירושלמי, פסחים פ\"ג ה\"א, כט ע\"ד – חומץ האדומי הוא חומץ של הדרום. בראשונה היו עושים יין בטהרה לנסכים והיין לא היה מחמיץ, והיו נותנים בתוכו שעורים כדי שיחמיץ, והיו קוראים לו חומץ דרומי). לפנינו אפוא תרגום והסבר אטימולוגי, אולי אגדי, למקור השם. בכל המקרים האלה, ובמקרים נוספים שלא הבאנו, מדובר על תרגום של מילה בודדת, במקרה זה שם של עץ.",
+   "en": "And similarly \"***ḥomeẓ ha-edomi***\" [Idumean vinegar] (Mishnah, Pesaḥim 3:1) is translated as *basima deromiyah* [southern vinegar]: \"At first, when they used to make wine in purity for libations, the wine would not turn sour, and they used to put barley into it so that it would turn sour, and they used to call it *basima deromiyah*\" (Yerushalmi, Pesaḥim 3:1, 29d – *ḥomeẓ ha-edomi* is vinegar of the south [*darom*]. At first they used to make wine in purity for libations and the wine would not turn sour, and they used to put barley inside it so that it would turn sour, and they used to call it southern vinegar). Before us, then, is a translation and an etymological, perhaps aggadic, explanation of the origin of the name. In all these cases, and in additional cases that we have not cited, we are dealing with the translation of a single word, in this case the name of a tree⚠1.",
+   "notes": {
+    "1": {
+     "he": "במקרה זה שם של עץ",
+     "note": "In the immediately preceding case the term is 'Idumean vinegar' (חומץ האדומי), not a tree; 'in this case the name of a tree' refers back to the previous paragraph (oil-tree and boxwood)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 70",
+   "he": "מן הראוי להעיר שבבבלי ובמדרשים מצויה רשימה ארוכה של זיהויים תרגומיים לעצי ארז, אך אלו כבר תרגומים לפסוקי המקרא, וזו סוגה ספרותית אחרת.{fn 105: ירושלמי, כתובות פ\"ז ה\"ט, לא ע\"ד; בבלי, ראש השנה כג ע\"ב; בבא בתרא פ ע\"א-ע\"ב; בראשית רבה, טו א, עמ' 136. האמוראים מפרשים ומתרגמים את הפסוקים בישעיהו מ\"א, יט ובדברי הימים ב ב', ז.} אומנם אין אלו סתם תרגומי פסוקים אלא יצירה מגובשת המועברת ממקום למקום ומונה את כל סוגי הארזים, כמו קבוצות התכשיטים שנזכיר להלן, אולם אין זו סוגה תרגומית־מילונית, וממילא לא כאן המקום לעסוק בה.",
+   "en": "It is worth noting that in the Bavli and in the midrashim there is a long list of translational identifications for kinds of cedar trees, but these are already translations of biblical verses, which is a different literary genre.{fn 105: Yerushalmi Ketubot 7:9, 31d; Bavli Rosh Hashanah 23b ⚠1; Bava Batra 80a–b; Genesis Rabbah 15:1, p. 136. The Amoraim interpret and translate the verses in Isa 41:19 and 2 Chr 2:7.} Although these are not merely translations of verses, but a consolidated composition transmitted from place to place and enumerating all the kinds of cedars, like the groups of ornaments we will mention below, this is not a translational-lexical genre, and consequently this is not the place to deal with it.",
+   "notes": {
+    "1": {
+     "he": "ראש השנה כג ע\"ב",
+     "note": "In the Vilna edition of Bavli Rosh Hashanah, the list of cedars is on 23a."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 71",
+   "he": "המשנה בבכורות מונה את סוגי המומים של בהמה, והבבלי מסביר את גווני המומים:",
+   "en": "The Mishnah in Bekhorot enumerates the types of blemishes in an animal, and the Bavli explains the shades of the blemishes:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 72",
+   "he": "**כושי** – אוכמא (אדום כהה מאוד, עד שחור), **גיחור** – חיוורא (לבן), **לבקן** – סומקא (אדום מבריק). איני, והא ההוא דאמר להו: מאן בעי לוקיאני, ואישתכח חיוורא (מי רוצה לבקני, ונמצא לבן)! אלא: **כושי **– אוכמא, **גיחור** – סומקא, כדאמרי אינשי סומקא גיחיא, **לבקן **– חיוורא, כההוא דאמר להו מאן בעי לוקיאני, ואישתכח חיוורי (בכורות מה ע\"ב).",
+   "en": "\"***Kushi*** – *ukhma* (very dark red, almost black), ***giḥor*** – *ḥivvara* (white), ***lavkan*** – *sumka* (bright red). Is it so? But there was a certain man who said to them: 'Who wants *lukyani*?' and it was found to be *ḥivvara* (Who wants *lavkani*, and it was found to be white)! Rather: ***kushi*** – *ukhma*, ***giḥor*** – *sumka*, as people say *sumka giḥya*, ***lavkan*** – *ḥivvara*, like that man who said to them: 'Who wants *lukyani*?' and they were found to be *ḥivvarei*\" (Bekhorot 45b).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 73",
+   "he": "לפנינו תרגום רציף לארמית שלתוכו נוספו דיונים של הסתמא של הגמרא. חשוב יותר שגם במקרה זה, כמו בצמחי התבלין, קיימות שתי נוסחאות חילופיות ליצירה התרגומית, וכן חשוב שהתרגום כבר עמד לפני עורכי הסתמא של הגמרא, והסתמא התייחס לתרגום.",
+   "en": "Before us is a continuous translation into Aramaic into which discussions of the anonymous stratum (*stama*) of the Gemara were added. More importantly, in this case too, as with the spice plants, there exist two alternative versions of the translational composition, and it is also important that the translation already stood before the editors of the anonymous stratum of the Gemara, and the anonymous stratum related to the translation.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 74",
+   "he": "סוג שונה במקצת של תרגום הוא פירוש הירושלמי למשנת ברכות המזכירה את ה\"אסדא\" (ברכות פ\"ד מ\"ה): \"היה יושב בספינה או באסדא יכוין את לבו כנגד בית קדשי הקדשים. היא אסדא, היא אסכריא, היא רפסודות. 'ונביאם לך רפסודות אל ים יפו' \" (ירושלמי, ברכות פ\"ד ה\"ו, ח ע\"ג). זה תרגום למשנה המעורב בתרגום פסוק למקרא, אך יוצר יחידה של סוגי ספינות.",
+   "en": "A somewhat different type of translation is the Yerushalmi's explanation of the mishnah in Berakhot that mentions the *asda* [raft] (Berakhot 4:5 ⚠1): \"'If one was sitting in a ship or on an *asda*, he should direct his heart toward the Chamber of the Holy of Holies.' *Asda* is the same as *iskarya*, which is the same as *rafsodot*. 'And we will bring them to you as *rafsodot* [floats] to the sea of Jaffa' [2 Chr 2:15]\" (Yerushalmi Berakhot 4:6, 8c). This is a translation of the Mishnah mixed with a translation of a biblical verse, yet it creates a unit of types of ships.",
+   "notes": {
+    "1": {
+     "he": "ברכות פ\"ד מ\"ה",
+     "note": "In standard printed editions of the Mishnah, \"If one was sitting in a ship or on an asda...\" is in Berakhot 4:6 (4:5 is \"If one was riding on a donkey...\")."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 75",
+   "he": "רב חסדא מספר על חילוף השמות ערבתא-חלפתא וחלפתא-ערבתא (בבלי, שבת לו ע\"א), ובמקבילה ערבה-צפצפה וצפצפה-ערבה (בבלי, סוכה לד ע\"א). המסורת הראשונה היא בארמית והשנייה בעברית, ומהן יוצא שצפצפה היא חלפתא בארמית. רב חסדא תולה את הבלבול שבין השמות לתוצאות חורבן הבית – \"משחרב בית המקדש\". דומה שזהו הנופך האגדי, אך החשוב הוא עצם הדיווח על שינוי בשמות המינים. \"חלפתא\" מופיעה בצורה חילפא כמקבילה לערבה: סתם חילפא כשרה כערבה לארבעה מינים, ואפילו הזן הנקרא \"חילפא גלי\" כשר. בדוגמה זו אין מבנה של יצירה ספרותית, אבל יש שימוש בתרגום ככלי פרשני מרכזי.",
+   "en": "Rav Ḥisda tells of the interchange of the names *aravta*–*ḥilfata* and *ḥilfata*–*aravta* (Bavli Shabbat 36a), and in the parallel, *aravah*–*tzaftrzafah* and *tzaftrzafah*–*aravah* (Bavli Sukkah 34a). The first tradition is in Aramaic and the second in Hebrew, and from them it emerges that *tzaftrzafah* [willow] is *ḥilfata* in Aramaic. Rav Ḥisda attributes the confusion between the names to the consequences of the destruction of the Temple – \"since the Temple was destroyed.\" It seems that this is the aggadic touch, but what is important is the very report of a change in the names of the species. *Ḥilfata* appears in the form *ḥilfa* as a parallel to *aravah*: ordinary *ḥilfa* is valid as an *aravah* for the four species, and even the variety called *ḥilfa gili* is valid. In this example there is no structure of a literary composition, but there is use of translation as a centralexegetical tool.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 76",
+   "he": "**3. תרגומי שמות מקומות וזיהוים**",
+   "en": "**3. Translations of Place Names and Their Identification**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 77",
+   "he": "תופעה בעלת אופי לשוני דומה שיש לבחון את קשריה עם תרגומי המילים היא תופעת הזיהויים הגאוגרפיים. בשני התלמודים מופיעות סדרות של זיהויי שמות שהם על הגבול בין זיהוי לבין תרגום־זיהוי. סדרה אחת עוסקת בזיהוי מקומות בעבר הירדן: \"**בית הרם **– בית רמתה, **בית נמרה** – בית נמרין, **סכות **– דרעלה, **צפון **– עמתו\" (ירושלמי, שביעית פ\"ט ה\"ב, לח ע\"ד). רשימת השמות העבריים מצויה בספר יהושע (י\"ג כז), אבל היא מובאת בתלמוד אגב הדיון במשנת שביעית פ\"ט מ\"ב. המשנה מזכירה את חלקי עבר הירדן, והתוספתא \"מסבירה\" את חלקי עמק הירדן על סמך רשימת השמות של נחלות השבטים שבעבר הירדן שבספר יהושע (שביעית פ\"ז הי\"א). ברשימה שבתוספתא נזכרים השמות מהפסוק ביהושע י\"ג כז, והתלמוד הירושלמי מזהה אותם. הזיהויים חלקם זיהויים של ממש (סוכות = תרעלה),{fn 106: היום דיר עלא, בעמק הירדן.} וחלקם בעצם תרגום לארמית של השם (הרים = רמתא).{fn 107: לא נעסוק כאן בטיבם של הזיהויים השונים. חלוקת עבר הירדן מבוססת על פסוקים, והיא דרשה גאוגרפית ולא פרשנות ריאלית. הוא הדין לשימוש הנוסף שנעשה בשמות אלה בדרשה הגאוגרפית בתוספתא ראש השנה פ\"ב ה\"ב. כנגד זה רשימת הזיהויים בירושלמי ריאלית לחלוטין ומבוססת על מסורת (סוכות היא תרעלה, דיר עלא בימינו), ולא על דמיון השם בלבד.} עד כאן לפנינו רשימת זיהויים מקראיים שהועברה כיחידה שלמה לירושלמי, ועדיין אין זה תרגום, אם כי הזיהויים הם של שמות בארמית, ומבחינה חיצונית ו\"קצב\" הדיון, הרשימה ערוכה כמו התרגומים שהבאנו לעיל.",
+   "en": "A phenomenon of a similar linguistic character, whose connections with word translations should be examined, is the phenomenon of geographical identifications. In both Talmuds there appear series of identifications of names that are on the borderline between identification and translational identification. One series deals with the identification of places in Transjordan: \"**Beit Haram** – Beit Ramata, **Beit Nimrah** – Beit Nimrin, **Sukkot** – Dar'alah, **Ẓafon** – Amato\" (Yerushalmi Shevi'it 9:2, 38d). The list of Hebrew names is found in the Book of Joshua (13:27), but it is brought in the Talmud in the course of the discussion of the mishnah in Shevi'it 9:2. The Mishnah mentions the parts of Transjordan, and the Tosefta \"explains\" the parts of the Jordan Valley on the basis of the list of names of the tribal inheritances in Transjordan in the Book of Joshua (Shevi'it 7:11). In the list in the Tosefta, the names from the verse in Josh 13:27 are mentioned, and the Jerusalem Talmud identifies them. Some of the identifications are actual identifications (Sukkot = Tar'alah),{fn 106: Today Deir 'Alla, in the Jordan Valley.} and some are essentially an Aramaic translation of the name (Haram [heights] = Ramata).{fn 107: We will not deal here with the nature of the various identifications. The division of Transjordan is based on verses, and it is a geographical homily (*derashah*) rather than a realistic interpretation. The same applies to the additional use made of these names in the geographical homily in Tosefta Rosh Hashanah 2:2. By contrast, the list of identifications in the Yerushalmi is entirely realistic and based on tradition (Sukkot is Tar'alah, Deir 'Alla in our day), and not on similarity of the name alone.} Thus far we have before us a list of biblical identifications that was transmitted as a complete unit to the Yerushalmi, and it is still not a translation, even though the identifications are of names in Aramaic, and in terms of outward appearance and the \"rhythm\" of the discussion, the list is arranged like the translations we brought above.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 78",
+   "he": "סדרה שנייה של זיהויי מקומות בעמק יזרעאל ובגליל התחתון משובצת אף היא בירושלמי אגב נושא אחר, וייתכן שלפנינו שתי סדרות שונות: \"**הצידים **– כפר חיטייא, **צר **– דסמיכה לה (הסמוכה לה), \"**חמת** – חמתה, **רקת** – טיבריא, **כנרת **– גיניסר\" (ירושלמי, מגילה פ\"א ה\"א, ב ע\"ב). הדרשה היא לפסוק אחד מתוך סדרת פסוקים המתארים את נחלת נפתלי (יהושע י\"ט, לה). בהמשך הסוגיה, לעניין שונה במקצת, מצוטטת רשימה דומה מבחינה סגנונית העוסקת בפסוק אחר באותה נחלה (יהושע י\"ט לג): \"**מחלף** – חלף, **מאילון** – איילין, **בצעננים **– אגנייא דקדש, **ואדמי **– דמין, **הנקב **– ציידתה, **ויבנאל **– כפר ימה, עד **לקום** – לוקים, **וקטת** – קטונית, **ונהלל** – מהלול, **ושמרון** – סימונייה, **ויראלה **– חירייה, **בית לחם** – בית לחם צרייה\".",
+   "en": "A second series of identifications of places in the Jezreel Valley and Lower Galilee is likewise embedded in the Yerushalmi in connection with another subject, and it is possible that we have before us two different series: \"**Ha-Ẓiddim** – Kefar Ḥittaya, **Ẓer** – which is adjacent to it (that which is adjacent to it), **Ḥammat** – Ḥammata, **Rakkat** – Tiberia [Tiberias], **Kinneret** – Ginnosar\" (Yerushalmi Megillah 1:1, 70a ⚠1). The homily is on one verse out of a series of verses describing the inheritance of Naphtali (Josh 19:35). Later in the *sugya*, regarding a slightly different matter, a stylistically similar list is cited dealing with another verse in the same inheritance (Josh 19:33) ⚠2: \"**Me-Ḥelef** – Ḥelef, **Me-Allon** – Ayalin, **Be-Ẓa'anannim** – Agnaya de-Kedesh, **Ve-Adami** – Damin, **Ha-Nekev** – Ẓayyadata, **Ve-Yavne'el** – Kefar Yammah, up to **Lakkum** – Lukim, **Ve-Kattat** – Katunit, **Ve-Nahalal** – Mahlul, **Ve-Shimron** – Simonia, **Ve-Yir'alah** – Ḥiriyah, **Beit Leḥem** – Beit Leḥem Ẓoriyah.\"",
+   "notes": {
+    "1": {
+     "he": "ירושלמי, מגילה פ\"א ה\"א, ב ע\"ב",
+     "note": "The Hebrew has \"2b\" (the folio of the tractate alone); in the Venice edition pagination used elsewhere in this preface (compare fn. 108 below), Yerushalmi Megillah 1:1 is on 70a."
+    },
+    "2": {
+     "he": "יהושע י\"ט לג",
+     "note": "The first seven names (from Me-Ḥelef to Lakkum) are from Josh 19:33 (inheritance of Naphtali), while the last five (Kattat, Nahalal, Shimron, Yid'alah/Yir'alah, Beit Leḥem) are from Josh 19:15 (inheritance of Zebulun)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 79",
+   "he": "בבבלי הכירו את רשימת הזיהויים או רשימה דומה, ובסוגיה ארוכה יחסית הם דנים בזיהויים הללו. ראשית הדיון אגב אותו נושא במסכת מגילה, והמשכו לעניינים אחרים. הסדרה בבבלי כוללת פרשנויות שאינן ערוכות כמילון, ובסוף הסוגיה רשימה מילונית: \"**חמת** – זו טבריה.. **רקת **– זו ציפורי.. **כינרת **– זו גינוסר\" (בבלי, מגילה ו ע\"א). בהמשך מובא הזיהוי \"**קטרון **– זו ציפורי\", ובהמשך הסוגיה סדרה שונה במקצת שדרש רבה או אמורא אחר: \"אמר רבי יצחק, **לשם **– זו פמייס, **עקרון** (תעקר) – זו קסרי..\" (שם).",
+   "en": "In the Bavli they knew the list of identifications or a similar list, and in a relatively long *sugya* they discuss these identifications. The beginning of the discussion is in connection with the same subject in Tractate Megillah, and its continuation relates to other matters. The series in the Bavli includes interpretations that are not arranged as a lexicon, and at the end of the *sugya* there is a lexical list: \"**Ḥammat** – this is Tiberias... **Rakkat** – this is Ẓippori... **Kinneret** – this is Ginnosar\" (Bavli Megillah 6a). Further on, the identification \"**Kitron** – this is Ẓippori\" is brought, and later in the *sugya* a slightly different series expounded by Rabbah or another Amora: \"R. Yiẓḥak said: **Leshem** – this is Pameas [Paneas], **Ekron** (shall be uprooted) – this is Caesarea...\" (ibid.).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 80",
+   "he": "בכל הדרשות הללו הרשימה איננה דרושה לסוגיה כדי להוכיח טיעון כלשהו, שכן ההוכחה היא מאחד השמות. לאחר השם הראשון ברשימה הראשונה (חמת, רקת, כינרת) כל יתר הזיהויים אין להם כל תפקיד בסוגיה. הרשימה צוטטה משום שציטוט הפסוק הזכיר לעורך או ללומדים מקור אחר, פסוקים המתארים את נחלת אחד השבטים, פסוקים שהיו ידועים וחשובים עבורם באופן כללי. עד כאן לפנינו תרגומים או זיהויים תרגומיים לפסוקי התנ\"ך. ברם, הדוגמה האחרונה מעניינת ביותר, משום שאין פסוק במקרא שלשם ועקרון מופיעות בו יחד. \"עקרון תעקר\" הוא אולי ציטוט מצפניה ב' ד, אך אולי רבי יצחק דרש רשימה אחרת, לא מקראית, של נחלת דן וערי הפלשתים הסמוכות לה. בהקשר כזה עשויות להיזכר יחדיו עקרון הפלשתית ו\"לשם\" שאליה נדדו בני דן. או אולי זו רשימה של ערים נוכריות? מכל מקום, מותר לשער שסדרות אלו נלקטו מחיבור אחר אשר אבד ובו זיהו בצורה שיטתית כל האתרים המופיעים בתיאור נחלות השבטים שבספר יהושע. אם אכן היה חיבור מעין זה הרי שהיה זה חיבור גאוגרפי־היסטורי מובהק אשר נכתב על ידי חכמים שהיו מעוניינים בלימוד הגאוגרפיה של המקרא כנושא העומד בפני עצמו, מעין החיבור הנוצרי של אווסביוס – ה\"אונומסטיקון\".",
+   "en": "In all these homilies, the list is not needed by the *sugya* in order to prove any argument, since the proof is from one of the names. After the first name in the first list (Ḥammat, Rakkat, Kinneret), all the remaining identifications have no role in the *sugya*. The list was cited because the citation of the verse reminded the editor or the students of another source: verses describing the inheritance of one of the tribes, verses that were known and important to them in general. Thus far we have before us translations or translational identifications of biblical verses. However, the last example is most interesting, because there is no verse in Scripture in which Leshem and Ekron appear together. \"Ekron shall be uprooted\" [Zeph 2:4] is perhaps a quotation from Zeph 2:4, but perhaps R. Yiẓḥak expounded a different, non-biblical list of the inheritance of Dan and the Philistine cities adjacent to it. In such a context, Philistine Ekron and \"Leshem,\" to which the בני דן [children of Dan] migrated, might be mentioned together. Or perhaps this is a list of gentile cities? In any event, one may conjecture that these series were culled from another composition that was lost, in which all the sites appearing in the description of the tribal inheritances in the Book of Joshua were systematically identified. If there was indeed such a composition, then it was a distinctly geographical-historical composition written by sages who were interested in the study of the geography of Scripture as a subject standing in its own right, akin to the Christian composition of Eusebius – the *Onomasticon*.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 81",
+   "he": "סדרות נוספות של זיהויים תרגומיים מצויות בתלמודים או במדרשים,{fn 108: כגון ירושלמי, מגילה פ\"א ה\"ט, עא ע\"ב (ומקבילות), וכן הסדרה בירושלמי, שביעית פ\"ו ה\"א, לו ע\"ב; קידושין פ\"א ה\"ח, סא ע\"ד; בבלי, בבא בתרא נו ע\"א ומקבילות נוספות. מצויות רשימות נוספות, ולא הבאנו את כולן.} אבל בדרך כלל אלו זיהויים לסדרת שמות מהמקרא. תרגומים של מילים במקרא הם תופעה ספרותית אחרת מאשר תרגומים לטקסטים בתר־מקראיים, ובכך איננו יכולים להרחיב. כל שבידינו הוא אותה תופעה יחידאית שהבאנו (לשם זו פמייס..), ואנו מעריכים שזו רק דוגמה לסוגה ספרותית.",
+   "en": "Additional series of translational identifications are found in the Talmuds or in the midrashim,{fn 108: Such as Yerushalmi Megillah 1:9, 71b (and parallels), as well as the series in Yerushalmi Shevi'it 6:1, 36b; Kiddushin 1:8, 61d; Bavli Bava Batra 56a, and additional parallels. Additional lists are found, and we have not brought them all.} but generally these are identifications for a series of names from Scripture. Translations of words in Scripture are a different literary phenomenon from translations of post-biblical texts, and on this we cannot elaborate. All that we have in our hands is that unique phenomenon that we brought (Leshem – this is Pameas...), and we assess that this is only an example of a literary genre.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 82",
+   "he": "כמו כן המשנה בנידה (פ\"ט מ\"ו) מזכירה נתר ובורית, ובתוספתא נידה (פ\"ח ה\"י, עמ' 650): \"נתר זו נתר אלכסנדרית, בורית זו קימיליא\". בבבלי (שבת פט ע\"ב) מתורגמים שלושת המונחים נתר, בורית ואשלג ושאר מונחי המשנה. סביב זיהוי (תרגום) הבורית מתנהל ויכוח (מחלוקת), ומועלות שתיים או שלוש הצעות, והסוגיה ממשיכה בזיהוי יתר פריטי המשנה: \"קימוליא, אמר רב יהודה 'שלוף דוץ'.{fn 109: בכתב יד וטיקן 110 \"שלות דוץ\", ובעל פירוש הגאונים לנידה (תשובת רב האי גאון) פירש שהוא עשב המשמש להכנת חומר ניקוי.} אשלג, אמר שמואל שאילתינהו לכל נחותי ימא ואמרו לי שונאנה שמיה, ומשתכח בנוקבא דמרגניתא ומפקי ליה ברמצא דפרזלא\" (שמו שונאנה והוא מצוי בנקבי המרגנית, ומוציאים אותו במחט של ברזל – בבלי, שבת פט ע\"ב-צ ע\"א; נידה סב ע\"א). גם כאן בתוספתא ובבבלי מצויה מסורת תרגומית לאותה משנה, ואף דמיון בין ההצעות. במקרה זה הבבלי ממשיך כנראה את תרגום (זיהוי) יתר המונחים ומפרש חלק מהם כבר כמסורת אגדית.",
+   "en": "Similarly, the Mishnah in Niddah (9:6) mentions *neter* [natron] and *borit* [lye], and in Tosefta Niddah (8:10, p. 650): \"*Neter* – this is Alexandrian *neter*; *borit* – this is *kimulia*.\" In the Bavli (Shabbat 89b), the three terms *neter*, *borit*, and *ashlag* and the rest of the terms of the Mishnah are translated. Around the identification (translation) of *borit* a debate (dispute) takes place, and two or three proposals are raised, and the *sugya* continues with the identification of the remaining items of the Mishnah: \"*Kimulia* – Rav Yehudah said: *shelof dotz*.{fn 109: In MS Vatican 110 ⚠1: שלות דוץ [*shalot dotz*], and the author of the Commentary of the Geonim on Niddah (a responsum of Rav Hai Gaon) explained that it is an herb used for preparing a cleansing substance.} *Ashlag* – Samuel said: I asked all the seafarers and they told me its name is *shunana*, and it is found in the cavity of a pearl and they extract it with an iron針 [needle / awl]\" (its name is *shunana* and it is found in the cavities of the pearl, and they extract it with an iron needle – Bavli Shabbat 89b–90a; Niddah 62a). Here too, in the Tosefta and in the Bavli, there is a translational tradition for the same mishnah, and even a similarity between the proposals. In this case, the Bavli apparently continues the translation (identification) of the rest of the terms and interprets some of them already as an aggadic tradition.",
+   "notes": {
+    "1": {
+     "he": "בכתב יד וטיקן 110",
+     "note": "MS Vatican Ebr. 110 does not contain Tractate Shabbat or Niddah (Shabbat is in MS Vatican 108 and 127; Niddah is in MS Vatican 111 and 113)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 83",
+   "he": "**תרגום משפט שבמשנה**",
+   "en": "**Translation of a Sentence in the Mishnah**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 84",
+   "he": "רוב הדוגמאות שהבאנו עד עתה הן של תרגומי מילים קשות (שמות צמחים או מקומות), בשלב זה רק הדוגמה של 'קרא הגבר' חורגת מהגדרה זו. אבל מצאנו תרגום גם של משנה סתמית שאיננה קשורה לזיהוי צמחים. כמוצג בטבלה.",
+   "en": "Most of the examples we have brought until now are of translations of difficult words (names of plants or places); at this stage, only the example of *kara ha-gever* [the cock crowed] deviates from this definition. However, we have also found a translation of an ordinary mishnah that is not connected to the identification of plants, as presented in the table.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 86",
+   "he": "התלמוד מתרגם למעשה משפטים מהמשנה שיש בהם מונחים מעולם הצומח, אבל אין זה תרגום הבא לבאר מילים קשות. המילה מישלק למשל, איננה מוסברת על ידי הצירוף \"ירים שלקוקיה\" (יחתוך את 'שלקו') הרי המילה הקשה למעשה לא מתורגמת. אין זאת אלא שמדובר בתרגום שיטתי של המשנה או לפחות של משניות קשות.",
+   "en": "In practice, the Talmud translates sentences from the Mishnah that contain terms from the plant world, but this is not a translation that comes to explain difficult words. The word *mishlak*, for instance, is not explained by the phrase *yarim shelakukeh* (he shall cut off its *shelak*), for the difficult word is in fact not translated. Rather, this must be a systematic translation of the Mishnah, or at least of difficult mishnayot.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 87",
+   "he": "**4. תרגומים בעלי אופי פרשני ולא מילוני**",
+   "en": "**4. Translations of an Exegetical Rather than Lexicographical Nature**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 88",
+   "he": "בחלק הראשון הבאנו דוגמאות לתרגום של מילים ומושגים וטענו כי לפנינו סגנון תרגומי מיוחד. סגנון זה מנוגד לדרך שבה התלמודים מפרשים, בדרך כלל, מונחים קשים. אומנם לעיתים קרובות גם במהלך הפירוש נעשה שימוש בטכניקה התרגומית, אבל ניכר ההבדל בין פירוש מילה קשה לבין תרגומה, גם כשהתרגום לא בא לפתור קושי של ממש. הפירוש הוא לעיתים בעל אופי תרגומי, אבל אין בו ה\"קצב\" המילוני המתרגם שם תמורת שם, כגון \"ואי זו היא האלה{fn 110: הנזכרת במשנת שבת פ\"ח מ\"ד.}? מן מה דתני רבי יעקב בר סוסי רבי יוסה, 'מאימתי תורמין את הגורן משתיעקר האלה' (תוספתא, תרומות פ\"ג הי\"א), הדא אמרה כמין דייקרן\" (זאת אומרת כמין דוקרן – ירושלמי, שבת פ\"ו ה\"ד, ח ע\"ב), עם זאת, בבבלי מצוי תרגום ארמי למשנה: \"מאי באלה? קולפא\" (שבת סג ע\"א). זה תרגום אחר לחלוטין, לא דיוקרן (כלי בעל שתי שניים) אלא קולפא, מילה יוונית שמשמעה \"נבוט\". כפי שראינו בסדרות הקודמות לעיתים קרובות יש לאותו שם תרגומים שונים בשני התלמודים. עצם העיסוק של שני התלמודים באותו שם מעיד על הזיקה שבין שתי המסורות הספרותיות. התרגומים שונים, אך עצם הבחירה מה לתרגם (עצם הצורך לתרגם) זהה בשתי הקהילות. אם כן אומנם הצורה בירושלמי איננה \"תרגומית\" אבל בבבלי היא בעלת אופי תרגומי, וייתכן שגם בירושלמי במקורו הייתה הסוגיה מנוסחת בצורה הקרובה יותר לתרגום מאשר לדיון.",
+   "en": "In the first part we brought examples of the translation of words and concepts, and we argued that before us is a special translational style. This style stands in contrast to the way in which the Talmuds generally explain difficult terms. Although the translational technique is often used during the course of an explanation as well, the difference between explaining a difficult word and translating it is evident, even when the translation does not come to solve a real difficulty. The explanation is sometimes of a translational nature, but it lacks the lexicographical \"rhythm\" that translates noun for noun, such as: \"And what is the *alah*{fn 110: Mentioned in Mishnah Shabbat 8:4.⚠1}? From that which R. Jacob bar Susi taught [in the name of] R. Yose: 'From when do they separate terumah from the threshing floor? From when the *alah* is removed' (Tosefta Terumot 3:11)—this means a kind of *daykaran*\" (that is to say, a kind of pitchfork [*dokran*]—Yerushalmi Shabbat 6:4, 8b). Nevertheless, in the Bavli an Aramaic translation of the Mishnah is found: \"What is 'with an *alah*'? A *kulpa*\" (Shabbat 63a). This is a completely different translation: not a *daykaran* (a two-pronged implement), but a *kulpa*, a Greek word⚠2 meaning \"club.\" As we saw in the previous series, the same noun often has different translations in the two Talmuds. The very engagement of both Talmuds with the same noun attests to the affinity between the two literary traditions. The translations are different, yet the very choice of what to translate (the very need to translate) is identical in both communities. Thus, although the form in the Yerushalmi is not \"translational,\" in the Bavli it is of a translational nature, and it is possible that in the Yerushalmi in its original form the sugya was formulated in a way closer to a translation than to a discussion.",
+   "notes": {
+    "1": {
+     "he": "במשנת שבת פ\"ח מ\"ד",
+     "note": "האלה נזכרת במשנת שבת פ\"ו מ\"ד (ולא פ\"ח מ\"ד)."
+    },
+    "2": {
+     "he": "מילה יוונית",
+     "note": "ובכמה מילונים גזרו אותה מן היוונית κόλαφος, אולם בדרך כלל גוזרים 'קולפא' משורש שמיי."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 89",
+   "he": "וכן במשנת שבת (פ\"ו מ\"ד) שנינו: \"לא יצא האיש לא בסיף.. רבי אליעזר אומר: תכשיטין הן לו, וחכמים אומרים: אינן אלא לגנאי, שנאמר 'וכתתו חרבותם לאתים וחניתותיהם למזמרות, לא ישא גוי אל גוי חרב ולא ילמדו עוד מלחמה' (ישעיהו ב', ד). בירית טהורה. ויוצאין בה בשבת, כבלים טמאין, ואין יוצאין בהם בשבת\". התלמוד הירושלמי מסביר את המונחים האחרונים:",
+   "en": "Similarly, in Mishnah Shabbat (6:4) we learned: \"A man may not go out with a sword... R. Eliezer says: They are ornaments for him; and the Sages say: They are nothing but a disgrace, as it is said: 'And they shall beat their swords into plowshares, and their spears into pruning hooks; nation shall not lift up sword against nation, neither shall they learn war anymore' (Isa 2:4). A knee-band [*birit*] is insusceptible to ritual impurity, and one may go out with it on the Sabbath; fetters [*kevalim*] are susceptible to ritual impurity, and one may not go out with them on the Sabbath.\" The Jerusalem Talmud explains the latter terms:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 90",
+   "he": "**למזמרות **– למיגזיין. רבי חייא בשם רבי יוחנן, **בירית**{fn 111: טבעת רגל רגילה, וכבלים הם טבעות לשתי הרגליים ושרשרת ביניהן. הבירית היא קישוט, וכבלים הם לעונש והגבלת ההליכה. הבירית תורגמה כאצדעה, וכך מצא העורך הצדקה להתחיל לפרש את התכשיטים שבמקרא.}– כל שהיא יחידית, **כבלים **– כל שהשלשלת בנתים. רבי יהודה אומר, **בירית** – זו אצעדה, דמר{fn 112: = דאמר.} רב יהודה, 'ונקרב את קרבן ה' איש אשר מצא כלי זהב אצעדה וצמיד טבעת עגיל וכומז לכפר על נפשתינו לפני ה' (במדבר ל\"א, נ).** אצעדה **– זו כדופסלה, **צמיד **– שירייא, כמה דאת אמר 'והצמידים על ידיה' (בראשית כ\"ד, מז). **טבעת **– עיזקייא, **עגיל **– קדשייא, כמה דתימר 'ועגילים על אזניך' (יחזקאל ט\"ז, יב). **וכומז** – יש אומרים זה טפוס שלרחם, ויש אומרים זה טפוס שלדדים. כתיב 'ביום ההוא יסיר ה' את תפארת **העכסים**' (ישעיהו ג', יח). קורדיקייה – כמה דתימר 'וברגליהם תעכסנה' (ישעיהו ג', טז).** השביסים** (ישעיהו שם שם) – שלטוניה, כמא דאת אמר 'שביס שלסבכה' (נגעים פי\"א מי\"א). **הסהרונים** (ישעיהו שם) – עונקייה, כמא דאת אמר 'ויקח את הסהרונים אשר בצוארי גמליהם' (שופטים ח כא). **הנטיפות** (ישעיהו שם יט) – שלמיני, **השירות** (ישעיהו שם שם) – שיראין, **והרעלות** (ישעיהו שם) – בלנידייא, **הפארים** (ישעיהו שם כ) – כליליא, כמא דאת אמר.. (ירושלמי, שבת פ\"ו ה\"ד, ח ע\"ב).",
+   "en": "\"**Into pruning hooks [*le-mazmerot*]**—into pruning knives [*le-migzayin*]. R. Ḥiyya in the name of R. Yoḥanan: **A knee-band [*birit*]**{fn 111: A regular leg ring, whereas *kevalim* [fetters] are rings for both legs with a chain between them. The *birit* is an ornament, whereas *kevalim* are for punishment and restricting walking. The *birit* was translated as *eẓ'adah*, and thus the redactor found justification to begin explaining the jewelry in Scripture.}—any that is single; **fetters [*kevalim*]**—any that has a chain between them. R. Judah says: **A knee-band [*birit*]**—this is an *eẓ'adah* [armlet/anklet], as Rav Judah said:{fn 112: = *de-amar* [as he said].} 'And we have brought the Lord's offering, what every man found of articles of gold: *eẓ'adah* and *ẓamid*, *taba'at*, *agil*, and *kumaz*, to make atonement for our souls before the Lord' (Num 31:50). ***Eẓ'adah***—this is a *kadofselah*; ***ẓamid***—bracelets [*shiraya*], as you say: 'and the bracelets [*ve-ha-ẓemidim*] upon her hands' (Gen 24:47). ***Taba'at***—signet rings [*izkaya*]; ***agil***—earrings [*kadshaya*], as you say: 'and earrings [*va-agilim*] upon your ears' (Ezek 16:12). **And *kumaz***—some say this is a cast of the womb, and some say this is a cast of the breasts. It is written: 'In that day the Lord will take away the finery of **the *akhasim***' (Isa 3:18)—slippers [*kurdikaya*], as you say: 'and with their feet they tinkle [*te'akhesnah*]' (Isa 3:16). **The *shevisim*** (Isa ibid., ibid.)—*sheltunyah*, as you say: 'a *shavis* of a hairnet' (Nega'im 11:11). **The *saharonim*** (Isa ibid.)—neck-chains [*unkaya*], as you say: 'and he took the *saharonim* [crescent ornaments] that were on the necks of their camels' (Judg 8:21). **The *netifot*** (Isa ibid. 19)—*shalmini*; **the *sheirot*** (Isa ibid., ibid.)—silks [*shirayin*]; **and the *re'alot*** (Isa ibid.)—veils [*balnidaya*]; **the *pe'arim*** (Isa ibid. 20)—crowns [*kelilaya*], as you say...\" (Yerushalmi Shabbat 6:4, 8b).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 91",
+   "he": "סוגיה זו מתחילה את הדיון בפירוש סדרת תכשיטים שבמשנה שבת, וממשיכה בפירוש פסוקים העוסקים בתכשיטים: פסוק מספר במדבר, ופסוקים מישעיה פרק ג', כאשר פסוק או משפט מהמשנה מוכיח את הפירוש של המילה הנידונה. המילה \"בירית\" שבמשנה זוהתה עם אצדעה שבמקרא, וכך התאפשר המעבר מפירוש המשנה לפירוש ותרגום התכשיטים שבתנ\"ך. זו אומנם סוגיה שלמה הדנה בפירושי תכשיטים, אבל היא איננה כתובה כמילון או כתרגום אלא כפירוש לתנ\"ך. לכל טיעון יש הוכחות, והפירוש של התכשיט בא או כהסבר, \"טפוס של רחם\" או \"טפוס של דדים\".{fn 113: בגד חיצוני שאישה לובשת על אברי המין, כדי להדגיש את יופייה.} העורך מתחיל בפירוש המשנה; לעיתים הפירוש הוא על ידי תרגום המילה ליוונית או לארמית, כגון **טבעת** – עיזקיא, או סהרונים – עונקייה (ענק הקשור לצוואר הגמל), אבל זו איננה דרך הפירוש הרגילה, על כן קטע כזה אינו מוגדר כמילון או כתרגום.",
+   "en": "This sugya begins the discussion by explaining a series of ornaments in Mishnah Shabbat, and continues by explaining verses dealing with ornaments: a verse from the book of Numbers, and verses from Isaiah chapter 3, where a verse or a sentence from the Mishnah proves the explanation of the word under discussion. The word *birit* in the Mishnah was identified with *eẓ'adah* in Scripture, and thus the transition from explaining the Mishnah to explaining and translating the ornaments in the Bible was made possible. Although this is a complete sugya discussing explanations of ornaments, it is written not as a dictionary or a translation, but as a commentary on the Bible. For every claim there are proofs, and the explanation of the ornament comes either as an explanation, \"a cast of the womb\" or \"a cast of the breasts.\"{fn 113: An outer garment that a woman wears over her genitals, in order to emphasize her beauty.} The redactor begins with an explanation of the Mishnah; sometimes the explanation is by way of translating the word into Greek or Aramaic, such as ***taba'at***—*izkaya*, or *saharonim*—*unkaya* (a neck-chain [*anak*] tied to the neck of a camel), but this is not the usual way of explanation, and therefore such a passage is not defined as a dictionary or a translation.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 92",
+   "he": "כמו כן: \"והאלל. מאי אלל? רבי יוחנן אמר: מרטקא, וריש לקיש אמר: בשר שפלטתו סכין\" (בבלי, חולין קכא ע\"א). כאן הסוגיה מפרשת מונח מהמשנה (חולין פ\"ט מ\"א; זבחים פ\"ג מ\"ד), וכן: \"מאי קיפה? אמר רבה: פירמא, אמר ליה אביי: הוא עצמו יטמא טומאת אוכלין! אלא אמר רב פפא: תבלין\" (בבלי, חולין קכ ע\"א). גם סוגיה זו כוללת דיון ופירוש, אבל לא יצירה תרגומית. כמו כן: \"בורית. אמר רב יהודה: זה חול. והתניא הבורית והחול? אלא מאי בורית? כבריתא\" (בבלי, שבת צ ע\"א), וכן: משנת יומא מזכירה נברשת (פ\"ג מ\"ט), ובירושלמי (מא ע\"א) הסבירו נכון שהכוונה למנורה, \"מנרתא\" או \"למפרס\" – שתי המילים זהות, אלא שזו בארמית וזו ביוונית. נראה שאין כאן מחלוקת אלא שני תרגומים למשנה, בארמית וביוונית.",
+   "en": "Likewise: \"'And the *alal*.' What is *alal*? R. Yoḥanan said: *Marteka*; and Resh Lakish said: Meat that the knife slipped over [and left attached to the hide]\" (Bavli Ḥullin 121a). Here the sugya explains a term from the Mishnah (Ḥullin 9:1; Zevaḥim 3:4). And similarly: \"What is *kipah*? Rabbah said: *Pirma*. Abaye said to him: That itself should contract the ritual impurity of foods! Rather, Rav Papa said: Spices\" (Bavli Ḥullin 120a). This sugya too includes discussion and explanation, but not a translational work. Likewise: \"'*Borit*.' Rav Judah said: This is sand. But was it not taught in a baraita: 'The *borit* and the sand'? Rather, what is *borit*? *Kavarita* [sulfur]\" (Bavli Shabbat 90a). And similarly: Mishnah Yoma mentions a *nivreshet* (3:10⚠1), and in the Yerushalmi (41a) they rightly explained that the reference is to a lampstand [*menorah*], *menarta* or *lampas* [in the source: למפרס]—the two words are identical, except that this one is in Aramaic and that one is in Greek. It seems that there is no dispute here, but rather two translations of the Mishnah, in Aramaic and in Greek.",
+   "notes": {
+    "1": {
+     "he": "פ\"ג מ\"ט",
+     "note": "בדפוסים המקובלים של המשנה הוא פ\"ג מ\"י (בכ\"י קופמן: ה\"ט)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 93",
+   "he": "בכל המקרים הללו איננו רואים יצירה מילונית, הדיון הוא בסגנון של שאלה ותשובה, ואין בו רשימה של זיהויים המסבירה טקסט מוגדר כמו בדוגמאות הראשונות שהבאנו.{fn 114: בעל הערוך פירש ש\"פירמה\" היא \"בשר מצומק שנמחה בקדירה\", ובעל ערוך השלם מפרשו מלשון יוונית (furama – φύραμα). מילה זו באה מהשורש φυράω שמשמעו ללוש ולגבש, ובעיקר בשר או קמח; \"פורמא\" פירושה עיסה. ההסבר של בשר מצומק שהומחה בקדרה וההסבר של המילה היוונית אינם זהים כמובן.}",
+   "en": "In all these cases we do not see a lexicographical work; the discussion is in the style of question and answer, and does not contain a list of identifications explaining a defined text as in the first examples we brought.{fn 114: The author of the *Arukh* explained that *pirmah* is \"shrunken meat that dissolved in the pot,\" whereas the author of the *Arukh ha-Shalem* explains it from the Greek language (*furama* – φύραμα). This word comes from the root φυράω, which means to knead and mix together, terutama meat or flour; *furma* means dough/paste. The explanation of shrunken meat that dissolved in a pot and the explanation of the Greek word are, of course, not identical.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 94",
+   "he": "דוגמה אחרת שקשה להגדיר האם היא פירוש רגיל או תרגום היא התוספתא למשנת בבא בתרא פ\"ד מ\"ז. המשנה קובעת: \"המוכר את העיר מכר בתים, בורות, שיחין ומערות, מרחצאות ושובכות, בית הבדין ובית השלחין, אבל לא את המטלטלין, ובזמן שאמר לו 'היא וכל מה שבתוכה', אפילו היו בה בהמה ועבדים הרי כלן מכורין. רבן שמעון בן גמליאל אומר, המוכר את העיר מכר את הסנטר\", והתוספתא מוסיפה על כך: \".. רבי יהודה אומר סנטר מכור, אונקולמוס אין מכור. ואם אמר לו 'היא וכל מה שבתוכה אני מוכר לך' הרי כולן מכורין, ואף על פי שאמר לו 'הוא וכל מה שבתוכה אני מוכר לך' לא מכר את שיריה ולא את בנותיה\" (פ\"ג ה\"ה).",
+   "en": "Another example regarding which it is difficult to define whether it is a regular explanation or a translation is the Tosefta to Mishnah Bava Batra 4:7. The Mishnah states: \"One who sells a town has sold the houses, cisterns, ditches, and caves, bathhouses and dovecotes, olive presses and irrigated fields [*beit ha-shelaḥin*], but not the movable property; and when he said to him: 'It and all that is within it,' even if there were cattle and slaves in it, behold, all of them are sold. Rabban Simeon ben Gamaliel says: One who sells a town has sold the *santer*,\" and the Tosefta adds to this: \"...R. Judah says: The *santer* is sold; the *unkolmos* is not sold. And if he said to him: 'It and all that is within it I am selling to you,' behold, all of them are sold. And even though he said to him: 'It and all that is within it I am selling to you,' he has not sold its remnants [*shireha*] nor its surrounding villages [*benoteha*]\" (3:5).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 95",
+   "he": "בשני התלמודים מוצעים פירושים או תרגומים למילים הקשות, ואנו מצטטים את שתי הסוגיות במקוטע.",
+   "en": "In both Talmuds, explanations or translations are offered for the difficult words, and we quote the two sugyot in abridged form.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 96",
+   "he": "**שרידי הסוגיה המילונאית מודגשים**",
+   "en": "**The remnants of the lexicographical sugya are in bold**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 98",
+   "he": "בירושלמי מובא תרגום לשתי מילים, ובבבלי מובא תרגום למילים אלו וכן למילים קודמות, מילים שבארץ ישראל היו כנראה ברורות, גם בעברית ובוודאי ביוונית (סנטר).",
+   "en": "In the Yerushalmi a translation is brought for two words, and in the Bavli a translation is brought for these words as well as for preceding words—words that in Eretz Yisrael were apparently clear, both in Hebrew and certainly in Greek (*santer*).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 99",
+   "he": "**מסקנות**",
+   "en": "**Conclusions**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 100",
+   "he": "בספרות חז\"ל יש עוד עשרות מקרים של פירושי מילים שבמשנה, ברם המקרים שהבאנו, ומקרים דומים, שונים במרכיבים אחדים:",
+   "en": "In rabbinic literature there are dozens of additional cases of explanations of words in the Mishnah; however, the cases we have brought, and similar cases, differ in several elements:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 101",
+   "he": "א. מדובר בסדרת פירושים ולא בפירוש בודד;",
+   "en": "a. We are dealing with a series of explanations and not an isolated explanation;",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 102",
+   "he": "ב. המילים שפורשו אינן נדירות. אולי גם אין הן שכיחות מאוד, אבל קרוב לוודאי שלא נצרכו לפירוש, וכל אדם הכיר אותן;",
+   "en": "b. The words that were explained are not rare. Perhaps they are not very common either, but in all likelihood they did not require explanation, and every person knew them;",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 103",
+   "he": "ג. הפירוש הוא תרגום, בדרך כלל לארמית, ולעיתים תרגום מילולי (למשל שיבולת שועל – שבילי תעלא).",
+   "en": "c. The explanation is a translation, usually into Aramaic, and sometimes a literal translation (for instance, *shibolet shu'al* [oats, lit. \"fox's ear of grain\"] – *shibolei ta'ala*).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 104",
+   "he": "רוב הדוגמאות שהבאנו היו של תרגומי מילים קשות, ובעיקר של צמחים וכלים, לפיכך יש לכאורה מקום לטענה שאין לפנינו תרגום שוטף אלא מעין מילון של מילים קשות. כפי שאמרנו בפתיחה גם הפירושים הראשונים למשנה לארמית של תקופת הגאונים, או ליוונית ביזנטינית, הם בעלי אופי תרגומי־מילוני. זו סוגה שאת המשכה אנו מכירים מספר הערוך, ספר האגור וספרים נוספים. ברם, שניים מהמקרים שהבאנו לעיל היו של תרגומי קטעים שאינם מילים קשות: \"קרא גבר\", \"ברק\" ו\"ברק בורקאי\". על כן, ולמרות המספר הקטן של הדוגמאות, נראה לנו שלפנינו תופעה שלמה של תרגום קטעים, או אולי אפילו תהליך של תרגום שיטתי של המשנה לארמית כחלק מהלימוד של המקורות התנאיים בבית המדרש האמוראי.",
+   "en": "Most of the examples we have brought were of translations of difficult words, and terutama of plants and vessels; therefore, there is seemingly room for the claim that before us is not a running translation, but a kind of dictionary of difficult words. As we said in the opening, the first commentaries on the Mishnah into the Aramaic of the Geonic period, or into Byzantine Greek, are also of a translational-lexicographical nature. This is a genre whose continuation we know from *Sefer he-Arukh*, *Sefer ha-Agur*, and additional books. However, two of the cases we brought above were of translations of passages that are not difficult words: *kara gever*, *barak*, and *barak burkai*. Therefore, and despite the small number of examples, it seems to us that before us is an entire phenomenon of translating passages, or perhaps even a process of systematic translation of the Mishnah into Aramaic as part of the study of the Tannaitic sources in the Amoraic beit midrash.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 105",
+   "he": "החברה היהודית בארץ ישראל הייתה דו־לשונית, וכמעט כל אחד ידע ודיבר עברית וארמית,{fn 115: על כך ראו בהרחבה בנספח למסכת שקלים.} ובתנאים אלו לא היה צורך בתרגום של המשנה הכתובה עברית. אך כנראה לעיתים התנהל הלימוד בארמית ואז נדרש טקסט ארמי, ולכך נועדו תרגומי המילים והמונחים. או שמא היה התרגום חלק מתהליך הבירור, הלימוד והשינון, גם כשלא היה נחוץ. העדויות על כך הן מארץ ישראל ומבבל, כבר מראשית תקופת האמוראים.",
+   "en": "Jewish society in Eretz Yisrael was bilingual, and almost everyone knew and spoke Hebrew and Aramaic,{fn 115: On this, see at length in the appendix to Tractate Shekalim.} and under these conditions there was no need for a translation of the Mishnah, which is written in Hebrew. Yet it appears that at times the study was conducted in Aramaic, and then an Aramaic text was required, and the translations of words and terms were intended for this purpose. Or perhaps translation was part of the process of clarification, study, and memorization, even when it was not necessary. The testimonies to this are from Eretz Yisrael and from Babylonia, already from the beginning of the Amoraic period.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 106",
+   "he": "**5. קשיים בהבנת מילים קשות (ארכאיות) בעברית**",
+   "en": "**5. Difficulties in Understanding Difficult (Archaic) Words in Hebrew**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 107",
+   "he": "עם זאת, לעיתים נראה כי השם העברי באמת כבר לא היה נהיר. דוגמה לכך, שאותה הבאנו לעיל לעניין אחר, היא השם חלגלוגות (כך במשנה זו בכי\"ק, שביעית פ\"ט מ\"א). זהו השם העברי של פרפחיניה, הוא רגילת הגינה. בירושלמי מובא סיפור ברוח קלילה על שפחתו של רבי שידעה את פירוש המילה בעברית, ועל התלמידים שכבר לא הכירו את השם העברי, ואף לא כמה מילים עבריות נוספות (ירושלמי, שביעית פ\"ט ה\"א, לח ע\"ג; בבלי, ראש השנה כו ע\"א; מגילה יח ע\"ב). מורי המנוח יחזקאל קוטשער סבר שהשפחה הייתה זקנה מיהודה, שהעברית הייתה מדוברת בה יותר,{fn 116: קוטשער, מחקרים.} ברם קשה להניח שבימי רבי עדיין היו פעילים פליטים מיהודה. מכל מקום שפחה זו דיברה עברית, ובהוויה הגלילית נשכחו מילים מספר, ובעיקר שמות צמחים בעברית (ירושלמי, שם). המקבילה הבבלית שכבר צוטטה היא: \"שמואל בר שילת בשם רב, **'פעפועין**, **וגדגדניות**, **וחלוגלוגות**, מערבין בהן. בעון קומוי היידן אינון? אמר לון קקולי וחנדקוקי ופרפחיניה\" (ירושלמי, פאה פ\"ח ה\"ה, כא ע\"א; עירובין פ\"ג ה\"א, כ ע\"ד). הסיפור הוא ארץ־ישראלי, על תלמידי בבל שכבר אינם מכירים את שמות הצמחים בעברית ונזקקים לתרגום ארמי.",
+   "en": "Nevertheless, at times it seems that the Hebrew name was truly no longer clear. An example of this, which we brought above regarding another matter, is the name *ḥaloglogot* (thus in this mishnah in MS Kaufmann, Shevi'it 9:1). This is the Hebrew name of *parpaḥinaya*, which is common purslane [Portulaca oleracea]. In the Yerushalmi a story is brought in a light vein about the maidservant of Rabbi, who knew the meaning of the word in Hebrew, and about the students who no longer knew the Hebrew name, nor several other Hebrew words (Yerushalmi Shevi'it 9:1, 38c; Bavli Rosh Hashanah 26a⚠1; Megillah 18b⚠2). My late teacher Eduard Yechezkel Kutscher held that the maidservant was an old woman from Judea, where Hebrew was spoken more,{fn 116: Kutscher, *Meḥkarim* [Studies].} however it is difficult to assume that in the days of Rabbi refugees from Judea were still active. In any event, this maidservant spoke Hebrew, and in the Galilean milieu a number of words were forgotten, especially names of plants in Hebrew (Yerushalmi, ibid.). The Babylonian parallel that has already been cited is: \"Shmuel bar Shilat in the name of Rav: '**Pe'apu'in**, **and gadgadniyot**, **and ḥaloglogot**—one may make an eruv with them.' They asked before him: What are they? He said to them: *Kakulei*, and *ḥandakukei*, and *parpaḥinaya*\" (Yerushalmi Pe'ah 8:5, 21a; Eruvin 3:1, 20d). The story is from Eretz Yisrael, about students of Babylonia who no longer know the names of the plants in Hebrew and require an Aramaic translation.",
+   "notes": {
+    "1": {
+     "he": "ראש השנה כו ע\"א",
+     "note": "In the Bavli, the story of Rabbi's maidservant and *ḥaloglogot* is on Rosh Hashanah 26b (not 26a)."
+    },
+    "2": {
+     "he": "מגילה יח ע\"ב",
+     "note": "In the Bavli, the parallel is on Megillah 18a (not 18b)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 108",
+   "he": "דוגמה אחרת היא הסיפור בירושלמי: \"רבי יסא אזל לגבי רבי יוסי ואפיק קומוי טלופחין מקליין וטחינן ומגבלן בדבש ומטוגן, אמר ליה אילין אינון אשישין שאמרו חכמים\" (נדרים פ\"ו הי\"ד, מ ע\"א – רבי יסא הלך אל רבי יוסי והוציא לפניו טלופחין קלויים ומגובלים בדבש ומטוגנים. אמר לו אלו **האשישים** שאמרו חכמים). בקטע כתב היד שפרסם אפשטיין כתוב \"ר' חסא (או דסא) דאישתמוע\". מדובר אפוא בחכם מיהודה המכיר את שם הצמח או התבשיל שמצוי במשנה (נדרים פ\"ו מ\"י), ושהחכם הגלילי לא הכירם.",
+   "en": "Another example is the story in the Yerushalmi: \"R. Yassa went to R. Yose and he brought out before him lentils roasted, ground, kneaded in honey, and fried. He said to him: These are the *ashishin* of which the Sages spoke\" (Nedarim 6:14, 40a⚠1 – R. Yassa went to R. Yose and he brought out before him lentils roasted, kneaded in honey, and fried. He said to him: These are **the** *ashishim* of which the Sages spoke). In the manuscript fragment published by Epstein it is written \"R. Ḥassa (or Dassa) of Eshtemoa.\" Thus this refers to a sage from Judea who knows the name of the plant or the dish found in the Mishnah (Nedarim 6:10), which the Galilean sage did not know.",
+   "notes": {
+    "1": {
+     "he": "נדרים פ\"ו הי\"ד, מ ע\"א",
+     "note": "In the Venice edition of the Yerushalmi, Nedarim ch. 6 has 13 halakhot; this passage is in 6:10 (40a)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 109",
+   "he": "אם כן התופעה של אי ידיעת המונחים העבריים הייתה קיימת, עם זאת ספק אם היא מצדיקה את מלוא ההיקף של תופעת התרגום. היא איננה מסבירה תרגומים שאינם אלא תצורה ארמית, היא איננה מסבירה תרגום של מילים שאינן קשות (קרא הגבר) או \"ברק בורקאי\", שהוא משפט הכתוב כבר בארמית. יתר על כן, התרגומים שאספנו הם סוגה ספרותית בעלת חוקים פנימיים, והצבענו על ההבדלים בין סוגה ספרותית זו לבין סתם פירוש המשתמש בתרגום ככלי פרשני. על כן נראה שבידינו די דוגמאות לבסס את הטענה בדבר תרגום המשנה לארמית כחלק אינטגרלי של הלימוד בבית המדרש האמוראי.",
+   "en": "If so, the phenomenon of not knowing the Hebrew terms existed; nevertheless, it is doubtful whether it justifies the full scope of the phenomenon of translation. It does not explain translations that are nothing more than an Aramaic morphological form, and it does not explain the translation of words that are not difficult (*kara ha-gever* [the cock crowed]) or \"*barak burkai*,\" which is a sentence already written in Aramaic. Furthermore, the translations we have collected are a literary genre with internal rules, and we have pointed out the differences between this literary genre and a mere commentary that uses translation as an exegetical tool. Therefore, it seems that we have enough examples in our possession to establish the claim regarding the translation of the Mishnah into Aramaic as an integral part of the study in the Amoraic beit midrash.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 110",
+   "he": "לאחר שהוכח שהייתה בימי האמוראים מסורת או מנהג לתרגם משנה, ייתכן שבכך יש לפתור בעיה פרשנית. במשנה נזכרים \"שורשי קולסי אכרוב\".{fn 117: כך לפי כתב יד קופמן למשנה, ערלה פ\"ג מ\"ז; עוקצין פ\"א מ\"ד; תוספתא, שביעית פ\"ז הי\"ז.} הכרוב, או אכרוב, הוא הכרוב של ימינו. הכרוב הוא ירק עלים, כמו החסה, והשורשים אינם חלק מהפרי ואינם נחוצים. לפני הכנסת הכרוב לבישול מסירים את השורשים בחיתוך. בלטינית הכרוב נקרא kaulus, והם \"קולסי\" הכרוב.{fn 118: פליקס, כלאים, עמ' 80. קולסי הכרוב נזכרים במשנה, עוקצין פ\"א מ\"ג.} אבל ההכפלה קולסא-כרוב מוזרה. לדעתנו עורך המשנה מנה את הירק ואת שמו הלטיני, כמעין תרגום קדום שהשתקע במשנה עצמה.",
+   "en": "After it has been proven that there was a tradition or custom in the days of the Amoraim to translate a mishnah, it is possible that by this an exegetical problem may be solved. In the Mishnah \"the roots of *kulsei ikruv*\" are mentioned.{fn 117: Thus according to MS Kaufmann of the Mishnah, Orlah 3:7; Uktzin 1:4; Tosefta Shevi'it 7:17.} The *kruv*, or *ikruv*, is the cabbage of our days. The cabbage is a leafy vegetable, like lettuce, and the roots are not part of the fruit and are not needed. Before putting the cabbage in to cook, one removes the roots by cutting. In Latin the cabbage is called *kaulus*, and these are the *kulsei* [stems] of the cabbage.{fn 118: Feliks, *Kilayim*, p. 80. *Kulsei ha-kruv* are mentioned in the Mishnah, Uktzin 1:3⚠1.} But the doubling *kulsa-kruv* is strange. In our opinion, the redactor of the Mishnah listed the vegetable and its Latin name, as a kind of ancient translation that became embedded in the Mishnah itself.",
+   "notes": {
+    "1": {
+     "he": "עוקצין פ\"א מ\"ג",
+     "note": "In Mishnah Uktzin, *kulsei ha-kruv* (or *shorshei kulsei ha-kruv*) appears in 1:4 (as cited in fn. 117), not 1:3."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Form of Study 111",
+   "he": "לאור כל זאת ייתכן שניתן למצוא מסורות תרגומיות כבר בתוספתא שצוטטה לעיל. המשנה (נידה פ\"ט מ\"ו) מזכירה נתר ובורית, ובתוספתא נידה (פ\"ח ה\"י, עמ' 650): \"נתר זו נתר אלכסנדרית, בורית זו קימיליא\".",
+   "en": "In light of all this, it is possible that translational traditions can be found already in the Tosefta cited above. The Mishnah (Niddah 9:6) mentions *neter* [natron] and *borit* [soap], and in Tosefta Niddah (8:10, p. 650): \"*Neter*—this is Alexandrian natron; *borit*—this is *kimolia* [Cimolian earth].\"",
+   "notes": {}
+  }
+ ]
+}

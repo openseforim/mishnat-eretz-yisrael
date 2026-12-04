@@ -1,0 +1,907 @@
+{
+ "unit": "gittin-introduction",
+ "kind": "tractate-introduction",
+ "tractate": "Gittin",
+ "section_en": "Preface",
+ "section_he": "מבוא",
+ "title": "Mishnat Eretz Yisrael on Mishnah Gittin",
+ "heTitle": "משנת ארץ ישראל על משנה גיטין",
+ "versionTitle": "Mishnat Eretz Yisrael, Seder Nashim, Jerusalem, 2013-2019",
+ "license": "CC-BY",
+ "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH003505171/NLI",
+ "gs_path": "gs://sefaria-export/json/Mishnah/Modern Commentary on Mishnah/Mishnat Eretz Yisrael/Seder Nashim/Mishnat Eretz Yisrael on Mishnah Gittin/Hebrew/Mishnat Eretz Yisrael, Seder Nashim, Jerusalem, 2013-2019.json",
+ "translation_models": [
+  "google/gemini-4-argon"
+ ],
+ "segments_translated": 131,
+ "segments_total": 131,
+ "translation_note": "Machine translation (OpenRouter), not reviewed. Source CC-BY (Sefaria).",
+ "segments": [
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 1:1",
+   "he": "**מקראות**",
+   "en": "**Biblical Verses**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 1:2",
+   "he": "דברים כ\"ד, א-ד",
+   "en": "Deut 24:1–4",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 1:3",
+   "he": "\"כי יקח איש אשה ובעלה והיה אם לא תמצא חן בעיניו כי מצא בה ערות דבר וכתב לה ספר כריתֻת ונתן בידה ושלחה מביתו.",
+   "en": "\"When a man takes a wife and possesses her, if she fails to please him because he finds something obnoxious (*ervat davar*) about her, and he writes her a bill of divorcement (*sefer keritut*), hands it to her, and sends her away (*ve-shilleḥah*) from his house;",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 1:4",
+   "he": "ויצאה מביתו והלכה והיתה לאיש אחר.",
+   "en": "and she leaves his house and goes and becomes the wife of another man;",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 1:5",
+   "he": "ושנאה האיש האחרון וכתב לה ספר כריתֻת ונתן בידה ושלחה מביתו או כי ימות האיש האחרון אשר לקחה לו לאשה.",
+   "en": "and the latter man hates her (*u-shena'ah*), writes her a bill of divorcement, hands it to her, and sends her away from his house; or the latter man who took her as his wife dies;",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 1:6",
+   "he": "לא יוכל בעלה הראשון אשר שלחה לשוב לקחתה להיות לו לאשה אחרי אשר הֻטַמָאָה כי תועבה הִוא לפני ה' ולא תחטיא את הארץ אשר ה' אלהיך נֹתן לך נחלה\".",
+   "en": "then her first husband who sent her away may not take her again to be his wife, after she has been defiled; for that is an abomination before the Lord. You must not bring sin upon the land that the Lord your God is giving you as a heritage.\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 1:7",
+   "he": "ישעיהו נ' א",
+   "en": "Isa 50:1",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 1:8",
+   "he": "\"כה אמר ה' אי זה ספר כריתות אמכם אשר שלחתיה או מי מנושי אשר מכרתי אתכם לו הן בעונתיכם נמכרתם ובפשעיכם שֻלחה אמכם\".",
+   "en": "\"Thus said the Lord: Where is the bill of divorcement of your mother whom I sent away? Or which of My creditors is it to whom I have sold you? Behold, for your iniquities you were sold, and for your transgressions your mother was sent away.\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 1:9",
+   "he": "ירמיהו ג' א; ח",
+   "en": "Jer 3:1, 8",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 1:10",
+   "he": "\"לאמר הן יְשַלח איש את אשתו והלכה מאתו והיתה לאיש אחר הישוב אליה עוד הלוא חנוף תחנף הארץ ההיא ואת זנית רעים רבים ושוֹב אלי נאם ה'.",
+   "en": "\"Saying: If a man sends away his wife, and she goes from him and becomes another man's, may he return to her again? Will not that land be greatly polluted? Yet you have played the harlot with many lovers; and would you return to Me? says the Lord.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 1:11",
+   "he": "וארא כי על-כל-אֹדות אשר נִאפה משֻבה ישראל שלחתיה ואתן את-ספר כריתֻתיה אליה ולא יָרְאָה בֹּגֵדָה יהודה אחותה ותלך ותזן גם-היא\".",
+   "en": "And I saw that for all the causes whereby backsliding Israel committed adultery I had sent her away and given her a bill of divorcement; yet her treacherous sister Judah did not fear, fast going and playing the harlot also.\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 1:12",
+   "he": "מלאכי ב', טו-טז:",
+   "en": "Mal 2:15–16:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 1:13",
+   "he": "\"ולא אחד עשה ושאר רוח לו ומה האחד מבקש זרע אלהים ונשמרתם ברוחכם ובאשת נעוריך אל יבגד: כי שנא שלח אמר ה' אלהי ישראל וכסה חמס על לבושו אמר ה' צבאות ונשמרתם ברוחכם ולא תבגדו\".",
+   "en": "\"Did not the One make [them], having a remnant of the spirit? And what does the One seek? A godly seed. Therefore take heed to your spirit, and let none deal treacherously against the wife of his youth. For he who hates and sends away, says the Lord, the God of Israel, covers his garment with violence, says the Lord of Hosts; therefore take heed to your spirit, that you do not deal treacherously.\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:1",
+   "he": "**הגירושין בימי בית שני**",
+   "en": "**Divorce in the Second Temple Period**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:2",
+   "he": "פסוקי התנ\"ך העניקו מידע מועט ביותר על הליך הגירושין. מהתנ\"ך אנו שומעים שהגירושין (כריתות) מתבצעים בספר, והמינוח הוא \"שלח\". מינוח זה מופיע בספר דברים, ובפסוקים המצוטטים מישעיהו וירמיהו. מספר דברים ומנבואת ישעיהו וירמיהו גם ברור שהגירושין נעשים בעזרת שטר המכונה \"ספר כריתות\" (כריתֻת). עוד אנו שומעים שלפי התורה ניתן להחזיר מגורשת, אך אם נישאה לאחר הרי שאסור לה לחזור לבעלה הראשון. בספר ירמיהו אנו שומעים שהלכה זו מקובלת הייתה בציבור, והחזרת גרושה (לאחר נישואיה לאחר) נחשבה לתועבה. עילת הגירושין היא \"ערוות דבר\" ו\"שנאה\". המונח \"ערוות דבר\" יידון בפרק האחרון, ומתברר שחז\"ל נחלקו בפירושו. לעומת זאת \"שנאה\" הוא מונח כללי, שכן בפרשת מוציא שם רע המינוח לאדם הרוצה לסיים את נישואיו הוא \"ושנאה\" (דברים כ\"ב, יג, טז) שנאה זו בהקשר שם היא תלונה על קיום יחסי אישות לפני הנישואין. ספק, אפוא, האם מונח זה בא לציין רצון לגירושין או תואנה על מעשה מכוער. השאלה למעשה היא האם האב המתלונן שחתנו שונא את בתו מאשים אותו בשנאה חסרת סיבה, או מצטט במדויק את העילה של הבעל, טענת הבתולים. מכל מקום, גם בדברים כ\"ד נעשה שימוש במינוח \"שנאה\", וכנראה הוא המינוח לגירושין באשר הם. העילה לגירושין תידון להלן. מכל מקום, במסמכי יב המילה \"שנאתי\" משמשת כמונח לרצון לגירושין.",
+   "en": "The verses of the Bible provide very little information about the divorce procedure. From the Bible we hear that divorce (*keritut*) is executed by means of a document (*sefer*), and the terminology is \"send away\" (*shallaḥ*). This terminology appears in the book of Deuteronomy and in the verses quoted from Isaiah and Jeremiah. From the book of Deuteronomy and from the prophecies of Isaiah and Jeremiah it is also clear that divorce is carried out with the help of a deed called a \"bill of divorcement\" (*sefer keritut*). We also hear that according to the Torah it is permissible to take back a divorcée, but if she has married another man she is forbidden to return to her first husband. In the book of Jeremiah we hear that this halakhah was accepted among the public, and taking back a divorcée (after her marriage to another) was considered an abomination. The grounds for divorce are \"something obnoxious\" (*ervat davar*) and \"hatred\" (*sin'ah*). The term *ervat davar* will be discussed in the last chapter [of this tractate], and it turns out that the Sages differed in its interpretation. By contrast, \"hatred\" (*sin'ah*) is a general term, for in the passage concerning the defamer of a virgin [Deut 22:13–21] the terminology for a man who wishes to end his marriage is \"and hates her\" (*u-shena'ah*) (Deut 22:13, 16); this hatred in the context there is a complaint about having had sexual relations before marriage. It is doubtful, therefore, whether this term comes to indicate a desire for divorce or a pretext over an ugly deed. The question in practice is whether the father who complains that his son-in-law hates his daughter is accusing him of baseless hatred, or quoting precisely the husband's grounds, the claim concerning virginity. In any event, in Deut 24 use is also made of the terminology of \"hatred,\" and apparently it is the terminology for divorce as such. The grounds for divorce will be discussed below. In any event, in the Elephantine documents the word \"I hate\" (*saneti*) serves as a term for the desire for divorce.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:3",
+   "he": "גירושין מוכרים לנו בתנ\"ך לא רק בנבואות ובציוויי החוק המקראי אלא אף מתיאורים סיפוריים. כך, על משה מסופר כי יתרו הביא אליו את ציפורה אשתו \"אחר שילוחיה\". מכיוון שבסיפור זה רב הסתום על המפורש, קשה לקבוע כיצד תפסה התורה את מוסד הגירושין. כך גם בסיפור שמשון (שופטים י\"ד, יט-ט\"ו ב) ובסיפור דוד ושאול (שמ\"א כ\"ה, מד) מתוארת היפרדות בין איש לאישה ונתינת האישה לאחר, אך אף כאן אין ציון של פרוצדורה. חוקרי המקרא טוענים להתפתחות פנים מקראית ממצב של שילוחין חופשיים למצב של נוסחת גירושין בעל פה ועד להלכה בדבר ספר כריתות.{fn 1: רופא, דברים, עמ' 157.}",
+   "en": "Divorce is known to us in the Bible not only in prophecies and in the injunctions of biblical law, but even from narrative descriptions. Thus, concerning Moses it is told that Jethro brought to him Zipporah his wife \"after she had been sent away\" [Exod 18:2]. Since in this story what is concealed exceeds what is explicit, it is difficult to determine how the Torah conceived of the institution of divorce. Similarly, in the story of Samson (Judg 14:19–15:2) and in the story of David and Saul (1 Sam 25:44), a separation between a man and a woman and the giving of the woman to another are described, but here too there is no mention of a procedure. Biblical scholars argue for an inner-biblical development from a state of free sending away to a state of an oral divorce formula and up to the halakhah regarding a bill of divorcement.{fn 1: Rofé, *Devarim* [Deuteronomy], p. 157.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:4",
+   "he": "אולם, לא ברור כנגד איזו נורמה מנוסחת הפרשה בדברים כ\"ד. האם מתן ספר כריתות הוא המעשה הנורמטיבי בגירושין והתורה מתנגדת להחזרת גרושה שנישאה בלבד, או שמא התורה מבליעה בדבריה הוראה נורמטיבית למתן ספר כריתות בעת שילוחין, אל מול נורמה של שילוחין ללא מסמך מכונן. מיעוט התיעוד של תופעת הגירושין במקרא עשוי ללמד כי התופעה אכן הייתה קיימת, אך אינו מאפשר לנו לעמוד על פרטיה. עם זאת כמובן המונח \"גרושה\" היה קיים והאיסור לכהן לא לשאת גרושה היה ברור ומוגדר, ודיברו בו על אישה שמעמדה מוגדר. יש להניח שגם דרישתה של שרה מאברהם \"גרש האמה הזאת\" (בראשית כ\"א, י) התייחסה לטקס של גירוש, אך אין עדות להליכים הנדרשים לשם גירוש. כמו כן, נזכרה גרושה בתורה גם בקשר לאכילת תרומה ולהפרת נדרים. אך כאמור אין לנו פרטים על היקף התופעה ועל ההליכים הפורמליים בהם התבצעה.",
+   "en": "However, it is not clear against what norm the passage in Deut 24 is formulated: whether giving a bill of divorcement is the normative act in divorce and the Torah objects only to taking back a divorcée who has remarried, or perhaps the Torah embeds in its words a normative instruction to give a bill of divorcement at the time of sending away, over against a norm of sending away without a constitutive document. The scarcity of documentation of the phenomenon of divorce in the Bible may teach that the phenomenon indeed existed, but does not allow us to ascertain its details. Nevertheless, of course, the term \"divorcée\" (*gerushah*) existed, and the prohibition for a priest not to marry a divorcée [Lev 21:7] was clear and defined, speaking of a woman whose status is defined. One may assume that Sarah's demand of Abraham, \"Cast out (*garesh*) this bondwoman\" (Gen 21:10), also referred to a ceremony of divorce, but there is no evidence of the procedures required for divorce. Likewise, a divorcée is mentioned in the Torah in connection with eating terumah [Lev 22:13] and the annulment of vows [Num 30:10]. Yet, as stated, we have no details about the scope of the phenomenon and the formal procedures by which it was carried out.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:5",
+   "he": "העדויות הראשונות על מעשי גירושין מסודרים בחברה היהודית הם מתוך שטרות הנישואים שכתבו בני המושבה הצבאית ביב. במכלול זה נמצאו כמה שטרות נישואין ובהם רמז להסדר גירושין, הסדר שהוא קודם לכתוּבות שלנו.{fn 2: בשטרות של גולי בבל היהודיים יש שטרות גירושין, אך הם בנוסח בבלי רגיל, ורק השמות הפרטיים מעידים על זיקתם הלאומית של הכותבים.} הנוסח המקובל הוא, פחות או יותר: \"מחר, או יום אחרן תקום מפטחיה בעדה ותאמר שנאת לאסחור בעלי כסף שנאה בראשה תתב על מוזנא ותתקל לאסחור כסף שקלן שבעה רבען וכל זי הנעלת בידה תהנפק מן חם ועד חוט ותהך לה אן זי צביתו לא ידין ולא דבב...\".{fn 3: פורטן וירדני, תעודות, מס' 6; קאולי, פפירוסים, מס' 15.} בתרגום: \"מחר או ביום אחר תקום מפטחיה (שם האישה) בציבור (בעדה – או בשם עצמה) ותאמר 'שנאתי את אסחור בעלי'. כסף שנאה בראשה. על המאזנים תשקול לאסחור כסף שקלים שבעה רבעים. וכל אשר הביאה לו תוציא מקש ועד חוט. ותהיה לה להיכן שתרצה. אין דין ואין דברים...\". בהמשך הסכם זה נאמר שאם הגבר ירצה להכריז שהוא שונא את אשתו הוא אמור לתת לה את כל אשר הבטיח לה בשטר הנישואין. התחייבות זו רשומה לעיל בשטר. יתר שטרות הנישואין מכילים התחייבויות בנוסח קרוב למדי. כמה מסקנות עולות מהשטר:",
+   "en": "The first testimonies to orderly acts of divorce in Jewish society are from the marriage deeds written by the members of the military colony at Elephantine. In this corpus several marriage deeds were found containing an allusion to a divorce arrangement, an arrangement that precedes our ketubot.{fn 2: Among the deeds of the Jewish exiles in Babylonia there are deeds of divorce, but they are in the regular Babylonian formula, and only the personal names attest to the national affiliation of the writers.} The accepted formula is, more or less: \"מחר, או יום אחרן תקום מפטחיה בעדה ותאמר שנאת לאסחור בעלי כסף שנאה בראשה תתב על מוזנא ותתקל לאסחור כסף שקלן שבעה רבען וכל זי הנעלת בידה תהנפק מן חם ועד חוט ותהך לה אן זי צביתו לא ידין ולא דבב...\".{fn 3: Porten and Yardeni, *Te'udot* [*Textbook of Aramaic Documents from Ancient Egypt*], no. 6 [= B2.6]; Cowley, *Papyri* [*Aramaic Papyri of the Fifth Century B.C.*], no. 15.} In translation: \"Tomorrow or on another day, should Mibtahiah (the woman's name) stand up in public (in the congregation – or in her own name) and say, 'I hate Eshor my husband,' silver of hatred is on her head. She shall sit by the scales and weigh out to Eshor silver, seven shekels, two quarters. And all that she brought in with her she shall take out, from straw to string, and go wherever she wishes, without suit or process...\" Later in this agreement it is stated that if the man wishes to declare that he hates his wife, he is supposed to give her all that he promised her in the marriage deed. This obligation is recorded earlier in the deed. The rest of the marriage deeds contain obligations in a fairly similar formula. Several conclusions emerge from the deed:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:6",
+   "he": "1. האישה רשאית ליזום גירושין; היא מפסידה את ההתחייבויות של הבעל, אבל מקבלת את הרכוש שהכניסה לבית בעלה (הרשום בשטר הנישואין), ומשלמת קנס כספי. עם זאת, לא נאמר האם נכתב גם שטר גט נוסף, ואם כן מה צריך להיות כתוב במקרה זה בשטר עצמו. עדיין ייתכן שאם היה שטר היה כתוב בו שהבעל גירש אותה.",
+   "en": "1. The woman is entitled to initiate divorce; she forfeits the husband's obligations, but receives the property that she brought into her husband's house (which is recorded in the marriage deed), and pays a monetary fine. Even so, it is not stated whether an additional bill of divorce was also written, and if so, what had to be written in the deed itself in this case. It is still possible that if there was a deed, it was written in it that the husband divorced her.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:7",
+   "he": "2. העילה לגירושין הוא \"שנאתי\", שהוא כאמור המשך הביטוי המקראי.",
+   "en": "2. The grounds for divorce are \"I hate,\" which, as stated, is a continuation of the biblical expression.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:8",
+   "he": "3. הגירושין נעשים במעמד העדה.",
+   "en": "3. The divorce takes place in the presence of the congregation.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:9",
+   "he": "4. סכום הכסף שהגבר משלם משתנה משטר לשטר, אבל הסכום שהאישה משלמת הוא קבוע, שבעה רבעים.{fn 4: בשטר אחד (קאולי, פפירוסים, מס' 36; פורטן וירדני, תעודות, 31) אין כלל אזכור לאפשרות גירושין.}",
+   "en": "4. The sum of money that the man pays varies from deed to deed, but the sum that the woman pays is fixed, seven quarters.{fn 4: In one deed (Cowley, *Papyri*, no. 36; Porten and Yardeni, *Te'udot*, 31)⚠1 there is no mention at all of the possibility of divorce.}",
+   "notes": {
+    "1": {
+     "he": "קאולי, פפירוסים, מס' 36; פורטן וירדני, תעודות, 31",
+     "note": "Cowley no. 36 is a list of names, not a marriage contract; the marriage contract corresponding to Porten and Yardeni vol. 2, p. 30–33 (B2.6) is Cowley no. 15, while the incomplete marriage contract B6.1–4 in Porten and Yardeni has different numbers."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:10",
+   "he": "כמו כן, נראה שהם הבינו את המונח המקראי \"שנאה\" כביטוי נקי לרצון לגירושין מכל סיבה שהיא. מה שחסר במסמכים אלו הוא שטר גירושין כלשהו. ברם, יתר השטרות הנוגעים למעמד אישי שבמכלול יב הם שטרות נישואין, ושטר הגירושין אולי אמור היה להיכתב בשעת הגירושין עצמם.",
+   "en": "Likewise, it seems that they understood the biblical term \"hatred\" (*sin'ah*) as a clean expression for the desire for divorce for whatever reason. What is missing in these documents is any deed of divorce. However, the rest of the deeds touching upon personal status in the Elephantine corpus are marriage deeds, and the deed of divorce was perhaps supposed to be written at the time of the divorce itself.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:11",
+   "he": "בספר עזרא (פרק י') מדובר על גירוש הנשים הנוכריות, אבל אין כל רמז להליך הגירושין ולאופיו. בספרות החיצונית מימי בית שני יש רמזים רבים לנישואין וסדרם, כגון בספר טוביה, אבל איננו שומעים הלכה למעשה על מעשה גירושין. פילון אינו מייחד דיון לנושא זה. לעומת זאת אצל יוספוס יש כמה הערות המלמדות על מוסד הגירושין. הוא מסכם בקצרה את הלכות הגירושין (קדמוניות היהודים, ד 253) ואינו מוסיף על המקרא. שלומית, אחות של הורדוס, נשואה הייתה לקוסגבר, מידידי הורדוס. לפי שמו הוא היה ממוצא אדומי, שכן \"קוס\" הוא אל אדומי, ואפשר גם שהיה בין אחרוני המאמינים בדת האדומית. מכל מקום, יוספוס מספר שהיא שלחה לו ספר (כריתות) שבו ביטלה את הנישואין. יוספוס מדגיש שהדבר איננו לפי חוקי היהודים, שבהם רק הגבר רשאי ליזום ולכתוב שטר כזה. שלומית נהגה, אפוא, שלא כהלכה, בבחינת \"מלך פורץ גדר\". יוספוס משתמש במינוח γραματει̃ον; מונח זה משמעו שטר, אך יוספוס משתמש בו גם כדי לתרגם את המונח המקראי \"ספר כריתת\" (דברים כ\"ד, א). גם חז\"ל השתמשו במילה גט שמשמעותה שטר באופן כללי, אך הוא התייחד בעיקר לשטר גירושין. לעומת זאת תרגום השבעים משתמש במינוח βιλίον שמשמעו \"ספר\" באופן כללי יותר. התרגום של הקטע מטעה במקצת, שכן לא מודגש בו שמדובר בשטר פורמלי, אלא די בכל מסמך כתוב. יוספוס מכיר, אפוא, שטר מסוים שמשמש לגירושין.",
+   "en": "In the book of Ezra (chapter 10) the expulsion of the foreign wives is spoken of, but there is no hint of the divorce procedure or its character. In the apocryphal literature from the Second Temple period there are many allusions to marriage and its order, such as in the book of Tobit, but we do not hear in actual practice about an act of divorce. Philo does not devote a discussion to this subject. By contrast, in Josephus there are several remarks that teach about the institution of divorce. He briefly summarizes the laws of divorce (*Antiquities*, 4.253) and does not add to Scripture. Salome, the sister of Herod, was married to Costobarus, one of Herod's friends. Judging by his name he was of Idumean origin, since \"Qos\" is an Idumean god, and it is also possible that he was among the last believers in the Idumean religion. In any event, Josephus relates [*Antiquities* 15.259] that she sent him a bill (of divorcement) in which she dissolved the marriage. Josephus emphasizes that this is not in accordance with the laws of the Jews, under which only the man is entitled to initiate and write such a deed. Salome acted, therefore, contrary to the halakhah, in the manner of \"a king breaks through a fence [to make a way for himself]\" [Sanhedrin 2:4]. Josephus uses the term γραμματεῖον;⚠1 this term means a deed, but Josephus also uses it to translate the biblical term *sefer keritut* (Deut 24:1). The Sages too used the word *get*, which means a deed in general, though it became specialized mainly for a deed of divorce. By contrast, the Septuagint uses the term βιβλίον,⚠2 which means \"book\" or \"scroll\" (*sefer*) more generally. The [Hebrew] translation of the passage [in Josephus] is somewhat misleading, since it is not emphasized in it that a formal deed is spoken of, but rather any written document suffices. Josephus is acquainted, therefore, with a specific deed that serves for divorce.",
+   "notes": {
+    "1": {
+     "he": "γραματεῖον",
+     "note": "Spelled with one mu in the Hebrew source; standard Greek spelling is γραμματεῖον."
+    },
+    "2": {
+     "he": "βιλίον",
+     "note": "Spelled βιλίον in the Hebrew source; standard Greek spelling is βιβλίον."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:12",
+   "he": "בין מסמכי מדבר יהודה יש כמה שטרות נישואין, כפי שכתבנו במבוא לכתובות. שטרות הנישואין ביוונית אינם דומים כל דמיון לשטרות של חז\"ל, אבל שלושת השטרות הארמיים (נחל חבר 10; מורבעת 20 ומורבעת 21) דומים מאוד לשטרותיהם של חז\"ל כפי שהם מתוארים, חלקית, במשנה. בין השטרות מצוי גם שטר גירושין משנת שש במצדה. שנת שש היא שנת נפילת המבצר, והשטר נועד ככל הנראה למנוע מהאישה מצב של עגינות עקב כך שהבעל ייעלם ואיש לא ידע אם נהרג או נפל בשבי. השטר הוא שטר כפול (\"מקושר\") שצדו הפנימי סגור והחיצוני מגולה, וצד אחד מאפשר לשחזר את הצד השני. זו לשון השטר (לפי העתקתה של עדה ירדני) (איור 1):{fn 5: ירדני, אגרות, עמ' 131.}",
+   "en": "Among the Judean Desert documents there are several marriage contracts, as we wrote in the introduction to Ketubot. The marriage contracts in Greek bear no resemblance whatsoever to the documents of the Sages, but the three Aramaic documents (Naḥal Ḥever 10; Murabba'at 20 and Murabba'at 21) are very similar to the documents of the Sages as they are described, in part, in the Mishnah. Among the documents there is also a bill of divorce from the year six at Masada.⚠1 The year six is the year of the fall of the fortress, and the document was apparently intended to prevent the wife from falling into the status of an *agunah* [a chained wife] due to the husband disappearing and no one knowing whether he was killed or fell into captivity. The document is a double document (\"tied\" [*mekushar*]) whose inner side is closed and outer side is exposed, and one side makes it possible to reconstruct the other side. This is the wording of the document (according to Ada Yardeni's transcription) (Fig. 1):{fn 5: Yardeni, *Iggerot* [Letters], p. 131.}",
+   "notes": {
+    "1": {
+     "he": "משנת שש במצדה",
+     "note": "This refers to P. Murabba'at 19 (cited as Murabba'at 19 in segment 6 below), which was found at Wadi Murabba'at, though dated to 'year six at Masada'."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:13",
+   "he": "השטר כתוב בלשון משפטית יבשה, ורק התאריך מסגיר את סערת הנפש. ספק אם כל בעל היה כה נדיב לאשתו ומוכן לשלם כל נזק שיצמח מהשטר. אין מדובר בשטר על תשלום הכתובה, או משום שזו קיימת או משום תנאי השעה. אולי יהוסף זה מוטל פצוע קשה, ואולי נחלתו אי שם בהרי יהודה והופקעה זה מכבר בידי השלטונות.",
+   "en": "The document is written in dry legal language, and only the date betrays the turmoil of the soul. It is doubtful whether every husband was so generous to his wife and willing to pay for any damage that might arise from the document. It does not speak of a document regarding the payment of the ketubah, either because that already exists or because of the conditions of the hour. Perhaps this Yehosef is lying severely wounded, and perhaps his estate is somewhere in the hills of Judea and has long since been confiscated by the authorities.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:14",
+   "he": "שטר נוסף שעורר במחקר ויכוח נרחב הוא פפירוס נחל צאלים 13. את השטר שם כותבת האישה והוא מנוסח כגט, אך אם כך ניתן להבין ממנו שהאישה מגרשת את בעלה. על כן היו שפירשו שזו קבלה על גט, או שאכן האישה מגרשת את בעלה. אמנם ההלכה רב־גונית מאוד, אבל פירוש אחרון זה נשמע דמיוני בתנאי התקופה, וכאמור לא רק מסורת חז\"ל שוללת אותו אלא גם דברי יוספוס. על כן נראה שאכן זו קבלה על גט, ויש צורך לתקן כמה מהקריאות בגט כדי שיהיה \"הגיוני\". למרות דברינו לעיל יש להעיר שבכמה שטרות מימי הביניים המוקדמים מופיעה נוסחה שלפיה משתמע שהאישה היא המגרשת.{fn 6: פרידמן, גירושין.} פרידמן שפרסם את הקטעים לא הכיר את פפירוס צאלים שפורסם מאוחר יותר, ואף איננו יודע לפרש אנומליה זו. מכל מקום, כנראה אין לפסול על הסף אפשרות של פרשנות חריגה מבחינה הלכתית, וכנראה בחיי המעשה היה הגיוון רב הרבה יותר מכפי שהוא בהלכה הפסוקה.",
+   "en": "Another document that aroused extensive debate in scholarship is Papyrus Naḥal Ẓe'elim 13. The document there is written by the woman and is formulated as a get, yet if so, one can understand from it that the woman is divorcing her husband. Therefore, there were those who explained that this is a receipt for a get, or that the woman is indeed divorcing her husband. Admittedly, the halakhah is very diverse, but this latter explanation sounds imaginary under the conditions of the period, and as stated, not only does the tradition of the Sages rule it out, but so do the words of Josephus. Therefore, it seems that this is indeed a receipt for a get, and it is necessary to emend several of the readings in the get so that it will make sense. Despite our words above, it should be noted that in several documents from the early Middle Ages a formula appears according to which it is implied that the woman is the one divorcing.{fn 6: Friedman, \"Gerushin\" [Divorce].} Friedman, who published the fragments, did not know of the Ẓe'elim papyrus, which was published later, and he too does not know how to explain this anomaly. In any event, it seems one should not rule out out of hand the possibility of an interpretation that is exceptional from a halakhic standpoint, and apparently in practical life the diversity was much greater than it is in the decided halakhah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:15",
+   "he": "מכל מקום, בשטר מצויות הנוסחאות \"די הוית בעלה מן קדם\" (שהיית בעלי מקודם[מזה זמן]), \"גט שבקין ותרכין\". השטר בארמית והתאריך הוא למרד בר כוכבא, ויש לראות בו שטר יהודי. על השטר חתומים שני עדים יהודיים (להלן פ\"א מ\"ה).{fn 7: שטר נוסף פורסם בידי אשל וירדני ונמצא במערת מפלט במדבר יהודה. השטר איננו גט, אלא שובר, קבלה על הכתובה מ\"שנת ארבע לחורבן בית ישראל\" ובו מאשרת האישה לאחי בעלה המנוח שהיא קיבלה את כל שהיה כתוב בכתובתה. השטר אינו שייך, אפוא, לענייננו. ראו אשל ואחרים, שטר.}",
+   "en": "In any event, in the document are found the formulas *di hawait ba'alah min kodam* (\"that you were my husband previously [for some time]\"), *get shivkin ve-tarkhin* [\"a bill of release and expulsion\"]. The document is in Aramaic and the date is according to the Bar Kokhba revolt, and it is to be viewed as a Jewish document. Two Jewish witnesses are signed on the document (below, 1:5).{fn 7: Another document was published by Eshel and Yardeni and was found in a cave of refuge in the Judean Desert. The document is not a get, but a quittance, a receipt for the ketubah from \"year four of the destruction of the House of Israel,\" in which the woman confirms to the brother of her deceased husband that she has received all that was written in her ketubah. The document does not, therefore, pertain to our subject. See Eshel et al., \"Shetar\" [Document].}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:16",
+   "he": "קשה לדעת האם מקרה הוא ששטרות הגיטין שבידינו כתובים ארמית. שטרות הנישואין רובם ביוונית (4 ביוונית, לעומת 3 שטרות בארמית), ואילו שני שטרות הגט הם בארמית, אך הממצא קטן מכדי להגיע למסקנות.",
+   "en": "It is difficult to know whether it is a coincidence that the bills of divorce in our possession are written in Aramaic. Most of the marriage contracts are in Greek (4 in Greek, as opposed to 3 documents in Aramaic), whereas the two get documents are in Aramaic, but the findings are too small to reach conclusions.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:17",
+   "he": "מספרות חז\"ל עולים כמה משפטים הנכללים בגט. המשנה קובעת: \"גופו של גט: הרי את מותרת לכל אדם\" (פ\"ט מ\"ג). המשפט כתוב עברית, אך כפי שאמרנו בפירושנו למשנה כל השטרות הקדומים שנוסחם השתמר בידינו (כתובות, גיטין וסתם שטרות) כתובים ארמית,{fn 8: להוציא שטרות מספר שנכתבו בימי המרידות, מן הסתם כביטוי ללאומיות יהודית.} ומן הסתם גם הגט כתוב היה ארמית ותורגם בידי עורך המשנה. בהמשך המשנה: \"רבי יודה אומר: ודן די יהווי ליך מיני ספר תירוכין [וגט גרושין – ובדפוס \"גט פטורין\"] ואגרת שבוקין למהך להיתנסבה לכל גבר דיתצביין\" – מסתבר שרבי יהודה אינו חלוק על תנא קמא בנושא שפת הגט, וגם אינו חולק בשאלה ההלכתית שהגט חייב לכלול משפט המתיר את האישה. אלא נותן את הנוסחה המלאה שתרגומה: \"וזה יהא לך ממני ספר גירושין ואיגרת עזיבה\" (גירושין). לכל היותר הם חולקים בשאלה האם חייב להיות נוסח מדויק כמו שמציע רבי יהודה, או ניסוח כללי. בפועל, ניסוח זהה או קרוב לדברי רבי יהודה מופיע בשטרות הגירושין שבידינו. במורבעת 19 שכבר הזכרנו, לאחר התאריך והשמות כתוב: \"די את רשיא בנפשיכי למהך ולמהוי אנת כל גבר די תצבין... [ודין] להוי מני ספר תרוכין וגט שבקין כדין משה ויהודאי\". הנוסח חוזר פעמיים, פעם בנוסח הפנימי ופעם בנוסח החיצוני, שכן הגט הוא כאמור \"גט מקושר\". בשטר הגירושין השני (נחל צאלים 13) האישה מספרת על הגט ומצטטת אותו: \"הוא לך מנה גט שבקין ותרכין...\".{fn 9: ירדני, אגרות, עמ' 131, 134. כאמור, יש שרצו לתרגם: הא לךָ (הגבר) ממני האישה.} ההבדלים בין שני הגיטין מעטים, ובשניהם אין הנוסחה \"גט פטורין\" מופיעה. המשפט \"כדת משה ויהודאי\" המוכר מהכתובות איננו בגט השני, אבל יש לזכור שהגט השני אינו מלא אלא סיכום של הגט. סדר האמירה של מילת הפטור שונה בכתבי היד.",
+   "en": "From the literature of the Sages, several sentences included in the get emerge. The Mishnah establishes: \"The essence of the get is: Behold, you are permitted to any man\" (9:3). The sentence is written in Hebrew, but as we said in our commentary to the Mishnah, all the ancient documents whose text has been preserved in our possession (ketubot, gittin, and ordinary documents) are written in Aramaic,{fn 8: Except for a number of documents that were written during the days of the revolts, presumably as an expression of Jewish nationalism.} and presumably the get too was written in Aramaic and was translated by the editor of the Mishnah. Later in the Mishnah: \"R. Yudah says: *Ve-den di yehavei likh minni sefer tirukhin* [and *get gerushin* – and in the printed edition *get piturin*] *ve-iggeret shivukin le-mehakh le-hitnasvah le-khol gevar de-yitzbeyin*\" – it stands to reason that R. Judah does not disagree with the First Tanna on the subject of the language of the get, nor does he disagree on the halakhic question that the get must include a sentence permitting the woman. Rather, he gives the full formula, whose translation is: \"And this shall be for you from me a book of expulsion and a letter of abandonment\" (divorce) [and to go to be married to any man whom you may wish]. At most, they disagree on the question of whether there must be an exact wording as R. Judah proposes, or a general formulation. In practice, a wording identical or close to the words of R. Judah appears in the bills of divorce in our possession. In Murabba'at 19, which we have already mentioned, after the date and the names it is written: *di at rashya be-nafshikhi le-mehakh u-le-mehevei ant kol gevar di titzvin... [ve-din] le-hevei minni sefer terukhin ve-get shivkin ke-din Moshe vi-Yehudai* [\"that you have authority over yourself to go and to be the wife of any man whom you may wish... [and this] shall be from me a book of expulsion and a bill of release according to the law of Moses and the Jews\"]. The text is repeated twice, once in the inner text and once in the outer text, since the get is, as stated, a \"tied get\" (*get mekushar*). In the second bill of divorce (Naḥal Ẓe'elim 13), the woman tells of the get and quotes it: *hu lakh minnah get shivkin ve-tarkhin...* [\"it is for you from him a bill of release and expulsion...\"].{fn 9: Yardeni, *Iggerot*, pp. 131, 134. As stated, there were those who wished to translate: Behold for you (the man) from me, the woman.} The differences between the two gittin are few, and in both of them the formula *get piturin* [\"bill of dismissal\"] does not appear. The sentence \"according to the law of Moses and the Jews\" (*ke-dat Moshe vi-Yehudai*), familiar from the ketubot, is not in the second get, but it must be remembered that the second get is not full, but rather a summary of the get. The order of the statement of the clause of release differs in the manuscripts.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:18",
+   "he": "במשנת ידים נרמז שהגט כלל את שמו של משה: \"אמר (מין){fn 10: כך בכתב יד קופמן, ובדפוס \"צדוקי\". לעיון בנוסח ראו לעיל פירושנו לפ\"ח מ\"ה.} גלילי קובל אני עליכם פרושים שאתם כותבין את המושל עם משה בגט\" (פ\"ד מ\"ח). המושל נזכר בנוסחת התאריך, שבדרך כלל היה למלכות הגויים, ו\"משה\" נזכר בנוסחה שלנו: \"כדת (כדין) משה ויהודאי\".{fn 11: מכאן גם שהמין התייחס לגט גירושין ולא לסתם שטר.} בשטרות המאוחרים יותר, המרוכזים בספרו של מרגליות,{fn 12: מרגליות, הלכות ארץ ישראל, עמ' קיט-רכו.} מופיעות נוסחאות דומות. בגט רמלה: \"דן דיהוי לך מיני ספר תרוכין וגט פטורין ואגרת שבוקין כדת משה ויהודאי\" (שם קלט); בגט אחר, משנת 939 לספירה: \"ודן יהוי ליך מני ספר תרוכין וגט גירושין ואגרת שבוקין כדת משה ויהודאי\" (שם קכ). בגט ירושלים משנת 813: \"ודין יהוי ליך [מני ספר תרוכין וגט פטורין ואגר]ת שבוקין [כדת] משה ויהו[דאי]\", וכן בגיטין האחרים.{fn 13: ראו גולאק, אוצר השטרות, עמ' 70 ואילך.} אם כן, הנוסחה \"גט פטורין\" חדרה, כנראה, בהשפעת הבבלי, כבר ללשון המשנה{fn 14: הנוסחה מופיעה גם בנדרים ה ע\"ב ברוב עדי הנוסח (ר, א), אבל לא בדפוס; ספר השטרות לרב האי גאון, סימן ב; הרכבי רנ\"ה ועוד.} ואיננה חלק מנוסחת ארץ ישראל, מגט מצדה.",
+   "en": "In Mishnah Yadayim it is hinted that the get included the name of Moses: \"A Galilean (heretic [*min*]){fn 10: Thus in MS Kaufmann, and in the printed edition \"Sadducee\" [*tzadoki*]. For a discussion of the reading, see above, our commentary to 8:5.} said: I complain against you, Pharisees, for you write the ruler with Moses in a get\" (4:8). The ruler is mentioned in the date formula, which was usually according to the kingdom of the gentiles, and \"Moses\" is mentioned in our formula: \"according to the law (*ke-dat* / *ke-din*) of Moses and the Jews.\"{fn 11: From here too [it follows] that the heretic was referring to a bill of divorce and not to an ordinary document.} In the later documents, which are collected in Margaliot's book,{fn 12: Margaliot, *Hilkhot Eretz Yisrael* [The Laws of Eretz Yisrael], pp. 119–226.} similar formulas appear. In the Ramla get: *den de-yehevei lakh minni sefer terukhin ve-get piturin ve-iggeret shivukin ke-dat Moshe vi-Yehudai* (ibid., 139); in another get, from the year 939 CE: *ve-den yehevei likh minni sefer terukhin ve-get gerushin ve-iggeret shivukin ke-dat Moshe vi-Yehudai* (ibid., 120). In a Jerusalem get from the year 813: *ve-din yehevei likh [minni sefer terukhin ve-get piturin ve-iggere]t shivukin [ke-dat] Moshe vi-Yehu[dai]*, and similarly in the other gittin.{fn 13: See Gulak, *Otzar ha-Shetarot* [Thesaurus of Talmudic Legal Documents], p. 70 et seq.} If so, the formula *get piturin* penetrated, apparently under the influence of the Bavli, already into the wording of the Mishnah,{fn 14: The formula also appears in Nedarim 5b in most textual witnesses (ר, א), though not in the printed edition; *Sefer ha-Shetarot* [Book of Legal Documents] of Rav Hai Gaon, sec. 2; Harkavy 255, and others.} and is not part of the Eretz Yisrael formula, from the Masada get.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:19",
+   "he": "אשר לתאריך שהזכרנו, עדות לו גם במקורות נוספים, והוא נחוץ לצרכים משפטיים וכספיים (פ\"ח מ\"ד; תוספתא פ\"ז ה\"ו).",
+   "en": "As for the date that we mentioned, there is testimony to it in additional sources as well, and it is necessary for legal and financial purposes (8:4; Tosefta 7:6).⚠1",
+   "notes": {
+    "1": {
+     "he": "פ\"ח מ\"ד; תוספתא פ\"ז ה\"ו",
+     "note": "In standard editions of Mishnah Gittin, the dating of the get and its legal/financial reasons appear in 8:5 (and 3:2) rather than 8:4; in Tosefta Gittin (ed. Lieberman), the corresponding halakhah is in 6:6 (or Zuckermandel 8:6) rather than 7:6."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:20",
+   "he": "עוד מופיעים בשטר שמות הבעל והאישה ומקומם (פ\"ח מ\"ה) וחתימות העדים, וכן טיפוס מסוים של שאילת שלום, כנראה בראש הגט כפי שעולה מהעדות הבאה. התוספתא אומרת: \"גט שחתמו עליו עדיו אחר שאילת שלום פסול, שלא חתמו אלא על שאילת שלום. החזיר בו דבר אחד או שני דברים מענינו של גט כשר\" (פ\"ז ה\"ט). התוספתא מוסיפה, אפוא, את הנוהג לשאול בשלום בעלי העניין או בית הדין. וכן קובעת \"החזיר בו דבר אחד או שני דברים מעניינו של גט כשר\". הפירוש הפשוט הוא שכתב פרט אחד פעמיים (חזר עליו). ברם בשטרות שנתגלו מהתקופה, חזרות רבות ונראה שאיש לא חשש מחזרה על פרטים. לכן ייתכן שיש לפרש שהחסרת פרטים אינה פוסלת את הגט (לעתים). זאת מתוך ההשערה שהאותיות ז-ס מתחלפות בהגיה ובכתיבה. לפיכך \"החזיר\" מלשון \"החסיר\". מן הסתם החסרת הפרטים המהותיים (כגון השם) תפסול את השטר, וכן משתמע להלן (פ\"ט מ\"ד){fn 15: ראו עוד כתובות פ\"ד מ\"ז ואילך, ששם משלימים חכמים פרטים חסרים, וטוענים שהם תנאי בית דין, וחלים גם אם לא נכתבו.} שהחסרת פרטים מסוימים איננה פוסלת את הגט.",
+   "en": "Also appearing in the document are the names of the husband and the wife and their place (8:5) and the signatures of the witnesses, as well as a certain type of greeting (*she'ilat shalom*), apparently at the head of the get, as emerges from the following testimony. The Tosefta says: \"A get which its witnesses signed after the greeting is invalid, for they signed only on the greeting. If he repeated (*heḥzir*) in it one matter or two matters of the subject of the get, it is valid\" (7:9).⚠1 The Tosefta adds, therefore, the custom of inquiring after the welfare of the parties concerned or of the court. And it likewise establishes: \"If he repeated in it one matter or two matters of the subject of the get, it is valid.\" The simple explanation is that he wrote one detail twice (repeated it). However, in the documents that were discovered from the period, there are many repetitions, and it seems that no one was concerned about repeating details. Therefore, it is possible that one should explain that omitting details does not invalidate the get (at times). This is based on the hypothesis that the letters *zayin* and *samekh* interchange in pronunciation and in writing. Accordingly, החזיר [*heḥzir*] is from the root החסיר [*heḥsir*, \"he omitted\"]. Presumably, the omission of essential details (such as the name) would invalidate the document, and so it is implied below (9:4){fn 15: See further Ketubot 4:7 et seq., where the Sages supply missing details and argue that they are stipulations of the court (*tenai beit din*), and apply even if they were not written.} that the omission of certain details does not invalidate the get.",
+   "notes": {
+    "1": {
+     "he": "פ\"ז ה\"ט",
+     "note": "In Tosefta Gittin ed. Lieberman, this passage is in 7:8 (ed. Zuckermandel 9:8–9)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:21",
+   "he": "שאילת שלום נזכרת גם בסוגיית הירושלמי: \"אמר רבי יוחנן בשם רבי ינאי, ושואל אני בשלום פלוני, חזקה על הכל חתם. שואל אני בשלום פלוני, לא חתם אלא על שאילת שלום בלבד. ריש לקיש אמר, אפילו אמר שואל אני בשלום פלוני חזקה על כל חתם\" (פ\"ט ה\"ז, נ ע\"ב). אם כן, הנוסח היה \"[ו]שואל אני בשלום פלוני\", ורבי יוחנן כתוספתא, אלא שהוא מוסיף שאם נכתב \"**ו**שואל אני\" הרי שווי\"ו החיבור מלמדת שהעד חתם על הכול, וריש לקיש חולק על רבי יוחנן ועל התוספתא (שאותה לא הכיר כנראה). שאילת השלום איננה חלק חיוני בגט, ואינה נמצאת בגיטין הקדומים ממערות מדבר יהודה.",
+   "en": "A greeting is also mentioned in the sugya of the Yerushalmi: \"R. Yoḥanan said in the name of R. Yannai: 'And I inquire (*ve-sho'el ani*) after the welfare of So-and-so,' the presumption is that he signed on everything. 'I inquire (*sho'el ani*) after the welfare of So-and-so,' he signed only on the greeting alone. Resh Lakish said: Even if he said 'I inquire after the welfare of So-and-so,' the presumption is that he signed on everything\" (9:7, 50b). If so, the wording was \"[And] I inquire after the welfare of So-and-so,\" and R. Yoḥanan accords with the Tosefta, except that he adds that if it was written \"**And** I inquire,\" the conjunctive *vav* teaches that the witness signed on everything, whereas Resh Lakish disagrees with R. Yoḥanan and with the Tosefta (which he apparently did not know). The greeting is not an essential part of the get, and it is not found in the ancient gittin from the Judean Desert caves.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:22",
+   "he": "המשנה מוסיפה עוד שהחתימה צריכה להיות \"איש פלוני (או איש פלוני בן פלוני) עד\" (פ\"ט מ\"ח), ומסתייגת מאפשרות שאדם יחתום מבלי להצהיר שהוא עד, או יחתום ללא שם, אף שאינה פוסלת גט כזה, ואכן, בכל השטרות במדבר יהודה החותמים חותמים בכינוי \"עד\" (בעברית, או \"שהד\" בארמית) או \"סופר\" (\"ספרא\" בארמית). בכל המשניות הללו \"כשר\" הוא בדיעבד. אם השטר נכתב כתקנו השאלה כלל לא עולה שכן ברור שהוא תקף. כל השאלות ההלכתיות נובעות ממצב שבו נכתבו השטרות בצורה לא תִקְנית, וחכמים קובעים מתי הפרט החסר (או המוסף) שולי, ומתי הוא עילה לפסילת השטר.",
+   "en": "The Mishnah adds further that the signature must be \"So-and-so (or So-and-so son of So-and-so), witness\" (9:8), and expresses reservations about the possibility that a person might sign without declaring that he is a witness, or might sign without a name, even though it does not invalidate such a get. And indeed, in all the documents in the Judean Desert the signatories sign with the designation *ed* [\"witness\"] (in Hebrew, or *sahed* in Aramaic) or *sofer* [\"scribe\"] (*safra* in Aramaic). In all these mishnayot, \"valid\" (*kasher*) is after the fact (*be-di'avad*). If the document was written properly, the question does not arise at all, since it is clear that it is valid. All the halakhic questions stem from a situation in which the documents were written in a non-standard manner, and the Sages establish when the missing (or added) detail is marginal, and when it is grounds for invalidating the document.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:23",
+   "he": "בתלמוד הירושלמי יש הוספות מספר המובאות כאילו הן חלק מגוף השטר, כגון: בתחילה צריך לומר \"אני פלוני שמיהודה עם כל שם שיש לי בגליל\" (ירושלמי פ\"ד ה\"ב, מה ע\"ג). ניסוח כללי יותר, המתחשב בשמות השונים נזכר כבר במשנה פ\"ד מ\"ב: \"והתקין רבן גמליאל הזקן שיהא כותב איש פלוני וכל שם שיש לו אשה פלונית וכל שום שיש לה מפני תקון העולם\". הנוהג המופיע בתלמוד משקף את ההגירה הפנימית מיהודה לגליל, ואיננו בכתובות הקדומות. בבבלי (לד ע\"א){fn 16: ראו גולאק, אוצר השטרות, עמ' 70, המרכז את כל הנוסחאות הללו.} ובספרות הגאונים מתנהלים דיונים ארוכים על כתיב השמות, אך בשטרות הקדומים לא הקפידו על כך והנוסח לא היה עד כדי כך קבוע.",
+   "en": "In the Yerushalmi there are several additions brought as though they are part of the body of the document, such as: at first one must say, \"I, So-and-so from Judea, with every name that I have in the Galilee\" (Yerushalmi 4:2, 45c). A more general formulation that takes the various names into account is mentioned already in Mishnah 4:2: \"And Rabban Gamaliel the Elder enacted that one should write: 'The man So-and-so and every name that he has, the woman So-and-so and every name that she has,' for the betterment of the world.\" The custom that appears in the Talmud reflects the internal migration from Judea to the Galilee, and is not found in the early ketubot.⚠1 In the Bavli (34a){fn 16: See Gulak, *Otzar ha-Shetarot* [Treasury of Documents], p. 70, who collects all these formulations.} and in the literature of the Geonim lengthy discussions are conducted regarding the spelling of the names, but in the early documents they were not particular about this and the wording was not so fixed.",
+   "notes": {
+    "1": {
+     "he": "בכתובות הקדומות",
+     "note": "Literally 'in the early ketubot', though the context here is gittin (bills of divorce) or ancient documents in general (or 'early inscriptions')."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:24",
+   "he": "שטרות הגיטין שהשתמרו מראשית ימי הביניים הם כבר פחות או יותר בנוסח קבוע, ומטבעות הלשון המצויים במשנה מופיעים בהם. נוסחאותיהם כבר דומות גם לנוסחאות משטרות מדבר יהודה. הווה אומר, נוסח הגט עוצב בתקופה זו של שלהי ימי הבית השני, ומאז היו בו רק שינויים מעטים. בנוסח הכתובה חלו שינויים גדולים הרבה יותר, ונוסחתה הסופית עוצבה רק בימי הגאונים. כך, למשל, בפועל הוּצאוּ מהכתובה של גאוני בבל כל התנאים (לטובת האישה) שהמשנה רואה בהם \"תנאי בית דין\" מחייב (כלומר בפועל בכתוּבות שבידינו. התנאים מצויים רק בכתובות ארץ ישראליות.{fn 17: התנאים גם אינם מופיעים בטופסי השטרות שנכתבו בידי הראשונים גולאק, אוצר השטרות, עמ' 18-19; ספר השטרות לר\"י ברצלוני, שטרות עמ' 36-35, עמ' 56-54; ספר השטרות לרב האי גאון, שטר א עמ' 17-15; ריבלין, שטרות. ראו אסף, בנן דיכרין, אסף, שטרות, עמ' 11-15; פרידמן, נישואין. עסקנו בכך במבוא למסכת כתובות.} עם זאת הן נשארו מעט בספרות התשובות, כציטוט ספרותי).{fn 18: כך למשל בתשובות הגאונים הרכבי קלא: \"אבל ההלכה אצלנו במזונות אין שומעין לו. כי המזונות הן מתנאיי כתובה שהן תנאיי בית דין כמו שכתבה המשנה לא כתב לה בנן נוקבן די יהויין ליך מינאיי אינון יהוון יתבן בביתי ומיתזנן מניכסאי עד דיתלקחן לגברין חייב שהוא תנאי בית דין. והפרנסה אינה מתנאי הכתובה. לפיכך אין כופין אותו אלא מבקשין ממנו שיתן כפי הראוי לאיש הדומה לו [במעמדו]\" זה ציטוט של הלכה עקרונית שמבטאת את תרבות הציטוט המקובלת בספרות הפרשנית. ואין זו עדות לכך שהלכה למעשה נשאר תנאי זה כתוב. ברמה התאורטית נזכרים תנאים אלו כאילו נשארו ללא שינוי (כגון הלכות גדולות, הלכות כתובות לו; תשובות רב נטרונאי גאון – ברודי אבן העזר סימן שי; תשובות הגאונים מזרח ומערב סימן קעו ועוד הרבה).}\"הוצאו\" כנראה בעיקר על ידי הציבור, וחכמים נתנו לכך הסברים שבדיעבד. אחד ההסברים הוא שהתנאי מיותר, משום שכבר נקבע על ידי חכמים. כלומר התנאי חל, רק איננו כתוב במפורש. או הסברו של רמב\"ם: \"אין הבנים יורשין כתובת אמן ולא הבנות ניזונות בתנאים אלו עד שיהיה שטר כתובה יוצא מתחת ידם, אבל אם אין שם שטר כתובה, אין להם כלום. שמא מחלה אמן כתובתה...\".",
+   "en": "The bills of divorce that have been preserved from the early Middle Ages are already in a more or less fixed wording, and the stock phrases found in the Mishnah appear in them. Their formulations already resemble the formulations from the Judean Desert documents as well. That is to say, the wording of the get was shaped in this period of the late Second Temple days, and since then there have been only few changes in it. In the wording of the ketubah far greater changes occurred, and its final wording was shaped only in the days of the Geonim. Thus, for example, in practice all the stipulations (in favor of the wife) in which the Mishnah sees a binding \"stipulation of the court\" (*tenai beit din*) were removed from the ketubah of the Geonim of Babylonia (that is to say, in practice in the ketubot in our possession. The stipulations are found only in Eretz Yisrael ketubot.{fn 17: The stipulations also do not appear in the formularies of documents written by the Rishonim: Gulak, *Otzar ha-Shetarot*, pp. 18–19; *Sefer ha-Shetarot* [Book of Documents] of R. Judah ha-Barzeloni, documents pp. 35–36, pp. 54–56; *Sefer ha-Shetarot* of Rav Hai Gaon, document 1, pp. 15–17; Rivlin, *Shetarot*. See Assaf, \"Benan Dikhryn\"; Assaf, *Shetarot*, pp. 11–15; Friedman, *Nisu'in* [Jewish Marriage in Palestine]. We dealt with this in the introduction to Tractate Ketubot.} Nevertheless, they remained slightly in the responsa literature, as a literary quotation).{fn 18: Thus, for example, in *Teshuvot ha-Geonim* [Responsa of the Geonim], Harkavy, 131: \"But the halakhah among us regarding maintenance is that we do not listen to him. For maintenance is among the stipulations of the ketubah, which are stipulations of the court, as the Mishnah wrote [Ketubot 4:11]: 'If he did not write for her: Female children that you will have from me shall dwell in my house and be maintained from my property until they are taken to husbands, he is liable, for it is a stipulation of the court.' And the dowry (*parnasah*) is not among the stipulations of the ketubah. Therefore we do not compel him, but rather request of him that he give as is fitting for a man like him [in his status].\" This is a quotation of a principled halakhah that expresses the culture of quotation accepted in exegetical literature. And this is not evidence that in practical halakhah this stipulation remained written. On the theoretical level these stipulations are mentioned as if they remained without change (such as *Halakhot Gedolot*, Laws of Ketubot 36; *Teshuvot Rav Natronai Gaon* – Brody, Even ha-Ezer, sec. 310; *Teshuvot ha-Geonim Mizraḥ u-Ma'arav*, sec. 176, and many more).} They were \"removed\" apparently mainly by the public, and the Sages gave *ex post facto* explanations for this. One of the explanations is that the stipulation is superfluous, because it was already established by the Sages. That is to say, the stipulation applies, it is just not written explicitly. Or the explanation of Maimonides [Hil. Ishut 19:13]: \"The sons do not inherit their mother's ketubah, nor are the daughters maintained by these stipulations, unless the ketubah document goes forth from their hand; but if there is no ketubah document there, they have nothing, lest their mother waived her ketubah...\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 2:25",
+   "he": "ניתוח זה מעורר את השאלה עד כמה היו הגירושין נפוצים בעולם הקדום, ובכך נעסוק בהמשך.",
+   "en": "This analysis raises the question of how widespread divorce was in the ancient world, and we will deal with this below.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:1",
+   "he": "**עילות הגט**",
+   "en": "**The Grounds for Divorce**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:2",
+   "he": "במשנה האחרונה במסכת זו יש מחלוקת מהי העילה לגט. בית שמאי אומרים שרק ניאוף (\"ערוה\") הוא עילה לגט, לשון בית שמאי היא \"דבר ערוה\", ואולי הכוונה גם לעבירה בתחום זה שהיא פחות מניאוף. בית הלל אומרים שכל סיבה היא עילה, \"אפילו הקדיחה תבשילו\", אבל עדיין נדרשת סיבה, ורבי עקיבא אומר: \"אפילו מצא אחרת נווה ממנה\". בפועל, מכיוון שהגט נכתב ברצון הבעל בלבד, הרי שביצוע הנוהג ה\"ראוי\" היה בתחום אחריותו האישית ונתון לשיפוטו של הבעל. כידוע, הלכת בית שמאי הנזכרת דומה למשתקף מספרותם של בני הכת, והיא זו שנקבעה פחות או יותר גם בהלכה הנוצרית, כפי שנראה בפירושנו למשנה זו.{fn 19: ראו רוזן־צבי, נווה, ודברינו להלן.} כפי שראינו, הביטוי \"שנאה\" מבטא את הרצון לשילוח האישה. הדבר מעיד על תפוצתה של גישת בית הלל, או אפילו דעת רבי עקיבא שכל שנאה מספיקה. בפועל בוודאי היו מעשה מכוער או שם רע העילה המקובלת לגירושין. כפי שראינו במבוא ובמבוא למסכת סוטה, קיום יחסי אישות תקינים היה תנאי הכרחי לחיי נישואין, וממילא הפרת תנאי זה הייתה עילה לגט. המשנה משתמשת במינוח \"המוציא את אשתו משם שם רע\" (פ\"ד מ\"ז), וכפשוטה הכוונה למי ששכנותיה מרכלות עליה (על התנהגות מכוערת בתחום המיני), אם כי בפירוש המשנה ראינו שלעתים שם רע אינו רק בתחום המיני. דוגמה שנייה בהמשך המשנה שם היא במי שמוציא את אשתו \"משום נדר\", ובפירוש המשנה התחבטנו האם זה הנדר שלה, המציק לו, או שהיא נדרה מיחסי אישות אתו, או שמא הוא נדר שיגרשה מכל סיבה שהיא. מכל מקום, מהמשנה שם משמע שעילות הגירושין הן רבות, אך חשש למעשה מכוער הוא העילה הנפוצה. עילה אחרת לגירושין היא היעדר בנים.{fn 20: דנו על כך במבוא למסכת כתובות. לחובת ההולדה ראו יבמות פ\"ו מ\"ו. שם לא נאמר שצריך או ראוי לגרש את האישה, אלא שעל הבעל לדאוג לממש את חובתו לקיום מצוות פריה ורביה. בתנאים של מונוגמיה משמעות הדבר גירושי האישה הקיימת. ביחס לריבוי נשים (פוליגמיה או מונוגמיה) עסקנו במבוא לכתובות. לפי ההלכה בוודאי שריבוי נשים מותר. אבל בעקבות שרמר, זכר ונקבה, טענו שהיקף התופעה היה מצומצם (מסיבות עקרוניות וכלכליות), ואף טענו שרבים מחכמי ארץ ישראל הסתייגו ממנה, בניגוד לבבל ששם ריבוי נשים רווח יותר, וחכמים לא הסתייגו ממנו. כך בפועל ההנחיה שאחרי עשר שנים ללא ילודה צריך הבעל לעשות מעשה, עלולה (עשויה) להתפרש באופן מעשי כשאיפה לגירוש האישה הקיימת. שם גם הראינו שבפועל לא הועלתה תביעה כזאת על ידי חכמים.} רבי יהודה, ממשיכם של בית שמאי, הוא התובע שמי שאשתו איננה יכולה לילד יגרש את אשתו, וימנע מלהחזירה. רבי יהודה הוא המפגין יחס שלילי אליה ורואה בה את ה\"אשם\" (מבחינה מוסרית ולא רק רפואית, ראו פירושנו להלן פ\"ד מ\"ח). אם כן, גם זו עילת גירושין, ללא \"דבר ערווה\".",
+   "en": "In the last mishnah in this tractate [9:10] there is a dispute over what constitutes grounds for divorce. Beit Shammai say that only adultery (\"nakedness\" [*ervah*]) is grounds for divorce; the wording of Beit Shammai is \"a matter of nakedness\" (*devar ervah*), and perhaps the intention is also to a transgression in this area that is less than adultery. Beit Hillel say that any reason is grounds, \"even if she burned his dish,\" though a reason is still required; and R. Akiva says: \"Even if he found another fairer than she.\" In practice, since the get is written solely at the will of the husband, the implementation of the \"proper\" practice was within the realm of his personal responsibility and subject to the husband's judgment. As is known, the aforementioned halakhah of Beit Shammai resembles what is reflected in the literature of the members of the [Dead Sea] sect, and it is the one that was established more or less in Christian halakhah as well, as we shall see in our commentary to this mishnah.{fn 19: See Rosen-Zvi, \"Navah\", and our words below.} As we have seen, the expression \"hatred\" (*sin'ah*) expresses the desire to send the wife away. This attests to the prevalence of the approach of Beit Hillel, or even the view of R. Akiva that any hatred suffices. In practice, an ugly deed or a bad reputation were certainly the accepted grounds for divorce. As we saw in the introduction and in the introduction to Tractate Sotah, the maintenance of proper marital relations was a necessary condition for married life, and consequently the violation of this condition was grounds for divorce. The Mishnah uses the terminology \"One who divorces his wife because of a bad reputation\" (4:7), and according to its plain meaning the reference is to a woman whose female neighbors gossip about her (regarding ugly behavior in the sexual sphere), although in the commentary to the Mishnah we saw that at times a bad reputation is not only in the sexual sphere. A second example in the continuation of the mishnah there is one who divorces his wife \"because of a vow,\" and in the commentary to the Mishnah we deliberated whether this is her vow, which bothers him, or whether she vowed to abstain from marital relations with him, or perhaps he vowed that he would divorce her for whatever reason. In any event, from the mishnah there it is implied that the grounds for divorce are many, but suspicion of an ugly deed is the common ground. Another ground for divorce is the absence of children.{fn 20: We discussed this in the introduction to Tractate Ketubot. For the obligation of procreation, see Yevamot 6:6. There it is not stated that one must or ought to divorce the wife, but rather that the husband must see to fulfilling his obligation to observe the mitzvah of being fruitful and multiplying. Under conditions of monogamy, the meaning of this is the divorce of the existing wife. With regard to having multiple wives (polygamy or monogamy), we dealt with this in the introduction to Ketubot. According to the halakhah, having multiple wives is certainly permitted. However, following Schremer, *Zakhar u-Nekevah* [Male and Female He Created Them], we argued that the scope of the phenomenon was limited (for principled and economic reasons), and we even argued that many of the Sages of Eretz Yisrael had reservations about it, in contrast to Babylonia, where having multiple wives was more common and the Sages did not have reservations about it. Thus, in practice, the directive that after ten years without childbearing the husband must take action is liable (likely) to be interpreted in practical terms as an aspiration to divorce the existing wife. There we also showed that in practice such a demand was not raised by the Sages.} R. Judah, the continuator of Beit Shammai, is the one who demands that one whose wife cannot bear children divorce his wife and refrain from taking her back. R. Judah is the one who displays a negative attitude toward her and sees in her the \"guilt\" (from a moral standpoint and not only a medical one; see our commentary below, 4:8). If so, this too is grounds for divorce, without \"a matter of nakedness.\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:3",
+   "he": "מן הראוי להעיר שכל הדיון בעילות הגט איננו משפטי. מבחינה תאורטית הבעל רשאי לגרשה ורצונו הוא הקובע, ואין הוא נדרש לאישור של בית הדין או של כל גוף אחר. אם כן, אין מעמד שבו הוא נתבע לפרט את עילת הגירושין. הדיון על איסור לגרש (כמו גם על חובה לגרש) מתנהל בין הבעל לבין עצמו, וחכמים משפיעים רק דרך פנייה ל\"הגינותו\" של הגבר. עיקר הדברים מכוון, אפוא, ליצירת אווירה חברתית מתאימה, ולעיצוב החברה לפי הנורמות הנדרשות על ידם, שנישואין הם רק במסגרת חיי אישות כשרים ותקינים מבחינה הלכתית, ולשם מצוות \"פרו ורבו\" בצורתה ההלכתית.",
+   "en": "It is worth noting that the entire discussion of the grounds for divorce is not legal. From a theoretical standpoint, the husband is permitted to divorce her and his will is what determines, and he is not required to have the approval of the court or of any other body. If so, there is no forum in which he is demanded to specify the grounds for divorce. The discussion regarding a prohibition to divorce (as well as regarding an obligation to divorce) takes place between the husband and himself, and the Sages exert influence only through an appeal to the \"decency\" of the man. The main thrust of the words is directed, therefore, at creating an appropriate social atmosphere, and at shaping society according to the norms required by them, that marriage is only within the framework of marital life that is fit and proper from a halakhic standpoint, and for the sake of the mitzvah of \"be fruitful and multiply\" [Gen 1:28] in its halakhic form.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:4",
+   "he": "מכאן יש לשאול כיצד ראתה החברה את הגירושין, ועד כמה הם היו נפוצים. שתי השאלות אינן זהות, אך קשורות זו לזו. בחברה שבה הגירושין נפוצים מתפתחת תרבות של הסכמה, שהרי אי אפשר להסתייג בפומבי מפעולה מקובלת. אם הגירושין הם תופעה מקובלת הרי שהם זוכים בהדרגה להגנה חברתית. משפחתה של הגרושה מעניקה לה תמיכה, ועם ריבוי המשפחות שבהן הגירושין הם חלק מההוויה המשפחתית משתנות גם העמדות החברתיות. בבואנו לדון בשאלה זו בתקופת המשנה והתלמוד אנו חייבים לוותר מראש על הסיכוי לברר עד תום את עמדת הציבור. מה שאנו שומעים הוא את עמדתם של חכמים. בית המדרש מצוי בעמדת תיווך בין המחקר לבין החברה הקדומה, ורק לעתים רחוקות ניתן לשמוע את עמדת הציבור מבעד לרחש דפי הלימוד.",
+   "en": "From here one must ask how society viewed divorce, and how widespread it was. The two questions are not identical, yet they are connected to one another. In a society in which divorce is widespread, a culture of acceptance develops, for one cannot publicly object to an accepted action. If divorce is an accepted phenomenon, it gradually gains social protection. The family of the divorcée grants her support, and with the proliferation of families in which divorce is part of the family reality, social attitudes change as well. When we come to discuss this question in the period of the Mishnah and the Talmud, we must forgo in advance the chance of clarifying the attitude of the public to the fullest. What we hear is the attitude of the Sages. The beit midrash is situated in a position of mediation between scholarship and ancient society, and only rarely can one hear the attitude of the public through the rustle of the pages of study.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:5",
+   "he": "בכמה מעשים של גירושין מצטיירים חכמים כמי שמנסים למנוע גירושין. למשל:",
+   "en": "In several incidents of divorce, the Sages are portrayed as trying to prevent divorce. For example:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:6",
+   "he": "מעשה באחד שנדר מאשתו הנייה והיתה כתובתה ארבע מאות זוז. ובאת לפני רבי עקיבה, וחייבו ליתן לה כתובתה. אמר לו: רבי! שמונה מאות זוז הניח אבא, ונטל אחי ד' מאות ואני ד' מאות. לא דייה שתיטול היא מאתים ואני מאתים. אמר לו רבי עקיבה: אפילו את מוכר שער ראשך, את נותן לה כתובתה. ואמר אילו הייתי יודע שהוא כן לא הייתי נודר והתירו רבי עקיבא (נדרים פ\"ט מ\"ה).",
+   "en": "\"An incident occurred with one who vowed to derive no benefit from his wife, and her ketubah was four hundred zuz. And she came before R. Akiva, and he obligated him to give her her ketubah. He said to him: Rabbi! My father left eight hundred zuz, and my brother took four hundred and I four hundred. Is it not enough for her that she take two hundred and I two hundred? R. Akiva said to him: Even if you sell the hair of your head, you must give her her ketubah. And he said: Had I known that it was so, I would not have vowed! And R. Akiva released him [from his vow]\" (Nedarim 9:5).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:7",
+   "he": "החכם דורש את ביצוע הנדר, אך אפשר גם לשמוע מהסיפור שהחכם מרוצה מתוצאות הלחץ, ומכך שהגירושין נמנעו. כן אפשר לשמוע מסיפור אחר:",
+   "en": "The Sage demands the fulfillment of the vow, yet one can also hear from the story that the Sage is pleased with the results of the pressure, and with the fact that the divorce was prevented. Likewise, one can hear from another story:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:8",
+   "he": "מעשה בצידן באחד שנשא אשה ושהא עמה עשר שנים ולא ילדה, אתון לגבי רבי שמעון בן יוחי למשתבקה.{fn 21: להתגרש.} אמר לה, כל חפץ שיש לי בתוך ביתי טלי אותו ולכי לבית אביך. אמר להם רבי שמעון בן יוחי כשם שנזדווגתם מתוך מאכל ומשקה כך אין אתם פורשין זה מזה אלא מתוך מאכל ומשקה. מה עשת, עשת סעודה גדולה ושיכרתו יותר מדיי ורמזה לשפחתה ואמרה להון טלו אותו לבית אבא. בחצי הלילה ניעור משנתו, אמר להן, איכן אני נתון, אמרה לו, לא כך אמרתה כל חפץ שיש לי בתוך ביתי טלי אותו ולכי לבית אביך, וכדון הוא{fn 22: כזה הוא.} אין לי חפץ טוב ממך. כיון ששמע רבי שמעון בן יוחי כך, נתפלל עליהם ונתפקדו (פסיקתא דרב כהנא פרשה כב ב, מהד' מנדלבוים עמ' 327).{fn 23: וכן בבראשית רבה פרשה מה ג, מהד' תיאודור־אלבק עמ' 449; שיר השירים רבה פרשה א ד.}",
+   "en": "\"An incident occurred in Sidon with a man who married a woman and stayed with her for ten years, and she did not bear children. They came before R. Simeon ben Yoḥai to divorce.{fn 21: To be divorced.} He said to her: 'Any precious object that I have inside my house, take it and go to your father's house.' R. Simeon ben Yoḥai said to them: 'Just as you were joined together amid food and drink, so you shall not part from one another except amid food and drink.' What did she do? She made a great feast and got him overly drunk, and she motioned to her maidservant and said to them: 'Take him to my father's house.' At midnight he awoke from his sleep and said to them: 'Where am I placed?' She said to him: 'Did you not say thus: \"Any precious object that I have inside my house, take it and go to your father's house\"? And so it is,{fn 22: Such it is.} I have no precious object better than you.' When R. Simeon ben Yoḥai heard this, he prayed for them and they were remembered [with children]\" (*Pesikta de-Rav Kahana*, parashah 22:2, ed. Mandelbaum, p. 327).{fn 23: And similarly in *Genesis Rabbah*, parashah 45:3, ed. Theodor-Albeck, p. 449; *Song of Songs Rabbah*, parashah 1:4.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:9",
+   "he": "המדרש רומז לכך שהחכם יזם את הסעודה, כמו שפירש הירושלמי למשנת נדרים (פי\"א מי\"ב), אם כי לא נאמר שמטרת הסעודה הייתה לפייס בין בני הזוג. מכל מקום, תפקיד החכם הוא להתפלל על בני הזוג, \"דרך בקשה\", כמו שפירשנו את המשנה במקומה.{fn 24: חשוב להעיר שלפי המדרש הגירושין נערכים על ידי החכם, זו עדות מעניינת לכך שהחכם הוא שמטפל בגיטין, ונעסוק בכך להלן.} לא נאמר במפורש שהחכם רוצה למנוע את הגירושין, אבל פרשנות כזאת מונחת בבסיס הסיפור, שהרי כל התפילה נעשתה למנוע את הגירושין.",
+   "en": "The midrash hints that the sage initiated the feast, as the Yerushalmi explained on the Mishnah in Nedarim (11:12), even though it is not stated that the purpose of the feast was to reconcile the couple. In any event, the role of the sage is to pray for the couple, \"by way of supplication,\" as we explained the Mishnah in its place.{fn 24: It is important to note that according to the midrash the divorce is conducted by the sage; this is interesting evidence that it is the sage who handles bills of divorce, and we will deal with this below.} It is not stated explicitly that the sage wants to prevent the divorce, but such an interpretation underlies the story, for the entire prayer was made to prevent the divorce.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:10",
+   "he": "על הלכי הרוח בציבור הכללי ניתן לשמוע ממשנה אחרת: \"פותחין לאדם בכבוד עצמו ובכבוד בניו. אומרים לו אילו היית יודע שלמחר אומרין עליך, כך היא ווסתו של פלוני מגרש את נשיו. ועל בנותיך יהיו אומרין בנות גרושות הן. מה ראתה אמן של אלו להתגרש? ואמר אילו הייתי יודע שכן לא הייתי נודר, הרי זה מותר\" (נדרים פ\"ט מ\"ט). המשפט \"כך היא ווסתו של פלוני מגרש את נשיו\" נחשב בציבור לביזיון ועלבון. אף הכינוי \"בנות גרושות הן\" הוא עלבון לצעירה, ועל אחת כמה וכמה לאמהּ. לגירושין, אפוא, סטיגמה שלילית למדי.",
+   "en": "Regarding the prevailing attitudes among the general public, one can learn from another mishnah: \"We open [an avenue for the dissolution of a vow] for a person by [appealing to] his own honor and the honor of his children. We say to him: 'Had you known that tomorrow they would say about you: \"Such is the habit of so-and-so, divorcing his wives,\" and about your daughters they would say: \"They are the daughters of divorced women; what did the mother of these see [to do] to be divorced?\"' And if he said: 'Had I known that it was so, I would not have vowed,' behold, this is permitted\" (Nedarim 9:9). The sentence \"Such is the habit of so-and-so, divorcing his wives\" was considered by the public to be a disgrace and an insult. Even the epithet \"they are the daughters of divorced women\" is an insult to a young woman, and all the more so to her mother. Divorce, therefore, had a rather negative stigma.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:11",
+   "he": "מקורות מספר דנים במחזיר גרושתו (מועד קטן פ\"א מ\"ז; סוטה פ\"ח מ\"ג; יבמות פ\"ד מי\"ב{fn 25: משנישאת, ראו גם תוספתא שם פ\"ו ה\"ה, ופירושנו למשנה זו.} ועוד). התורה אסרה את החזרת הגרושה רק אם נישאה לאחר ונתגרשה אף ממנו, אולם החזרת גרושה שטרם נישאה שנית לא נאסרה. לאור ריבוי המקורות המזכירים זאת נראה כי החזרת גרושה הייתה תופעה רווחת בתקופת התלמוד. נראה שהדבר נבע מהקלות הרבה שבה ניתן היה לתת גט. אמנם הגט ניתן בדרך כלל בפני שני עדים או שלושה (בבלי ג ע\"א), אך לא נדרש אישור מקדים של בית דין ודי היה ברצונו של הבעל. מחזיר גרושתו עושה זאת על דעת כתובה ראשונה, כלומר שלא כתב לה כתובה חדשה, ואולי אף טרם נתן לה את כתובתה הראשונה.{fn 26: ראו פירושנו לכתובות פ\"ט מ\"ט.} מבחינה הלכתית החזרת גרושה היא כתיקון בית שאין מחדשים בו דבר. אין כאן תוספת שמחה, אלא שיקום הקיים (סוטה פ\"ח מ\"ג ולהלן).",
+   "en": "A number of sources discuss one who takes back his divorced wife (Mo'ed Katan 1:7; Sotah 8:3; Yevamot 4:12{fn 25: After she was married [to another]; see also Tosefta ibid. 6:5, and our commentary on this mishnah.} and others). The Torah forbade taking back a divorced wife only if she married another man and was divorced from him as well, whereas taking back a divorced wife who had not yet remarried was not forbidden. In light of the abundance of sources that mention this, it appears that taking back a divorced wife was a widespread phenomenon in the talmudic period. It seems that this stemmed from the great ease with which a get [bill of divorce] could be given. Although the get was usually given in the presence of two or three witnesses (Bavli 3a), prior approval of a beit din was not required, and the husband's will sufficed. One who takes back his divorced wife does so on the basis of the first ketubah [marriage contract], meaning that he did not write a new ketubah for her, and perhaps had not even given her [payment for] her first ketubah yet.{fn 26: See our commentary on Ketubot 9:9.} From a halakhic perspective, taking back a divorced wife is like repairing a house in which nothing new is innovated. There is no additional joy here, but rather a restoration of what existed (Sotah 8:3 and below).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:12",
+   "he": "המשנה בכתובות קובעת ש\"המגרש את אשתו והחזירה על מנת כתובה הראשונה מחזירה\" (פ\"ט מ\"ט). המשנה עוסקת באישה שיש בידה שתי כתובות ואנו מניחים שנישאה מחדש. אבל אילו הדבר אכן כך, החזרתה הייתה על דעת כתובתה הראשונה. אם טרם גבתה אותה פעם ראשונה מגיעים לה עתה דמי הכתובה, ואם גבתה הרי שהנישואים השניים מזכים אותה בכתובה, ומן הסתם החזירה לבעלה את דמי כתובתה. הוא הדין אם יש לה שני גיטין וכתובה אחת. הגט השני מלמד שנישאה מחדש, אבל אין סיבה להניח שקיבלה כתובה נוספת. אבל אם יש לה שני גיטין ושתי כתובות, הרי שנישאה פעמיים והשטר מעיד שקיבלה כתובה שנייה, ולא גבתה את הראשונה, ואין החזקה מבטלת שטר מפורש.",
+   "en": "The Mishnah in Ketubot establishes that \"one who divorces his wife and takes her back, takes her back on the condition of the first ketubah\" (9:9). The Mishnah deals with a woman who has two ketubot in her possession, and we assume that she remarried [her first husband]. But if this is indeed the case, her being taken back was on the basis of her first ketubah. If she had not yet collected it the first time, the ketubah money is due to her now; and if she did collect it, then the second marriage entitles her to a ketubah, and presumably she returned the money of her ketubah to her husband. The same law applies if she has two bills of divorce and one ketubah. The second get teaches that she remarried [him], but there is no reason to assume that she received an additional ketubah. However, if she has two bills of divorce and two ketubot, then she married twice, and the document testifies that she received a second ketubah and had not collected the first, and a legal presumption (*ḥazakah*) does not nullify an explicit document.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:13",
+   "he": "הכלל הנזכר הוא כלל מציאותי ומשקף את החיים הרגילים. אין הוא הלכה, אלא תיאור מציאות. הוא משקף נוהג רווח של החזרת גרושה, לאחר שקרובים וידידים פייסו בין השניים. תיאור חי של פיוס כזה יש במשנת נדרים שציטטנו לעיל, וכן במשנה להלן: \"מעשה בציידן באחד שאמר לאשתו 'קונם שני מגרשך' וגרשה, והיתירו לו חכמין שיחזירינה מפני תיקון העולם\" (פ\"ד מ\"ז). סיפור חי אחר יש במדרש: \"משל למלך שכעס על אשתו שלח אחר סופר, לבוא ולכתוב לה גט. עד שלא בא הסופר, נתרצה המלך לאשתו. אמר המלך אפשר שיצא סופר זה מיכן חלוק? אלא אומר לו בוא כתוב שאני כופל לה כתובתה\" (ספרי במדבר פיסקא קלא, מהד' הורוויץ עמ' 170-169).",
+   "en": "The aforementioned rule is a practical rule and reflects ordinary life. It is not a halakhah, but a description of reality. It reflects a widespread custom of taking back a divorced wife after relatives and friends reconciled the two. A vivid description of such a reconciliation is found in the Mishnah in Nedarim that we quoted above, as well as in the Mishnah below: \"An incident occurred in Sidon with one who said to his wife, '*Konam* if I do not divorce you,' and he divorced her, and the Sages permitted him to take her back for the betterment of the world [*mipnei tikkun ha-olam*]\" (4:7). Another vivid story is found in the midrash: \"A parable of a king who was angry with his wife and sent for a scribe to come and write her a get. Before the scribe arrived, the king was reconciled with his wife. The king said: 'Is it possible that this scribe should leave here empty-handed? Rather, I will say to him: Come, write that I double her ketubah for her'\" (Sifre Bamidbar, pisqa 131, ed. Horovitz, pp. 169–170).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:14",
+   "he": "לעתים הצורך בתשלום הכתובה הוא זה שדחף את הבעל להחזיר את גרושתו. מעשה כזה מתואר במשנת נדרים שאף היא צוטטה לעיל. שתי ההלכות שבמסכת נדרים מדגימות שמעבר לנוהג הרווח עמלו גם חכמים ליצור אווירה שתקל על החזרת הגרושה, ואולי אף הגמישו את ההלכה לשם כך (אין צורך בכתובה חדשה). דוגמה טובה להגמשה או הקלה במשנה להלן פ\"ד מ\"ז. בעקיפין יש בכך עדות שתופעת הגירושין הייתה רווחת, אך לפחות בחלק מהמקרים נמנעו הגירושין או שהושבו בלחץ החברה מסביב.",
+   "en": "At times, the need to pay the ketubah was what pushed the husband to take back his divorced wife. Such an incident is described in the Mishnah in Nedarim, which was also quoted above. The two halakhot in Tractate Nedarim demonstrate that beyond the widespread custom, the Sages also labored to create an atmosphere that would facilitate taking back a divorced wife, and perhaps even made the halakhah more flexible for this purpose (there is no need for a new ketubah). A good example of flexibility or leniency is in the Mishnah below, 4:7. Indirectly, there is evidence in this that the phenomenon of divorce was widespread, yet in at least some of the cases divorces were prevented or reversed under the pressure of the surrounding society.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:15",
+   "he": "בדיוננו במסכת כתובות ראינו כי הכתובה שימשה גם כמעין קופת חיסכון של האישה, והיא רשאית הייתה (מן הסתם בהסכמת בעלה) לאכול ממנה (\"פוגמת כתובתה\", \"פוחתת כתובתה\") או להוציא ממנה הוצאות מיוחדות (לרפואתה, או לצדקה). אחת הסיבות האפשריות לכך שהכתובה לא נשמרה ליום הגירושין, היא שרק לעתים רחוקות שימשה הכתובה לייעודה המקורי, כלומר, רק לעתים רחוקות באמת גירש אותה הבעל (אחוז הגירושין בעולם הקדום והמסורתי היה נמוך). אם היא לא מתה בצעירותה, או לפני בעלה, נשארה בבית בעלה עם ילדיה, ותשלום הכתובה היה נדיר.",
+   "en": "In our discussion in Tractate Ketubot, we saw that the ketubah also served as a sort of savings fund for the woman, and she was permitted (presumably with her husband's consent) to draw from it for her sustenance (\"impairing her ketubah\" [*pogemet ketubatah*], \"diminishing her ketubah\" [*poḥetet ketubatah*]) or to make special expenditures from it (for her medical treatment, or for charity). One of the possible reasons that the ketubah was not preserved for the day of divorce is that only rarely did the ketubah serve its original purpose—that is, only rarely did the husband actually divorce her (the divorce rate in the ancient and traditional world was low). If she did not die in her youth, or before her husband, she remained in her husband's house with her children, and payment of the ketubah was rare.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:16",
+   "he": "למרות כל הנאמר קשה להעריך איזה אחוז מהנישואין הסתיימו בגירושין. מקובל להניח שבחברות מסורתיות מספר הגירושין נמוך. יתר על כן, בנישואי \"פנים\", כגון שאדם נושא את בת אחיו או את בת אחותו, אחוז הגירושין צפוי להיות נמוך, שכן גירושין במקרה כזה הם קרע פנימי בתוך המשפחה המורחבת. אבל \"חזקות\" מסוג זה אינן ראיה היסטורית מוצקת. אפשר גם שזו תדמיתה העצמית של חברה ש\"אצלנו לא מתגרשים\", אף שבפועל אין לתדמית זו כיסוי מלא.",
+   "en": "Despite all that has been said, it is difficult to estimate what percentage of marriages ended in divorce. It is commonly assumed that in traditional societies the number of divorces is low. Furthermore, in endogamous [\"internal\"] marriages, such as when a man marries his brother's daughter or his sister's daughter, the percentage of divorces is expected to be low, since divorce in such a case is an internal rift within the extended family. However, \"presumptions\" of this sort are not solid historical proof. It is also possible that this is the self-image of a society in which \"among us people do not divorce,\" even though in practice this image does not have full backing.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:17",
+   "he": "נותרו בידינו יותר מתריסר עדויות למעשים הקשורים לגט ולגירושין.{fn 27: משנה להלן פ\"א מ\"ה; פ\"ד מ\"ז; פ\"ו מ\"ו; פ\"ז מ\"ה; נדרים פ\"ט מ\"ה; תוספתא פ\"א ה\"ג; יבמות פי\"ג ה\"ה; בבלי נז ע\"א; מעשים אמוראיים: ירושלמי פ\"א ה\"א, מג ע\"ב; פ\"ב ה\"ב, מד ע\"ב; פ\"ד ה\"ג, מה ע\"ג; קידושין פ\"א ה\"א, נח ע\"ג; בבלי כתובות עד ע\"א.} זה מספר גדול יחסית. כך, למשל, על מעשה המילה בידינו פחות סיפורים חיים. ברם, דומה שריבוי הסיפורים אינו מעיד על שכיחות התופעה, אלא ייתכן שדווקא להפך – הריבוי מעיד על כך שכל מעשה כזה היה טראומה משפחתית וסביבתית, מעשה שעורר הדים בגלל ייחודו.",
+   "en": "More than a dozen testimonies have remained in our possession of incidents related to a get and divorce.{fn 27: Mishnah below 1:5; 4:7; 6:6; 7:5; Nedarim 9:5; Tosefta 1:3; Yevamot 13:5; Bavli 57a; Amoraic incidents: Yerushalmi 1:1, 43b; 2:2, 44b; 4:3, 45c; Kiddushin 1:1, 58c; Bavli Ketubot 74a.} This is a relatively large number. Thus, for example, regarding the act of circumcision we have fewer vivid stories in our possession. However, it seems that the abundance of stories does not attest to the frequency of the phenomenon, but rather perhaps the exact opposite—the abundance attests that every such incident was a familial and communal trauma, an incident that aroused echoes because of its uniqueness.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:18",
+   "he": "חכמים מבחינים בארבעה שלבים במתן הגט:",
+   "en": "The Sages distinguish four stages in the giving of a get:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:19",
+   "he": "כתיבה",
+   "en": "Writing",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:20",
+   "he": "חתימה",
+   "en": "Signing",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:21",
+   "he": "שליחה",
+   "en": "Sending",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:22",
+   "he": "ומסירה",
+   "en": "and Delivery",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:23",
+   "he": "כתיבת הגט נעשתה בדרך כלל בידי הסופר. חכמים מניחים שהסופר כותב את הגט ולא סתם אדם, ואף לא אדם לעצמו.{fn 28: פירושנו לפ\"ו מ\"ה; פ\"ז מ\"ב; פ\"ח מ\"ח; ספרי במדבר פיסקא קלא, מהד' הורוויץ עמ' 170.} זו גם הסיבה לכך שנכתבו \"טופסי גטין\", דהיינו שטר מוכן ללא תאריך, המקום ושמות האיש והאישה (ראו פירושנו להלן פ\"ט מ\"ב). לפי ההלכה הבעל צריך לומר לסופר ישירות להכין לו גט, והכתיבה (או לפחות תוספת הפרטים החיוניים) צריכה להיות לשם האישה (משנה פ\"ג מ\"א וראו פירושנו לה; תוספתא פ\"ב ה\"ז). עם זאת, הבעל או אפילו האישה רשאים כמובן לכתוב את הגט, והכתיבה איננה חלק מאמינות הגט. אמינותו של הגט ותוקפו הם בזכות חתימתו (פ\"ב מ\"ה).",
+   "en": "The writing of the get was usually done by the scribe. The Sages assume that the scribe writes the get and not just any person, and not even a man for himself.{fn 28: Our commentary on 6:5; 7:2; 8:8; Sifre Bamidbar, pisqa 131, ed. Horovitz, p. 170.} This is also the reason that \"blank forms of bills of divorce\" (*tofsei gittin*) were written, namely, a prepared document without the date, the place, and the names of the man and the woman (see our commentary below, 9:2). According to the halakhah, the husband must tell the scribe directly to prepare a get for him, and the writing (or at least the addition of the essential details) must be for the sake of the woman (Mishnah 3:1 and see our commentary on it; Tosefta 2:7). Nevertheless, the husband or even the woman is of course permitted to write the get, and the writing is not part of the credibility of the get. The credibility of the get and its validity are by virtue of its signing (2:5).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:24",
+   "he": "חתימת הגט נעשתה על ידי שני עדים לפחות. בשטרות ממדבר יהודה הבעל חתום על השטר הראשון והאישה על אישור השטר השני, ובנוסף שלושה עדים.{fn 29: בשטר נחל צאלים 13 שבו האישה מאשרת את הגט (לפרשנות זו ראו לעיל) נראה שבשם האישה חתם אדם שלישי המכונה \"מתת בר שמעון ממרא\". אפשר שהכוונה שהוא חתם מ\"מאמרה\", כלומר בשמה, מאמירתה ובמקומה, ובנוסף לו רק שני עדים (זו נוסחה וצירוף מקובלים בשטרות מדבר יהודה), ואפשר שהאיש היה מהיישוב ממרא שבהר חברון, או שזה כינויו (\"חניכתו\").} ממקורות חז\"ל לא ברור האם הבעל צריך לחתום על השטר. אין עדויות ישירות לחתימת הבעל, ברם, הגט כתוב בלשון יחיד (\"ודין יהא לך מיני\"), כלומר ממני. מסתבר שבסוף הצהרה כזאת צריך לחתום המצהיר, ואולי הבעל רק נתן את השטר, והעדים הם לאישור הכתיבה והנתינה.{fn 30: על תוכן העדות ראו להלן פ\"א מ\"א.} בשטרות מדבר יהודה ברור שהבעל חותם על השטר.",
+   "en": "The signing of the get was done by at least two witnesses. In the documents from the Judean Desert, the husband is signed on the first document and the woman on the confirmation of the second document, and in addition three witnesses.{fn 29: In the Naḥal Ẓe'elim 13 document, in which the woman confirms the get (for this interpretation, see above), it appears that on behalf of the woman a third person signed, called \"Matat bar Simeon Mamra.\" It is possible that the meaning is that he signed *mi-ma'amarah*, that is, in her name, by her word and in her place, and in addition to him only two witnesses (this is an accepted formula and combination in the Judean Desert documents); and it is possible that the man was from the settlement of Mamre in the Hebron hills, or that this was his surname (*ḥanikhato*).} From the sources of the Sages, it is not clear whether the husband must sign the document. There is no direct evidence for the husband's signature; however, the get is written in the first person singular (\"and this shall be to you *minai*\"), meaning \"from me.\" It stands to reason that at the end of such a declaration the declarant must sign, or perhaps the husband only gave the document, and the witnesses are for the confirmation of the writing and the giving.{fn 30: On the content of the testimony, see below, 1:1.} In the Judean Desert documents, it is clear that the husband signs the document.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:25",
+   "he": "הגט ניתן על ידי הבעל, ולפי ההלכה האישה אינה צריכה להסכים. עם זאת נדרשת ידיעתה והבנתה ואישורה (כתיבת ה\"שובר\", הקבלה על הכתובה). מעבר לכך, בפועל ניתוק חד־צדדי בעייתי מבחינה חברתית. חז\"ל תיקנו שאמנם הסכמתה אינה נדרשת, אבל נדרשת קבלה מדעת של הגט (פ\"ח מ\"ב). דרישה זו עשויה להקשות עליו את נתינת הגט. אם האישה בבית בעלה, הרי שבפועל היא יכולה להתחמק מלקבל את הגט. אין עדות שהדרישה של חז\"ל \"לדעתה\" תורגמה בשטח כאפשרות לסרבנות גט. עם זאת, יש לזכור שהלחץ החברתי של משפחת הכלה עשוי היה להשפיע במרחב החברתי, גם אם משפטית לא היה להם ולה כל מעמד.",
+   "en": "The *get* [bill of divorce] is given by the husband, and according to the halakhah the wife does not need to consent. Nevertheless, her knowledge, understanding, and confirmation (the writing of the *shover*, the receipt for the *ketubbah* [marriage contract]) are required. Beyond this, in practice, a unilateral severance is socially problematic. The sages ordained that although her consent is not required, a conscious acceptance (*kabbalah mi-da'at*) of the *get* is required (8:2). This requirement was liable to make giving the *get* difficult for him. If the wife is in her husband's house, then in practice she can evade receiving the *get*. There is no evidence that the sages' requirement of \"with her knowledge\" (*le-da'atah*) was translated on the ground into a possibility for *get* refusal. Nevertheless, it must be remembered that the social pressure of the bride's family was liable to exert influence in the social sphere, even if legally neither they nor she had any standing.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:26",
+   "he": "מבחינה משפטית קל יותר להתחתן מלהתגרש. אמנם, לחתונה נדרשים עדים וציבור{fn 31: משנה מגילה פ\"ג מ\"ד; תוספתא פ\"ג הי\"ד, \"אין עושין מעמד ומושב פחות מעשרה... אין אומרים 'ברכת חתנים' פחות מעשרה וחתנים מן המנין אומרים 'ברכת חתנים' בין בסעודת אירוסין בין בסעודת נישואין\". ברכת חתנים היא הברכה בעת הנישואין וגם בעת הקידושין, ראו בבלי כתובות ז ע\"ב. על המעמד החגיגי והציבורי של האירוסין אנו שומעים עדות מעניינת: \"אמר רבי לעזר בי ר' צדוק. כך היו חבורות שבירושלם. נוהגין אילו לבית המשתה ואילו לבית האבל אילו לסעודת אירוסין ואילו לסעודת נשואין\" (תוספתא פ\"ג הט\"ו). אין כאן עדות לצורך הלכתי כזה או אחר, אלא לנוהג הרווח, לערוך מעמד ציבורי של סעודה רבת משתתפים בעת האירוסין. לחבורות אלו ולמעמדן ראו אופנהיימר, חבורות. לסעודת האירוסין. ראו עוד רובין, שמחת החיים, עמ' 156-151. בתקופה מאוחרת יותר יוחדה ברכת חתנים לימי המשתה של הנישואים (מסכת סופרים פי\"ט ה\"ט ועוד). אין לנו עדויות ארץ ישראליות נוספות על ברכת חתנים בעת האירוסין (ראו ויקרא רבה פרשה כ ג, עמ' נב ששם הברכה נאמרת בשבעת ימי המשתה).} (ציבור במובן ההלכתי הוא עשרה), אבל מעבר לדרישות ההלכה היה זה מעמד של שמחה ציבורית. כן נדרשת הסכמתה (או הסכמת אביה), ואילו הגט הוא מעשה ידיו בלבד; ברם, הקידושין היו בעל פה, והגט רק בשטר שתוכנו מוקפד, כך שבפועל היו הגירושין מורכבים יותר. כך גם קל יותר למכור מלהתגרש, אם כי לעתים שטרות מכירה הופקדו בערכאות והפרוצדורה דומה לזו של כתיבת הגט. אך המסירה לערכאות לא הייתה חובה משפטית, ובפועל נהגה, מן הסתם, רק במכירת טובין יקרים או קרקע.{fn 32: באידומיאה בראשית התקופה ההלניסטית נמצאו מאות חרסים כתובים (אוסטרקונים) המהווים שטרות מכירה של מוצרים בערך קטן למדי. אוסטרקונים אלו נשמרו כנראה בארכיון העירוני, למרות הערך הנמוך. זו כנראה תופעה המשקפת תקופה שבה המסחר בראשיתו, והוא בערכים נמוכים. לא כאן המקום לברר את התופעה הזו, ומכל מקום כתיבה על אוסטרקונים כמעט ואינה משתקפת בתקופה הרומית (לאחר החורבן).} בסוף פ\"א המשנה עושה השוואה בין שטר גט אישות לבין גט שחרור של עבד. מבחינה משפטית קיים דמיון רב בין שני השטרות (שניהם מעניקים שחרור ממצב של בעלות מסוימת, ובשניהם יש בעיה משפטית כיצד להקנות את השטר למי שעד לקבלת השטר אין לו זכות קניין). ברם, השוואה זו היא מהתחום המשפטי בלבד, ומבחינה חברתית ההבדל בין שני המצבים רב ביותר וברור. מבחינה חברתית אין דמיון בין אישה לעבד, אבל חז\"ל עוסקים במקרה זה רק בהיבט משפטי מצומצם (שיטת המסירה).",
+   "en": "From a legal standpoint, it is easier to marry than to divorce. Admittedly, a wedding requires witnesses and a congregation{fn 31: Mishnah Megillah 4:3 ⚠1; Tosefta 3:14: \"One does not perform the standing and sitting [for a funeral] with fewer than ten... One does not recite the 'Grooms' Blessing' (*birkat ḥatanim*) with fewer than ten, and the grooms are included in the quorum. One recites the 'Grooms' Blessing' both at the betrothal meal and at the marriage meal.\" The Grooms' Blessing is the blessing at the time of marriage (*nisu'in*) and also at the time of betrothal (*kiddushin*); see Bavli Ketubot 7b. Regarding the festive and public ceremony of the betrothal, we hear an interesting testimony: \"R. Eleazar ben R. Ẓadok said: Thus did the associations (*ḥavurot*) in Jerusalem used to act: some [went] to the house of feasting and some to the house of mourning, some to a betrothal meal and some to a marriage meal\" (Tosefta 3:15). There is no evidence here of one halakhic need or another, but rather of the prevailing custom to hold a public event of a well-attended meal at the time of betrothal. On these associations and their status, see Oppenheimer, *Ḥavurot*. On the betrothal meal, see further Rubin, *Simḥat ha-Ḥayyim* [The Joy of Life], pp. 151–156. In a later period, the Grooms' Blessing was restricted to the days of the marriage feast (Tractate Soferim 19:9 and elsewhere). We have no further Eretz Yisrael testimonies regarding the Grooms' Blessing at the time of betrothal (see Vayikra Rabbah, Parashah 20:3, p. 52 ⚠2, where the blessing is recited during the seven days of the feast).} (a congregation in the halakhic sense is ten), but beyond the requirements of the halakhah, this was an occasion of public joy. Likewise, her consent (or her father's consent) is required, whereas the *get* is his act alone; however, betrothal (*kiddushin*) was oral, while the *get* is only by a document whose content is strictly regulated, so that in practice divorce was more complex. Similarly, it is easier to sell than to divorce, although at times deeds of sale were deposited in the registries (*arka'ot*) and the procedure is similar to that of writing a *get*. Yet delivering to the registries was not a legal obligation, and in practice it was presumably practiced only in the sale of expensive goods or land.{fn 32: In Idumea at the beginning of the Hellenistic period, hundreds of inscribed potsherds (ostraca) were found that constitute deeds of sale for products of rather small value. These ostraca were apparently preserved in the municipal archive, despite the low value. This is apparently a phenomenon reflecting a period when commerce was in its infancy and involved low values. This is not the place to clarify this phenomenon, and in any case writing on ostraca is scarcely reflected in the Roman period (after the destruction).} At the end of chapter 1, the Mishnah draws a comparison between a bill of divorce for a woman and a deed of manumission (*get shiḥrur*) for a slave. From a legal standpoint, there is great similarity between the two documents (both grant release from a state of a certain ownership, and in both there is a legal problem of how to transfer ownership of the document to someone who, until receiving the document, has no right of acquisition). However, this comparison belongs strictly to the legal sphere, and from a social standpoint the difference between the two situations is vast and obvious. Socially, there is no similarity between a wife and a slave, but the sages in this case deal only with a narrow legal aspect (the method of delivery).",
+   "notes": {
+    "1": {
+     "he": "משנה מגילה פ\"ג מ\"ד",
+     "note": "Translated as 4:3 following standard Mishnah numbering (Megillah 4:3 in the standard editions is 3:4 in the Jerusalem Talmud / Kaufmann numbering used by the authors)."
+    },
+    "2": {
+     "he": "ויקרא רבה פרשה כ ג, עמ' נב",
+     "note": "In Margulies ed. of Vayikra Rabbah, Parashah 20:3 is on pp. 451–452 (not p. 52); furthermore, the reference to the seven days of the wedding feast is actually in Parashah 20:2 (p. 449)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:27",
+   "he": "במהלך המשנה אנו עדים להחמרות נוספות בצד הפרוצדורלי: צורך באישור גט המגיע ממרחק (פ\"א מ\"א); הגבלות על חרטת הבעל וביטול הגט, לפני שהגיע בוודאות (פ\"א מ\"ו; פ\"ד מ\"ב); צורך בחתימת עדים (מרכיב \"טבעי\" אך איננו בתורה); איסור חלקי על טופסי גיטין (פ\"ג מ\"ב), ועוד. בשלב זה אפשר עדיין לפרש את הדבר על רקע הצורך בזהירות יתר, ובחשש של ספק גיטין. כך מוסברות ההכבדות הפרוצדורליות במקורות: \"הוי אומר לא אמרו צריך שיאמר בפני נכתב ובפני נחתם לא להחמיר אלא להקל **עליו**\" (תוספתא פ\"א ה\"א; בבלי ה ע\"א), ובירושלמי: \"אמר רבי יוחנן קל היקלו **עליה** שלא תהא יושבת עגונה. והיינו קל? אינו אלא חומר! שאילו לא אמר לה בפניי נכתב ובפני נחתם, אף את אין מתירה להינשא. אמר רבי יוסי חומר שהחמרתה עליה מתחילה שיהא צריך לומר בפניי נכתב ובפניי נחתם, היקלתה עליה בסוף שאם בא ועירער עררו בטל\" (פ\"א ה\"א, מג ע\"א).{fn 33: ראו גם בבלי ג ע\"א.} כלומר, התוספת הפרוצדורלית אמורה למנוע ערעורים על הגט.",
+   "en": "In the course of the Mishnah, we witness additional stringencies on the procedural side: the need for confirmation of a *get* arriving from a distance (1:1); restrictions on the husband's retraction and annulment of the *get* before it has certainly arrived (1:6; 4:2); the need for the signature of witnesses (a \"natural\" component, yet not in the Torah); a partial prohibition on blank forms of *gittin* (*tofsei gittin*, 3:2), and more. At this stage, it is still possible to explain the matter against the background of the need for extra caution and the concern over doubtful *gittin*. Thus the procedural burdens are explained in the sources: \"You must say: they did not state that he must say 'In my presence it was written and in my presence it was signed' to be stringent, but rather to be lenient **upon him**\" (Tosefta 1:1; Bavli 5a), and in the Yerushalmi: \"R. Yoḥanan said: They made a leniency **upon her**, so that she should not sit as an *agunah* [a woman tied to an absent husband]. And is this a leniency? It is nothing but a stringency! For if he did not say to her 'In my presence it was written and in my presence it was signed,' you too do not permit her to marry! R. Yose said: The stringency that you imposed upon her at the beginning, that he must say 'In my presence it was written and in my presence it was signed,' you made into a leniency for her at the end, for if he comes and challenges it, his challenge is void\" (1:1, 43a).{fn 33: See also Bavli 3a.} That is to say, the procedural addition is meant to prevent challenges to the *get*.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 3:28",
+   "he": "ברם, נראה שתהליך זה משתלב בתהליך אחר, והוא מקומו של בית הדין ושל חכמים בתהליך.",
+   "en": "However, it appears that this process integrates into another process, namely the place of the beit din and of the sages in the process.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:1",
+   "he": "**תפקיד בית הדין**",
+   "en": "**The Role of the Beit Din**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:2",
+   "he": "אנו מבחינים בין שלושה מרחבי פעילות.",
+   "en": "We distinguish between three spheres of activity:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:3",
+   "he": "1. חקיקה – תחום מובהק בו חכמים עסקו.",
+   "en": "1. Legislation – a distinct area in which the sages engaged.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:4",
+   "he": "2. פסיקה – במקרים שהובאו לפני בית הדין על ידי אחד הצדדים.",
+   "en": "2. Adjudication – in cases brought before the beit din by one of the parties.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:5",
+   "he": "3. ניהול הפעילות בשגרה.",
+   "en": "3. Management of routine activity.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:6",
+   "he": "כיום, וכבר בימי הביניים לבית הדין של חכמים היה מונופול על כל שלושת התחומים. טענתנו היא שבתקופת המשנה לא עסקו חכמים בתחום השלישי ואף לא תבעו בפה מלא לעסוק בו. בתקופת האמוראים נרמז שעדיף שבית הדין יעסוק גם בתחום השלישי, כשם שבחליצה בית הדין מעורב בתחום השלישי (בשגרה). תביעה זו התפשטה בהדרגה, אך רק בימי הביניים הפכה לנוהל קבוע, ולהלכה שאין לחרוג ממנה.",
+   "en": "Today, and already in the Middle Ages, the beit din of the sages had a monopoly over all three areas. Our claim is that in the period of the Mishnah, the sages did not engage in the third area and did not even wholeheartedly demand to engage in it. In the period of the Amoraim, it is hinted that it is preferable for the beit din to engage in the third area as well, just as in *ḥalitzah* [the ceremony releasing a levirate widow] the beit din is involved in the third area (in routine practice). This demand spread gradually, but only in the Middle Ages did it become a fixed procedure and a halakhah from which one may not deviate.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:7",
+   "he": "בתחום הראשון והשני כבר התנאים תבעו לעסוק, וראו עצמם כיחידים הראויים לעסוק בכך. עם זאת להערכתנו היו מקרים שבהם הציבור לא איפשר לחכמים לדון במקרים מהסוג השני. כך למשל: \"גט... ובגוים חובטין אותו ואומרים לו עשה מה שישראל אומרים לך וכשר\" הוא מצב בו חכמים קובעים את החוק (מרחב 1) אך הביצוע במקרי ספק (2) נעשה על ידי בית דין לא יהודי. מקרים כאלו היו. ברם, בספרות חז\"ל משתמע שהם היו מקרים בודדים, מן סתם לא לרצון חכמים (להלן פירושנו למשנה).",
+   "en": "In the first and second areas, the Tannaim already demanded to be involved, and saw themselves as the only ones fit to engage in them. Nevertheless, in our assessment there were cases in which the public did not allow the sages to judge cases of the second type. Thus, for example: \"A *get* [given under duress]... and among Gentiles, they beat him and say to him, 'Do what the Israelites tell you,' and it is valid\" [Gittin 9:8] is a situation in which the sages establish the law (sphere 1), yet the execution in cases of doubt [or dispute] (2) is carried out by a non-Jewish court. Such cases existed. However, in rabbinic literature it is implied that they were isolated cases, presumably not to the liking of the sages (see below, our commentary on the Mishnah).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:8",
+   "he": "לדעתנו במקביל לבתי הדין של חכמים פעלו גם בתי דין קהילתיים יהודיים, שעסקו בעיקר במרחב השני והשלישי. בשאלה זו נעסוק במבוא למסכת נזיקין.",
+   "en": "In our opinion, alongside the courts of the sages, Jewish communal courts also operated, engaging mainly in the second and third spheres. We shall deal with this question in the introduction to Tractate Nezikin.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:9",
+   "he": "לפי ההלכה הגט יכול להיכתב במעמד פרטי, בידי הבעל עצמו או בידי סופר. נדרשת נוכחות עדים, אך לאו דווקא של בית דין. בית הדין נדרש רק לאישור מקרים בעייתיים כגון גט יבמים (להלן פ\"ג מ\"ו; תוספתא פ\"ז ה\"ז; משנה יבמות פ\"י מ\"ב), או לביטול הגט במקרים שבהם שליח הגט כבר יצא לדרכו (פ\"ד מ\"ב). עם זאת, כבר במשנה מובא סיפור על אדם ש\"הורה\" לבית דין לכתוב לו גט (פ\"ו מ\"ז). אבל אין עדות לכך שבית הדין צריך לאשר את הגט, את כתיבתו או את קבלתו, ואף לא את עצם הגירושין.",
+   "en": "According to the halakhah, the *get* can be written in a private setting, by the husband himself or by a scribe. The presence of witnesses is required, but not necessarily of a beit din. The beit din is required only for the approval of problematic cases, such as a *get* of levirs (*yevamim*, below, 3:6 ⚠1; Tosefta 7:7 ⚠2; Mishnah Yevamot 10:2), or for the annulment of the *get* in cases where the agent of the *get* has already set out on his way (4:2). Nevertheless, already in the Mishnah a story is brought about a man who \"instructed\" a beit din to write a *get* for him (6:7). Yet there is no evidence that the beit din needs to approve the *get*, its writing, or its receipt, nor even the divorce itself.",
+   "notes": {
+    "1": {
+     "he": "להלן פ\"ג מ\"ו",
+     "note": "Gittin 3:6 does not deal with a levir's get or the beit din; the authors may have intended another passage."
+    },
+    "2": {
+     "he": "תוספתא פ\"ז ה\"ז",
+     "note": "Tosefta Gittin has only 7 chapters (or 9 in the Vilna edition, where 7:7 deals with conditional divorces); the intended reference is probably Tosefta Yevamot 12:7."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:10",
+   "he": "עם זאת, לעתים בא הגט לבית דין כתוצאה מתביעה של אחד הצדדים: או האישה התובעת גט, או הבעל הרוצה שלא לשלם את הכתובה. במקרים כאלה הבירור הגיע לבית הדין, אך לא בכך עסקינן, וברור שבית הדין עוסק בתביעות הדדיות. אנו ממקדים את דיוננו במעמדות שבית הדין מנהל אותם, כמו ההחלטה על כתיבת הגט (והגירושין) בימינו אנו.",
+   "en": "Nevertheless, at times the *get* came to the beit din as a result of a claim by one of the parties: either the wife demanding a *get*, or the husband wishing not to pay the *ketubbah*. In such cases, the inquiry reached the beit din, but we are not dealing with this, and it is obvious that the beit din deals with mutual claims. We are focusing our discussion on ceremonies that the beit din administers, such as the decision regarding the writing of the *get* (and the divorce) in our own days.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:11",
+   "he": "הבאת הגט ואישור האישה לנישואין במקרה של בעיות וערעור חייבו התערבות בית דין. כך אנו שומעים על מעשים בגיטין מסופקים שחכמים נדרשו להכריע האם הם כשרים.{fn 34: פ\"א מ\"ה; פ\"ד מ\"ז; פ\"ו מ\"ו; פ\"ז מ\"ה; תוספתא פ\"א ה\"ג, ועוד.} הנישואין חייבו בירור הלכתי, ולכן הובא הגט לבית דין. עם זאת, אין בכך עדות שגט שגרתי נעשה בפני חכם או בהתערבותו. אדרבה, אנו שומעים על גט שגרתי הנעשה בערכאות של גויים (פ\"א מ\"ה; תוספתא פ\"א ה\"ד), אך לא בבית דין של ישראל.",
+   "en": "The bringing of the *get* and the authorization of the woman for marriage in a case of problems and challenge required the intervention of a beit din. Thus we hear of incidents involving doubtful *gittin* where the sages were required to decide whether they were valid.{fn 34: 1:5; 4:7; 6:6; 7:5; Tosefta 1:3, and more.} Remarriage required halakhic clarification, and therefore the *get* was brought to the beit din. Nevertheless, there is no evidence in this that a routine *get* was executed before a sage or with his intervention. On the contrary, we hear of a routine *get* executed in Gentile registries (1:5; Tosefta 1:4), but not in an Israelite beit din.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:12",
+   "he": "עד כאן הצבענו על עדויות הלכתיות. מעבר לכך קיים המסר הסיפורי העולה מסיפורי תנאים ואמוראים. בפועל מסופרים סיפורים על חכמים שהורו לתת גט או להימנע ממנו. כך, למשל, הסיפור בגט בציידן מלמד על תמונת עולם שלפיה זוג הרוצה להתגרש פונה לחכם. אמנם החכם בסיפור מוצא פתרון אחר, אבל עצם הפנייה מלמדת על הנוהג הקיים או על הנוהג שחכמים רוצים להנהיג.",
+   "en": "Thus far we have pointed to halakhic testimonies. Beyond this, there is the narrative message emerging from the stories of the Tannaim and Amoraim. In practice, stories are told about sages who instructed to give a *get* or to refrain from it. Thus, for example, the story of the *get* in Ẓaidan [Sidon] [Gittin 4:7; Tosefta Gittin 3:5] teaches of a worldview according to which a couple wishing to divorce turns to a sage. Admittedly, the sage in the story finds another solution, but the very appeal teaches of the existing custom or of the custom that the sages wished to institute.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:13",
+   "he": "במשנה עצמה אין עדויות נוספות על חכמים שטיפלו בכתיבת גט כהליך רגיל (לא כפסיקה עקרונית במקרה בעייתי). הדיון במשנה על גט מעושה מעיד על אפשרות שבית הדין מחליט על נתינת גט וכופה אותה, אך אין בכך עדות שכך נהגו למעשה. יתר על כן, ודאי שעצם התערבות בית הדין וכפייתו מעידים על מעשה חריג שבו הבעל נוהג שלא כהלכה, ואי אפשר ללמוד ממנו על סדר נתינת הגט השגרתי. בתוספתא מובא סיפור אחד על שאלה הלכתית כלשהי, ועליה מסופר: \"זה היה מעשה ובא ושאל רבי לעזר בן תדיי לחכמים ואמרו...\" (פ\"ה ה\"ד; ירושלמי סוטה פ\"א ה\"א, טז ע\"ג). רבי אלעזר בן תדאי היה חכם מדרג נמוך,{fn 35: רבן גמליאל מדור יבנה לא היסס לנדותו. מעשה זה מתואר בפרק עריות המופיע בכתב יד קאופמן כנספח למסכת קידושין בפרק עריות \"רבי יוסי בן תדאי\", בתוספתא \"רבי אלעזר בן תדאי\".} ולא ברור האם החכם הביא מעשה שזוג מהקהילה הביא לפניו, או שהמעשה נעשה והחכם ביקש לדעת מה דעת חכמים על כך, ואולי אירע המעשה לו והוא הביאו לשאלה כתלמיד לפני רבותיו. כך או כך, אין כאן סיפור על התערבות של החכם במעשה כתיבת גט שגרתי.",
+   "en": "In the Mishnah itself there is no further evidence of sages who dealt with the writing of a *get* [bill of divorce] as a regular procedure (not as a ruling in principle in a problematic case). The discussion in the Mishnah concerning a forced *get* (*get me'useh*) attests to the possibility that the beit din decides on the giving of a *get* and compels it, yet there is no evidence in this that they practiced thus in actual fact. Moreover, the very intervention of the beit din and its coercion certainly attest to an exceptional case in which the husband acts improperly, and one cannot learn from it about the routine order of giving a *get*. In the Tosefta one story is brought regarding a certain halakhic question, about which it is told: \"Such a case occurred, and R. Leazar ben Taddai came and asked the sages, and they said...\" (5:4; Yerushalmi Sotah 1:1, 16c). R. Eleazar ben Taddai was a sage of low rank,{fn 35: Rabban Gamaliel of the Yavneh generation did not hesitate to excommunicate him. This incident is described in the chapter of Arayot [Forbidden Sexual Relations] that appears in MS Kaufmann as an appendix to Tractate Kiddushin; in the chapter of Arayot, \"R. Yose ben Taddai,\" [and] in the Tosefta, \"R. Eleazar ben Taddai.\"} and it is not clear whether the sage brought an incident that a couple from the community brought before him, or whether the incident took place and the sage wished to know what the opinion of the sages was regarding it, or perhaps the incident happened to him and he brought it as a question like a disciple before his masters. Either way, there is no story here of the intervention of a sage in the routine act of writing a *get*.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:14",
+   "he": "לכאורה יש ראיה שלעתים בית דין טיפלו במסירת הגט מן התוספתא פ\"ב ה\"ב: \"נאמנת אשה שתאמר זה גט שנתת לי נקרע כשר נתקרע פסול **נקרע בו קרע של בית דין** פסול\". אנו עסקנו בקריעת הגט בפירושנו לכתובות פ\"ט מ\"ט, שם הבאנו את ההצעה שעולה בספרות הפרשנית שבגלל גזרות המלכות (תקופת גזרות הדת שלאחר מרד בר כוכבא) נהגו לקרוע את השטר, ולאחר מכן המשיכו במנהג. כתבו גט, השתמשו בו, לאחר מכן כתבו לו העתק, וקרעו את השטר המקורי. במהלך הפירוש דחינו הסבר זה. אבל עדיין משמע מהברייתא בתוספתא שלעתים בית הדין הורו על קריעת השטר ובכך ביטלו אותו. וכן גם להלן: \"נקרע בו קרע פסול קרע של בית דין חייב\" (פ\"ז הי\"א). אכן אין ספק שלעתים התעוררה בעיה והשאלה באה לבית הדין נדונה והוכרעה בבית הדין וההחלטה הייתה לקרוע את השטר. במקרה כזה הקריעה הייתה מסודרת. אבל עדיין אין מכאן ראיה שבכל הליך שגרתי כך נעשה (לא שתמיד קרעו את הגט, ולא שתמיד הביאוהו לבית הדין לאישור לפני הנתינה). יתר על כן להלכה זו מקבילה בתוספתא בבא בתרא העוסקת בכל סוגי השטרות: \"נקרע כשר, נתקרע פסול נתקרע בו קרע של בית דין פסול\" (בבא בתרא פי\"א הי\"א). הרי שאין כאן הוראה מיוחדת לעניין גט אישה בדווקא. אלא כלל הנכון לכל השטרות. ממילא גם מסתבר שלא כל השטרות הובאו לבית הדין כמהלך שבשיגרה. מדובר אפוא במקרה שבו אחד הצדדים ערער ופנה לבית הדין.{fn 36: לברייתא מקבילות מספר בספרות האמוראים וראו פירושו של ליברמן לגיטין פ\"ב ה\"ז עמ' 813-810.}",
+   "en": "Seemingly, there is proof that at times a beit din dealt with the delivery of the *get* from Tosefta 2:2⚠1: \"A woman is believed to say, 'This is the *get* that you gave me'; [if] it was torn (*nikra*), it is valid; [if] it was torn up (*nitkara*), it is invalid; **[if] there was torn in it the tear of a beit din**, it is invalid.\" We dealt with the tearing of the *get* in our commentary to Ketubot 9:9, where we brought the suggestion raised in the commentarial literature that because of the decrees of the government (the period of religious persecutions following the Bar Kokhba revolt) they were accustomed to tear the document, and afterward they continued the custom. They wrote a *get*, used it, afterward wrote a copy of it, and tore the original document. In the course of the commentary we rejected this explanation. Yet it still appears from the baraita in the Tosefta that at times the beit din instructed the tearing of the document and thereby annulled it. And likewise below: \"[If] a tear was torn in it, it is invalid; a tear of a beit din, he is liable\" (7:11)⚠2. Indeed, there is no doubt that at times a problem arose and the question came to the beit din, was discussed and decided in the beit din, and the decision was to tear the document. In such a case the tearing was orderly. Yet there is still no proof from here that in every routine procedure it was done thus (neither that they always tore the *get*, nor that they always brought it to the beit din for approval before the giving). Moreover, this halakhah has a parallel in Tosefta Bava Batra that deals with all types of documents: \"[If] it was torn, it is valid; [if] it was torn up, it is invalid; [if] there was torn up in it the tear of a beit din, it is invalid\" (Bava Batra 11:11). Thus there is no special instruction here specifically regarding a woman's *get*, but rather a rule that holds true for all documents. Consequently, it also stands to reason that not all documents were brought to the beit din as a routine procedure. What is spoken of, therefore, is a case in which one of the parties contested [the document] and turned to the beit din.{fn 36: The baraita has several parallels in Amoraic literature; see Lieberman's commentary to Gittin 2:7, pp. 810–813.}",
+   "notes": {
+    "1": {
+     "he": "פ\"ב ה\"ב",
+     "note": "In standard editions (Zuckermandel, Lieberman) this passage is in Tosefta Gittin 2:7 (as noted by the authors themselves in fn. 36)."
+    },
+    "2": {
+     "he": "נקרע בו קרע פסול קרע של בית דין חייב (פ\"ז הי\"א)",
+     "note": "This quotation does not appear in Tosefta Gittin 7:11; the reference and wording appear to be a conflation (compare Tosefta Bava Metzia 1:12 / Gittin 2:7)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:15",
+   "he": "לעומת זאת ביטול הגט נעשה בבית דין כהליך שיגרתי (להלן פ\"ד מ\"ב). משתמע שם שהבעל היה \"עושה בית דין\" כלומר שהוא לא פנה לבית הדין המקומי, אלא רק שהביטול היה בפני שלושה. אך כך בהרבה הלכות שבתחילה היו נעשות בפני כל שלושה, ובמהלך הזמן התקבע הנוהג לפנות לבית הדין הקיים ביישוב.",
+   "en": "By contrast, the annulment of a *get* was done in a beit din as a routine procedure (below, 4:2). It is implied there that the husband \"used to set up a beit din,\" meaning that he did not turn to the local beit din, but only that the annulment was in the presence of three [men]. Yet so it was with many halakhot that initially were performed before any three, and over the course of time the practice became fixed to turn to the existing beit din in the settlement.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:16",
+   "he": "נראה ששינוי מסתמן כבר בתקופת האמוראים. משנת יבמות דנה במצב שבו הלך הבעל למדינת הים \"ובאו ואמרו לה מת בעליך\" (פ\"י מ\"א). מ\"ב ממשיכה באותו נושא אבל מדברת על מצב שבו \"נישאת{fn 37: כך בכתב יד קופמן.} על פי בית דין\", וזכות בית הדין מסייעת לה להיפטר מקרבן. אם כן, המשנה הראשונה מניחה שההחלטה להינשא היא של האישה, והיא מקבלת על עצמה את האחריות אם יתברר שהעובדות היו שגויות. משנה ב מניחה שייתכן שההחלטה תהיה על פי בית דין. בשלב זה עדיין ניתן לפרש שבית הדין או החכם נדרש לנושא לפי בקשתה של האישה שרצתה בירור הלכתי, או לפי בקשת בעלה השני. אבל התלמודים{fn 38: ראו פירושנו ליבמות פ\"י מ\"א ומ\"ב.} הבינו כבר את משנה א במצב שבו השמועה על מות הבעל היא עדות פורמלית. לדידם ברור שכל השאלות נידונות דרך קבע בבית דין.{fn 39: נדון בכל זה בהרחבה בפירושנו למשניות א-ב שם.} בדיוננו בפרק א של מסכת גיטין הראינו שכבר המשנה מכבידה ודורשת קיום פרוצדורה כמעט פורמלית, וציבורית. אמנם לא נאמר במפורש שיש צורך בבית דין פורמלי, אך למעשה הדברים כבר נרמזים. התלמודים מפרשים כך במפורש, ואף מניחים שהופעה לפני בית דין היא סיבה לאישור הגט והיעדר בית דין סיבה לפקפק בו.",
+   "en": "It appears that a change is already discernible in the period of the Amoraim. The Mishnah in Yevamot discusses a situation in which the husband went overseas \"and they came and said to her, 'Your husband has died'\" (10:1). Mishnah 2 continues on the same subject, but speaks of a situation in which \"she married{fn 37: Thus in MS Kaufmann.} by the authority of the beit din,\" and the authority of the beit din helps her to be exempted from a sacrifice. Accordingly, the first mishnah assumes that the decision to marry is the woman's, and she accepts upon herself the responsibility if it should turn out that the facts were mistaken. Mishnah 2 assumes that it is possible that the decision will be by the authority of the beit din. At this stage it is still possible to explain that the beit din or the sage was called upon to deal with the subject at the request of the woman who wanted a halakhic clarification, or at the request of her second husband. However, the Talmuds{fn 38: See our commentary to Yevamot 10:1 and 2.} already understood Mishnah 1 as a situation in which the report of the husband's death is formal testimony. According to them, it is clear that all questions are regularly adjudicated in a beit din.{fn 39: We shall discuss all this at length in our commentary to mishnayot 1–2 there.} In our discussion of Chapter 1 of Tractate Gittin, we showed that already the Mishnah makes things stringent and requires the holding of an almost formal and public procedure. Admittedly, it is not stated explicitly that there is a need for a formal beit din, but in practice these matters are already hinted at. The Talmuds explain thus explicitly, and even assume that appearing before a beit din is a reason for confirming the *get* and the absence of a beit din is a reason to cast doubt upon it.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:17",
+   "he": "עם זאת, גם במשנת יבמות מדובר במקרה סבוך מבחינה הלכתית, וספק אם יש בו עדות על המקרים הרגילים של קידושין וגיטין.",
+   "en": "Nevertheless, in the Mishnah in Yevamot as well, what is spoken of is a case that is halakhically complicated, and it is doubtful whether there is evidence in it regarding regular cases of betrothals (*kiddushin*) and divorces (*gittin*).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:18",
+   "he": "פן אחר של תפקיד החכמים במערך הגירושין מבצבץ מהסיפור המסופר סביב המשנה בנדרים פי\"א מי\"ב. המעשה צוטט לעיל, \"מעשה בצידן...\",{fn 40: פסיקתא דרב כהנא פסקא כב ב, מהד' מנדלבוים עמ' 327; בראשית רבה פרשה מה ג, מהד' תיאודור־אלבק עמ' 449; שיר השירים רבה פרשה א ד.} וכפי שהסברנו תפקיד החכם הוא להתפלל על בני הזוג, \"דרך בקשה\", כמו שפירשנו שם את המשנה.",
+   "en": "Another aspect of the role of the sages in the divorce process emerges from the story told around the Mishnah in Nedarim 11:12. The incident was cited above, \"An incident in Sidon...\",{fn 40: *Pesikta de-Rav Kahana*, Piska 22:2, ed. Mandelbaum, p. 327; *Genesis Rabbah* 45:3, ed. Theodor-Albeck, p. 449; *Song of Songs Rabbah* 1:4.} and as we explained, the role of the sage is to pray for the couple, \"by way of request (*derekh bakashah*),\" as we explained the Mishnah there.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:19",
+   "he": "המדרש המאוחר מדגיש את תפקידו ו\"סמכותו\" של החכם להציל מעקרות, ומוסיף לסיפור: \"הלכו להם אצל רבי שמעון בן יוחאי ועמד והתפלל עליהם ונפקדו, ללמדך מה הקדוש ברוך הוא פוקד עקרות אף צדיקים פוקדים עקרות\" (שיר השירים רבה פרשה א ד). הצדיק פוקד אפוא עקרות, וזו פרשנות סמויה ל\"דרך בקשה\" כשיטת הבבלי. הסיפור מופיע במדרש ארץ־ישראלי ואינו נסמך במפורש למשנת נדרים, אך להערכתנו הוא בא בהשראתה, והוא משלב את פירוש הבבלי והירושלמי למשנה לפירוש אחד. מעבר לכך, הוא מגדיר את תפקיד החכם לא כפוסק הלכה בעניין הגירושין אלא כמתפלל ומסייע לבני הזוג לקבל רחמי שמים, ומכל מקום הזוג בא אליו לבירור ענייני גירושין. עם זאת לא נאמר שבני הזוג חייבים היו לבוא אליו, אלא שבחרו בדרך זו מתוך מצוקה ותקווה. אנו דנו בנושא זה של תפקיד החכם בפירושנו לנדרים וליבמות (יבמות פי\"ג מי\"ב).",
+   "en": "The late midrash emphasizes the role and \"authority\" of the sage to rescue from barrenness, and adds to the story: \"They went to R. Simeon ben Yoḥai, and he stood and prayed for them and they were remembered [with children], to teach you that just as the Holy One, blessed be He, remembers barren women, so too the righteous remember barren women\" (*Song of Songs Rabbah* 1:4). The righteous man, therefore, remembers barren women, and this is a covert interpretation of \"by way of request\" according to the approach of the Bavli. The story appears in an Eretz-Yisrael midrash and is not explicitly attached to the Mishnah in Nedarim, but in our assessment it comes under its inspiration, and it combines the interpretation of the Bavli and the Yerushalmi to the Mishnah into a single interpretation. Beyond this, it defines the role of the sage not as a decisor of halakhah regarding the matter of divorce, but rather as one who prays and assists the couple to receive heavenly mercy, and in any event the couple came to him for the clarification of matters of divorce. Even so, it is not stated that the couple were obligated to come to him, but rather that they chose this path out of distress and hope. We discussed this subject of the role of the sage in our commentary to Nedarim and to Yevamot (Yevamot 13:12).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:20",
+   "he": "בדיון אמוראי אחר בבבלי, אגב הסוגיה מובעת הטענה: \"אטו כל דמגרש בבי דינא מגרש?\" (ערכין כג ע\"א). הטיעון הוא שלא כל הגירושין נעשים בבתי דין, ואגב כך אנו שומעים שיש גירושין הנעשים בבית דין, או אולי זו אפילו תקווה שכך יהיה. משפט זה מצוי בסוגיה הסתמית כהסבר אפשרי לדברי אביי, וספק אם יש לראות במשפט כזה עדות היסטורית, ועדות לימי האמוראים בפרט. במקביל אנו שומעים גם סיפור ארץ־ישראלי: \"רב אמר הדיינין חותמין אף על פי שאינן יודעין לקרות, אבל אין העדים חותמין אלא אם כן היו יודעין לקרות. אמר יבא עלי אם עשיתי מימיי. אמר רבי חגיי קומי רבי יוסי לא בא קומי רב כתב יווני מיומוי וקיימה בחותמיו\" (ירושלמי פ\"ט ה\"ט, נ ע\"ג). החכם חותם, אפוא, על גט ומאשר אותו כנוהל קבע, אף על פי שהוא כתוב בשפה זרה לו (במקרה זה ביוונית). גם כאן התיאור הוא שחכם מאשר את הגט (או אולי מקיים אותו), כהליך שגרתי.",
+   "en": "In another Amoraic discussion in the Bavli, in the course of the sugya the claim is expressed: \"Is it so that everyone who divorces, divorces in a beit din?\" (Arakhin 23a). The argument is that not all divorces are performed in courts, and incidentally we hear that there are divorces performed in a beit din, or perhaps this is even a hope that it should be so. This sentence is found in the anonymous stratum of the sugya (*sugya setamit*) as a possible explanation of the words of Abaye, and it is doubtful whether one should see in such a sentence historical testimony, and testimony for the days of the Amoraim in particular. In parallel, we also hear an Eretz-Yisrael story: \"Rav said: The judges sign even though they do not know how to read, but the witnesses do not sign unless they know how to read. He said: May [evil] befall me if I have ever done so in my days! R. Ḥaggai said before R. Yose: Did a Greek document never come before Rav in all his days and he upheld it by its signatories?!\" (Yerushalmi 9:9, 50c). The sage signs, therefore, on a *get* and confirms it as a regular procedure, even though it is written in a language foreign to him (in this case, in Greek). Here too, the description is that a sage confirms the *get* (or perhaps validates it), as a routine procedure.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:21",
+   "he": "סוג אחר של התערבות בית הדין ניכר במקרים מסובכים כאשר היחסים בין שני הזוג מתחילים להתערער. המשנה מדברת על דין מורדת, ואינה מייעדת לבית הדין כל תפקיד פעיל (כתובות פ\"ה מ\"ז). אבל בתוספתא ובתלמודים יש תוספת למשנה: \"המורדת על בעלה וכו' זו משנה ראשונה. רבותינו התקינו שיהו בית דין מתרין בה ארבע וחמש שבתות זו אחר זו פעמים בשבת. יתר על כן, אפילו כתובתה מאה מנה אבדה את הכל...\" (תוספתא כתובות פ\"ה ה\"ז; ירושלמי שם ל ע\"ב; בבלי שם סג ע\"ב). הרישא של התוספתא הופכת את המשנה למסמך ארכאי, מנהיגה מדיניות נוקשה ופותחת את הפתח לגירושין מידיים של האישה. מעבר לכך יש בתוספתא מעורבות פעילה של בית הדין.",
+   "en": "Another type of intervention by the beit din is evident in complicated cases when the relations between the couple⚠1 begin to deteriorate. The Mishnah speaks of the law of a rebellious wife (*moredet*), and does not assign to the beit din any active role (Ketubot 5:7). However, in the Tosefta and in the Talmuds there is an addition to the Mishnah: \"One who rebels against her husband, etc. This is the first mishnah. Our masters enacted that the beit din should warn her for four or five consecutive weeks, twice a week. More than this: even if her *ketubah* is a hundred *maneh*, she has lost it all...\" (Tosefta Ketubot 5:7; Yerushalmi ibid. 30b; Bavli ibid. 63b). The opening clause of the Tosefta turns the Mishnah into an archaic document, institutes a strict policy, and opens the door to the immediate divorce of the woman. Beyond this, in the Tosefta there is active involvement of the beit din.",
+   "notes": {
+    "1": {
+     "he": "שני הזוג",
+     "note": "Typo in the Hebrew for בני הזוג ('the couple')."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:22",
+   "he": "כפי שאמרנו, במקורות הקדומים אין בית הדין ממלא תפקיד פעיל, ההחלטות העיקריות הן החלטות ספונטניות של המשפחה ושל בני הזוג. גם במקרה זה המשנה מניחה שכל הדיון הוא בין הבעל לאשתו, ובתוספתא מעורב בית הדין כגורם ממריץ, מפשר ומדרבן, ובסופו של דבר גם מחליט. בתלמודים אנו שומעים על שלב מתקדם יותר של מיסוד (ירושלמי ל ע\"ב; קידושין פ\"א ה\"ב, נט ע\"א). בית הדין מוציא \"איגרת מרד\" על האישה. יש להניח שהוצאת האיגרת מבטאת מצד אחד דחייה בביצוע של הקנס הקיצוני של נישול הכתובה, ומצד שני מעורבות יתר של בית הדין בהפעלת לחץ על האישה. בתלמוד הבבלי, ורק בו, יש תוספת לחץ על האישה או על המשפחה. במקום \"מתרים\" שבתוספתא ובירושלמי נאמר \"מכריזין עליה\", ורמי בר חמא מסביר שהכוונה להכרזה \"רק\" בבתי כנסיות ובתי מדרשות. ההכרזה היא הפעלת לחץ חברתי קשה מנשוא על האישה, אבל במידת מה היא גם ביזיון קשה לבעל. ייתכן שבכך רצו ללחוץ על הבעל שלא להוציא את הסכסוך לרשות הרבים. התלמודים אף דנים בשאלה האם יש למורדת זו זכות למזונות, וזכות לשמור לעצמה את הבגדים שקיבלה, ושאלות אלו כבר אינן נוגעות לפירוש המשנה.",
+   "en": "As we have said, in the early sources the beit din does not play an active role; the main decisions are spontaneous decisions of the family and of the couple. In this case as well, the Mishnah assumes that the entire discussion is between the husband and his wife, whereas in the Tosefta the beit din is involved as a prompting, mediating, and urging factor, and ultimately also as a deciding one. In the Talmuds we hear of a more advanced stage of institutionalization (Yerushalmi 30b; Kiddushin 1:2, 59a). The beit din issues a \"letter of rebellion\" (*iggeret mered*) against the woman. One may assume that the issuing of the letter expresses, on the one hand, a delay in executing the extreme penalty of stripping away the *ketubah*, and on the other hand, greater involvement of the beit din in exerting pressure on the woman. In the Babylonian Talmud, and only there, there is additional pressure on the woman or on the family. Instead of \"they warn\" (*matrim*) found in the Tosefta and the Yerushalmi, it says \"they make a public announcement against her\" (*makhrizin aleha*), and Rami bar Ḥama explains that the intention is an announcement \"only\" in synagogues and study halls (*batei midrashot*). The announcement is the exertion of unbearable social pressure upon the woman, though to some extent it is also a severe humiliation for the husband. It is possible that by this they wished to pressure the husband not to bring the dispute out into the public domain. The Talmuds even discuss the question of whether this rebellious wife has a right to maintenance, and a right to keep for herself the garments that she received, and these questions no longer pertain to the commentary on the Mishnah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:23",
+   "he": "עוד אנו שומעים בתלמודים על \"אגרת מרד\" (ירושלמי ל ע\"ב; קידושין פ\"א ה\"ב, נט ע\"א; בבלי כתובות סד ע\"א). האיגרת היא אמצעי לחץ חיצוני, יש בה נקיטת עמדה של בית הדין ופרסום.{fn 41: מדברי שמואל \"תבע הוא – נזקקין לו, תבעה היא – אין נזקקין לה\" (כתובות סד ע\"א) אפשר להבין שהוצאת איגרת המרד היא נגד האישה בלבד. הדברים נאמרו בצורה כללית וייתכן שלדעתו בכל מקרה אין כותבים על תביעת האישה. אם כי התלמוד הבין ששמואל דיבר על יבם ושומרת יבם. עד עתה שמרו המקורות על עמדה מאוזנת שבה לבעל ולאישה זכויות שוות ומשלימות. במימרה זו של הבבלי האיזון מופר והמערכת מעניקה לאישה זכויות תגובה מופחתות. בו בזמן מצמצמת הסוגיה את מספר המקרים שבהם הפחתה זו חלה.}",
+   "en": "We also hear in the Talmuds about an \"epistle of rebellion\" (*iggeret mered*) (Yerushalmi [Ketubot 5:7,] 30b; Kiddushin 1:2, 59a; Bavli Ketubot 64a). The epistle is a means of external pressure; it involves the taking of a stance by the beit din and public announcement.{fn 41: From the words of Samuel, \"If he claimed – we attend to him; if she claimed – we do not attend to her\" (Ketubot 64a), one can understand that the issuance of the epistle of rebellion is against the wife alone. The statement was made in a general form, and it is possible that in his opinion in every case we do not write [an epistle] upon the claim of the wife, although the Talmud understood that Samuel was speaking of a *yavam* [levir] and a *shomeret yavam* [a widow awaiting levirate marriage]. Until now the sources maintained a balanced stance in which the husband and the wife have equal and complementary rights. In this dictum of the Bavli the balance is disrupted, and the system grants the wife reduced rights of response. At the same time, the *sugya* narrows the number of cases to which this reduction applies.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:24",
+   "he": "סוג אחר של ביקורת הוא המצב שבו הבעל מת ונותר חייב לאשתו מזונות, והאישה מפעילה את משק הבית בהיעדרו. כבר המשנה פוסקת שעדיף שתבצע את מכירת הרכוש בבית דין (כתובות פי\"א מ\"ב ומ\"ג). המשנה מבחינה בין מקרים שונים, והפרטים אינם חשובים לבירור שבו אנו עוסקים. אגב כך אנו שומעים על מערכת מסודרת של מכירה על ידי בית הדין (בנכסי חייב, בנכסי יתומים ולמזונות), על סדרי מכירה, על כתיבת דו\"ח \"אגרת ביקורת\" ועל מחלוקת האם בית הדין כפוף לדיני אונאה ככל מוכר וקונה (שם מ\"ג).",
+   "en": "Another type of oversight is the situation in which the husband died and remained obligated to his wife for maintenance, and the wife operates the household in his absence. Already the Mishnah rules that it is preferable that she carry out the sale of the property in a beit din (Ketubot 11:2 and 3). The Mishnah distinguishes between different cases, and the details are not important for the clarification with which we are dealing. In passing, we hear of an orderly system of sale by the beit din (in the property of a debtor, in the property of orphans, and for maintenance), of procedures of sale, of the writing of a report – an \"epistle of inspection\" (*iggeret bikkoret*) – and of a dispute as to whether the beit din is subject to the laws of *ona'ah* [overreaching] like every seller and buyer (ibid. 11:3).⚠1",
+   "notes": {
+    "1": {
+     "he": "שם מ\"ג",
+     "note": "The \"epistle of inspection\" (*iggeret bikkoret*) and the dispute regarding *ona'ah* by the beit din appear in Mishnah Ketubot 11:5 (and 11:4 in some numberings), not 11:3."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:25",
+   "he": "כן אנו שומעים על התערבות פעילה של חכמים במסכת יבמות, במקרה של נכסים שנפלו לפני שומרת יבם. שומרת יבם היא ככל אלמנה אחרת, אלא שבנוסף לאלמנותה היא גם מועמדת לייבום. כאן חולקים בית הלל ובית שמאי: \"שומרת יבם שנפלו לה נכסים, מודים בית שמאי ובית הלל שמוכרת ונותנת וקיים...\" (יבמות פ\"ד מ\"ג). המשנה מציינת שבית שמאי מודים, משום שבהמשך יש מחלוקת בין הבתים לעניין אחר. המשנה ביבמות מסכימה עם משנת כתובות בכך שהאלמנה מוכרת, אך היא שונה בכך שאיננה מזכירה את בית הדין כאפשרות. הדברים בולטים במיוחד בדברי רבי שמעון במשנת כתובות. הוא תולה את ההיתר למכור בחובת מזונות, ושומרת היבם אינה זכאית למזונות אלא לזמן קצר בלבד, ואילו במשנת יבמות שומרת היבם זכאית למכור נכסים שנפלו לה, כלומר לא את כתובתה אלא נכסים שלה. אפשר שיש להבחין בין נכסים שנפלו לה לבין כתובתה, אלא שלדעתנו משנת יבמות עוסקת דווקא בנכסים שנפלו לה משום שבזמן זה אין לה כתובה (הרי היא מחכה לייבום). משנתנו עוסקת בסתם אלמנה ובכלל זכויותיה לכתובה, למזונות ולנכסים שהביאה עמה ושנפלו לה. משנת יבמות משקפת שלב קדום יותר, מימי בית שמאי ובית הלל, שבו בית הדין עדיין איננו בעל סמכות. משנת כתובות, לעומת זאת, משקפת התארגנות מובהקת יותר, ומערכת ממוסדת יותר, מדור אושא, שבה כבר אפשר להטיל את הניהול הכספי על בית הדין המקומי. כן מסופר על אחד שאמר לשלושה (לבית דין) \"כתבו גט\" (פ\"ו מ\"ז), ובדיון נזכר בית הדין הגדול שבירושלים. אבל בגוף המעשה אין מדובר בבית דין של חכמים בדווקא.",
+   "en": "Likewise, we hear of active intervention by the sages in tractate Yevamot, in the case of property that fell [by inheritance] to a *shomeret yavam*. A *shomeret yavam* is like any other widow, except that in addition to her widowhood she is also a candidate for *yibbum* [levirate marriage]. Here Beit Hillel and Beit Shammai disagree: \"A *shomeret yavam* to whom property fell: Beit Shammai and Beit Hillel agree that she may sell and give away, and [the act] is valid...\" (Yevamot 4:3). The Mishnah notes that Beit Shammai agree, because subsequently there is a dispute between the Houses regarding another matter. The Mishnah in Yevamot agrees with the Mishnah of Ketubot in that the widow sells, but it differs in that it does not mention the beit din as an option. This is especially prominent in the words of R. Simeon in the Mishnah of Ketubot [11:2]. He makes the permission to sell dependent on the obligation of maintenance, and a *shomeret yavam* is entitled to maintenance for a short time only, whereas in the Mishnah of Yevamot the *shomeret yavam* is entitled to sell property that fell to her, that is to say, not her *ketubah* [marriage settlement] but her own property. It is possible that one should distinguish between property that fell to her and her *ketubah*, except that in our opinion the Mishnah of Yevamot deals specifically with property that fell to her because at this time she does not have a *ketubah* (since she is waiting for *yibbum*). Our Mishnah [in Ketubot] deals with an ordinary widow and with all her rights to the *ketubah*, to maintenance, and to the property that she brought with her and that fell to her. The Mishnah of Yevamot reflects an earlier stage, from the days of Beit Shammai and Beit Hillel, in which the beit din does not yet possess authority. The Mishnah of Ketubot, by contrast, reflects a more distinct organization and a more institutionalized system, from the generation of Usha, in which it is already possible to impose the financial management upon the local beit din. Likewise, it is told of one who said to three (to a beit din), \"Write a get\" (6:7), and in the discussion the Great Beit Din in Jerusalem is mentioned. But in the body of the incident it is not speaking specifically of a beit din of sages.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:26",
+   "he": "בתלמודים מובאים סיפורים על התערבות של חכמים בהליך השגרתי של כתיבת גט. בבבלי יש סיפור על מקרה שבו רוצים (צריכים) חכמים להתערב בסדרי הביצוע \"המקדש על תנאי ובעל{fn 42: התנאי טרם התקיים, ואף על פי כן אין הקידושין בטלים, ויש נישואין, מפני שהיה מעשה בעילה, ומן הטעם שאמרו שם: \"כיון דבעל אחולי אחליה לתנאיה\".}– צריכה הימנו גט, זה היה מעשה, ולא היה כח בחכמים להוציאה בלא גט\" (כתובות עד ע\"א). מדובר שוב במקרה בעייתי, ולא ברור באיזה שלב התערבו חכמים (כגוף פעיל או שהבעל פנה אליהם). הסיפור מלמד על אזלת ידם לאכוף על האישה את פסק ההלכה הרצוי לדעתם (פסק הלכה שכשלעצמו שנוי במחלוקת). במקרה זה חוסר היכולת גורמת להחמרה. לדעת חכמים הגט מיותר, אבל לחומרה אפשר לכתוב אותו, אין בכך נזק.{fn 43: יש נזק מה בכך שהאישה גרושה ואסורה לכהן. ברם, יש להניח שגם אם לא הייתה צריכה גט, כוהנים היו נמנעים מלשאת אותה. שכן החמירו בנושא ייחוסים מעבר לנדרש בהלכה. מן הסתם הם היו רואים בה 'עיסה' הפסולה לכהונה. על הקפדתם היתרה של הכוהנים על ייחוס (ועל המאבק של חכמים נגד הקפדה זו) ראו במבוא למסכת קידושין.} עדיין אין זו התערבות שגרתית בכתיבת הגט. אדרבה, ניתן ללמוד ממנו שסמכותו של בית הדין המקומי בנושא לא הייתה רבה (איננו יודעים לפני איזה בית דין עמדו המתדיינים).",
+   "en": "In the Talmuds, stories are brought about the intervention of sages in the routine procedure of writing a get. In the Bavli there is a story about a case in which sages wish (need) to intervene in the procedures of execution: \"One who betroths on a condition and had marital relations{fn 42: The condition has not yet been fulfilled, and nevertheless the betrothal is not void, and there is a marriage, because there was an act of marital relations, and for the reason that they said there: \"Since he had marital relations, he waived his condition.\"} – she requires a get from him; this was an incident, and the sages did not have the power to release her without a get\" (Ketubot 74a). This again speaks of a problematic case, and it is not clear at what stage the sages intervened (as an active body, or whether the husband turned to them). The story teaches of their helplessness to enforce upon the wife the halakhic ruling desirable in their opinion (a halakhic ruling that in itself is subject to dispute). In this case, the lack of ability causes a stringency. In the opinion of the sages the get is superfluous, but as a stringency it is possible to write it; there is no harm in doing so.{fn 43: There is some harm in that the woman is divorced and forbidden to a priest. However, one may assume that even if she had not needed a get, priests would have refrained from marrying her, for they were stringent in the matter of lineage beyond what is required by the halakhah. Presumably they would have viewed her as *isah* [\"dough\" of doubtful lineage], which is unfit for the priesthood. On the excessive strictness of the priests regarding lineage (and on the struggle of the sages against this strictness), see the introduction to tractate Kiddushin.} Still, this is not routine intervention in the writing of the get. On the contrary, one can learn from it that the authority of the local beit din in the matter was not great (we do not know before which beit din the litigants stood).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:27",
+   "he": "מעשה דומה מובא בירושלמי באחד שאמר לעשרה \"כתבו גט\" ולמחרת בא המקרה (המעשה) לפני חכמים (ירושלמי פ\"ב ה\"ב, מד ע\"ב). כפשוטו לא היה זה הליך שגרתי, אלא שאלה עקרונית שהובאה לפני חכמים במעשה שהיה (אתמול). הבאנו מקרה זה כדי להראות את פעילותו של בית הדין בתחום הפיקוח (להבדיל מתחום החקיקה), אך גם כאן אין מדובר על פיקוח שגרתי, אלא על מקרה מיוחד שהובא לבית דין.",
+   "en": "A similar incident is brought in the Yerushalmi regarding one who said to ten, \"Write a get,\" and the next day the case (the incident) came before the sages (Yerushalmi 2:2, 44b).⚠1 According to its plain sense, this was not a routine procedure, but a question of principle that was brought before the sages in an incident that occurred (yesterday). We have brought this case in order to show the activity of the beit din in the sphere of supervision (as distinct from the sphere of legislation), yet here too it is not speaking of routine supervision, but of a special case that was brought to a beit din.",
+   "notes": {
+    "1": {
+     "he": "ירושלמי פ\"ב ה\"ב, מד ע\"ב",
+     "note": "The incident of \"Write a get\" said to ten is discussed in Mishnah Gittin 6:7 and Yerushalmi Gittin 6:7, 48b (not 2:2, 44b)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:28",
+   "he": "כך מסופר גם על רב יוסף הבבלי שהיה \"מעשה אגיטי\" (בבלי פח ע\"ב), ולפי הניסוח אין מדובר על מקרה בודד אלא על נוהג קבוע. שוב מדובר במקרה בלתי רגיל של כפייה, אבל מרוח הדברים אפשר אולי גם להבין שהוא מעורב בכתיבת גיטין שגרתית. עדות נוספת משתמעת מפירוש הבבלי למשנה בפ\"ג מ\"א – המשנה מדברת על שמע \"קול סופרים\" ש\"מקרים\" גט בשוק. לכאורה היה עלינו להסיק שהגט נכתב בבית הדין, ופלוני עובר ושומע על ניסוח המתאים לו. שני התלמודים מתנגדים להסבר זה, ואכן הוא בלתי אפשרי. אם בבית הדין כותבים גט הרי הוא לשם זוג מסוים, ואותו הזוג הרי נזקק לגט. הירושלמי מבין שהסופר הוא מלמד התינוקות, ולפי הסבר זה אין כאן כלל לבלר. הבבלי מבין את המשנה בלבלר \"בסופרין העשויין להתלמד עסקינן\", כלומר סופרים שלומדים כתיבה. אם כן בבבלי מעורב בתהליך כתיבת הגט מקצוען, או נציג ציבור כלשהו (לבלר). הבבלי מתאר לעצמו תמונה שהסופר הוא סופר בית הדין. במקרה הנדון הוא מתאמן בפומבי בכתיבת גט. במקרה רגיל הוא כותב את הגט בפומבי ובמעמד ציבור. על כל פנים הבבלי מניח שהסופר הכותב את הגט הוא תלמיד חכמים והוא \"ספרי דדיני מיגמר גמירי\" (ספרי הדיינים למוד למדו – ב ע\"ב) כלומר שהגט נכתב בעצם תחת חסות בית הדין. ברם, כפי שנראה, המשנה עצמה מתפרשת ללא זיקה לפעולה ציבורית.",
+   "en": "Thus it is also told of Rav Joseph the Babylonian that he used to \"force (*ma'aseh*) regarding *gittin* [bills of divorce]\" (Bavli 88b), and according to the phrasing it is not speaking of an isolated case, but of a fixed practice. Again, this speaks of an unusual case of coercion, but from the spirit of the words one can perhaps also understand that he was involved in the routine writing of *gittin*. Further testimony is implied by the Bavli's explanation of the Mishnah in 3:1 – the Mishnah speaks of one who heard \"the voice of scribes (*soferim*)\" who were \"reading out (*makrim*)\" a get in the marketplace. Ostensibly, we should have concluded that the get is written in the beit din, and a certain person passes by and hears a formulation that suits him. Both Talmuds object to this explanation, and indeed it is impossible: if in the beit din they write a get, it is for the sake of a specific couple, and that couple is in need of the get. The Yerushalmi understands that the scribe is the teacher of young children, and according to this explanation there is no notary (*lavlar*) here at all. The Bavli understands the Mishnah as referring to a notary: \"We are dealing with scribes (*soferin*) who are set to practice (*lehitlammed*),\" that is to say, scribes who are learning how to write. If so, in the Bavli a professional, or some public representative (a notary), is involved in the process of writing the get. The Bavli pictures to itself a scene in which the scribe is the scribe of the beit din. In the case under discussion, he is practicing in public the writing of a get. In an ordinary case, he writes the get in public and in the presence of the public. In any event, the Bavli assumes that the scribe who writes the get is a Torah scholar, and that \"the scribes of the judges (*safrei de-dayyanei*) have learned well\" (the scribes of the judges have certainly studied – 2b),⚠1 that is to say, that the get is in essence written under the auspices of the beit din. However, as we shall see, the Mishnah itself is explained without any connection to a public action.",
+   "notes": {
+    "1": {
+     "he": "ב ע\"ב",
+     "note": "The phrase \"ספרי דדייני מיגמר גמירי\" appears in Bavli Gittin 19b (and Bava Metzia 14a), not 2b."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:29",
+   "he": "אין להסיק מכך שהחברה ומוסדותיה לא התייחסו לנושא הגיטין. החברה פיקחה באופן פורמלי או בלתי פורמלי שלא ייעשו מעשים מכוערים, ולחצה לגירושין במקרים של ספק. מן הסתם גם התערבה למנוע גירושין שנראו לה בלתי ראויים. אך לא בכך אנו עוסקים, אלא בהליך כתיבת הגט השגרתי.{fn 44: למקרים שהבאנו לעיל אפשר להוסיף את המקרה התלמודי המובא בבבלי פא ע\"א: \"שלח ליה רב יוסף בריה דרב מנשה מדויל לשמואל: ילמדנו רבינו, יצא עליו קול איש פלוני כהן כתב גט לאשתו, ויושבת תחתיו ומשמשתו, מהו? שלח ליה: תצא, והדבר צריך בדיקה\". החכם המקומי מבקש הנחיה מה לעשות במקרה שמשתמע ממנו מעשה מכוער (בגדר שמועה ללא ראיה משפטית), ושמואל מחייב גט – \"תצא\". תצא משמעו להורות לבני הזוג ליישם את הגירושין, כלומר לכפות עליהם (לפחות בהוראה). שמואל דורש אפוא מבית הדין להיות פעיל, ולא להמתין עד שהכהן או האישה יפנו אליהם. אגב אורחא נעיר שלא ברור האם נעשה ניסיון לברר את השמועה והניסיון נכשל, או שההוראה באה אפילו ללא ניסיון להכחשת השמועה. אם כאפשרות השנייה זו ראיה נוספת לעצמת השמועה במקום שאין ראיה משפטית. על כל פנים לא כתוב שלפני ההוראה צריך לברר את השמועה. ברם, ייתכן שהדבר לא נאמר מכיוון שהוא פשוט וברור.}",
+   "en": "One should not conclude from this that society and its institutions did not address the subject of *gittin*. Society supervised, formally or informally, so that unseemly deeds would not be done, and applied pressure for divorce in cases of doubt. Presumably, it also intervened to prevent divorces that appeared to it improper. Yet we are not dealing with this, but rather with the routine procedure of writing the get.{fn 44: To the cases that we brought above, one may add the talmudic case brought in Bavli 81a: \"Rav Joseph the son of Rav Menasheh of Dabil sent to Samuel: 'Let our master teach us: if a rumor (*kol*) went out concerning a certain man, a priest, that he wrote a get for his wife, and she is living with him and serving him, what is the law?' He sent to him: 'She must leave, and the matter requires investigation.'\" The local sage asks for guidance as to what to do in a case from which an unseemly deed is implied (by way of a rumor without legal proof), and Samuel obligates a get – \"she must leave.\" \"She must leave\" means to instruct the couple to implement the divorce, that is, to coerce them (at least by instruction). Samuel thus demands of the beit din to be active, and not to wait until the priest or the wife turns to them. In passing, let us note that it is not clear whether an attempt was made to clarify the rumor and the attempt failed, or whether the instruction came even without an attempt to refute the rumor. If it is like the second possibility, this is further proof of the power of a rumor in a place where there is no legal proof. In any event, it is not written that before the instruction one must clarify the rumor. However, it is possible that the matter was not stated because it is simple and obvious.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:30",
+   "he": "אם כן, בתקופת התנאים טרם נקבע הנוהג שכתיבת גט צריכה אישור של החכם, וגם אין רמז ברור לכך שחכמים שאפו למעמד זה. גם בימי האמוראים עדיין לא היה נוהג שגרתי, אבל אפשר לשמוע על מקרים שבהם התערבו חכמים בהליך השוטף, או שלפחות מבוטאת שאיפה לכך שלחכם יהיה מעמד כלשהו בנושא. רק בימי הביניים התקבעה זכותו של החכם להיות מסדר הגט, ובכך נטלו חכמים לעצמם, או קיבלו מהציבור, מעמד נוסף.",
+   "en": "Thus, in the period of the Tannaim the practice had not yet been established that the writing of a get requires the approval of the sage, nor is there any clear hint that the sages aspired to this status. In the days of the Amoraim as well it was still not a routine practice, but one can hear of cases in which sages intervened in the ongoing procedure, or in which at least an aspiration is expressed that the sage should have some status in the matter. Only in the Middle Ages did the right of the sage to be the arranger of the get (*mesadder ha-get*) become fixed, and thereby the sages took for themselves, or received from the public, an additional status.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:31",
+   "he": "מבחינת תפקידי בית הדין השאלה היא האם בית הדין הוא רק גוף סביל (העוסק רק לאחר שאחד הצדדים פנה אליו), או גם גוף פעיל (היוזם דרישות כלפי אחד הצדדים או כלפי שניהם וקוראם לבירור). אנו נעסוק בכך בהרחבה במבוא למסכת בבא קמא. כאן שאלנו רק את שאלת סדרי הגט. ביבמות עסקנו בתפקידי בית הדין בסדרי החליצה והייבום וראינו שבית הדין שם הוא גוף מסדיר (המבצע את המעמד של חליצה כהליך שבשגרה), ולחכמים יש עמדה ברורה ופעילה, כיצד בני הזוג צריכים לנהוג. לעומת זאת במבוא לכתובות עמדנו על כך שבהליך הנישואים חכמים לא היו מעורבים בהליך שבשגרה (בניגוד למצב כיום).",
+   "en": "From the perspective of the functions of the beit din, the question is whether the beit din is only a passive body (which deals [with a matter] only after one of the parties has turned to it), or also an active body (which initiates demands toward one of the parties or toward both of them and summons them for clarification). We shall deal with this at length in the introduction to tractate Bava Kamma. Here we have asked only the question of the procedures of the get. In Yevamot we dealt with the functions of the beit din in the procedures of *ḥalitzah* and *yibbum*, and we saw that the beit din there is a regulating body (which performs the ceremony of *ḥalitzah* as a routine procedure), and the sages have a clear and active stance as to how the couple must conduct themselves. By contrast, in the introduction to Ketubot we noted that in the marriage procedure the sages were not involved in the routine procedure (contrary to the situation today).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:32",
+   "he": "חכמים הבחינו היטב בין עסקי נישואין לבין ענייני אישות. גם אישות (נישואים, גירושים, ייבום) יש בהם מרכיב עיסקי, אך גם מרכיב של קדושה דתית. בורא עולם הוא שותף סמוי בעיסקה וחכמים או הציבור נדרשים כביכול ל\"ייצג\" אותו, כלומר לשמור על מרכיבי הקדושה המתבטאים בהלכות. זה תפקידם של חכמים בפרט ושל הציבור בכלל.",
+   "en": "The sages distinguished well between business matters of marriage and matters of personal status (*ishut*). Personal status (marriage, divorce, levirate marriage) also has a business component, yet it also has a component of religious sanctity. The Creator of the world is a hidden partner in the transaction, and the sages or the public are required, as it were, to \"represent\" Him, that is, to preserve the components of sanctity expressed in the halakhot. This is the role of the sages in particular and of the public in general.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 4:33",
+   "he": "לעומת זאת בעולם הקדום באופן כללי, במכירות חשובות נדרשה הסכמה של הקהילה (הציבור) הסכמה שהתבטאה בטקס קהילתי, ובשמירת המסמכים בארכיון העירוני. דוגמה מקראית לכך הוא מעמד קניית שדה המכפלה. עיסקה בין שני צדדים הנעשית במעמד קהילתי ובהסכמת הקהילה. מעשה נישואי רות ובועז נעשה גם הוא במעמד זקני העיר (הציבור) ולא ברור האם מעמד זה היה חובה? והאם החובה נבעה מהצורך בציבור להסדרת מכירת השדה, או שמא הסכמתו נדרשה דווקא כעדות לנישואים שהיו במקרה זה מורכבים.",
+   "en": "By contrast, in the ancient world generally, important sales required the consent of the community (the public)—consent that was expressed in a communal ceremony and in keeping the documents in the municipal archive. A biblical example of this is the occasion of the purchase of the field of Machpelah: a transaction between two parties conducted at a communal gathering and with the consent of the community. The act of the marriage of Ruth and Boaz was likewise conducted in the presence of the elders of the city (the public), and it is not clear whether this gathering was obligatory, and whether the obligation stemmed from the need for the public in order to arrange the sale of the field, or whether its consent was required specifically as testimony to the marriage, which in this case was complex.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 5:1",
+   "he": "**מבנה המסכת**",
+   "en": "**Structure of the Tractate**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 5:2",
+   "he": "המסכת כולה עוסקת בדיני גט גירושין, ואגב כך מעט גם בדיני שטרות סתם. המסכת מתחילה בדין המביא גט ממרחק ומארץ ישראל גופא (פ\"א מ\"א ומ\"ד), ובין שתי המשניות הללו שתי משניות אחרות העוסקות בגבול ארץ ישראל. הן מובאות להבהרת המושג של \"ארץ ישראל\". גבולות אלו כלליים ואינם תואמים את הגבולות שנשנו לצורך הלכות שביעית, אם כי ניכרת התאמה גאוגרפית כללית בין שתי המערכות. יתר הפרק מוקדש למקרים נוספים של הבאת גט, ואגב כך בא סיפור על גט שהובא לרבן גמליאל ועדיו שומרוניים (פ\"א מ\"ה), וזו הזדמנות לעסוק בחותמים שונים של הגט. הפרק כולו מעניק את התחושה שהבעל חי בנפרד מאשתו, והגט מגיע ממקום מושבו המרוחק של הבעל על ידי שליח. תופעת השליח נזכרת גם בהמשך, וכנראה הייתה תדירה עקב מציאות זו של חיים בנפרד. אפילו המרחק הקטן שבין כפרים סמוכים כבר יצר צורך בשליח מזדמן. המשנה הראשונה בפרק ב ממשיכה בדיני הבאת גט ממרחק. במשנה ב בפרק ב נערך דיון על צורת הכתיבה, חומרי הגלם והכתיבה של הגט. יחידה זו מסתיימת במשנה ה בדין הבאת גט על ידי שליח. מכאן ועד סוף הפרק (פ\"ב מ\"ז) מפורטים דיני שליח הגט. אם כן, לפנינו חטיבה גדולה של דיני הבאת גט ממרחק ובתוכה משובצת יחידה שלמה העוסקת בחומרי הגט, זמן כתיבתו וחומריו. היחידה שובצה כאן, כנראה, בשל סופה המתקשר לנושא הבאת הגט. קישור נוסף הוא השאלה מי כשר להבאת גט ומי כשר לכתיבתו. עקב דמיון חיצוני קובצו הדברים השונים לחטיבה אחת.",
+   "en": "The entire tractate deals with the laws of a bill of divorce (*get*), and incidentally a little with the laws of documents in general. The tractate begins with the law of one who brings a bill of divorce from afar and from within Eretz Yisrael itself (1:1 and 1:4), and between these two mishnahs are two other mishnahs dealing with the border of Eretz Yisrael. They are brought to clarify the concept of \"Eretz Yisrael.\" These borders are general and do not correspond to the borders taught for the purpose of the laws of the Sabbatical year, although a general geographical correspondence between the two systems is discernible. The rest of the chapter is devoted to additional cases of bringing a bill of divorce, and incidentally a story is brought about a bill of divorce that was brought to Rabban Gamaliel whose witnesses were Samaritans (1:5), and this serves as an opportunity to deal with various signatories of the bill of divorce. The entire chapter gives the impression that the husband lives apart from his wife, and the bill of divorce arrives from the husband's distant place of residence through an agent. The phenomenon of the agent is mentioned further on as well, and was apparently frequent owing to this reality of living apart. Even the small distance between neighboring villages already created a need for an occasional agent. The first mishnah in chapter 2 continues with the laws of bringing a bill of divorce from afar. In mishnah 2 of chapter 2 a discussion is held on the form of the writing, the raw materials, and the writing of the bill of divorce. This unit ends in mishnah 5 with the law of bringing a bill of divorce through an agent. From here until the end of the chapter (2:7) the laws of the agent of the bill of divorce are detailed. Thus, before us is a large section of the laws of bringing a bill of divorce from afar, and embedded within it is an entire unit dealing with the materials of the bill of divorce, the time of its writing, and its materials. The unit was embedded here, apparently, because of its conclusion, which connects to the topic of bringing the bill of divorce. An additional connection is the question of who is fit to bring a bill of divorce and who is fit to write it. Owing to an external similarity, the different matters were gathered into a single section.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 5:3",
+   "he": "פרק ג מתחיל בשאלה של כתיבת טופסי גיטין, ובצורך לכתוב גט ייעודי לאישה מסוימת (מ\"א-מ\"ב). מ\"ג חוזרת לדיני המביא גט ואבד ממנו, וממשיך במקרים של חשש שעד למסירת הגט הבעל מת (מ\"ג-מ\"ו). אגב כך המשנה עוסקת במקרים של המלווה שמת, ומפריש תרומה שמת. כתיבת טופסי גיטין היא סטייה מהנושא ונקשרה לכאן משום שכאשר הבעל כותב גט לאישה נוכחת, במעמד ציבורי תקין, הגט ודאי כשר, אבל במקרה שהביא גט ממרחק ייתכן שהגט לא נכתב כהלכה. לכן שובצו יחידות העוסקות בדרכי כתיבת הגט בתוך החטיבה הגדולה של הבאת גט ממרחק.",
+   "en": "Chapter 3 begins with the question of writing blank forms of bills of divorce (*tofsei gittin*), and with the need to write a bill of divorce designated for a specific woman (3:1–2). Mishnah 3 returns to the laws of one who brings a bill of divorce and loses it, and continues with cases of concern that by the time the bill of divorce is delivered the husband has died (3:3–6). Incidentally, the Mishnah deals with cases of a lender who died, and one who designates terumah who died. The writing of blank forms of bills of divorce is a digression from the topic and was connected here because when the husband writes a bill of divorce for a woman who is present, in a proper public gathering, the bill of divorce is certainly valid, whereas in a case where one brought a bill of divorce from afar, it is possible that the bill of divorce was not written according to halakhah. Therefore, units dealing with the ways of writing the bill of divorce were embedded within the large section of bringing a bill of divorce from afar.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 5:4",
+   "he": "חטיבת הבאת הגט מסתיימת בפ\"ד מ\"ב העוסקת בביטול גט, ובתקנה שנעשתה בנושא \"מפני תיקון העולם\". זו מהווה חוליית קישור לחטיבה יוצאת דופן באופייה העוסקת בהלכות שיש בהן \"תיקון\" או \"תיקון העולם\" (פ\"ד מ\"ב עד סוף פרק ה). אגב \"תיקון העולם\" נידונות הלכות המנומקות באופן דומה, כגון \"דרכי שלום\" (פ\"ה מ\"ח-מ\"ט).",
+   "en": "The section on bringing the bill of divorce ends in 4:2, which deals with the cancellation of a bill of divorce, and with the takkanah that was made on the subject \"for the betterment of the world\" (*mipnei tikkun ha-olam*). This serves as a connecting link to a section exceptional in its character that deals with halakhot involving \"betterment\" (*tikkun*) or \"the betterment of the world\" (4:2 until the end of chapter 5). By way of \"the betterment of the world,\" halakhot justified in a similar manner are discussed, such as \"ways of peace\" (*darkhei shalom*) (5:8–9).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 5:5",
+   "he": "החטיבה השלישית עוסקת בנתינת הגט, הנוסחאות שהאישה והגבר משתמשים בהן והוראות של הגבר לכתיבת הגט (פ\"ו מ\"א-פ\"ז מ\"ב). החטיבה הבאה עוסקת במצבי ביניים בין כתיבת הגט לנתינתו הסופית. הבעיה הראשונה עולה במקרה של תנאי בגט (פ\"ז מ\"ג-מ\"ט). פרק ח עוסק במעשה נתינת הגט (פ\"ח מ\"א-מ\"ג). המשך הפרק חוזר לעניין כתיבת הגט ולבעיות בשל תאריך לא נכון (אי התאמה בין הזמן הכתוב בו לבין הפסקת החיים המשותפים בפועל), או שהזמן אינו כתוב בו בצורה תִקְנית (פ\"ז מ\"ד-מ\"ה). הדין במקרה זה הוא \"תצא מזה ומזה\", ואגב ביטוי זה מובאת יחידה שלמה של תוצאותיו של גט פסול (פ\"ז מ\"ה-מ\"ט). הלכה זו של \"תצא מזה ומזה\" חלה כמובן בכל מקרה של פסול, ולכאורה קשה להבין מדוע בחר העורך להתחיל את היחידה דווקא במקרה של תאריך לא תִקְני. ההסבר הוא חיצוני. יחידת תאריך הגט נפתחה במחלוקת בית שמאי ובית הלל, ויחידת \"תצא מזה ומזה\" מסתיימת במשנה ט במחלוקת בית שמאי ובית הלל ובדין גט קרח, ואגב כך הובאה משנה י העוסקת גם היא בגט קרח. \"תצא מזה מזה\" היא קבוצה שמונח זה משרשר אותה (מדובר למעשה בספק גט). יחידה זו מצטרפת ליחידות אחרות שמילה מסוימת או מונח מסוים משרשרים אותן, כגון \"תיקון העולם\" דלעיל.",
+   "en": "The third section deals with the giving of the bill of divorce, the formulas that the woman and the man use, and the instructions of the man for writing the bill of divorce (6:1–7:2). The next section deals with intermediate situations between the writing of the bill of divorce and its final delivery. The first problem arises in the case of a condition in the bill of divorce (7:3–9). Chapter 8 deals with the act of giving the bill of divorce (8:1–3). The continuation of the chapter returns to the matter of writing the bill of divorce and to problems due to an incorrect date (a discrepancy between the time written in it and the actual cessation of shared life), or where the time is not written in it in a standard manner (7:4–5)⚠1. The law in this case is \"she must leave both this one and that one\" (*tetze mi-zeh u-mi-zeh*), and by way of this expression an entire unit on the consequences of an invalid bill of divorce is brought (7:5–9)⚠2. This halakhah of \"she must leave both this one and that one\" applies of course in every case of invalidity, and on the face of it, it is difficult to understand why the editor chose to begin the unit specifically with the case of a non-standard date. The explanation is external. The unit on the date of the bill of divorce opened with a dispute between Beit Shammai and Beit Hillel, and the unit of \"she must leave both this one and that one\" ends in mishnah 9 with a dispute between Beit Shammai and Beit Hillel and with the law of a \"bald bill of divorce\" (*get kere'aḥ*), and by way of this, mishnah 10, which also deals with a \"bald bill of divorce,\" was brought. \"She must leave both this one and that one\" is a group that this term links together (it actually concerns a doubtful bill of divorce). This unit joins other units that a particular word or a particular term links together, such as \"the betterment of the world\" above.",
+   "notes": {
+    "1": {
+     "he": "פ\"ז מ\"ד-מ\"ה",
+     "note": "The context is the continuation of chapter 8, where incorrect dates and the ruling 'she must leave both this one and that one' appear; 8:4–5 is meant."
+    },
+    "2": {
+     "he": "פ\"ז מ\"ה-מ\"ט",
+     "note": "As in the preceding reference, this discusses chapter 8; 8:5–9 is meant."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 5:6",
+   "he": "פרק ט עוסק בנוסחאות הגט עצמו. הוא מתחיל בנוסחאות הנלוות לגט (בעל פה – פ\"ט מ\"א-מ\"ב), וממשיך בגוף הגט (מ\"ג). שארית הפרק מוקדשת לסיכומים, סוגי גיטין פסולים (מ\"ד), ערבוב גיטין (מ\"ה) וגיטין שאינם שלמים או שאינם כתובים בשלמות (מ\"ד-מ\"ח), וכן בפרטים שונים: גט בכפייה (מ\"ח), שמועת גט (מ\"ט) ועילות אפשריות לגירושין (מ\"י). להערכתנו אלו פרטים שונים שלא נמצא להם מקום בחטיבה מסודרת.",
+   "en": "Chapter 9 deals with the formulas of the bill of divorce itself. It begins with the formulas accompanying the bill of divorce (orally—9:1–2), and continues with the body of the bill of divorce (9:3). The remainder of the chapter is devoted to summaries, types of invalid bills of divorce (9:4), the mixing up of bills of divorce (9:5), and bills of divorce that are incomplete or not written in full (9:4–8), as well as various details: a coerced bill of divorce (9:8), a rumor of a bill of divorce (9:9), and possible grounds for divorce (9:10). In our assessment, these are various details for which no place was found in an ordered section.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:1",
+   "he": "**עדי הנוסח**",
+   "en": "**Textual Witnesses**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:2",
+   "he": "עדי הנוסח רשומים במהדורת המסכת שיצאה בהוצאת מכון הש\"ס השלם. כן השתמשנו כמובן במהדורתו הקודמת של פלדמן לגיטין.",
+   "en": "The textual witnesses are listed in the edition of the tractate published by the Institute for the Complete Israeli Talmud (*Makhon ha-Shas ha-Shalem*). Likewise, we have of course used Feldblum's⚠1 earlier edition of Gittin.",
+   "notes": {
+    "1": {
+     "he": "פלדמן",
+     "note": "The Hebrew reads פלדמן (Feldman), a typo for פלדבלום (Meyer S. Feldblum, who published *Dikdukei Soferim: Massekhet Gittin*, New York, 1966)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:3",
+   "he": "א= כתב יד אוקספורד 368",
+   "en": "א = MS Oxford 368",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:4",
+   "he": "א1= כתב יד אוקספורד 403",
+   "en": "א1 = MS Oxford 403",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:5",
+   "he": "ב= משנה עם פירוש רמב\"ם ברלין 567",
+   "en": "ב = Mishnah with Maimonides' commentary, Berlin 567",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:6",
+   "he": "ג= קטעי גניזה",
+   "en": "ג = Genizah fragments",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:7",
+   "he": "ד= משנה ניו יורק סמינר, זלצברגר 138",
+   "en": "ד = Mishnah, New York Seminary, Sulzberger 138",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:8",
+   "he": "ה= הגדות התלמוד כתב יד פארמה 3010",
+   "en": "ה = *Haggadot ha-Talmud*, MS Parma 3010",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:9",
+   "he": "ו= דפוס וונציה",
+   "en": "ו = Venice printed edition",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:10",
+   "he": "ז= משנה כתב יד לאו",
+   "en": "ז = Mishnah, MS Lowe",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:11",
+   "he": "ח= תלמוד לנינגרד־פירקוביץ 187",
+   "en": "ח = Talmud, Leningrad-Firkovich 187",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:12",
+   "he": "ט= משנה דפוס קושטא = כתב יד פריס 328",
+   "en": "ט = Mishnah, Constantinople printed edition = MS Paris 328",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:13",
+   "he": "ל= ירושלמי, כתב יד ליידן",
+   "en": "ל = Yerushalmi, MS Leiden",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:14",
+   "he": "מ= תלמוד, מינכן 95",
+   "en": "מ = Talmud, Munich 95",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:15",
+   "he": "נ= דפוס נפולי (מוצג כגוף הטקסט)",
+   "en": "נ = Naples printed edition (presented as the base text)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:16",
+   "he": "ן= משנה כתב יד ששון 72-73",
+   "en": "ן = Mishnah, MS Sassoon 72–73",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:17",
+   "he": "ס= דפוס פארה (רנ\"ב)",
+   "en": "ס = Faro printed edition (5252 [1492])⚠1",
+   "notes": {
+    "1": {
+     "he": "דפוס פארה (רנ\"ב)",
+     "note": "פארה is a slight corruption of פארו (Faro, Portugal; the Talmud edition printed there in 5252 / 1492 or shortly before)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:18",
+   "he": "ע= עין יעקב",
+   "en": "ע = *Ein Yaakov*",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:19",
+   "he": "פ1= משנה פארמה 138",
+   "en": "פ1 = Mishnah, Parma 138",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:20",
+   "he": "ף= הרי\"ף (מספר עדי נוסח)",
+   "en": "ף = Rif [R. Isaac Alfasi] (a number of textual witnesses)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:21",
+   "he": "צ= תלמוד כתב יד אראס (צרפת) 889",
+   "en": "צ = Talmud, MS Arras (France) 889",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:22",
+   "he": "ק= כתב יד קופמן (גוף הטקסט)",
+   "en": "ק = MS Kaufmann (the base text)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:23",
+   "he": "ר= תלמוד כתב יד רומי (וטיקן) 110-111, 130, 140",
+   "en": "ר = Talmud, MS Rome (Vatican) 110–111, 130, 140",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:24",
+   "he": "ש= דפוס פיזארו",
+   "en": "ש = Pesaro printed edition",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:25",
+   "he": "תו= משנה כתב יד ענלאו 270 (תימני)",
+   "en": "תו = Mishnah, MS Enelow 270 (Yemenite)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Gittin, Preface 6:26",
+   "he": "ת2־ת3 = משנה כתב יד תימני (קפאח)",
+   "en": "ת2–ת3 = Mishnah, Yemenite MS (Qafiḥ)",
+   "notes": {}
+  }
+ ]
+}

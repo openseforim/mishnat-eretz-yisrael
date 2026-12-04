@@ -1,28 +1,28 @@
 # Run log: Mishnat Eretz Yisrael introductions
 
-Built 04-Dec-2026 12:07. Script: `intros.py` (prompt = `SYSTEM` + `PROMPT` constants).
+Built 04-Dec-2026 12:56. Script: `intros.py` (prompt = `SYSTEM` + `PROMPT` constants).
 
-- API calls: 186; total cost reported by OpenRouter: $14.3986
-- Prompt tokens 876,945; completion tokens 546,180 (reasoning 0)
+- API calls: 340; total cost reported by OpenRouter: $26.7220
+- Prompt tokens 1,624,522; completion tokens 1,012,834 (reasoning 0)
 - Models: ['google/gemini-4-argon']
 
 ## Coverage per unit
 
 | Unit | Version | Licence | Chars | Segments done | Model |
 |---|---|---|---|---|---|
-| general-preface-01-preface | Alon Shevut, 2023 | CC-BY | 5,780 | 0/9 |  |
-| general-preface-02-when-and-for-what-purpose-was-the-mishnah-compiled | Alon Shevut, 2023 | CC-BY | 52,150 | 0/110 |  |
-| general-preface-03-the-form-of-study | Alon Shevut, 2023 | CC-BY | 50,529 | 0/109 |  |
-| general-preface-04-how-did-rebbi-edit-the-mishnah | Alon Shevut, 2023 | CC-BY | 29,658 | 0/53 |  |
-| general-preface-05-the-components-of-halakhic-formation | Alon Shevut, 2023 | CC-BY | 102,570 | 0/235 |  |
-| general-preface-06-the-historical-reliability-of-rabbinic-literature | Alon Shevut, 2023 | CC-BY | 27,794 | 0/63 |  |
-| general-preface-07-the-beit-midrash-culture-between-written-and-oral-tradition | Alon Shevut, 2023 | CC-BY | 14,275 | 0/32 |  |
-| general-preface-08-the-mishnah-and-parallel-tannaitic-sources | Alon Shevut, 2023 | CC-BY | 24,576 | 0/42 |  |
-| general-preface-09-the-chronological-process-how-was-the-oral-torah-law-formed | Alon Shevut, 2023 | CC-BY | 24,249 | 0/45 |  |
-| general-preface-10-the-development-of-the-oral-torah-law | Alon Shevut, 2023 | CC-BY | 79,733 | 0/201 |  |
-| general-preface-11-the-mishnah-as-a-halakhic-legal-document | Alon Shevut, 2023 | CC-BY | 7,708 | 0/11 |  |
-| general-preface-12-the-study-of-the-mishnah-in-the-jewish-tradition-and-mishnah-commentaries | Alon Shevut, 2023 | CC-BY | 8,622 | 0/16 |  |
-| general-preface-13-the-method-of-mishnat-eretz-yisrael-commentary | Alon Shevut, 2023 | CC-BY | 27,204 | 0/61 |  |
+| general-preface-01-preface | Alon Shevut, 2023 | CC-BY | 5,780 | 9/9 | google/gemini-4-argon |
+| general-preface-02-when-and-for-what-purpose-was-the-mishnah-compiled | Alon Shevut, 2023 | CC-BY | 52,150 | 110/110 | google/gemini-4-argon |
+| general-preface-03-the-form-of-study | Alon Shevut, 2023 | CC-BY | 50,529 | 109/109 | google/gemini-4-argon |
+| general-preface-04-how-did-rebbi-edit-the-mishnah | Alon Shevut, 2023 | CC-BY | 29,658 | 53/53 | google/gemini-4-argon |
+| general-preface-05-the-components-of-halakhic-formation | Alon Shevut, 2023 | CC-BY | 102,570 | 235/235 | google/gemini-4-argon |
+| general-preface-06-the-historical-reliability-of-rabbinic-literature | Alon Shevut, 2023 | CC-BY | 27,794 | 63/63 | google/gemini-4-argon |
+| general-preface-07-the-beit-midrash-culture-between-written-and-oral-tradition | Alon Shevut, 2023 | CC-BY | 14,275 | 32/32 | google/gemini-4-argon |
+| general-preface-08-the-mishnah-and-parallel-tannaitic-sources | Alon Shevut, 2023 | CC-BY | 24,576 | 42/42 | google/gemini-4-argon |
+| general-preface-09-the-chronological-process-how-was-the-oral-torah-law-formed | Alon Shevut, 2023 | CC-BY | 24,249 | 45/45 | google/gemini-4-argon |
+| general-preface-10-the-development-of-the-oral-torah-law | Alon Shevut, 2023 | CC-BY | 79,733 | 201/201 | google/gemini-4-argon |
+| general-preface-11-the-mishnah-as-a-halakhic-legal-document | Alon Shevut, 2023 | CC-BY | 7,708 | 11/11 | google/gemini-4-argon |
+| general-preface-12-the-study-of-the-mishnah-in-the-jewish-tradition-and-mishnah-commentaries | Alon Shevut, 2023 | CC-BY | 8,622 | 16/16 | google/gemini-4-argon |
+| general-preface-13-the-method-of-mishnat-eretz-yisrael-commentary | Alon Shevut, 2023 | CC-BY | 27,204 | 17/61 | google/gemini-4-argon |
 | berakhot-foreword | Mishnat Eretz Yisrael, Seder Zeraim, Tel Aviv, 2008-2016 | CC-BY | 6,563 | 14/14 | google/gemini-4-argon |
 | berakhot-introduction | Mishnat Eretz Yisrael, Seder Zeraim, Tel Aviv, 2008-2016 | CC-BY | 75,692 | 164/164 | google/gemini-4-argon |
 | peah-foreword | Mishnat Eretz Yisrael, Seder Zeraim, Tel Aviv, 2008-2016 | CC-BY | 3,745 | 10/10 | google/gemini-4-argon |
@@ -55,14 +55,14 @@ Built 04-Dec-2026 12:07. Script: `intros.py` (prompt = `SYSTEM` + `PROMPT` const
 | moed-katan-introduction | Mishnat Eretz Yisrael, Seder Moed, Jerusalem, 2008-2012 | CC-BY | 30,614 | 89/89 | google/gemini-4-argon |
 | chagigah-introduction | Mishnat Eretz Yisrael, Seder Moed, Jerusalem, 2008-2012 | CC-BY | 103,096 | 204/204 | google/gemini-4-argon |
 | ketubot-foreword | Mishnat Eretz Yisrael, Seder Nashim, Jerusalem, 2013-2019 | CC-BY | 3,025 | 9/9 | google/gemini-4-argon |
-| ketubot-introduction | Mishnat Eretz Yisrael, Seder Nashim, Jerusalem, 2013-2019 | CC-BY | 148,572 | 84/349 | google/gemini-4-argon |
+| ketubot-introduction | Mishnat Eretz Yisrael, Seder Nashim, Jerusalem, 2013-2019 | CC-BY | 148,572 | 349/349 | google/gemini-4-argon |
 | nedarim-foreword | Mishnat Eretz Yisrael, Seder Nashim, Jerusalem, 2013-2019 | CC-BY | 3,597 | 8/8 | google/gemini-4-argon |
-| nedarim-introduction | Mishnat Eretz Yisrael, Seder Nashim, Jerusalem, 2013-2019 | CC-BY | 68,221 | 0/165 |  |
-| nazir-introduction | Mishnat Eretz Yisrael, Seder Nashim, Jerusalem, 2013-2019 | CC-BY | 50,281 | 0/155 |  |
-| gittin-introduction | Mishnat Eretz Yisrael, Seder Nashim, Jerusalem, 2013-2019 | CC-BY | 51,873 | 0/131 |  |
+| nedarim-introduction | Mishnat Eretz Yisrael, Seder Nashim, Jerusalem, 2013-2019 | CC-BY | 68,221 | 165/165 | google/gemini-4-argon |
+| nazir-introduction | Mishnat Eretz Yisrael, Seder Nashim, Jerusalem, 2013-2019 | CC-BY | 50,281 | 155/155 | google/gemini-4-argon |
+| gittin-introduction | Mishnat Eretz Yisrael, Seder Nashim, Jerusalem, 2013-2019 | CC-BY | 51,873 | 131/131 | google/gemini-4-argon |
 | niddah-foreword | Mishnat Eretz Yisrael, Nidah, Elon Shvut, 2019 | CC-BY | 6,668 | 16/16 | google/gemini-4-argon |
-| niddah-introduction | Mishnat Eretz Yisrael, Nidah, Elon Shvut, 2019 | CC-BY | 154,894 | 0/342 |  |
-| tamid-introduction | Mishnat Eretz Yisrael, Tamid-Middot, Elon Shvut, 2020 | CC-BY | 88,232 | 0/257 |  |
+| niddah-introduction | Mishnat Eretz Yisrael, Nidah, Elon Shvut, 2019 | CC-BY | 154,894 | 342/342 | google/gemini-4-argon |
+| tamid-introduction | Mishnat Eretz Yisrael, Tamid-Middot, Elon Shvut, 2020 | CC-BY | 88,232 | 257/257 | google/gemini-4-argon |
 
 ## Failures and retries
 
@@ -261,6 +261,160 @@ Built 04-Dec-2026 12:07. Script: `intros.py` (prompt = `SYSTEM` + `PROMPT` const
 | 2026-12-04T12:06:06 | ketubot-introduction | 4 | 1 | google/gemini-4-argon | 6638 | 42.4 | 5046 | 3311 | 0.0864 |  |
 | 2026-12-04T12:06:35 | ketubot-introduction | 5 | 1 | google/gemini-4-argon | 6575 | 40.2 | 4977 | 3127 | 0.0824 |  |
 | 2026-12-04T12:06:39 | ketubot-introduction | 6 | 1 | google/gemini-4-argon | 6792 | 38.2 | 5034 | 3028 | 0.0807 |  |
+| 2026-12-04T12:44:30 | ketubot-introduction | 8 | 1 | google/gemini-4-argon | 5299 | 38.0 | 4384 | 2260 | 0.0627 |  |
+| 2026-12-04T12:44:41 | ketubot-introduction | 7 | 1 | google/gemini-4-argon | 6928 | 49.1 | 5093 | 2920 | 0.0788 |  |
+| 2026-12-04T12:44:41 | ketubot-introduction | 12 | 1 | google/gemini-4-argon | 6811 | 49.2 | 5115 | 3108 | 0.0826 |  |
+| 2026-12-04T12:44:41 | ketubot-introduction | 15 | 1 | google/gemini-4-argon | 6346 | 49.3 | 4888 | 2961 | 0.0788 |  |
+| 2026-12-04T12:44:42 | ketubot-introduction | 11 | 1 | google/gemini-4-argon | 6532 | 50.6 | 4899 | 3016 | 0.0799 |  |
+| 2026-12-04T12:44:45 | ketubot-introduction | 14 | 1 | google/gemini-4-argon | 5828 | 53.2 | 4890 | 3328 | 0.0861 |  |
+| 2026-12-04T12:44:46 | ketubot-introduction | 9 | 1 | google/gemini-4-argon | 6045 | 53.9 | 4759 | 2915 | 0.0773 |  |
+| 2026-12-04T12:44:47 | ketubot-introduction | 13 | 1 | google/gemini-4-argon | 6532 | 55.5 | 4958 | 2999 | 0.0798 |  |
+| 2026-12-04T12:44:49 | ketubot-introduction | 16 | 1 | google/gemini-4-argon | 6897 | 57.0 | 5118 | 3250 | 0.0855 |  |
+| 2026-12-04T12:44:50 | ketubot-introduction | 10 | 1 | google/gemini-4-argon | 6360 | 58.0 | 4987 | 3225 | 0.0844 |  |
+| 2026-12-04T12:45:22 | ketubot-introduction | 17 | 1 | google/gemini-4-argon | 6903 | 52.6 | 5162 | 3288 | 0.0864 |  |
+| 2026-12-04T12:45:28 | ketubot-introduction | 19 | 1 | google/gemini-4-argon | 6517 | 47.5 | 5022 | 3191 | 0.0839 |  |
+| 2026-12-04T12:45:29 | ketubot-introduction | 20 | 1 | google/gemini-4-argon | 6210 | 48.4 | 4830 | 2834 | 0.0760 |  |
+| 2026-12-04T12:45:32 | ketubot-introduction | 21 | 1 | google/gemini-4-argon | 6950 | 49.4 | 5199 | 3779 | 0.0964 |  |
+| 2026-12-04T12:45:34 | nedarim-introduction | 1 | 1 | google/gemini-4-argon | 6914 | 47.3 | 5248 | 3683 | 0.0947 |  |
+| 2026-12-04T12:45:35 | ketubot-introduction | 18 | 1 | google/gemini-4-argon | 6525 | 53.8 | 4978 | 3232 | 0.0846 |  |
+| 2026-12-04T12:45:36 | ketubot-introduction | 22 | 1 | google/gemini-4-argon | 6242 | 51.4 | 4830 | 3377 | 0.0869 |  |
+| 2026-12-04T12:45:40 | ketubot-introduction | 23 | 1 | google/gemini-4-argon | 6559 | 54.1 | 5303 | 3717 | 0.0956 |  |
+| 2026-12-04T12:45:42 | nedarim-introduction | 3 | 1 | google/gemini-4-argon | 6816 | 52.7 | 5178 | 3199 | 0.0847 |  |
+| 2026-12-04T12:45:43 | nedarim-introduction | 2 | 1 | google/gemini-4-argon | 6138 | 54.2 | 4873 | 3377 | 0.0870 |  |
+| 2026-12-04T12:46:11 | nedarim-introduction | 4 | 1 | google/gemini-4-argon | 6014 | 49.0 | 4734 | 3007 | 0.0791 |  |
+| 2026-12-04T12:46:14 | nedarim-introduction | 11 | 1 | google/gemini-4-argon | 4358 | 34.0 | 4174 | 2591 | 0.0685 |  |
+| 2026-12-04T12:46:20 | nedarim-introduction | 7 | 1 | google/gemini-4-argon | 6384 | 48.8 | 4882 | 2842 | 0.0764 |  |
+| 2026-12-04T12:46:23 | nedarim-introduction | 8 | 1 | google/gemini-4-argon | 5768 | 49.0 | 4703 | 2846 | 0.0757 |  |
+| 2026-12-04T12:46:26 | nedarim-introduction | 6 | 1 | google/gemini-4-argon | 6277 | 57.0 | 5108 | 3549 | 0.0914 |  |
+| 2026-12-04T12:46:27 | nedarim-introduction | 10 | 1 | google/gemini-4-argon | 6902 | 51.0 | 5184 | 3149 | 0.0837 |  |
+| 2026-12-04T12:46:29 | nedarim-introduction | 9 | 1 | google/gemini-4-argon | 6538 | 54.8 | 5065 | 3325 | 0.0868 |  |
+| 2026-12-04T12:46:29 | nedarim-introduction | 5 | 1 | google/gemini-4-argon | 6112 | 61.1 | 4875 | 3700 | 0.0935 |  |
+| 2026-12-04T12:46:38 | nazir-introduction | 1 | 1 | google/gemini-4-argon | 6490 | 55.4 | 5165 | 3677 | 0.0942 |  |
+| 2026-12-04T12:46:41 | nazir-introduction | 2 | 1 | google/gemini-4-argon | 6595 | 58.7 | 4998 | 3533 | 0.0907 |  |
+| 2026-12-04T12:46:58 | nazir-introduction | 8 | 1 | google/gemini-4-argon | 2883 | 30.4 | 3596 | 1977 | 0.0539 |  |
+| 2026-12-04T12:46:59 | nazir-introduction | 3 | 1 | google/gemini-4-argon | 6986 | 47.7 | 5236 | 3388 | 0.0887 |  |
+| 2026-12-04T12:47:05 | nazir-introduction | 4 | 1 | google/gemini-4-argon | 6823 | 51.6 | 5204 | 3325 | 0.0873 |  |
+| 2026-12-04T12:47:15 | nazir-introduction | 7 | 1 | google/gemini-4-argon | 6988 | 48.6 | 5132 | 3131 | 0.0831 |  |
+| 2026-12-04T12:47:16 | nazir-introduction | 5 | 1 | google/gemini-4-argon | 6679 | 55.7 | 5051 | 3518 | 0.0906 |  |
+| 2026-12-04T12:47:17 | nazir-introduction | 6 | 1 | google/gemini-4-argon | 6837 | 53.1 | 5085 | 3363 | 0.0876 |  |
+| 2026-12-04T12:47:18 | gittin-introduction | 2 | 1 | google/gemini-4-argon | 6943 | 48.3 | 5253 | 3659 | 0.0942 |  |
+| 2026-12-04T12:47:21 | gittin-introduction | 1 | 1 | google/gemini-4-argon | 6461 | 52.1 | 5049 | 3131 | 0.0828 |  |
+| 2026-12-04T12:47:26 | gittin-introduction | 3 | 1 | google/gemini-4-argon | 6580 | 48.7 | 4961 | 2918 | 0.0782 |  |
+| 2026-12-04T12:47:32 | gittin-introduction | 4 | 1 | google/gemini-4-argon | 6854 | 51.0 | 5200 | 3034 | 0.0815 |  |
+| 2026-12-04T12:47:43 | gittin-introduction | 5 | 1 | google/gemini-4-argon | 6238 | 45.7 | 4870 | 3043 | 0.0803 |  |
+| 2026-12-04T12:47:53 | gittin-introduction | 6 | 1 | google/gemini-4-argon | 6991 | 53.5 | 5108 | 3248 | 0.0854 |  |
+| 2026-12-04T12:47:55 | gittin-introduction | 8 | 1 | google/gemini-4-argon | 4886 | 40.2 | 4508 | 3017 | 0.0784 |  |
+| 2026-12-04T12:47:56 | gittin-introduction | 7 | 1 | google/gemini-4-argon | 6920 | 50.2 | 5051 | 3174 | 0.0837 |  |
+| 2026-12-04T12:47:59 | niddah-introduction | 2 | 1 | google/gemini-4-argon | 6344 | 42.1 | 4882 | 2674 | 0.0730 |  |
+| 2026-12-04T12:47:59 | niddah-introduction | 1 | 1 | google/gemini-4-argon | 6449 | 42.6 | 5154 | 3198 | 0.0846 |  |
+| 2026-12-04T12:48:05 | niddah-introduction | 3 | 1 | google/gemini-4-argon | 6653 | 47.0 | 5130 | 3240 | 0.0853 |  |
+| 2026-12-04T12:48:14 | niddah-introduction | 4 | 1 | google/gemini-4-argon | 6960 | 52.1 | 5168 | 3257 | 0.0858 |  |
+| 2026-12-04T12:48:15 | niddah-introduction | 6 | 1 | google/gemini-4-argon | 6002 | 42.2 | 4661 | 2558 | 0.0698 |  |
+| 2026-12-04T12:48:20 | niddah-introduction | 5 | 1 | google/gemini-4-argon | 6528 | 53.7 | 5024 | 4086 | 0.1018 |  |
+| 2026-12-04T12:48:34 | niddah-introduction | 7 | 1 | google/gemini-4-argon | 6977 | 50.8 | 5211 | 3249 | 0.0858 |  |
+| 2026-12-04T12:48:38 | niddah-introduction | 8 | 1 | google/gemini-4-argon | 6646 | 45.5 | 4937 | 2840 | 0.0765 |  |
+| 2026-12-04T12:48:45 | niddah-introduction | 11 | 1 | google/gemini-4-argon | 6368 | 46.4 | 4926 | 3087 | 0.0814 |  |
+| 2026-12-04T12:48:46 | niddah-introduction | 10 | 1 | google/gemini-4-argon | 6403 | 50.5 | 4839 | 2860 | 0.0766 |  |
+| 2026-12-04T12:48:48 | niddah-introduction | 13 | 1 | google/gemini-4-argon | 6511 | 43.4 | 4911 | 3000 | 0.0796 |  |
+| 2026-12-04T12:48:51 | niddah-introduction | 12 | 1 | google/gemini-4-argon | 6959 | 52.1 | 5103 | 3248 | 0.0854 |  |
+| 2026-12-04T12:48:52 | niddah-introduction | 14 | 1 | google/gemini-4-argon | 6054 | 38.9 | 4708 | 2679 | 0.0724 |  |
+| 2026-12-04T12:48:53 | niddah-introduction | 9 | 1 | google/gemini-4-argon | 6562 | 57.5 | 5020 | 3208 | 0.0842 |  |
+| 2026-12-04T12:48:57 | niddah-introduction | 15 | 1 | google/gemini-4-argon | 6847 | 42.6 | 5044 | 3055 | 0.0813 |  |
+| 2026-12-04T12:49:16 | niddah-introduction | 16 | 1 | google/gemini-4-argon | 6669 | 55.8 | 4941 | 3502 | 0.0898 |  |
+| 2026-12-04T12:49:22 | niddah-introduction | 17 | 1 | google/gemini-4-argon | 6323 | 48.3 | 4818 | 2869 | 0.0767 |  |
+| 2026-12-04T12:49:23 | niddah-introduction | 19 | 1 | google/gemini-4-argon | 5691 | 37.4 | 4520 | 2357 | 0.0652 |  |
+| 2026-12-04T12:49:28 | niddah-introduction | 18 | 1 | google/gemini-4-argon | 6844 | 50.2 | 5016 | 3088 | 0.0818 |  |
+| 2026-12-04T12:49:32 | niddah-introduction | 20 | 1 | google/gemini-4-argon | 6489 | 46.0 | 4925 | 3124 | 0.0822 |  |
+| 2026-12-04T12:49:34 | niddah-introduction | 21 | 1 | google/gemini-4-argon | 6516 | 45.4 | 4938 | 3461 | 0.0890 |  |
+| 2026-12-04T12:49:38 | niddah-introduction | 22 | 1 | google/gemini-4-argon | 6908 | 47.4 | 5099 | 3068 | 0.0818 |  |
+| 2026-12-04T12:49:42 | niddah-introduction | 24 | 1 | google/gemini-4-argon | 4320 | 49.4 | 4256 | 3252 | 0.0821 |  |
+| 2026-12-04T12:49:48 | tamid-introduction | 1 | 1 | google/gemini-4-argon | 6420 | 50.4 | 4919 | 3298 | 0.0856 |  |
+| 2026-12-04T12:49:52 | niddah-introduction | 23 | 1 | google/gemini-4-argon | 6871 | 59.3 | 5077 | 3702 | 0.0943 |  |
+| 2026-12-04T12:50:02 | tamid-introduction | 2 | 1 | google/gemini-4-argon | 6869 | 46.0 | 5119 | 3034 | 0.0812 |  |
+| 2026-12-04T12:50:14 | tamid-introduction | 3 | 1 | google/gemini-4-argon | 6829 | 52.0 | 5163 | 3413 | 0.0889 |  |
+| 2026-12-04T12:50:16 | tamid-introduction | 6 | 1 | google/gemini-4-argon | 6735 | 43.6 | 5030 | 3046 | 0.0810 |  |
+| 2026-12-04T12:50:19 | tamid-introduction | 7 | 1 | google/gemini-4-argon | 6236 | 44.9 | 4790 | 2848 | 0.0761 |  |
+| 2026-12-04T12:50:25 | tamid-introduction | 5 | 1 | google/gemini-4-argon | 6977 | 56.2 | 5263 | 3700 | 0.0951 |  |
+| 2026-12-04T12:50:31 | tamid-introduction | 4 | 1 | google/gemini-4-argon | 7000 | 68.1 | 5350 | 3913 | 0.0997 |  |
+| 2026-12-04T12:50:32 | tamid-introduction | 10 | 1 | google/gemini-4-argon | 6990 | 44.7 | 5247 | 3436 | 0.0897 |  |
+| 2026-12-04T12:50:35 | tamid-introduction | 11 | 1 | google/gemini-4-argon | 5407 | 42.9 | 4445 | 2746 | 0.0727 |  |
+| 2026-12-04T12:50:37 | tamid-introduction | 8 | 1 | google/gemini-4-argon | 6702 | 58.6 | 5172 | 3887 | 0.0984 |  |
+| 2026-12-04T12:50:37 | tamid-introduction | 14 | 1 | google/gemini-4-argon | 2554 | 21.5 | 3117 | 1485 | 0.0422 |  |
+| 2026-12-04T12:50:43 | tamid-introduction | 9 | 1 | google/gemini-4-argon | 6695 | 61.2 | 5163 | 3754 | 0.0957 |  |
+| 2026-12-04T12:50:50 | tamid-introduction | 12 | 1 | google/gemini-4-argon | 6588 | 48.4 | 5041 | 3117 | 0.0825 |  |
+| 2026-12-04T12:50:54 | general-preface-01-preface | 1 | 1 | google/gemini-4-argon | 5780 | 35.5 | 4495 | 2285 | 0.0637 |  |
+| 2026-12-04T12:51:05 | tamid-introduction | 13 | 1 | google/gemini-4-argon | 6230 | 50.2 | 4846 | 3206 | 0.0835 |  |
+| 2026-12-04T12:51:12 | general-preface-02-when-and-for-what-purpose-was-the-mishnah-compiled | 2 | 1 | google/gemini-4-argon | 6599 | 41.8 | 5058 | 3116 | 0.0826 |  |
+| 2026-12-04T12:51:17 | general-preface-02-when-and-for-what-purpose-was-the-mishnah-compiled | 1 | 1 | google/gemini-4-argon | 6581 | 52.2 | 5047 | 3190 | 0.0840 |  |
+| 2026-12-04T12:51:22 | general-preface-02-when-and-for-what-purpose-was-the-mishnah-compiled | 4 | 1 | google/gemini-4-argon | 6729 | 47.2 | 5074 | 3351 | 0.0873 |  |
+| 2026-12-04T12:51:22 | general-preface-02-when-and-for-what-purpose-was-the-mishnah-compiled | 5 | 1 | google/gemini-4-argon | 6902 | 45.3 | 5080 | 2792 | 0.0762 |  |
+| 2026-12-04T12:51:27 | general-preface-02-when-and-for-what-purpose-was-the-mishnah-compiled | 6 | 1 | google/gemini-4-argon | 6287 | 50.1 | 4878 | 3297 | 0.0855 |  |
+| 2026-12-04T12:51:30 | general-preface-02-when-and-for-what-purpose-was-the-mishnah-compiled | 8 | 1 | google/gemini-4-argon | 5712 | 39.9 | 4581 | 2631 | 0.0709 |  |
+| 2026-12-04T12:51:33 | general-preface-02-when-and-for-what-purpose-was-the-mishnah-compiled | 7 | 1 | google/gemini-4-argon | 6409 | 50.0 | 4896 | 3139 | 0.0824 |  |
+| 2026-12-04T12:51:38 | general-preface-02-when-and-for-what-purpose-was-the-mishnah-compiled | 3 | 1 | google/gemini-4-argon | 6931 | 65.5 | 5105 | 3299 | 0.0864 |  |
+| 2026-12-04T12:51:44 | general-preface-03-the-form-of-study | 1 | 1 | google/gemini-4-argon | 6530 | 49.4 | 5056 | 3043 | 0.0811 |  |
+| 2026-12-04T12:51:58 | general-preface-03-the-form-of-study | 8 | 1 | google/gemini-4-argon | 3201 | 27.9 | 3450 | 1772 | 0.0492 |  |
+| 2026-12-04T12:52:02 | general-preface-03-the-form-of-study | 2 | 1 | google/gemini-4-argon | 6796 | 57.3 | 5111 | 3562 | 0.0917 |  |
+| 2026-12-04T12:52:14 | general-preface-04-how-did-rebbi-edit-the-mishnah | 1 | 1 | google/gemini-4-argon | 6374 | 40.8 | 4807 | 2618 | 0.0716 |  |
+| 2026-12-04T12:52:21 | general-preface-04-how-did-rebbi-edit-the-mishnah | 5 | 1 | google/gemini-4-argon | 3000 | 18.9 | 3240 | 1239 | 0.0377 |  |
+| 2026-12-04T12:52:22 | general-preface-03-the-form-of-study | 7 | 1 | google/gemini-4-argon | 6872 | 54.6 | 5223 | 3545 | 0.0918 |  |
+| 2026-12-04T12:52:22 | general-preface-03-the-form-of-study | 3 | 1 | google/gemini-4-argon | 6933 | 69.7 | 5214 | 3693 | 0.0947 |  |
+| 2026-12-04T12:52:22 | general-preface-04-how-did-rebbi-edit-the-mishnah | 2 | 1 | google/gemini-4-argon | 6649 | 44.5 | 4950 | 2827 | 0.0763 |  |
+| 2026-12-04T12:52:22 | general-preface-03-the-form-of-study | 4 | 1 | google/gemini-4-argon | 6705 | 65.7 | 5195 | 3469 | 0.0902 |  |
+| 2026-12-04T12:52:24 | general-preface-03-the-form-of-study | 6 | 1 | google/gemini-4-argon | 6929 | 61.5 | 5330 | 3664 | 0.0946 |  |
+| 2026-12-04T12:52:27 | general-preface-03-the-form-of-study | 5 | 1 | google/gemini-4-argon | 6563 | 64.8 | 5203 | 3992 | 0.1007 |  |
+| 2026-12-04T12:52:29 | general-preface-04-how-did-rebbi-edit-the-mishnah | 3 | 1 | google/gemini-4-argon | 6864 | 45.8 | 5148 | 3038 | 0.0814 |  |
+| 2026-12-04T12:52:41 | general-preface-04-how-did-rebbi-edit-the-mishnah | 4 | 1 | google/gemini-4-argon | 6771 | 43.0 | 5061 | 2779 | 0.0758 |  |
+| 2026-12-04T12:53:03 | general-preface-05-the-components-of-halakhic-formation | 1 | 1 | google/gemini-4-argon | 6951 | 48.9 | 5212 | 3672 | 0.0943 |  |
+| 2026-12-04T12:53:05 | general-preface-05-the-components-of-halakhic-formation | 4 | 1 | google/gemini-4-argon | 6567 | 43.3 | 5040 | 3194 | 0.0840 |  |
+| 2026-12-04T12:53:12 | general-preface-05-the-components-of-halakhic-formation | 7 | 1 | google/gemini-4-argon | 6833 | 48.6 | 5071 | 3135 | 0.0830 |  |
+| 2026-12-04T12:53:15 | general-preface-05-the-components-of-halakhic-formation | 5 | 1 | google/gemini-4-argon | 6907 | 52.5 | 5143 | 3094 | 0.0825 |  |
+| 2026-12-04T12:53:15 | general-preface-05-the-components-of-halakhic-formation | 2 | 1 | google/gemini-4-argon | 6561 | 54.0 | 5049 | 3642 | 0.0930 |  |
+| 2026-12-04T12:53:15 | general-preface-05-the-components-of-halakhic-formation | 3 | 1 | google/gemini-4-argon | 6136 | 53.1 | 4891 | 3595 | 0.0915 |  |
+| 2026-12-04T12:53:18 | general-preface-05-the-components-of-halakhic-formation | 6 | 1 | google/gemini-4-argon | 6857 | 55.5 | 5095 | 3253 | 0.0854 |  |
+| 2026-12-04T12:53:19 | general-preface-05-the-components-of-halakhic-formation | 8 | 1 | google/gemini-4-argon | 6659 | 52.6 | 5038 | 3112 | 0.0824 |  |
+| 2026-12-04T12:53:21 | general-preface-05-the-components-of-halakhic-formation | 9 | 1 | google/gemini-4-argon | 6794 | 52.1 | 5146 | 3430 | 0.0892 |  |
+| 2026-12-04T12:53:28 | general-preface-05-the-components-of-halakhic-formation | 10 | 1 | google/gemini-4-argon | 6104 | 46.7 | 4796 | 3248 | 0.0841 |  |
+| 2026-12-04T12:53:40 | general-preface-05-the-components-of-halakhic-formation | 16 | 1 | google/gemini-4-argon | 3456 | 25.3 | 3528 | 1495 | 0.0440 |  |
+| 2026-12-04T12:53:48 | general-preface-05-the-components-of-halakhic-formation | 11 | 1 | google/gemini-4-argon | 6589 | 45.1 | 5102 | 3251 | 0.0854 |  |
+| 2026-12-04T12:53:53 | general-preface-06-the-historical-reliability-of-rabbinic-literature | 5 | 1 | google/gemini-4-argon | 931 | 12.8 | 2380 | 341 | 0.0163 |  |
+| 2026-12-04T12:53:55 | general-preface-05-the-components-of-halakhic-formation | 12 | 1 | google/gemini-4-argon | 6821 | 49.1 | 5074 | 3103 | 0.0824 |  |
+| 2026-12-04T12:54:03 | general-preface-05-the-components-of-halakhic-formation | 15 | 1 | google/gemini-4-argon | 6661 | 47.7 | 5082 | 2982 | 0.0800 |  |
+| 2026-12-04T12:54:04 | general-preface-05-the-components-of-halakhic-formation | 14 | 1 | google/gemini-4-argon | 6197 | 49.1 | 4924 | 2907 | 0.0778 |  |
+| 2026-12-04T12:54:06 | general-preface-06-the-historical-reliability-of-rabbinic-literature | 2 | 1 | google/gemini-4-argon | 6929 | 47.1 | 5186 | 2921 | 0.0792 |  |
+| 2026-12-04T12:54:11 | general-preface-05-the-components-of-halakhic-formation | 13 | 1 | google/gemini-4-argon | 6477 | 59.0 | 4956 | 3566 | 0.0911 |  |
+| 2026-12-04T12:54:15 | general-preface-06-the-historical-reliability-of-rabbinic-literature | 3 | 1 | google/gemini-4-argon | 6957 | 53.8 | 5269 | 3523 | 0.0915 |  |
+| 2026-12-04T12:54:16 | general-preface-06-the-historical-reliability-of-rabbinic-literature | 4 | 1 | google/gemini-4-argon | 6282 | 47.5 | 4832 | 2959 | 0.0785 |  |
+| 2026-12-04T12:54:17 | general-preface-07-the-beit-midrash-culture-between-written-and-oral-tradition | 3 | 1 | google/gemini-4-argon | 2001 | 22.4 | 2956 | 1038 | 0.0326 |  |
+| 2026-12-04T12:54:18 | general-preface-06-the-historical-reliability-of-rabbinic-literature | 1 | 1 | google/gemini-4-argon | 6695 | 60.2 | 5138 | 3260 | 0.0858 |  |
+| 2026-12-04T12:54:25 | general-preface-07-the-beit-midrash-culture-between-written-and-oral-tradition | 1 | 1 | google/gemini-4-argon | 6453 | 37.0 | 4970 | 2514 | 0.0702 |  |
+| 2026-12-04T12:54:28 | general-preface-07-the-beit-midrash-culture-between-written-and-oral-tradition | 2 | 1 | google/gemini-4-argon | 5821 | 34.8 | 4610 | 2464 | 0.0677 |  |
+| 2026-12-04T12:54:46 | general-preface-08-the-mishnah-and-parallel-tannaitic-sources | 1 | 1 | google/gemini-4-argon | 6804 | 43.5 | 5034 | 2876 | 0.0777 |  |
+| 2026-12-04T12:54:48 | general-preface-08-the-mishnah-and-parallel-tannaitic-sources | 2 | 1 | google/gemini-4-argon | 5838 | 43.7 | 4670 | 2709 | 0.0729 |  |
+| 2026-12-04T12:54:48 | general-preface-08-the-mishnah-and-parallel-tannaitic-sources | 4 | 1 | google/gemini-4-argon | 6059 | 36.7 | 4779 | 2666 | 0.0724 |  |
+| 2026-12-04T12:54:51 | general-preface-08-the-mishnah-and-parallel-tannaitic-sources | 3 | 1 | google/gemini-4-argon | 5875 | 44.6 | 4649 | 2595 | 0.0705 |  |
+| 2026-12-04T12:54:52 | general-preface-09-the-chronological-process-how-was-the-oral-torah-law-formed | 4 | 1 | google/gemini-4-argon | 4096 | 33.7 | 3886 | 2039 | 0.0563 |  |
+| 2026-12-04T12:55:08 | general-preface-09-the-chronological-process-how-was-the-oral-torah-law-formed | 1 | 1 | google/gemini-4-argon | 6388 | 52.6 | 4950 | 3134 | 0.0825 |  |
+| 2026-12-04T12:55:10 | general-preface-09-the-chronological-process-how-was-the-oral-torah-law-formed | 3 | 1 | google/gemini-4-argon | 6839 | 53.4 | 5113 | 3244 | 0.0853 |  |
+| 2026-12-04T12:55:10 | general-preface-10-the-development-of-the-oral-torah-law | 2 | 1 | google/gemini-4-argon | 6755 | 42.4 | 5139 | 3019 | 0.0809 |  |
+| 2026-12-04T12:55:11 | general-preface-10-the-development-of-the-oral-torah-law | 1 | 1 | google/gemini-4-argon | 6684 | 46.1 | 5000 | 3314 | 0.0863 |  |
+| 2026-12-04T12:55:12 | general-preface-09-the-chronological-process-how-was-the-oral-torah-law-formed | 2 | 1 | google/gemini-4-argon | 6926 | 56.3 | 5125 | 3112 | 0.0827 |  |
+| 2026-12-04T12:55:29 | general-preface-10-the-development-of-the-oral-torah-law | 5 | 1 | google/gemini-4-argon | 6277 | 41.1 | 4928 | 2981 | 0.0793 |  |
+| 2026-12-04T12:55:30 | general-preface-10-the-development-of-the-oral-torah-law | 4 | 1 | google/gemini-4-argon | 6690 | 42.4 | 4970 | 3055 | 0.0810 |  |
+| 2026-12-04T12:55:30 | general-preface-10-the-development-of-the-oral-torah-law | 3 | 1 | google/gemini-4-argon | 6932 | 44.3 | 5149 | 3270 | 0.0860 |  |
+| 2026-12-04T12:55:31 | general-preface-10-the-development-of-the-oral-torah-law | 6 | 1 | google/gemini-4-argon | 6469 | 40.3 | 4942 | 2987 | 0.0795 |  |
+| 2026-12-04T12:55:38 | general-preface-10-the-development-of-the-oral-torah-law | 13 | 1 | google/gemini-4-argon | 463 | 8.6 | 2158 | 173 | 0.0121 |  |
+| 2026-12-04T12:55:38 | general-preface-10-the-development-of-the-oral-torah-law | 7 | 1 | google/gemini-4-argon | 6215 | 46.5 | 4855 | 3490 | 0.0892 |  |
+| 2026-12-04T12:55:44 | general-preface-11-the-mishnah-as-a-halakhic-legal-document | 2 | 1 | google/gemini-4-argon | 1423 | 13.5 | 2670 | 891 | 0.0285 |  |
+| 2026-12-04T12:55:52 | general-preface-12-the-study-of-the-mishnah-in-the-jewish-tradition-and-mishnah-commentaries | 2 | 1 | google/gemini-4-argon | 1828 | 13.8 | 2820 | 921 | 0.0297 |  |
+| 2026-12-04T12:55:54 | general-preface-10-the-development-of-the-oral-torah-law | 8 | 1 | google/gemini-4-argon | 6929 | 46.0 | 5187 | 3169 | 0.0841 |  |
+| 2026-12-04T12:55:54 | general-preface-10-the-development-of-the-oral-torah-law | 10 | 1 | google/gemini-4-argon | 6083 | 44.0 | 4741 | 2717 | 0.0733 |  |
+| 2026-12-04T12:55:56 | general-preface-10-the-development-of-the-oral-torah-law | 9 | 1 | google/gemini-4-argon | 6718 | 45.6 | 4989 | 3255 | 0.0851 |  |
+| 2026-12-04T12:55:57 | general-preface-10-the-development-of-the-oral-torah-law | 12 | 1 | google/gemini-4-argon | 6825 | 44.7 | 5165 | 3227 | 0.0852 |  |
+| 2026-12-04T12:56:02 | general-preface-10-the-development-of-the-oral-torah-law | 11 | 1 | google/gemini-4-argon | 6693 | 51.0 | 5185 | 3304 | 0.0868 |  |
+| 2026-12-04T12:56:20 | general-preface-11-the-mishnah-as-a-halakhic-legal-document | 1 | 1 | google/gemini-4-argon | 6285 | 49.9 | 4849 | 2890 | 0.0772 |  |
+| 2026-12-04T12:56:23 | general-preface-13-the-method-of-mishnat-eretz-yisrael-commentary | 1 | 1 | google/gemini-4-argon | 6891 | 44.2 | 5040 | 2796 | 0.0761 |  |
+| 2026-12-04T12:56:27 | general-preface-12-the-study-of-the-mishnah-in-the-jewish-tradition-and-mishnah-commentaries | 1 | 1 | google/gemini-4-argon | 6794 | 56.0 | 5015 | 3431 | 0.0887 |  |
 
 ## Prompt
 

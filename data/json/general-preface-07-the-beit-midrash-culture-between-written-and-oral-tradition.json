@@ -1,0 +1,227 @@
+{
+ "unit": "general-preface-07-the-beit-midrash-culture-between-written-and-oral-tradition",
+ "kind": "general-preface",
+ "tractate": "General Preface",
+ "section_en": "The Beit Midrash Culture; Between Written and Oral Tradition",
+ "section_he": "תרבות בית המדרש – בין כתב לעל־פה",
+ "title": "Mishnat Eretz Yisrael, Preface",
+ "heTitle": "משנת ארץ ישראל, מבוא",
+ "versionTitle": "Alon Shevut, 2023",
+ "license": "CC-BY",
+ "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH997012689650005171/NLI",
+ "gs_path": "gs://sefaria-export/json/Mishnah/Modern Commentary on Mishnah/Mishnat Eretz Yisrael/Mishnat Eretz Yisrael, Preface/Hebrew/Alon Shevut, 2023.json",
+ "translation_models": [
+  "google/gemini-4-argon"
+ ],
+ "segments_translated": 32,
+ "segments_total": 32,
+ "translation_note": "Machine translation (OpenRouter), not reviewed. Source CC-BY (Sefaria).",
+ "segments": [
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 1",
+   "he": "תרבות בית המדרש - בין כתב לעל־פה",
+   "en": "The Beit Midrash Culture – Between Written and Oral Tradition",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 2",
+   "he": "**מאפייני תרבות ללא כתב**",
+   "en": "**Characteristics of a Culture without Writing**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 3",
+   "he": "לענייננו חשוב לציין שהתורה שבעל פה נלמדה בעל פה, והיו לכך השלכות תרבותיות שלהן משמעויות חברתיות. חוקרי תרבות בחברות שונות מבחינים בין שני טיפוסים עיקריים של תרבות: תרבות אורָלית, שערכי תרבות נמסרים בה מפה לפה, ותרבות ליטררית, שנכסי רוח מועברים בה בכתב. המחקר מבחין גם בכמה טיפוסי ביניים.{fn 272: הספרות לכך רבה. לסיכום ראו ווט וג'ודי, ידיעת קרוא וכתוב, עמ' 357-311. מקובל לטעון שהחברה ההלניסטית הייתה בעיקרה בעלת תרבות אורָלית, ואילו החברה הרומית הייתה ליטררית. ראו הריס, תרבות קרוא וכתוב; יפה, כתיבה; באומן, קרוא וכתוב; רוזלנד, קרוא וכתוב; וינסנט, קרוא וכתוב; שלזינגר, כתיבה.}",
+   "en": "For our purposes it is important to note that the Oral Torah was studied orally, and that this had cultural ramifications with social implications. Scholars of culture in various societies distinguish between two main types of culture: an oral culture, in which cultural values are transmitted by word of mouth, and a literary culture, in which intellectual assets are transmitted in writing. Research also distinguishes several intermediate types.{fn 272: The literature on this is extensive. For a summary see Goody and Watt, \"The Consequences of Literacy,\" pp. 311–357. It is commonly argued that Hellenistic society was primarily an oral culture, whereas Roman society was literary. See Harris, *Ancient Literacy*; Jaffee, *Torah in the Mouth*; Bowman, *Literacy and Power*; Rosalind [Thomas], *Literacy and Orality*; Vincent, *Literacy*; Schlesinger, \"Writing.\"}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 4",
+   "he": "המאפיינים העיקריים של תרבות שבעל פה הם:",
+   "en": "The main characteristics of an oral culture are:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 5",
+   "he": "א. מסירת ערכי תרבות היא אירוע חברתי, המסגרת מחייבת במידה רבה, והפעילות היא קבוצתית וחלים עליה חוקי הדינמיקה הקבוצתית.",
+   "en": "a. The transmission of cultural values is a social event, the framework is largely binding, and the activity is communal and subject to the laws of group dynamics.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 6",
+   "he": "ב. במסירה בעל פה מקום מרכזי לזקן, הזוכר והמוסר. סמכותו ויוקרתו נקבעות על פי תפקודו במערכת.",
+   "en": "b. In oral transmission a central place is held by the elder, who remembers and transmits. His authority and prestige are determined by his function within the system.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 7",
+   "he": "ג. תרבות שבעל פה איננה מעודדת ביקורת; הנימוק \"כך שמעתי\", \"כך נהגו\", הוא רכיב מכריע שאיננו מותיר מקום לדיון, לביקורת ולשינוי.",
+   "en": "c. An oral culture does not encourage criticism; the argument \"thus I heard,\" \"thus was the custom,\" is a decisive element that leaves no room for discussion, criticism, and change.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 8",
+   "he": "ד. מסורת שבעל פה נמסרת בצורה לא מסודרת, אסוציאטיבית, מהפרט אל הכלל, ומשתמשת באמצעי זיכרון חיצוניים: חרוזים, אקרוסטיכון וכיוצא באלו.",
+   "en": "d. Oral tradition is transmitted in an unsystematic, associative manner, from the particular to the general, and makes use of external mnemonic devices: rhymes, acrostics, and the like.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 9",
+   "he": "ה. שכחה ו\"השמטה מבנית\" הם ממאפייניה המובהקים של מסורת שבעל פה. בוהנן מספר סיפור האופייני להשמטה מבנית, על אנשי שבט טיב ששינו שירי עם ורשימות גנאלוגיות כדי להתאימן למצב פוליטי מתחדש.{fn 273: בוהנן, רשימות גנאלוגיות.} על תופעה דומה עמדו ווט וג'ודי. בין הילידים במדינת ג'ונזיה שבצפון גאנה רווח שיר עם המתאר את החלוקה המִנהלית באזור. לאחר שנים שונה המבנה המִנהלי, והתעוררו מהומות שבטיות סביב קביעת הגבולות. אנשי הממשל הבריטי הבחינו בחשיבות רשימות אלו ותיעדו אותן. ארבעים שנה מאוחר יותר פרצו מהומות שרקען מאבקים טריטוריאליים, ואנשי השלטון הבריטי, בסוברם שהצגת הרשימות הקדומות תסייע בפתרון המחלוקת, הציגו לשני הצדדים את ההקלטות הקדומות. ברם, לאחר ארבעים שנה התברר שהרשימות הכתובות לא השתנו, אך במסורת שבעל פה חלו שינויים והתאמות למבנה המשפטי המשתנה.{fn 274: ווט וג'ודי, ידיעת קרוא וכתוב, שם.}",
+   "en": "e. Forgetting and \"structural amnesia\" are among the distinct characteristics of an oral tradition. Bohannan tells a story typical of structural amnesia, about the people of the Tiv tribe who altered folk songs and genealogical lists in order to adapt them to a changing political situation.{fn 273: Bohannan, \"A Genealogical Charter.\"} Goody and Watt noted a similar phenomenon. Among the natives in the state of Gonja in northern Ghana there circulated a folk song describing the administrative division of the region. Years later the administrative structure was changed, and tribal riots broke out over the fixing of the boundaries. Officials of the British administration recognized the importance of these lists and documented them. Forty years later riots broke out against the background of territorial struggles, and the British authorities, assuming that presenting the early lists would help resolve the dispute, presented the early recordings to both sides. However, after forty years it turned out that the written lists had not changed, whereas in the oral tradition changes and adaptations to the changing legal structure had occurred.{fn 274: Goody and Watt, \"The Consequences of Literacy,\" ibid.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 10",
+   "he": "ו. תרבות שבעל פה מצויה בהתמודדות מתמדת בין קדושת הטקסט המסורתי והרצון לשמרו ובין מציאות החיים המשתנה. היקפה של תרבות שבעל פה על פי רוב מוגבל והפצתה איטית. תרבות זו עוברת מדור לדור, כלומר תפוצתה אנכית, ממוסר למאזיניו, לעומת זאת תפוצתה האופקית, כלומר בין בני אותו דור, מוגבלת מאוד, על כן ההתפתחויות הפנימיות הן איטיות ביותר ולתרבות כולה אופי שמרני.",
+   "en": "f. An oral culture is in constant confrontation between the sanctity of the traditional text and the desire to preserve it, and the changing reality of life. The scope of an oral culture is usually limited and its dissemination is slow. This culture passes from generation to generation—that is, its dissemination is vertical, from transmitter to his listeners; by contrast, its horizontal dissemination—that is, among members of the same generation—is very limited, and therefore internal developments are extremely slow and the culture as a whole has a conservative character.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 11",
+   "he": "ז. שינון המסורת תופס מקום חשוב בתרבות, ולעיתים קרובות השינון מתבצע בקול ובנעימה. שינון ודקלום מכתיבים את קצב הלימוד ומגבילים מאוד חשיבה עצמאית ויצירתית.",
+   "en": "g. Memorization and repetition of the tradition occupy an important place in the culture, and often the repetition is performed aloud and with a melody. Repetition and recitation dictate the pace of study and greatly restrict independent and creative thinking.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 12",
+   "he": "אין צריך לומר שכל המאפיינים הללו שונים והפוכים בתרבות הכתובה. בין שני קטבים אלו מצויים טיפוסים מספר של תרבויות ליטרריות־למחצה. הווה אומר שמצויים כתבי תרבות, אך אלו מועטים ומידת השפעתם שונה מחברה לחברה. בתרבות חצי־ליטררית הספרים עצמם משמשים משאב כוח. כל השולט בהם רוכש ממילא סמכות ועוצמה. בעל הספרים הוא בעל העוצמה להחליט אם לאפשר שימוש ציבורי בספריו, או לשמור לעצמו עמדת כוח זו. בתרבות חצי־ליטררית יש כתבי קודש, אך הלימוד היום־יומי הוא על פה.",
+   "en": "Needless to say, all these characteristics are different and opposite in a written culture. Between these two poles are found a number of types of semi-literary cultures. That is to say, cultural writings exist, but they are few and the degree of their influence varies from society to society. In a semi-literary culture the books themselves serve as a resource of power. Whoever controls them automatically acquires authority and power. The owner of the books holds the power to decide whether to allow public use of his books, or to keep this position of power for himself. In a semi-literary culture there are sacred scriptures, but day-to-day study is oral.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 13",
+   "he": "**תרבות בית המדרש**",
+   "en": "**The Culture of the Beit Midrash**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 14",
+   "he": "גם את תרבות בית המדרש ניתן לבחון לנוכח המאפיינים הללו. רוב הלימוד היה בעל פה, אך היו גם ספרי קודש, התורה, אשר שימשו כמקור כתוב. ספרים כתובים אלו היו בעלי חשיבות, עם זאת רוב הלימוד נסב סביב המדרשים וסביב המסורות התנאיות, ולכן בתרבות בית המדרש חשיבותם של הספרים הקדושים פוחתת.{fn 275: בבית הכנסת היה מקומם של כתבי הקודש, התורה והנביאים, מרכזי יותר, והיו לכך השלכות שונות, אך אין מתפקידו של מחקר זה לבררן.} מבחינה זו תרבות בית המדרש היא תרבות שבעל פה, ואפילו לא תרבות חצי־ליטררית. עד עריכת משנתו של רבי היה הלימוד כולו על פה, שכן המשניות הקדומות היו משניות שבעל פה, ורוב הפעילויות הרלוונטיות בבית המדרש היו בעל פה. גם לאחר עריכת המשנה, בראשית המאה השלישית, המשיך הלימוד להיות מבוסס על מסורות שבעל פה.",
+   "en": "The culture of the beit midrash can also be examined in light of these characteristics. Most of the study was oral, yet there were also sacred books, the Torah, which served as a written source. These written books were of importance; nevertheless, most of the study revolved around the midrashim and the tannaitic traditions, and therefore in the culture of the beit midrash the importance of the sacred books diminishes.{fn 275: In the synagogue the place of the sacred scriptures, the Torah and the Prophets, was more central, and this had various ramifications, but it is not the task of this study to clarify them.} In this respect the culture of the beit midrash is an oral culture, and not even a semi-literary culture. Until the redaction of Rabbi's Mishnah, study was entirely oral, since the early mishnayot were oral mishnayot, and most of the relevant activities in the beit midrash were oral. Even after the redaction of the Mishnah, at the beginning of the third century, study continued to be based on oral traditions.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 15",
+   "he": "חוקרים נחלקו אם רבי ערך את המשנה בעל פה או בכתב. חוקרים חשובים כאפשטיין ושלזינגר עסקו בכך, כאשר נקודת המוצא שלהם הייתה דעתו של רב שרירא גאון כפי שהיא מופיעה בשני עדי הנוסח שבידינו, הסותרים זה את זה בנקודה זו.{fn 276: משום מה העניקו החוקרים חשיבות לבירור עמדתו של הגאון. עם כל ההערכה לזיכרונותיו של הגאון (של הארכיונים של גאוני בבל), לא הייתה להם עדות ישירה על תקופת המשנה, ואין זה כל כך חשוב מה חשב הגאון הבבלי על עריכת המשנה. דבריו היו מבוססים רק על התלמוד, ובתלמוד אין ניסוח מדויק מה עשה רבי וכיצד ערך את המשנה. פרשנותו של הגאון הבבלי לדברי התלמוד משנית בחשיבותה.} שני החוקרים אף אספו דוגמאות ללימוד המשנה בעל פה ובכתב.{fn 277: אפשטיין, מבוא, עמ' 706-692; שלזינגר, כתיבה; יפה, כתיבה, ועוד. מובן שדברי הגאון אינם סוף פסוק, אף אם היינו יודעים בבירור מה הייתה דעתו.} לדעתו של ליברמן טופס המשנה הכתוב לא שימש למעשה בבית המדרש, הוא היה מונח כטופס רשמי והשימוש המעשי בו היה מועט, אם כי מובן שלטופס זה נודעה חשיבות רבה כעותק הרשמי ובר הסמכה של המשנה.{fn 278: ליברמן, יוונים ויוונות, עמ' 224-213; זוסמן, כתיבת המשנה, ושם ספרות נרחבת ביותר.}",
+   "en": "Scholars have differed as to whether Rabbi redacted the Mishnah orally or in writing. Important scholars such as Epstein and Schlesinger dealt with this, taking as their point of departure the opinion of Rav Sherira Gaon as it appears in the two textual witnesses in our possession, which contradict one another on this point.{fn 276: For some reason scholars attached importance to clarifying the position of the Gaon. With all due appreciation for the memories of the Gaon (of the archives of the Geonim of Babylonia), they had no direct testimony regarding the period of the Mishnah, and it is not so important what the Babylonian Gaon thought about the redaction of the Mishnah. His words were based only on the Talmud, and in the Talmud there is no precise formulation of what Rabbi did and how he redacted the Mishnah. The Babylonian Gaon's interpretation of the words of the Talmud is of secondary importance.} Both scholars also collected examples of the study of the Mishnah orally and in writing.{fn 277: Epstein, *Mavo* [Introduction to the Text of the Mishnah], pp. 692–706; Schlesinger, \"Writing\"; Jaffee, *Torah in the Mouth*, and others. Of course the words of the Gaon are not the final word, even if we knew clearly what his opinion was.} In Lieberman's opinion the written copy of the Mishnah was not actually used in the beit midrash; it was deposited as an official copy and practical use of it was slight, although naturally great importance attached to this copy as the official and authoritative copy of the Mishnah.{fn 278: Lieberman, *Hellenism in Jewish Palestine*, pp. 213–224; Sussmann, \"Oral Law,\" and see the very extensive bibliography there.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 16",
+   "he": "לאחרונה הקדיש זוסמן דיון ארוך לנושא, ומסקנתו כפולה. מסקנה אחת היא שלא היה כלל נוסח כתוב של המשנה, ותרבות הלימוד הייתה תרבות אורָלית מובהקת. זוסמן מראה שלא רק שאין בספרות חז\"ל הפניה או שימוש בספר משנה כתוב, אלא שכל מונחי הלימוד הם מונחים של לימוד על פה, והדיונים הם תמיד על פה. לדעתו לכל היותר היו רשימות אקראיות וספורדיות של הלכות,{fn 279: זוסמן, שם, עמ' 198 ואילך, ובמקומות נוספים במאמר.} אבל עד ימי הגאונים לא נכתבו דברי הלכה כלל. בצורה פרדוקסלית לא הזכיר זוסמן את מה שלפי שיטתו הוא הטקסט ההלכתי הקדום ביותר שנכתב, והוא כתובת רחוב, שהוא עצמו פרסמה.{fn 280: זוסמן, שם; זוסמן, כתובת.}",
+   "en": "Recently Sussmann devoted a lengthy discussion to the subject, and his conclusion is twofold. One conclusion is that there was no written text of the Mishnah at all, and the culture of study was a distinctly oral culture. Sussmann shows that not only is there no reference to or use of a written book of the Mishnah in rabbinic literature, but all the terms of study are terms of oral study, and the discussions are always oral. In his opinion there were at most random and sporadic lists of halakhot,{fn 279: Sussmann, ibid., p. 198 ff., and in additional places in the article.} but until the days of the Geonim no words of halakhah were written down at all. Paradoxically, Sussmann did not mention what according to his own view is the earliest halakhic text that was written down, namely the Reḥov inscription, which he himself published.{fn 280: Sussmann, ibid.; Sussmann, \"Halakhic Inscription.\"}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 17",
+   "he": "עם זאת זוסמן מעלה גם את הטיעון המרכזי התומך בטענה של כתיבת המשנה. בנוסחאות הברייתות חלו שיבושים, שינויים, עדכונים והתאמות כפי שמקובל בתרבות שבעל פה (להלן), ואילו נוסח המשנה נשאר פחות או יותר קבוע, והשינויים שחלו בו מעטים ביותר.{fn 281: זוסמן, כתיבת המשנה, עמ' 304.} זאת ועוד, בספרות חז\"ל מרובות העריכות לפי מספרים ולפי סימנים חיצוניים אחרים, כגון \"אף על פי שאין ראיה לדבר זכר לדבר\" (משנה, שבת פ\"ט מ\"א-מ\"ד), שנועדו לסייע לזיכרון, והן אופייניות לתורה שבעל פה, ואילו במשנה עריכות כאלו הן מועטות, ואם הן מצויות במשנה הרי הן שריד של עריכות קדומות ששובצו למשנה.{fn 282: נאה, זיכרון; זוסמן, שם, עמ' 361-359. אנו נעסוק בהם במקומם.} כל זה מעיד שאין עריכת המשנה דומה לעריכתם של חיבורים אחרים של ספרות חז\"ל. למרות זאת זוסמן טוען שהמשנה לא נכתבה, ואת השתמרות הנוסח הוא מייחס ליכולתם של חכמים לשמר את מסורת הלימוד. למרות ראיותיו הרבות של זוסמן, העובדה הניצחת היא שקיים פער בלתי מוסבר בין יכולת שימור הטקסט, התפתחותו ושכלולו במשנה, לבין זה של כתבי הלכה ומדרש אחרים. אי אפשר להסביר פער זה ללא ההנחה שאכן המשנה נכתבה.{fn 283: מאמרו של זוסמן נכתב כאנטיתזה לספרו של אפשטיין, מבוא לנוסח המשנה. אם המשנה לא נכתבה, ממילא לא היה לה \"נוסח מקורי\", ואין תקווה לשחזורו. ברם, גם לפי שיטתו אם המשנה נערכה בעל פה בקפדנות, ונוסח שבעל פה זה השתמר ונמסר בדייקנות, הרי שערכו הוא כנוסח כתוב.}",
+   "en": "At the same time, Sussmann also raises the central argument supporting the claim that the Mishnah was written down. In the texts of the baraitot corruptions, changes, updates, and adaptations occurred, as is customary in an oral culture (see below), whereas the text of the Mishnah remained more or less fixed, and the changes that occurred in it are very few.{fn 281: Sussmann, \"Oral Law,\" p. 304.} Moreover, in rabbinic literature redactions according to numbers and according to other external signs are numerous, such as \"even though there is no proof for the matter, there is an allusion to the matter\" (Mishnah Shabbat 9:1–4), which were intended to aid memory and are characteristic of the Oral Torah, whereas in the Mishnah such redactions are few, and where they are found in the Mishnah they are a remnant of early redactions that were incorporated into the Mishnah.{fn 282: Naeh, \"Memory\"; Sussmann, ibid., pp. 359–361. We shall deal with them in their place.} All this testifies that the redaction of the Mishnah does not resemble the redaction of other works of rabbinic literature. Despite this, Sussmann argues that the Mishnah was not written down, and he attributes the preservation of the text to the ability of the sages to preserve the tradition of study. Despite Sussmann's many proofs, the decisive fact is that there exists an unexplained gap between the capacity for preserving the text, its development, and its refinement in the Mishnah, and that of other works of halakhah and midrash. It is impossible to explain this gap without the assumption that the Mishnah was indeed written down.{fn 283: Sussmann's article was written as an antithesis to Epstein's book, *Mavo le-Nusaḥ ha-Mishnah* [Introduction to the Text of the Mishnah]. If the Mishnah was not written down, it automatically had no \"original text,\" and there is no hope of reconstructing it. However, even according to his view, if the Mishnah was redacted orally with great precision, and this oral text was preserved and transmitted accurately, then its value is like that of a written text.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 18",
+   "he": "דומה שחוקרים בני זמננו מייחסים לכתיבה משמעות שקדמונינו לא ייחסו לה. נראה שגם אם המשנה נכתבה, הרי שבפועל לא תפס העיון בטקסט מקום חשוב, בניגוד לספר התורה. כתיבת המשנה לא השפיעה אפוא באופן מהותי על תרבות הלימוד המסורתית בחבורות הלימוד. זאת ועוד. אם אכן הייתה המשנה כתובה, גם אם בפועל לא נעשה שימוש רב בטקסט הכתוב, הרי שעדיין היה לו משקל מכריע בקביעת הנוסח הקדום של הלכות (ומובן שחכמים קדמונים ראו עצמם מוסמכים לחלוק או \"לתקן\" את ההלכה הקדומה). עם זאת, תרבות הלימוד הייתה תרבות שבעל פה. מצב העדויות מכיל אפוא סתירה פנימית מסוימת, שהרי אין בידינו עדויות של ממש לספרי משנה כתובים.",
+   "en": "It seems that contemporary scholars attribute to writing a significance that our predecessors did not attribute to it. It appears that even if the Mishnah was written down, in practice consulting a text did not occupy an important place, in contrast to the Torah scroll. The writing down of the Mishnah therefore did not substantially affect the traditional culture of study in the study circles. Moreover, if the Mishnah was indeed written down, even if in practice little use was made of the written text, it still had decisive weight in establishing the early text of halakhot (and of course early sages saw themselves as authorized to disagree with or \"emend\" the early halakhah). Nevertheless, the culture of study was an oral culture. The state of the evidence therefore contains a certain internal contradiction, since we possess no real evidence of written books of Mishnah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 19",
+   "he": "על כן אין לנו אלא לסכם שאומנם המשנה הייתה כתובה, אך חז\"ל מתארים את תרבות הלימוד של עצמם כהמשך לתרבות הלימוד המסורתית, שהייתה תרבות לימוד בעל פה. בפועל השפיעה הכתיבה רק מעט על התנהלות בית המדרש, והתיאורים הכתובים שבידינו משתדלים למעט במשמעותו של השינוי ומשקפים בכך רק חלק מדרכי הלימוד שנהגו בפועל בבית המדרש. בדרך זו יוסברו בפשטות המונחים המעטים המרמזים על עיון בטקסט כגון \"אשכח\", \"חמי/חזי\" (ראה) וכיוצא באלו.{fn 284: זוסמן, כתיבת המשנה, עמ' 359-357.} זוסמן מתאמץ לפרשם שלא כפשוטם, כדי שלא ישתמע מהם שהייתה לפניהם אפשרות לעיין בטקסט כלשהו. לפי הסברנו יש לקבלם כפשוטם, כעדויות לכך שהיה טקסט קדום, אם כי השימוש בו היה נדיר.",
+   "en": "Therefore we can only conclude that although the Mishnah was written down, the sages describe their own culture of study as a continuation of the traditional culture of study, which was a culture of oral study. In practice, writing affected the conduct of the beit midrash only slightly, and the written descriptions in our possession endeavor to minimize the significance of the change and thereby reflect only part of the methods of study practiced in reality in the beit midrash. In this way the few terms hinting at consulting a text, such as *ashkaḥ* [found], *ḥami*/*ḥazi* (saw) and the like, are simply explained.{fn 284: Sussmann, \"Ketivat ha-Mishnah,\" pp. 357-359.} Sussmann strives to interpret them against their plain sense, lest it be inferred from them that they had before them the possibility of consulting any text. According to our explanation, they should be taken in their plain sense, as evidence that an early text existed, although use of it was rare.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 20",
+   "he": "אם כן למרות קיומם של כתבי הקודש, ואף לאחר חתימת המשנה, עיקר הפעילות בבית המדרש היא בבחינת תרבות שבעל פה, וחז\"ל השתדלו לתאר אותה ככזאת, ולמעט במשמעותו של הטקסט הכתוב. בהקשר זה יש אולי להבחין בין הלכה ומדרש כתובים. מדרש הכתובים תלוי יותר בניסוח של כתבי הקודש מכפי שתלויים בו הדיון ההלכתי או המשנה, על כן ניתן להבחין ולומר שמדרש הכתובים היה בבחינת תרבות חצי־ליטררית.{fn 285: המחקר מרבה לעסוק בניסיון להעריך את רמת התלות של המדרש בנוסח הכתובים מחד גיסא, והיצירה האנושית מאידך גיסא. ראו בויארין, מדרש, בעיקר עמ' 38-1, וביבליוגרפיה שם.}",
+   "en": "Thus, despite the existence of the Sacred Scriptures, and even after the sealing of the Mishnah, the main activity in the beit midrash is in the nature of an oral culture, and the sages endeavored to describe it as such, and to minimize the significance of the written text. In this context one should perhaps distinguish between written halakhah and midrash. The midrash of Scripture depends more on the wording of the Sacred Scriptures than do halakhic discussion or the Mishnah; therefore one may distinguish and say that the midrash of Scripture was in the nature of a semi-literary culture.{fn 285: Scholarship deals extensively with the attempt to assess the degree of dependence of midrash on the text of Scripture on the one hand, and human creativity on the other. See Boyarin, *Midrash*, especially pp. 1-38, and the bibliography there.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 21",
+   "he": "המאפיינים של תרבות אורָלית מסבירים רכיבים שונים בהווי בית המדרש. סדר דיונינו הולם את רשימת המאפיינים של התרבות האורָלית כפי שמנינו אותה{fn 286: ראו עוד יפה, כתיבה, ומחקרים נוספים שלו; אלמן, תוספתא פיסחה; שלזינגר, כתיבה, ועוד.}:",
+   "en": "The characteristics of an oral culture explain various elements in the life of the beit midrash. The order of our discussion corresponds to the list of characteristics of oral culture as we enumerated it{fn 286: See further Jaffee, \"Writing,\" and additional studies of his; Elman, \"Tosefta Pisḥa\"; Schlesinger, \"Ketivah,\" and others.}:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 22",
+   "he": "א. הלימוד היה בחבורה, ובבית המדרש הציבורי. בחבורת הלומדים היו כללי כבוד ונהלים חברתיים פורמליים וקבועים.",
+   "en": "a. Study was in a fellowship [*ḥavurah*], and in the public beit midrash. In the fellowship of learners there were rules of honor and formal, fixed social procedures.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 23",
+   "he": "ב. הכבוד ניתן לחכם והוענק לו בשל ידיעותיו ומקומו בשלשלת המסורת.",
+   "en": "b. Honor was given to the sage and bestowed upon him because of his knowledge and his place in the chain of tradition.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 24",
+   "he": "ג. הלימוד בחבורה היה מסורתי. הנימוק \"כך שמעתי\" מתקבל כנימוק ענייני ומרכזי. \"למה אתם דנים? ואני שמעתי שהוא מטמא, אמר לו רבי יהושע שמעון אחי איני יכול להכחישך מפני ששמעת סתם ואני שמעתי בפירוש\" (ספרי זוטא, יט טז, עמ' 313). המסורת שימשה מסגרת מחייבת, אך במסגרתה ובתוכה הדיון היה פתוח, ער וביקורתי, ואף המסורת עצמה עם כל עוצמתה וסמכותה הייתה נתונה לביקורת, כך היה בימי התנאים ובימי האמוראים. נראה שבתחום זה תרבות בית המדרש הייתה פתוחה, עד כמה שהדבר ניתן במסגרת של \"תרבות שבעל פה\".",
+   "en": "c. Study in the fellowship was traditional. The argument \"Thus I have heard\" is accepted as a substantive and central argument. \"'Why are you debating? For I have heard that it imparts impurity.' R. Joshua said to him: 'Simeon my brother, I cannot contradict you, because you heard [it] without specification whereas I heard [it] explicitly'\" (*Sifre Zuta*, 19:16, p. 313). Tradition served as a binding framework, yet within its framework and inside it the discussion was open, lively, and critical, and even the tradition itself, with all its power and authority, was subject to criticism; so it was in the days of the Tannaim and in the days of the Amoraim. It appears that in this sphere the culture of the beit midrash was open, insofar as this is possible within the framework of an \"oral culture.\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 25",
+   "he": "ד. כאמור, היו קובצי משניות קדומות של תנאים רבים, אך איננו יודעים רבות על טיב סידורם. על רבי עקיבא נאמר שסידר את משנתו כללים כללים, \"טבעות טבעות\" (אבות דרבי נתן, נו\"א פי\"ח, עמ' 67), אך אין במשפט זה כדי לעמוד על טיב משנתו וארגונה הפנימי. כבר הזכרנו את קטעי המשניות הקדומים המשוקעים במשנה. אלו מסודרים לעיתים קרובות לפי סידור חיצוני או סימן לשוני, כגון פתיחה קבועה: \"אין בין א ל־ב אלא\".{fn 287: ראו משנה, מגילה פ\"א מ\"א-מ\"ה; ביכורים פ\"ב; נידה פ\"ו מ\"ג-מ\"י, וכן סוטה מפ\"א מ\"ב ואילך, או מסכתות עדיות והוריות. הרחבנו בכך במבוא למסכת ביכורים.} סידורים נומרולוגיים{fn 288: ראו פירושנו לשבת פ\"א מ\"א; שבועות פ\"א מ\"א; תרומות פ\"א מ\"א; יבמות פ\"א מ\"א ועוד.} וסידורים מעין אלו אופייניים, כאמור, למסורת שבעל פה. לעומת זאת קטעי משנה קדומה אחרים מובנים ומאורגנים לפי נושאים. סידור זה מתאים יותר לתרבות כתובה, ומעיד כנראה על כתיבתם של קבצים קדומים אלו.{fn 289: כגון משנה חגיגה. אפשטיין, מבואות, עמ' 46 ואילך. בקובץ משנה זה גם קטעים סיפוריים, ואלו מתאימים הן לתרבות כתובה והן לתרבות שבעל פה.} משנתו של רבי מסודרת ביסודה ובנויה כיאות לספרות כתובה, והוא הדין בתוספתא. כאמור, יש לכלול בקבוצה זו גם את מדרשי ההלכה המסודרים לפי סדר הכתובים המקראיים.",
+   "en": "d. As stated, there were collections of early mishnayot of many Tannaim, but we do not know much about the nature of their arrangement. Of R. Akiva it was said that he arranged his Mishnah into general rules, \"rings upon rings\" (*Avot de-Rabbi Natan*, Version A, ch. 18, p. 67), but this sentence does not suffice to ascertain the nature of his Mishnah and its internal organization. We have already mentioned the early Mishnah sections embedded in the Mishnah. These are frequently arranged according to an external arrangement or a linguistic marker, such as a fixed opening: \"There is no difference between A and B except...\"{fn 287: See Mishnah, Megillah 1:1-5 ⚠1; Bikkurim ch. 2; Niddah 6:3-10 ⚠2, and likewise Sotah from 1:2 onward, or Tractates Eduyot and Horayot. We expanded on this in the introduction to Tractate Bikkurim.} Numerological arrangements{fn 288: See our commentary on Shabbat 1:1; Shevuot 1:1; Terumot 1:1; Yevamot 1:1, and more.} and arrangements of this kind are characteristic, as stated, of an oral tradition. By contrast, other sections of early Mishnah are structured and organized by topics. This arrangement is more suited to a written culture, and apparently attests to the writing down of these early collections.{fn 289: Such as Mishnah Ḥagigah. Epstein, *Mevo'ot* [Introductions to Tannaitic Literature], p. 46 ff. In this Mishnah collection there are also narrative sections, and these are suited to both a written culture and an oral culture.} Rabbi's Mishnah is fundamentally ordered and built as befits written literature, and the same applies to the Tosefta. As stated, one should also include in this group the halakhic midrashim, which are arranged according to the order of the biblical verses.",
+   "notes": {
+    "1": {
+     "he": "מגילה פ\"א מ\"א-מ\"ה",
+     "note": "The \"There is no difference between...\" series in Megillah ch. 1 is in 1:4–11, not 1:1–5."
+    },
+    "2": {
+     "he": "נידה פ\"ו מ\"ג-מ\"י",
+     "note": "Niddah 6:2–10 uses the formula \"Every X has Y, and there is Y that does not have X\" rather than \"There is no difference between A and B except...\""
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 26",
+   "he": "לעומת כל זאת, סוגיות הגמרא בתלמודים, ובעיקר בתלמוד הבבלי, אינן מסודרות בסדר פנימי: המעברים הפנימיים ספרותיים, אסוציאטיביים וספונטניים, מרובים בהם שרשורים מקריים ובעיקר סימנים שנועדו במפורש לזיכרון. כל זה מעיד על תרבות של לימוד על פה, הגם שבתשתית הדיון נמצא טקסט מנוסח של המשנה.",
+   "en": "In contrast to all this, the gemara sugyot in the Talmuds, and especially in the Babylonian Talmud, are not arranged in an internal order: the internal transitions are literary, associative, and spontaneous, random chains are numerous in them, and especially mnemonic signs explicitly intended for memory. All this attests to a culture of oral study, even though at the foundation of the discussion lies a formulated text of the Mishnah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 27",
+   "he": "פוקס אף הרחיק לכת וטען שעוד לפני עריכת המשנה והתוספתא הייתה המשנה הקדומה כתובה.{fn 290: פוקס, התוספתא.} זו להערכתנו הערכה מרחיקת לכת מדי. הרבדים השונים שבמשנה והעריכות השונות מעידים כי המשנה הקדומה לא הייתה מעוצבת סופית. התנאים בבתי המדרש השונים התירו לעצמם להוסיף על המשניות הקדומות, לעדכנן ולצרף אליהן את פרי מחשבתם (ראו להלן). כל זה אינו אופייני לתרבות של עיסוק בספרות כתובה. כך, למשל, לא נהגו כלפי המקרא. בכל דיון שבו תנאים או אמוראים משתמשים בתורה הם מצטטים פסוק, ואת פירושיהם הם מציגים בנפרד מהטקסט המקראי.{fn 291: כל זאת בניגוד לדרך כתיבתם ולימודם של בני כיתות מדבר יהודה. שם התוספות מצורפות לגוף הטקסט המקראי, ולעיתים קשה לקורא להחליט מה שאבו מהמקרא, והיכן הוסיפו על הטקסט המקורי והמקודש.} יש להניח שהיו לתנאים פנקסי הלכה אישיים כתובים, אך ספק אם היו ספרי משנה ערוכים ומפורטים. עם זאת עמדנו על כך שאכן פה ושם אנו מוצאים סימנים למשניות קדומות כתובות, ולשינויי עריכה ופירוש שרק הנחה זו מסבירה אותם (לעיל, סעיף ד).",
+   "en": "Fox even went so far as to claim that already before the redaction of the Mishnah and the Tosefta, the early Mishnah was written down.{fn 290: Fox, *Ha-Tosefta*.} This, in our assessment, is too far-reaching an evaluation. The various strata in the Mishnah and the various redactions attest that the early Mishnah was not in its final form. The Tannaim in the various batei midrash permitted themselves to add to the early mishnayot, to update them, and to attach to them the fruit of their thought (see below). All this is not characteristic of a culture of engagement with written literature. Thus, for example, they did not act toward Scripture. In every discussion in which Tannaim or Amoraim make use of the Torah, they quote a verse, and they present their interpretations separately from the biblical text.{fn 291: All this is in contrast to the manner of writing and study of the members of the Judean Desert sects. There the additions are attached to the body of the biblical text, and at times it is difficult for the reader to decide what they drew from Scripture and where they added to the original and sacred text.} One may assume that the Tannaim had personal written halakhic notebooks, but it is doubtful whether there were edited and detailed books of Mishnah. Nevertheless, we have noted that indeed here and there we find signs of written early mishnayot, and of editorial and interpretive changes that only this assumption explains (above, section d).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 28",
+   "he": "ה. בספרות חז\"ל מושם דגש רב על המסירה המדויקת של המסורת, אך כל הלומד דברי חז\"ל בעיון ולפי כללי \"הפילולוגיה הגבוהה\" מבחין בשינויי המסירה שחלו בספרות חז\"ל: ברייתות קדומות הותאמו למציאות הלכתית וריאלית חדשה, נוספו שינויים מפני ה\"כבוד\" ונערכו התאמות והשמטות מבניות אחרות.{fn 292: עיקרון זה כבר הוכח במחקרים שונים, ובחיבור זה הוכחו מקרים מספר שבהם \"עודכנו\" דברי תנאים כך שיתאימו לאווירה בבית המדרש האמוראי. להלן נחזור לכך בסעיף הברייתות שבתלמודים.} בניגוד לברייתות, המשנה עצמה נמסרה ביתר קפדנות, ושיבושי המסירה מועטים. מרבית השינויים, כולל השינויים הקדומים, נובעים מטעויות מעתיקים ולא משכחה או מהשמטה מבנית.{fn 293: אפשטיין, מבואות, עמ' 726-439.} על משמעותה של קביעה זו נעמוד להלן במפורט.",
+   "en": "e. In rabbinic literature great emphasis is placed on the exact transmission of tradition, yet anyone who studies the words of the sages closely and according to the rules of \"higher philology\" discerns the changes in transmission that occurred in rabbinic literature: early baraitot were adapted to a new halakhic and material reality, changes were added out of \"respect,\" and other structural adaptations and omissions were made.{fn 292: This principle has already been proven in various studies, and in this work a number of cases have been proven in which the words of Tannaim were \"updated\" so as to fit the atmosphere in the Amoraic beit midrash. Below we shall return to this in the section on the baraitot in the Talmuds.} In contrast to the baraitot, the Mishnah itself was transmitted moremeticulously, and corruptions of transmission are few. Most of the changes, including the early changes, stem from copyists' errors and not from forgetfulness or structural omission.{fn 293: Epstein, *Mevo'ot*, pp. 439-726.} On the significance of this determination we shall dwell below in detail.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 29",
+   "he": "ו. על קצב התפשטות רעיונות התורה שבעל פה איננו יכולים לומר רבות. מן המקורות עולה בבירור שחכמים הרבו להיפגש ולהתדיין. חכמים היו קבוצה קטנה שפעלה באזור גאוגרפי מצומצם יחסית, ולכן בתרבות בית המדרש הפצת התרבות היא אנכית ואופקית כאחת.",
+   "en": "f. On the pace of the spread of the ideas of the Oral Torah we cannot say much. From the sources it emerges clearly that sages frequently met and debated with one another. Sages were a small group that operated in a relatively limited geographical area, and therefore in the culture of the beit midrash the dissemination of culture is both vertical and horizontal at once.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 30",
+   "he": "ז. ל\"שינון\" נודע מקום חשוב בתהליך הלימוד. השינון נעשה בקול רם ובנעימה. \"ובנעימה שהיה משה שומע בו היה משמיע את ישראל\" (מכילתא, יתרו בחדש ד, עמ' 216), \"ואמר רבי שפטיה אמר רבי יוחנן: כל הקורא בלא נעימה ושונה בלא זמרה עליו הכתוב אומר: 'וגם אני נתתי להם חֻקים לא טובים' וגו' \".{fn 294: בבלי, מגילה לב ע\"א; מסכת סופרים, ג י, עמ' 127, והשווה היכלות רבתי, ט ג, עמ' פג: \"נעימה קדושה\".} הלימוד היה בקול רם, הגם שמן הסתם קדם ללימוד בקול רם לימוד שקט: \"דאמר רבא, לעולם ילמוד אדם תורה ואחר כך יהגה\" (ברכות סג ע\"ב), ובמסורת אחרת ברוריה זועמת על תלמיד הלומד בלחש ואינו הוגה, שכן לימוד בלחש משתכח (עירובין נג ע\"ב-עד ע\"א). השינון עצמו תופס מקום מרכזי בתהליך הלימוד, \"אינו דומה מי ששונה פרקו מאה פעמים למי ששונה פרקו מאה פעמים ואחת\",{fn 295: קהלת זוטא, ט ו, ומקבילות במדרש תהלים, לא ט, עמ' 241; בבלי, חגיגה ט ע\"ב.} והחובה לשנן חוזרת במקורות רבים, תנאיים כאמוראיים.{fn 296: ספרי דברים, ד, עמ' 13; שמות רבה, מז ה; במדבר רבה, יא ג; תנחומא, נח ג, עמ' 12.} המסורת מסבירה שפרישת הצדוקים הייתה תוצאה ישירה של שינון קלוקל (אבות דרבי נתן, נו\"א פ\"ה; נו\"ב פ\"י, עמ' 26). השינון הוא אחת התכונות המובהקות המיוחסות לחכמים,{fn 297: רבי יוסי הגלילי (אבות דרבי נתן, נו\"א פי\"ח, עמ' 68); רבי שמעון (אבות דרבי נתן, נו\"א פי\"ח, עמ' 69).} ומצינו גם תיאור חי של הצורך הדחוף בחזרה ובשינון, \"שאם יושב אדם ששה חדשים ואינו חוזר בה נמצא אומר על טמא טהור ועל טהור טמא\" (אבות דרבי נתן, נו\"א פכ\"ד, עמ' 78).",
+   "en": "7. \"Repetition\" (*shinnun*) occupied an important place in the learning process. Repetition was done aloud and with a melody: \"And with the melody in which Moses heard it, he made Israel hear it\" (Mekhilta, Yitro, Baḥodesh 4, p. 216); \"And R. Shefatyah said in the name of R. Yoḥanan: Anyone who reads [Scripture] without a melody and repeats [Mishnah] without a chant, of him Scripture says: 'Moreover I gave them statutes that were not good,' etc. [Ezek 20:25].\"{fn 294: Bavli, Megillah 32a; Tractate Soferim 3:10, p. 127; and compare *Hekhalot Rabbati* 9:3, p. 83: \"a holy melody.\"} Study was done aloud, even though silent study presumably preceded study aloud: \"For Rava said: A person should always learn Torah and afterward pronounce [or: ponder] it\" (Berakhot 63b); and in another tradition, Beruriah is angry with a student who studies in a whisper and does not pronounce it aloud, since study in a whisper is forgotten (Eruvin 53b–74a⚠1). Repetition itself occupies a central place in the learning process: \"One who repeats his chapter a hundred times is not to be compared to one who repeats his chapter a hundred and one times,\"{fn 295: Kohelet Zuta 9:6, and parallels in Midrash Tehillim 31:9, p. 241; Bavli, Ḥagigah 9b.} and the obligation to repeat recurs in many sources, Tannaitic and Amoraic alike.{fn 296: Sifre Devarim 4, p. 13; Shemot Rabbah 47:5; Bamidbar Rabbah 11:3; Tanḥuma, Noaḥ 3, p. 12.} Tradition explains that the secession of the Sadducees was a direct result of faulty repetition (Avot de-Rabbi Nathan, Version A, ch. 5; Version B, ch. 10, p. 26). Repetition is one of the distinctive traits attributed to the sages,{fn 297: R. Yose the Galilean (Avot de-Rabbi Nathan, Version A, ch. 18, p. 68); R. Simeon (Avot de-Rabbi Nathan, Version A, ch. 18, p. 69).} and we also find a vivid description of the urgent need for review and repetition: \"For if a person sits for six months and does not review it, he ends up declaring the impure pure and the pure impure\" (Avot de-Rabbi Nathan, Version A, ch. 24, p. 78).",
+   "notes": {
+    "1": {
+     "he": "נג ע\"ב-עד ע\"א",
+     "note": "Typo in the folio number; read נד ע\"א (54a) instead of עד ע\"א (74a). The Beruriah passage is in Bavli Eruvin 53b–54a."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 31",
+   "he": "סדר הלימוד כלל רכיבי שינון אחדים: תחילה הרב שונה והתלמיד \"עונה אחריו\" – חוזר משפט אחר משפט, לאחר מכן \"אומר לו רבו [כך צ\"ל]: נאמר אני ואתה\"– שניהם שונים בכעין מקהלה (תנחומא, כי תשא טז). הרב עצמו שינן את החומר לעצמו עד שמשנתו הייתה סדורה ומשוננת (ספרי דברים, לד, עמ' 60). מסופר על ריש לקיש, למשל, ששינן משנתו ארבעים פעם (בבלי, תענית ח ע\"א), וכך גם למד משה מריבונו של עולם ששינן את התורה פעמיים לעצמו ופעם נוספת למשה, סך הכול שלוש או אף ארבע פעמים.{fn 298: בראשית רבה, כד ה, עמ' 234; שמות רבה, מ א, ומקבילות.}",
+   "en": "The order of study included several components of repetition: first the master repeats and the student \"answers after him\" – repeating sentence after sentence; afterward \"his master [so it should read] says to him: Let us say it, you and I\" – both of them repeating in a sort of chorus (Tanḥuma, Ki Tissa 16). The master himself repeated the material to himself until his Mishnah was ordered and well-rehearsed (Sifre Devarim 34, p. 60). It is told of Resh Lakish, for example, that he repeated his Mishnah forty times (Bavli, Ta'anit 8a), and so too Moses learned from the Master of the Universe, who repeated the Torah twice to Himself and once more to Moses, a total of three or even four times.{fn 298: Bereshit Rabbah 24:5, p. 234; Shemot Rabbah 40:1, and parallels.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael, Preface, The Beit Midrash Culture; Between Written and Oral Tradition 32",
+   "he": "לימוד בקול רם ובנעימה הופך במהרה לדקלום. ללימוד מעין זה, כמו גם לשינון מתמיד, השפעה ברורה על צמצום הבקרה, ופיחות ביצירה ובמחשבה עצמית יוצרת.",
+   "en": "Study aloud and with a melody quickly turns into recitation. Study of this sort, like constant repetition, has a clear effect in reducing critical scrutiny and diminishing creativity and independent creative thought.",
+   "notes": {}
+  }
+ ]
+}

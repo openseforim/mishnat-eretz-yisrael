@@ -1,0 +1,1054 @@
+{
+ "unit": "nazir-introduction",
+ "kind": "tractate-introduction",
+ "tractate": "Nazir",
+ "section_en": "Preface",
+ "section_he": "מבוא",
+ "title": "Mishnat Eretz Yisrael on Mishnah Nazir",
+ "heTitle": "משנת ארץ ישראל על משנה נזיר",
+ "versionTitle": "Mishnat Eretz Yisrael, Seder Nashim, Jerusalem, 2013-2019",
+ "license": "CC-BY",
+ "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH003505171/NLI",
+ "gs_path": "gs://sefaria-export/json/Mishnah/Modern Commentary on Mishnah/Mishnat Eretz Yisrael/Seder Nashim/Mishnat Eretz Yisrael on Mishnah Nazir/Hebrew/Mishnat Eretz Yisrael, Seder Nashim, Jerusalem, 2013-2019.json",
+ "translation_models": [
+  "google/gemini-4-argon"
+ ],
+ "segments_translated": 155,
+ "segments_total": 155,
+ "translation_note": "Machine translation (OpenRouter), not reviewed. Source CC-BY (Sefaria).",
+ "segments": [
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:1",
+   "he": "**מקראות**",
+   "en": "**Biblical Verses**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:2",
+   "he": "במדבר פרק ו",
+   "en": "Numbers Chapter 6",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:3",
+   "he": "(א) וידבר ה' אל משה לאמר:",
+   "en": "(1) And the Lord spoke to Moses, saying:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:4",
+   "he": "(ב) דבר אל בני ישראל ואמרת אלהם איש או אשה כי יפלא לנדֹר נדר נזיר להזיר לה':",
+   "en": "(2) Speak to the children of Israel and say to them: When a man or a woman shall explicitly utter a vow, the vow of a nazirite, to separate himself to the Lord:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:5",
+   "he": "(ג) מיין ושכר יזיר חֹמץ יין וחֹמץ שכר לא ישתה וכל משרת ענבים לא ישתה וענבים לחים ויבשים לא יאכל:",
+   "en": "(3) He shall abstain from wine and strong drink; he shall drink no vinegar of wine, or vinegar of strong drink, neither shall he drink any liquor of grapes, nor eat fresh grapes or dried.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:6",
+   "he": "(ד) כל ימי נזרו מכל אשר יֵעשה מגפן היין מחרצנים ועד זג לא יאכל:",
+   "en": "(4) All the days of his naziriteship shall he eat nothing that is made of the grapevine, from the kernels even to the husk.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:7",
+   "he": "(ה) כל ימי נדר נזרו תער לא יעבֹר על ראשו עד מלאת הימִם אשר יזיר לה' קדֹש יהיה גדל פרע שער ראשו:",
+   "en": "(5) All the days of the vow of his naziriteship no razor shall pass upon his head; until the days be fulfilled, in which he separates himself to the Lord, he shall be holy, he shall let the locks of the hair of his head grow long.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:8",
+   "he": "(ו) כל ימי הזירו לה' על נפש מת לא יבֹא:",
+   "en": "(6) All the days that he separates himself to the Lord he shall not come near to a dead body.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:9",
+   "he": "(ז) לאביו ולאמו לאחיו ולאחֹתו לא יטמא להם במֹתם כי נזר אלהיו על ראשו:",
+   "en": "(7) He shall not make himself impure for his father, or for his mother, for his brother, or for his sister, when they die; because the crown of his God is upon his head.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:10",
+   "he": "(ח) כל ימי נזרו קדֹש הוא לה':",
+   "en": "(8) All the days of his naziriteship he is holy to the Lord.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:11",
+   "he": "(ט) וכי ימות מת עליו בפתע פתאם וטִמא ראש נזרו וגלח ראשו ביום טהרתו ביום השביעי יגלחנו:",
+   "en": "(9) And if any man die very suddenly beside him, and he defile the head of his naziriteship; then he shall shave his head in the day of his cleansing, on the seventh day shall he shave it.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:12",
+   "he": "(י) וביום השמיני יבִא שתי תֹרים או שני בני יונה אל הכהן אל פתח אהל מועד:",
+   "en": "(10) And on the eighth day he shall bring two turtledoves, or two young pigeons, to the priest, to the entrance of the Tent of Meeting.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:13",
+   "he": "(יא) ועשה הכהן אחד לחטאת ואחד לעֹלה וכפר עליו מאשר חטא על הנפש וקדש את ראשו ביום ההוא:",
+   "en": "(11) And the priest shall offer one for a sin-offering, and the other for a burnt-offering, and make atonement for him, for that he sinned by reason of the dead, and shall hallow his head that same day.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:14",
+   "he": "(יב) והזיר לה' את ימי נזרו והביא כבש בן שנתו לאשם והימים הראשֹנים יפְלו כי טמא נזרו:",
+   "en": "(12) And he shall rededicate to the Lord the days of his naziriteship, and shall bring a he-lamb of the first year for a guilt-offering; but the former days shall be void, because his naziriteship was defiled.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:15",
+   "he": "(יג) וזאת תורת הנזיר ביום מלֹאת ימי נזרו יביא אֹתו אל פתח אהל מועד:",
+   "en": "(13) And this is the law of the nazirite: when the days of his naziriteship are fulfilled, he shall bring him to the entrance of the Tent of Meeting.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:16",
+   "he": "(יד) והקריב את קרבנו לה' כבש בן שנתו תמים אחד לעֹלה וכַבשה אחת בת שנתה תמימה לחטאת ואיל אחד תמים לשלמים:",
+   "en": "(14) And he shall present his offering to the Lord, one he-lamb of the first year without blemish for a burnt-offering, and one ewe-lamb of the first year without blemish for a sin-offering, and one ram without blemish for peace-offerings;",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:17",
+   "he": "(טו) וסל מצות סלת חלֹת בלולֹת בשמן ורקיקי מצות משחים בשמן ומנחתם ונסכיהם:",
+   "en": "(15) And a basket of unleavened bread, cakes of fine flour mingled with oil, and unleavened wafers anointed with oil, and their meal-offering, and their drink-offerings.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:18",
+   "he": "(טז) והקריב הכהן לפני ה' ועשה את חטאתו ואת עֹלתו:",
+   "en": "(16) And the priest shall present them before the Lord, and shall offer his sin-offering, and his burnt-offering.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:19",
+   "he": "(יז) ואת האיל יעשה זבח שלמים לה' על סל המצות ועשה הכהן את מנחתו ואת נסכו:",
+   "en": "(17) And he shall offer the ram for a sacrifice of peace-offerings to the Lord, with the basket of unleavened bread; the priest shall also offer the meal-offering thereof, and the drink-offering thereof.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:20",
+   "he": "(יח) וגלח הנזיר פתח אהל מועד את ראש נזרו ולקח את שער ראש נזרו ונתן על האש אשר תחת זבח השלמים:",
+   "en": "(18) And the nazirite shall shave the head of his naziriteship at the entrance of the Tent of Meeting, and shall take the hair of the head of his naziriteship, and put it on the fire which is under the sacrifice of peace-offerings.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:21",
+   "he": "(יט) ולקח הכהן את הזרֹע בשלה מן האיל וחלת מצה אחת מן הסל ורקיק מצה אחד ונתן על כפי הנזיר אחר התגלחו את נזרו:",
+   "en": "(19) And the priest shall take the sodden shoulder of the ram, and one unleavened cake out of the basket, and one unleavened wafer, and shall put them upon the hands of the nazirite, after he has shaven his naziriteship.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:22",
+   "he": "(כ) והניף אותם הכהן תנופה לפני ה' קֹדש הוא לכהן על חזה התנופה ועל שוק התרומה ואחר ישתה הנזיר יין:",
+   "en": "(20) And the priest shall wave them for a wave-offering before the Lord; this is holy for the priest, together with the breast of waving and the thigh of heaving; and after that the nazirite may drink wine.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 1:23",
+   "he": "(כא) זאת תורת הנזיר אשר ידֹר קרבנו לה' על נזרו מלבד אשר תשיג ידו כפי נדרו אשר ידֹר כן יעשה על תורת נזרו:",
+   "en": "(21) This is the law of the nazirite who vows, his offering to the Lord for his naziriteship, beside that which his means suffice; according to his vow which he vows, so he must do after the law of his naziriteship.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 2:1",
+   "he": "**הקדמה**",
+   "en": "**Preface**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 2:2",
+   "he": "הנזירות היא אחד מסוגי הנדר. הנודר נודר נדר רגיל אלא שבמילה אחת הוא מקבל עליו סדרה מגובשת של איסורים: לא לשתות יין, לא לגדל שׂער ולא להיטמא, ובסוף ימי הנזירות הוא מגלח את שׂערו, מקריב קרבנות וחוזר להיות כאחד האדם. פילון קורא לנזירות εύχη μεγάλη (הנדר הגדול – חוקים מיוחדים א 247-8); זהו הביטוי היווני המקובל לנדרים בכתוֹבות, ראו המבוא לנדרים.",
+   "en": "Naziriteship is one of the types of vow. The one who vows makes an ordinary vow, except that with a single word he takes upon himself a consolidated series of prohibitions: not to drink wine, not to grow hair⚠1 and not to become impure, and at the end of the days of naziriteship he shaves his hair, brings sacrifices, and returns to being like any other person. Philo calls naziriteship *euchē megalē* (the Great Vow – *Special Laws* I, 247–248); this is the accepted Greek expression for vows in inscriptions; see the Introduction to Nedarim.",
+   "notes": {
+    "1": {
+     "he": "לא לגדל שׂער",
+     "note": "The Hebrew says literally 'not to grow hair'; this is a slip in the source for 'not to cut hair' (or 'to grow hair')."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 2:3",
+   "he": "כפי שנראה בהמשך דיוננו, לפחות במחשבת חז\"ל הקרבת הקרבנות הייתה ממטרות הנזירות, והגילוח היה מעמד חשוב בפני עצמו. לפרשת הנזיר מוקדשת פרשה שלמה בספר במדבר, והיא צוטטה לעיל. בנוסף לכך נזכרים הנזירים בכמה פסוקים ופרשיות במקרא. מבחינה משפטית הנזירות שייכת, אפוא, למשפחת הנדרים יחד עם הנדר הכללי, נדר הערכין, השבועה וההקדש. מבחינה חברתית הנזירות מבטאת סגפנות מתונה וקדושה. ההימנעות משתיית יין היא סגפנות של ממש, אך לא סגפנות קיצונית. גם הימנעות מתספורת היא סגפנות קלה בלבד, ויותר משיש בה סיגוף יש בה הצהרה כלפי החברה החיצונית והתנהגות שיש בה מההפגנה כלפי חוץ. השמירה על טהרה היא באותה מידה שנדרש לכך הכהן, והיא מצווה הקשורה בחיי קודש. מעיון קצר במקרא ברור שהתנ\"ך רואה בנזירות מעלה גדולה. קבלת עול הנזירות נקראת \"הפלאה\" (במדבר ו', ב ועוד), וכן אומר הנביא: \"ואקים מבניכם לנביאים ומבחוריכם לנזִרים, האף אין זאת בני ישראל נאֻם ה', ותשקו את הנזִרים יין ועל הנביאים צויתם לאמר לא תִנבאו\" (עמוס ב', יא-יב). ה\"מינוי\" לנזיר הוא זכות גדולה, ובני ישראל נאשמים בכך שמנעו מהנזירים לשמור על מצוותיהם. כמו כן \"זכו נזיריה משלג\" (איכה ד', ז), פסוק המלמד על תפיסת הנזיר כצדיק הראוי להוקרה בחברה. המונח \"נזיר\" נגזר מלשון \"נזר\", שהוא כתר, המתאים למלך. בתנ\"ך נזכרים שלושה נזירים: יוסף מכונה \"נזיר אחיו\" (בראשית מ\"ט, כו), שמשון המתאר עצמו כנזיר ה' (שופטים ט\"ז, יז) ושמואל. לפי נוסח המסורה על שמואל לא נאמר הדבר במפורש, אך ניתן להבין זאת, ואילו לפי נוסח מגילות קומראן המונח \"נזיר\" מופיע במפורש (שמ\"א א', יא, להלן משנה פ\"ט מ\"ה, וראו פירושנו לה).",
+   "en": "As we shall see later in our discussion, at least in the thought of the Sages the bringing of sacrifices was among the purposes of naziriteship, and the shaving was an important ceremony in its own right. An entire pericope in the Book of Numbers is dedicated to the chapter of the nazirite, and it has been quoted above. In addition to this, nazirites are mentioned in several verses and pericopes in the Bible. From a legal standpoint, naziriteship belongs, therefore, to the family of vows, together with the general vow, the valuation vow (*arakhin*), the oath, and consecration (*hekdesh*). From a social standpoint, naziriteship expresses moderate asceticism and holiness. Abstaining from drinking wine is real asceticism, though not extreme asceticism. Abstaining from cutting one's hair is likewise only mild asceticism, and more than involving self-mortification, it involves a declaration toward outside society and behavior that has an element of outward demonstration. Maintaining purity is to the same degree that is required of the priest, and it is a mitzvah connected with a life of holiness. From a brief glance at the Bible it is clear that the Bible sees great virtue in naziriteship. Accepting the yoke of naziriteship is called *hafla'ah* [an explicit or wondrous utterance] (Num 6:2 et al.), and so too says the prophet: \"And I raised up of your sons for prophets, and of your young men for nazirites. Is it not even thus, O children of Israel? says the Lord. But you gave the nazirites wine to drink, and commanded the prophets, saying: Prophesy not\" (Amos 2:11–12). The \"appointment\" as a nazirite is a great privilege, and the children of Israel are accused of having prevented the nazirites from keeping their commandments. Similarly, \"Her nazirites were purer than snow\" (Lam 4:7), a verse that teaches of the perception of the nazirite as a righteous person worthy of esteem in society. The term *nazir* is derived from the word *nezer*, which is a crown, fitting for a king. Three nazirites are mentioned in the Bible: Joseph is called \"the nazirite [*nezir*] of his brothers\" (Gen 49:26), Samson, who describes himself as a nazirite of God (Judg 16:17), and Samuel. According to the Masoretic Text regarding Samuel, this is not stated explicitly, though it can be understood thus, whereas according to the text of the Qumran scrolls the term *nazir* appears explicitly (1 Sam 1:11, below, Mishnah 9:5, and see our commentary there).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 2:4",
+   "he": "לא נעסוק כאן בנזירות בעולם המזרחי, ואף לא בבירור העדות המקראית. נסתפק בכך שהרושם במקרא הוא שהנזיר הוא דמות חיובית ביותר, כמו הנביא. שמשון אמנם איננו מתואר כדמות מושלמת; אף שהוא דמות חיובית יש בהתנהגותו פגמים וגחמות, אך שמואל הוא ודאי מצדיקי עולם.",
+   "en": "We shall not deal here with naziriteship in the Near Eastern world, nor with clarifying the biblical testimony. We shall suffice with noting that the impression in the Bible is that the nazirite is a most positive figure, like the prophet. Samson, to be sure, is not described as a perfect figure; although he is a positive figure, there are flaws and caprices in his behavior, but Samuel is certainly among the righteous of the world.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 3:1",
+   "he": "**ימי בית שני **",
+   "en": "**The Second Temple Period**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 3:2",
+   "he": "בימי בית שני נידונה הנזירות ארוכות. בן סירא קובע ששמואל היה נזיר (בן סירא מו יג). מבחינתו יש בכך מעלה גדולה, ובדיוננו (פ\"ט מ\"ה) התחבטנו האם זו פרשנותו לכתוב, או נוסח המקרא שעמד לפניו. במעמד המצפה המתואר בספר מכבים מעמיד יהודה את הנזירים שאינם יכולים להשלים את נזירותם, ושוב התיאור הוא של צדיקי עולם המקיימים מצוות ה' וראויים לסיוע מהקב\"ה (מכבים א ג 49). פילון מקדיש לנזירים סדרת דיונים. במסגרת דיוניו בחוק היהודי{fn 1: על החוקים, א 254-247.} הוא מגדיר את הנזירות כ\"נדר גדול\", נדר שבו מקריב אדם את עצמו לאחר שכבר הקדיש לאל מרכושו. את קרבן החטאת שמביא הנזיר הוא מסביר בכך שייתכן שהנזיר חטא. לאחר מכן הוא מקדיש את רוב הדיון לקרבנות, שעבורו הם מרכיב מרכזי בנזירות. בכך כמובן יש סתירה פנימית. הנזיר מביא אפוא לא מעצמו אלא קרבנות בהמה, ורק גילוח השׂער ושרפתו הם מעין תחליף לקרבן אדם, שכן קרבן כזה איננו ראוי ואיננו רצוי.",
+   "en": "In the Second Temple period naziriteship was discussed at length. Ben Sira states that Samuel was a nazirite (Ben Sira 46:13). From his perspective there is great virtue in this, and in our discussion (9:5) we deliberated whether this is his interpretation of the verse, or the text of the Bible that stood before him. At the assembly at Mizpah described in the Book of Maccabees, Judah presents the nazirites who are unable to complete their naziriteship, and again the description is of the righteous of the world who fulfill the commandments of the Lord and are worthy of assistance from the Holy One, blessed be He (1 Maccabees 3:49). Philo devotes a series of discussions to nazirites. Within the framework of his discussions of Jewish law{fn 1: *On the Special Laws*, I, 247–254.} he defines naziriteship as a \"Great Vow,\" a vow in which a person offers himself after having already dedicated of his property to God. He explains the sin-offering that the nazirite brings by the fact that the nazirite may have sinned. Afterward he devotes most of the discussion to the sacrifices, which for him are a central component of naziriteship. In this, of course, there is an internal contradiction. The nazirite thus brings not of himself, but animal sacrifices, and only the shaving of the hair and its burning are a sort of substitute for human sacrifice, since such a sacrifice is neither fitting nor desirable.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 3:3",
+   "he": "יוספוס מקדיש לנזירות שני סוגי דיונים. הראשון הוא דיון עקרוני במסגרת סיכומי המצוות שלו, והשני סיפורים פרטניים על נזירות. בקדמוניות ד 72 הוא מזכיר את הנזירים בהקשר אחד עם האומר \"ערכי עלי\"; הוא רואה בנזירות נדר של קדושה, וברור שלדעתו הפעולה חיובית ורצויה. בניגוד להלכה הוא מדגיש שהשׂערות ניתנות לכהנים ואינן נשרפות, ברם דומה שהכוונה שהן ניתנות למקדש, וכי מה כבר יכולים הכהנים לעשות בשׂערות.",
+   "en": "Josephus devotes two types of discussions to naziriteship. The first is a discussion of principle within the framework of his summaries of the commandments, and the second is specific stories about naziriteship. In *Antiquities* IV, 72 he mentions the nazirites in a single context with one who says \"My valuation is upon me\"; he sees in naziriteship a vow of holiness, and it is clear that in his opinion the act is positive and desirable. Contrary to the halakhah, he emphasizes that the hairs are given to the priests and are not burned; however, it seems that the intention is that they are given to the Temple, for what after all could the priests do with the hairs?",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 3:4",
+   "he": "יוספוס מספר ששמשון היה נזיר רגיל (קד', ה 278-277). תיאורו את שמשון הוא של דמות שנויה במחלוקת שקלקלה את מעשיה. אפשר שהגדרתו כנזיר ממעיטה מדמות הנזיר, מאידך גיסא אין הוא חורג מהמסופר במקרא. הוא אמנם שיפוטי יותר מהמפורש במקרא, אך השיפוט משתמע מפשט הכתובים. כנגד זה שמואל איננו מתואר כנזיר, כפי שנעלה בפירושנו לפ\"ט מ\"ה. הוא מספר על נזירותה של ברניקי ועל אגריפס הראשון שמימן את הקרבנות לנזירים רבים (מלח', ב 314-313; קד', יט 294). בתיאורים אלו עדות להתפשטות הנזירות, אך לא למידת ההערכה אליה. על תופעה זו של מימון קרבנות נזירים נעמוד להלן.",
+   "en": "Josephus relates that Samson was an ordinary nazirite (*Antiquities* V, 277–278). His description of Samson is that of a controversial figure who corrupted his deeds. It is possible that defining him as a nazirite diminishes the image of the nazirite; on the other hand, he does not deviate from what is told in the Bible. While he is more judgmental than what is explicit in the Bible, the judgment is implied by the plain sense of the verses. By contrast, Samuel is not described as a nazirite, as we shall bring up in our commentary to 9:5. He tells of the naziriteship of Berenice and of Agrippa I, who funded the sacrifices for many nazirites (*Jewish War* II, 313–314; *Antiquities* XIX, 294). In these descriptions there is testimony to the spread of naziriteship, though not to the degree of esteem for it. We shall dwell below on this phenomenon of funding the sacrifices of nazirites.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 3:5",
+   "he": "בירושלים נתגלו שתי כתובות קבר, האחת של חנניה בן יהונתן הנזיר והאחרת של חנניה בן הנזיר.{fn 2: אביגד, נזיר; נוה, עברית. הכתובת בעברית, ברם אי אפשר ללמוד מממצא יחיד על כך שהנזירים הקפידו על שימוש בעברית.} האזכור מעיד על גאוות בני המשפחה באביהם הנזיר, ובעיקר על תדירות התופעה. עם זאת, מובן שאחוזת קבר אחת איננה מעידה רבות (איור 1).",
+   "en": "In Jerusalem two burial inscriptions were discovered, one of Ḥananiah son of Yehonatan the Nazirite and the other of Ḥananiah son of the Nazirite.{fn 2: Avigad, \"Nazir\"; Naveh, \"Ivrit.\" The inscription is in Hebrew, however one cannot learn from a single find that the nazirites were meticulous about using Hebrew.} The mention attests to the pride of the family members in their nazirite father, and chiefly to the frequency of the phenomenon. Nevertheless, it is understood that a single burial estate does not attest to much (Fig. 1).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 3:6",
+   "he": "חוקרי הברית החדשה ניסו למצוא הד לנזירות באוונגליונים, אך דומה שאין שם הד למונח \"נזיר\". ישו מתבטא בקשר לשתיית יין,{fn 3: מרקוס יד 25; טו 23.} אך אין בכך ראיה לנזירות. גם המונח \"נוצרי\" איננו מלמד על נזירות אלא על מוצאו מנצרת. לעומת זאת יוחנן המטביל מתואר כנזיר,{fn 4: לוקס א 15.} ומוסב עליו הפסוק המצוטט בפראפרזה \"יין ושכר אל ישתה\", אם כי המונח \"נזיר\" נעדר.",
+   "en": "New Testament scholars have tried to find an echo of naziriteship in the Gospels, but it seems that there is no echo there of the term \"nazirite.\" Jesus expresses himself in connection with drinking wine,{fn 3: Mark 14:25; 15:23.} but there is no proof in this of naziriteship. The term *noẓri* [Nazarene] likewise does not teach of naziriteship, but of his origin from Nazareth. By contrast, John the Baptist is described as a nazirite,{fn 4: Luke 1:15.} and the verse quoted in paraphrase, \"he shall drink no wine nor strong drink,\" is applied to him, although the term \"nazirite\" is absent.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 3:7",
+   "he": "במעשי פאולוס יש סדרה של התייחסויות לנזירות. הוא נוסע עם עקילס הנזיר, עקילס מגלח את ראשו בדרך, וכפי שנראה לא הייתה חובה לגלח בירושלים (להלן).{fn 5: מעשי השליחים יח 18.} המשפט מבטא גם את התפיסה שתיתכן נזירות בחוץ לארץ, אבל את הקרבן יש להביא בארץ. בבואו לירושלים גם הוא מקבל עליו לממן ארבעה נזירים.{fn 6: מעשי השליחים כא 27-23.} עוד נזכיר שמסורת נוצרית מאוחרת מספרת שיעקב אחי ישו היה נזיר.{fn 7: הגסיפוס אצל אווסביוס, היסטוריה כנסייתית, ב כג.}",
+   "en": "In the Acts of Paul [Acts of the Apostles] there is a series of references to naziriteship. He travels with Aquila the nazirite; Aquila⚠1 shaves his head on the way, and as we shall see there was no obligation to shave in Jerusalem (below).{fn 5: Acts of the Apostles 18:18.} The sentence also expresses the perception that naziriteship is possible outside of Eretz Yisrael, but the sacrifice must be brought in Eretz Yisrael. Upon his arrival in Jerusalem, he too undertakes to fund four nazirites.{fn 6: Acts of the Apostles 21:23–27.} We shall further mention that a late Christian tradition relates that James the brother of Jesus was a nazirite.{fn 7: Hegesippus in Eusebius, *Ecclesiastical History*, II, 23.}",
+   "notes": {
+    "1": {
+     "he": "עקילס",
+     "note": "In Acts 18:18 the syntax is ambiguous as to whether Paul or Aquila shaved his head at Cenchreae, though it is commonly read of Paul; the authors take it as referring to Aquila."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 3:8",
+   "he": "מבין החיבורים הלא־יהודיים ראוי להזכיר את פלוטרך{fn 8: פלוטרך, שאלות 4.6.2; שטרן, סופרים, א, עמ' 553, 558.} המזכיר נוהג יהודי של הימנעות יחידים משתיית יין לתקופה מסוימת, ומקובל במחקר להניח שהכוונה לנזירים. תיאורו של פלוטרך מאוד לא מדויק והמידע שבידיו היה עמום אבל הוא מכיר את התופעה, או שמע עליה, אם כן הרי שהייתה זו תופעה בולטת בחברה היהודית.{fn 9: ראו עוד צ'יפי, נזירות, עמ' 191: השערות הארוכות של הנזירים מבליטות אותם, אבל בחודש ימים אין לכך ביטוי חיצוני. על ברניקי מסופר שכנזירה הלכה יחפה (אולי רק בעת העלייה לרגל, ככל עולה רגל רגיל). אולי נזירים גם לא חפפו ולא הסתרקו כחלק מן הביטוי המוקצן וההתבלטות.}",
+   "en": "Among the non-Jewish works it is worth mentioning Plutarch,{fn 8: Plutarch, *Quaestiones Convivales* [Table-Talk] 4.6.2; Stern, *Greek and Latin Authors on Jews and Judaism*, I, pp. 553, 558.} who mentions a Jewish custom of individuals abstaining from drinking wine for a certain period, and it is accepted in scholarship to assume that the reference is to nazirites. Plutarch's description is very inaccurate and the information in his possession was vague, but he knows of the phenomenon, or had heard of it; if so, this was a prominent phenomenon in Jewish society.{fn 9: See further Chepey, *Nazirites in Late Second Temple Judaism*, p. 191: the long hair of the nazirites made them stand out, but in a thirty-day period this has no outward expression. Of Berenice it is told that as a nazirite she walked barefoot (perhaps only during the pilgrimage, like every ordinary pilgrim). Perhaps nazirites also did not wash or comb their hair as part of the extreme expression and standing out.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 3:9",
+   "he": "כל האזכורים הללו מלמדים שתופעת הנזירות הייתה נפוצה בימי הבית. הם מצטרפים לסיפורי הנזירות שבספרות חז\"ל שאותם נבחן להלן. עוד אנו לומדים שאין בהם שמץ של הסתייגות מהנזירות: או שהתיאור ניטרלי, או שיש בו התלהבות מקדושתם ומסגפנותם של הנזירים.",
+   "en": "All these mentions teach that the phenomenon of naziriteship was widespread in the days of the Temple. They join the stories of naziriteship in rabbinic literature, which we will examine below. We learn further that there is not a trace of reservation in them regarding naziriteship: either the description is neutral, or there is enthusiasm in it for the holiness and asceticism of the nazirites.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 3:10",
+   "he": "הנזירים נדרשו לשמור על טהרה. בתורה ובהלכה אין רמז באשר לחומרת הטהרה שעליה שמרו. לכאורה כל השומרים שומרים על טהרה באותה צורה. אבל במבוא למסכת חגיגה ראינו שהיו סוגים שונים של טהרה (חולין, תרומה, קודש, חטאת). במבוא למסכת פרה נוסיף עוד פרטים רבים על השוני בהתנהגות האופיינית לקבוצות המחמירים השונות. משנה מקרית במסכת כלים מלמדת על אופייה של שמירת הטהרה של הנזירים. המשנה מספרת \"וזו היתה כירת הנזירים שבירושלים שכנגד הסלע\" (כלים פ\"ו מ\"ב) – אם כן הנזירים בירושלים החמירו החמרה יתרה בדיני טהרה, ובישלו את מזונם בכירה מאולתרת שאיננה מקבלת טומאה. המנהג המקומי מחמיר, אפוא, יותר מההלכה הפורמלית. משנתנו מצטרפת לעדויות על הווי הנזירים בירושלים. נזירים אלו בלטו בשׂערם הארוך והמתינו באזור המקדש עד שיימצא תורם שיממן את קרבנם. החומרה היתרה אינה הלכתית, אלא מעידה על אימת הטומאה וההחמרה האופייניות למסכת פרה,{fn 10: ראו המבוא למסכת פרה.} וכנראה גם להתנהגותם של הנזירים.",
+   "en": "The nazirites were required to observe purity. In the Torah and in the halakhah there is no hint as to the stringency of the purity that they observed. Ostensibly, all who observe purity observe it in the same way. However, in the introduction to Tractate Chagigah we saw that there were different degrees of purity (ordinary food, terumah, sacred offerings, purification-water). In the introduction to Tractate Parah we will add many further details about the difference in behavior characteristic of the various stringent groups. An incidental mishnah in Tractate Kelim teaches about the nature of the nazirites' observance of purity. The Mishnah relates: \"And such was the stove of the nazirites in Jerusalem, which was opposite the crag\" (Kelim 6:2) – if so, the nazirites in Jerusalem practiced extreme stringency in the laws of purity, and cooked their food on an improvised stove that is not susceptible to impurity. The local custom was thus more stringent than the formal halakhah. Our mishnah joins the testimonies regarding the way of life of the nazirites in Jerusalem. These nazirites stood out by their long hair and waited in the Temple area until a donor would be found to fund their sacrifice. The extreme stringency is not halakhic, but testifies to the dread of impurity and the stringency characteristic of Tractate Parah,{fn 10: See the introduction to Tractate Parah.} and apparently also of the behavior of the nazirites.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 4:1",
+   "he": "**הנזירות בספרות חז\"ל**",
+   "en": "**Naziriteship in Rabbinic Literature**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 4:2",
+   "he": "מבחינתם של חז\"ל הנזירות היא תופעה היסטורית שכבר איננה קיימת בימיהם. לפי ההלכה אין נזירות בזמן הזה. ואכן, בכל תולדות ישראל לא נודע על המשך של הנזירות. היו אנשים שנטלו על עצמם לא לשתות יין, אך לא את כל נדרי הנזירות. אמנם הרמב\"ם פסק שנזירות נוהגת שלא בפני הבית (הלכות נזירות פ\"ב ה\"כ), אבל בפועל לא שמענו על תופעה זאת אלא במקרים מיוחדים וחריגים. הראב\"ד, בהערותיו לרמב\"ם, מניח שאסור לנדור בנזיר בזמן הזה. המשנה מספרת לתומה על נזירים שעלו מן הגולה מיד לאחר החורבן ומצאו את בית המקדש חרב (פ\"ה מ\"ד). כפי שהסברנו את המשנה הכול יודעים שאין נזירות לאחר החורבן, והמחלוקת היא רק האם נדר הנזירות מחייב התרת חכם או בטל מעצמו. לכל היותר טוענים חכמים שעל הנזיר להשלים נזירות עולם, אבל ודאי שאין לנדור בנזירות לאחר החורבן, ואכן, לא שמענו על נזירים בזמן המשנה והתלמוד (מלאחר החורבן). מסכת נזיר מצטרפת, אפוא, למסכתות המספרות על העבר, בימי הבית, עם מסכתות יומא, ביכורים, זבחים, מנחות וכיוצא באלו. עבורנו זו הזדמנות מיוחדת לראות מה נותר בזיכרון הקולקטיבי של חכמי ישראל מימי החורבן, ובכך נעסוק להלן.",
+   "en": "From the perspective of the Sages, naziriteship is a historical phenomenon that no longer exists in their days. According to the halakhah there is no naziriteship in the present time. And indeed, throughout the history of Israel no continuation of naziriteship is known. There were people who took upon themselves not to drink wine, but not all the vows of naziriteship. To be sure, Maimonides ruled that naziriteship applies even when the Temple does not stand (*Mishneh Torah*, Hilkhot Nezirot 2:20), but in practice we have not heard of this phenomenon except in special and exceptional cases. The Ra'avad [R. Abraham ben David of Posquières], in his glosses to Maimonides, assumes that it is forbidden to take a nazirite vow in the present time. The Mishnah relates matter-of-factly about nazirites who came up from the Diaspora immediately after the destruction and found the Temple destroyed (5:4). As we explained in the Mishnah, everyone knows that there is no naziriteship after the destruction, and the dispute is only whether the nazirite vow requires annulment by a sage or is void of itself. At most the Sages argue that the nazirite must complete a lifelong naziriteship, but certainly one may not take a nazirite vow after the destruction, and indeed, we have not heard of nazirites in the time of the Mishnah and the Talmud (after the destruction). Tractate Nazir thus joins the tractates that tell of the past, in the days of the Temple, along with Tractates Yoma, Bikkurim, Zevachim, Menachot, and the like. For us this is a special opportunity to see what remained in the collective memory of the Sages of Israel from the days of the destruction, and with this we will deal below.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 4:3",
+   "he": "בספרות התנאית אין התייחסות אחידה לשאלה האם הנזירות היא מידה טובה או בלתי ראויה. על שמעון הצדיק מסופר: \"אמר שמעון הצדיק: מימיי לא אכלתי אשם נזיר אלא אחד. פעם אחד עלה אלי אדם אחד מדרום, וראיתיו אדמוני עם יפה עינים, וטוב רואי וקווצותיו מסודרות תילים תילים. ואמרתי לו בני מה ראיתה להשחית את השיער הנאה הזה? ונם לי רבי רועה הייתי בעירי והלכתי למלאות את השאוב מים, וראיתי את הבובייה שלי בתוך המים, ופחז יצרי עלי וביקש לאבדיני מן העולם. אמרתי לו רשע אתה מפחז בדבר שאינו שלך?! עלי להקדישך לשמים. והרכנתיו בראשי ואמרתי לו בני כמותך ירבו עושי רצון המקום בישראל עליך הכתוב אומר 'איש או אשה כי יפליא לנדֹר נדר נזיר להזיר לה' '... סבר שמעון הצדיק בני אדם מתוך הקפדה הם נודרין. מכיון שנודרין מתוך הקפדה סופו לתהות, מכיון שהוא תוהא נעשו קרבנותיו כשוחט חולין בעזרה. וזה מתוך יישוב נדר, ופיו ולבו שווין\" (תוספתא נזיר פ\"ד ה\"ז; ירושלמי נדרים פ\"א ה\"א, לו ע\"ד; נזיר פ\"א ה\"ח, נא ע\"ג; וראו בבלי נדרים ט ע\"ב). המילים \"סבר שמעון...\" הן תוספת אמוראית המבטאת את הסבר האמוראי למעשה. ברם, הסבר זה משתמע כבר מדרך הסיפור הקדום. שכן העובדה שהנזירות היא נזירות אמת משכנעת את החכם (הכהן הגדול) לקבל את הנזירות. מהסיפור התנאי משמע ששמעון מתנגד לנזירות באופן כללי, יש בסיפור ביקורת לא על עצם הנזירות אלא על רוב הנזירים שחכמים הכירו. הסיפור מופיע רק במקור תנאי. לשונו קדומה וארץ־ישראלית מדוקדקת (\"נם\" במקום אמר, \"שאוב\", \"מפחז\" וכו'), וייתכן שהתגנבו לתוכו מוטיבים מאוחרים. כלומר עמדת חכמים לאחר החורבן כאשר הנזירות כבר לא הייתה קיימת בפועל. ועוד יצוין שההתנגדות היא לנזירים ולא לעצם הנזירות. הנזירות עצמה ראויה, ובתנאי שתהיה בדרך \"הפלאה\" ולא מתוך \"הקפדה\".",
+   "en": "In tannaitic literature there is no uniform attitude to the question of whether naziriteship is a good quality or improper. Of Simeon the Just it is told: \"Simeon the Just said: In all my days I never ate the guilt-offering of a defiled nazirite except one. Once a man came up to me from the South, and I saw that he was ruddy with fair eyes and handsome appearance [cf. 1 Sam 16:12], and his locks were arranged in heaps upon heaps [cf. Song 5:11]. And I said to him: My son, what reason did you see to destroy this lovely hair? And he spoke (*nam*) to me: Rabbi, I was a shepherd in my town and I went to fill water from the well (*sha'uv*), and I saw my reflection (*bovyah*) in the water, and my evil inclination surged (*pachaz*) over me and sought to drive me from the world. I said to him: Wicked one, do you boast (*mefachez*) of a thing that is not yours?! It is incumbent upon me to dedicate you to Heaven. And I bent his head [to kiss him] and said to him: My son, may there be many like you in Israel who do the will of the Omnipresent; of you Scripture says, 'When either a man or a woman shall clearly utter a vow, the vow of a nazirite, to consecrate himself unto the Lord' [Num 6:2]... Simeon the Just held that people vow out of anger (*hakpadah*). Since they vow out of anger, in the end he regrets it; since he regrets it, his sacrifices become like one who slaughters non-sacred animals in the Temple court. Whereas this one vowed out of deliberation, and his mouth and his heart were in accord\" (Tosefta Nazir 4:7; Yerushalmi Nedarim 1:1, 36d; Nazir 1:8, 51c⚠1; and see Bavli Nedarim 9b). The words \"Simeon [the Just] held...\" are an amoraic addition expressing the amoraic explanation of the incident. However, this explanation is already implied by the manner of the early story, for the fact that the naziriteship is a true naziriteship convinces the sage (the High Priest) to accept the naziriteship. From the tannaitic story it is implied that Simeon opposes naziriteship in general; there is in the story criticism not of naziriteship itself, but of most of the nazirites whom the Sages knew. The story appears only in a tannaitic source.⚠2 Its language is early and precisely Palestinian (\"*nam*\" instead of *amar*, \"*sha'uv*\", \"*mefachez*\", etc.), and it is possible that later motifs crept into it – namely, the position of the Sages after the destruction when naziriteship no longer existed in practice. And it should further be noted that the opposition is to the nazirites and not to naziriteship itself. Naziriteship itself is worthy, provided that it is by way of \"clear utterance (*hafla'ah*)\" and not out of \"anger (*hakpadah*)\".",
+   "notes": {
+    "1": {
+     "he": "נזיר פ\"א ה\"ח, נא ע\"ג",
+     "note": "In the Venice edition of the Yerushalmi, this passage in Nazir (51c) is in chapter 1, halakhah 7 (or 1:5 in some numberings; chapter 1 of Yerushalmi Nazir has only 7 halakhot)."
+    },
+    "2": {
+     "he": "הסיפור מופיע רק במקור תנאי",
+     "note": "The quotation just given includes the continuation 'Simeon the Just held...' (*savar Shimon ha-Tzadik...*), which appears only in the Yerushalmi and not in the Tosefta; the authors probably mean that the core story originates in a tannaitic source (though it is also cited in the Yerushalmi and Bavli)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 4:4",
+   "he": "מדרש תנאי אחר מדבר בשבח הנזירות: \"כל ימי נזרו קדוש הוא לה', מפני שנזר דרך פרישות וטהרה נקרא קדוש ולא עוד אלא ששקלו הכתוב כנביא שנאמר ואקים מבניכם לנביאים ומבחוריכם לנזירים (עמוס ב', יא)\" (ספרי זוטא פ\"ו ח, מהד' הורוויץ עמ' 242).{fn 11: בתרגום נאופיטי לדברים לג טז מתורגם נזיר כחסידא.}",
+   "en": "Another tannaitic midrash speaks in praise of naziriteship: \"'All the days of his naziriteship he is holy unto the Lord' [Num 6:8] – because he vowed a naziriteship by way of abstinence and purity he is called holy; and not only that, but Scripture weighed him as equal to a prophet, as it is said, 'And I raised up of your sons for prophets, and of your young men for nazirites' (Amos 2:11)\" (*Sifre Zuta* 6:8, ed. Horovitz, p. 242).{fn 11: In Targum Neofiti to Deut 33:16, *nazir* is translated as *ḥasida* [pious one].}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 4:5",
+   "he": "מסורות תנאיות אחרות שונות במידת מה. בתוספתא מסופר על החסידים הראשונים: \"שחסידין הראשונים היו מתנדבין נזירות שאין המקום מספיק להביא שגגה על ידיהן היו מתנדבין נזירות בשביל שיביאו קרבן\" (נדרים פ\"א ה\"א). יש בכך הסבר כיצד ניתן להביא קרבן חטאת. זאת מתוך ההנחה שאין להביא חטאת ללא חטא מוגדר. שכן החסידים אינם חוטאים ומנועים עקב כך מהבאת קרבן חטאת. אין כאן חטא, אלא מצווה, והחסידים רוצים היו להביא קרבן חובה. אין בספרות התנאית ביטוי לעמדה המנוגדת המיוחסת לשמעון הצדיק ולרבי שמעון. רבי שמעון סבור שהנזיר הוא חוטא, ועל כן לא ייתכן שחסידים שרצו להביא חטאת נדר בנזיר, כפי שאומר אביי בסוגיה: \"אמר אביי: שמעון הצדיק ורבי שמעון ור' אלעזר הקפר, כולן שיטה אחת הן דנזיר חוטא הוי\". ומשמע שרבי יהודה האומר \"חסידים הראשונים היו מתאוין להביא קרבן חטאת, לפי שאין הקדוש ברוך הוא מביא תקלה על ידיהם, מה היו עושין? עומדין ומתנדבין נזירות למקום, כדי שיתחייב קרבן חטאת למקום\" סבור שהנזיר אינו נקרא חוטא. עם זאת רבי אליעזר טוען: \"מתנדב אדם אשם תלוי בכל יום ובכל שעה שירצה, והיא נקראת אשם חסידים. אמרו עליו על בבא בן בוטי שהיה מתנדב אשם תלוי בכל יום חוץ מאחר יום הכפורים יום אחד,{fn 12: בבא בן בוטא נהג לפי העמדה שיום הכיפורים מכפר על כל החטאים, ראו דיוננו ביומא פ\"ח מ\"ח. לדמותו של חכם קדמון זה וזיקתו המיוחדת למקדש ולהבאת הקרבנות ראו פירושנו לחגיגה פ\"ב מ\"ב. החסידים הנזכרים הם בני קבוצת החסידים שהיו שכבה מובדלת מחכמים בשולי בית המדרש או מחוצה לו, ראו ספראי, אנשי מעשה.} אמר המעון הזה אלו היו מניחים לי הייתי מביא אלא אומרים לי המתן עד שתכנס לספק\" (כריתות פ\"ו מ\"ג). אשם תלוי מביאים על חטא בספק. המחלוקת בין רבי אליעזר לתלמיד תלמידו (רבי שמעון)**,** היא האם רשאי אדם להביא אשם תלוי, גם ללא ספק מוגדר (רבי אליעזר), או שהוא רשאי רק אם נוצר ספק של ממש. בבא בן בוטי (בוטא) מהלך בשיטת רבי אליעזר.",
+   "en": "Other tannaitic traditions differ to some extent. In the Tosefta it is told of the early Pietists (*ḥasidim ha-rishonim*): \"For the early Pietists used to pledge naziriteship willfully; because the Omnipresent did not afford them an inadvertent sin through their hands, they used to pledge naziriteship willfully so that they might bring a sacrifice\" (Nedarim 1:1). In this there is an explanation of how it is possible to bring a sin-offering. This is based on the assumption that one may not bring a sin-offering without a defined sin. For the Pietists do not sin, and are therefore prevented from bringing a sin-offering. There is no sin here, but rather a mitzvah, and the Pietists wished to bring an obligatory sacrifice. There is no expression in tannaitic literature⚠1 for the opposing position attributed to Simeon the Just and to R. Simeon. R. Simeon holds that the nazirite is a sinner, and therefore it is not possible that Pietists who wished to bring a sin-offering vowed a nazirite vow, as Abaye says in the sugya: \"Abaye said: Simeon the Just and R. Simeon and R. Eleazar ha-Kappar all hold one view, that a nazirite is a sinner\" [Nedarim 10a]. And this implies that R. Judah, who says, \"The early Pietists used to desire to bring a sin-offering; because the Holy One, blessed be He, did not bring a stumbling block through their hands, what did they do? They would arise and pledge naziriteship willfully to the Omnipresent, so as to become liable for a sin-offering to the Omnipresent\" [ibid.], holds that the nazirite is not called a sinner. At the same time, R. Eliezer argues: \"A person may pledge a suspensive guilt-offering (*asham talui*) willfully every day and at any hour that he wishes, and it is called the guilt-offering of the Pietists. They said concerning Bava ben Buti that he used to pledge a suspensive guilt-offering willfully every day, except for one day after Yom Kippur;{fn 12: Bava ben Buta acted according to the view that Yom Kippur atones for all sins; see our discussion in Yoma 8:8. On the figure of this early sage and his special attachment to the Temple and to the bringing of sacrifices, see our commentary to Chagigah 2:2. The Pietists mentioned are members of the group of *Ḥasidim* who formed a distinct stratum from the Sages, on the margins of the beit midrash or outside it; see Safrai, \"*Anshei Ma'aseh*\".} he said: By this Temple! Had they let me, I would have brought [one even then], but they say to me: Wait until you enter into a state of doubt\" (Keritot 6:3). A suspensive guilt-offering is brought for a sin that is in doubt. The dispute between R. Eliezer and his disciple's disciple (R. Simeon)⚠2 is whether a person is permitted to bring a suspensive guilt-offering even without a defined doubt (R. Eliezer), or whether he is permitted only if an actual doubt has arisen. Bava ben Buti (Buta) follows the system of R. Eliezer.",
+   "notes": {
+    "1": {
+     "he": "אין בספרות התנאית ביטוי לעמדה המנוגדת המיוחסת לשמעון הצדיק ולרבי שמעון",
+     "note": "In fact, the view of R. Eleazar ha-Kappar (and R. Simeon) that a nazirite is called a sinner for afflicting himself from wine does appear in tannaitic sources (e.g., Sifre Bamidbar 30; Tosefta Nedarim 1:1 reads R. Simeon, or R. Eleazar ha-Kappar in parallels). The authors may mean in the Mishnah itself, or specifically regarding the motivation of the early Pietists."
+    },
+    "2": {
+     "he": "בין רבי אליעזר לתלמיד תלמידו (רבי שמעון)",
+     "note": "In Mishnah Keritot 6:3, the dispute with R. Eliezer is with the anonymous Sages ('they said to me: Wait until you enter into a state of doubt'); R. Simeon is mentioned earlier in the passage regarding the nazirite and the early Pietists (Tosefta Nedarim 1:1 / Bavli Nedarim 10a)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 4:6",
+   "he": "במשנה עצמה מובא משפט סתום: \"כנדרי רשעים נדר בנזיר ובקרבן ובשבועה, כנדרי כשרים לא אמר כלום\" (נדרים פ\"א מ\"א). כפי שראינו בפירושנו למשנה זו ובציטוט הירושלמי לעיל הרי התלמוד הבין שאם אמר \"כנדרי רשעים\" זהו נדר תקף, משום שמי שנודר או נוזר (או נשבע) הוא רשע. פירוש כזה מביע הסתייגות תנאית ברורה מנדרים ומנזירות. ברם, בדיוננו גם הצענו פירוש אחר. אפשר שהאמוראים רצו לתלות במשנה התנגדות לנדרים, כולל לנזירות. ברם, המשנה עצמה איננה מבטאת התנגדות כזאת.",
+   "en": "In the Mishnah itself an enigmatic sentence is cited: \"[If one says,] 'Like the vows of the wicked,' he has vowed a nazirite vow, or a sacrifice, or an oath; 'Like the vows of the upright (*kesherim*),' he has said nothing\" (Nedarim 1:1). As we saw in our commentary to this mishnah and in the quotation from the Yerushalmi above, the Talmud understood that if he said \"Like the vows of the wicked\" it is a valid vow, because one who vows or takes a nazirite vow (or swears) is wicked. Such an interpretation expresses a clear tannaitic reservation regarding vows and naziriteship. However, in our discussion we also suggested another interpretation. It is possible that the Amoraim wished to hang upon the Mishnah an opposition to vows, including naziriteship. However, the Mishnah itself does not express such opposition.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 4:7",
+   "he": "כפי שראינו במבוא לנדרים תנאים ואמוראים הסתייגו נחרצות מנדרים, ובעיקר מנדרי שכנים שהם נדרי הבל. אין להסיק מכאן שהתנגדו גם לנזירות, וכפי שציטטנו מצינו גם ביטויים תנאיים בשבח הנזירות. כללו של דבר, רק בפי האמוראים אנו שומעים בבירור על עמדה שלילית נגד הנזירות, והיא שנויה במחלוקת. אבל בספרות התנאית, כמו בתנ\"ך, מצינו כמעט רק שבחים לנזיר. כך למשל, בברייתא שבבבלי רבי שמעון אומר במפורש שהנזיר חוטא: \"ר' שמעון אומר: לא נדרו בנזיר, אלא הרוצה להביא עולה - מתנדב ומביא, שלמים - מתנדב ומביא, תודה וארבעה מיני לחמה - מתנדב ומביא, אבל בנזירות לא התנדבו, כדי שלא יקראו חוטאין, שנאמר: וכפר עליו מאשר חטא על הנפש\".{fn 13: ראו עוד צ'יפי, נזירות, עמ' 188, ושם דיון בעמדת ניוסנר בנושא.} דעה זו מיוחסת לתנא, אך מופיעה רק בספרות האמוראית.",
+   "en": "As we saw in the introduction to Nedarim, Tannaim and Amoraim resolutely objected to vows, and especially to neighbors' vows, which are vows of vanity. One should not infer from this that they also opposed Naziriteship, and as we quoted, we also find tannaitic expressions in praise of Naziriteship. In sum, only in the mouths of the Amoraim do we hear clearly of a negative stance against Naziriteship, and it is a matter of dispute. But in tannaitic literature, as in the Bible, we find almost only praises for the Nazirite. Thus, for example, in a baraita in the Bavli [Nedarim 10a], R. Simeon says explicitly that the Nazirite is a sinner: \"R. Simeon says: They did not vow to be a Nazirite; rather, one who wished to bring a burnt-offering would donate and bring it, a peace-offering—he would donate and bring it, a thanksgiving-offering and its four kinds of bread—he would donate and bring it; but they did not donate Naziriteship, so that they would not be called sinners, as it is said: 'and make atonement for him, for that he sinned regarding the soul' [Num 6:11].\"{fn 13: See further Chepey, *Naziriteship*, p. 188, and there a discussion of Neusner's position on the subject.} This opinion is attributed to a Tanna, but appears only in amoraic literature.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 4:8",
+   "he": "במעשה שמעון הצדיק שהבאנו ראינו שאין הסתייגות מעצם הנזירות, אלא רק מטיבם של הנזירים עצמם. ביטוי חד יותר לשניות ביחס לנזיר יש במדרש ספרי במדבר (פיסקא ל, מהד' הורוויץ עמ' 36): \"וכפר עליו. מאשר חטא על הנפש, [ר' אלעזר הקפר אומר{fn 14: שם החכם חסר בציטוט המדרש בילקוט שמעוני, אך מופיע בנוסח כהנא, מדרשי הלכה, עמ' 206.}] וכי על איזו נפש חטא זה, שצריך כפרה, על שציער נפשו מן היין. והלא דברים ק\"ו ומה אם המצער נפשו מן היין צריך כפרה קל וחומר למצער נפשו על כל דבר. ר' ישמעאל אומר בנזיר טמא הכתוב מדבר שנאמר וכפר עליו מאשר חטא על הנפש שנטמא למתים\", אבל במקבילה בספרי זוטא נוסח מעט שונה: \"וכפר עליו מאשר חטא על הנפש, משום טומאת המתים. ר' שמעון אומר מאשר חטא על הנפש משום שחטא על נפשו\" (ספרי זוטא ו' יא, מהד' הורוויץ עמ' 243). דברי רבי שמעון אינם ברורים, הבבלי פירש שרבי שמעון סבור כשמעון הצדיק, ומתנגד לנזירות,{fn 15: כפי שפירשנו, לדעתנו שמעון הצדיק איננו מתנגד לנזירות עצמה, אלא לנזירים כפי שהם מוכרים לו בימיו.} אך הניסוח התנאי עצמו עמום, וניתן לפרשו אולי אחרת.",
+   "en": "In the incident of Simeon the Just that we cited, we saw that there is no reservation regarding Naziriteship itself, but only regarding the character of the Nazirites themselves. A sharper expression of the ambivalence toward the Nazirite is found in the midrash Sifre Numbers (piska 30, ed. Horovitz, p. 36): \"'And make atonement for him, for that he sinned regarding the soul' [Num 6:11]—[R. Eleazar ha-Kappar says:{fn 14: The name of the sage is missing in the citation of the midrash in *Yalkut Shimoni*, but appears in the text of Kahana, *Midreshei Halakhah*, p. 206.}] For against what soul did this one sin, that he needs atonement? Because he afflicted his soul [by abstaining] from wine. And does this not yield an *a fortiori* argument (*kal va-ḥomer*): if one who afflicts his soul [by abstaining] from wine needs atonement, how much more so one who afflicts his soul regarding all things! R. Ishmael says: Scripture speaks of an impure Nazirite, as it is said, 'and make atonement for him, for that he sinned regarding the soul'—that he became impure through the dead.\" However, in the parallel in Sifre Zuta there is a slightly different version: \"'And make atonement for him, for that he sinned regarding the soul'—because of the impurity of the dead. R. Simeon says: 'for that he sinned regarding the soul'—because he sinned against his own soul\" (Sifre Zuta 6:11, ed. Horovitz, p. 243). The words of R. Simeon are not clear; the Bavli explained that R. Simeon holds like Simeon the Just and opposes Naziriteship,{fn 15: As we explained, in our opinion Simeon the Just does not oppose Naziriteship itself, but rather the Nazirites as they were known to him in his days.} yet the tannaitic formulation itself is ambiguous, and can perhaps be explained otherwise.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 4:9",
+   "he": "קרוב לוודאי שכך יש לפרש גם את התוספתא (פ\"א ה\"א): \"שחסידים הראשונים לא היו מתנדבין נזירות שאם ירצה להביא עולה יביא שלמים יביא תודה וארבעה מיני לחמה יביא. לא היו מתנדבין נזירות מפני שהן צריכין כפרה שנ' וכפר עליו מאשר חטא על הנפש\". גם כאן הדברים אינם מפורשים מה החטא על הנפש, ולמה זו סיבה שלא לקבל נזירות. אפשר לפרש את המשפט בצורות שונות, אבל הפירוש הפשוט הוא שהחטא הוא עצם הנזירות. אמת! ההסתייגות מנזירות מיוחסת לחסידים ראשונים, ולא לסתם אדם. אך על כל פנים התנא איננו רואה בחסידות מעלה.",
+   "en": "It is almost certain that one should also explain the Tosefta (1:1) in this way: \"For the early pietists (*ḥasidim ha-rishonim*) would not donate Naziriteship; for if one wishes to bring a burnt-offering, let him bring it; a peace-offering, let him bring it; a thanksgiving-offering and its four kinds of bread, let him bring it. They would not donate Naziriteship because they require atonement, as it is said: 'and make atonement for him, for that he sinned regarding the soul' [Num 6:11].\" Here too it is not stated explicitly what the sin regarding the soul is, and why this is a reason not to undertake Naziriteship. It is possible to explain the sentence in various ways, but the simple explanation is that the sin is Naziriteship itself. True! The reservation toward Naziriteship is attributed to the early pietists, and not to an ordinary person. Yet in any event the Tanna does not view Naziriteship ⚠1 as a virtue.",
+   "notes": {
+    "1": {
+     "he": "בחסידות",
+     "note": "The Hebrew reads בחסידות ('piety'), which is almost certainly a typographical error for בנזירות ('Naziriteship'); the sentence argues that the Tanna does not regard Naziriteship as a virtue."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 4:10",
+   "he": "ביטוי ברור לשניות ביחס אל הנזיר יש בתלמוד הבבלי. מובאת שם מחלוקת מדוע מביא הנזיר חטאת, האם מכיוון שחטא בעצם נזירותו, או משום החשש שמא נטמא בשגגה: \"אמר שמואל: כל היושב בתענית נקרא חוטא. סבר כי האי תנא, דתניא: רבי אלעזר הקפר ברבי אומר: מה תלמוד לומר 'וכפר עליו מאשר חטא על הנפש', וכי באיזה נפש חטא זה? אלא שציער עצמו מן היין...רבי אלעזר אומר: נקרא קדוש, שנאמר 'קדוש יהיה גדל פרע שער ראשו'...\".{fn 16: תענית יא ע\"א; נדרים י ע\"א; נזיר יט ע\"א; בבא קמא צא ע\"ב.} בירושלמי יש מחלוקת דומה, והיא נמסרת בשם תנאים: \"מתניתא דרבי יודה, דתני בשם רבי יודה חסידים הראשונים מתאוין להביא קרבן חטאת, לא היה המקום מספיק בידם חט והיו נודרים בנזיר בשביל להביא קרבן חטאת. רבי שמעון אומר חוטאים היו, שהיו נודרים בנזיר, שנאמר 'וכפר עליו מאשר חטא על הנפש', חט זה על נפשו שמנע עצמו מן היין\" (נדרים פ\"א ה\"א, לו ע\"ד). הבבלי מרחיב את ההתנגדות לסיגוף לא רק לנזירות אלא גם לתענית. עוד נעיר שהירושלמי מתנסח אחרת מהתוספתא. בתוספתא מייחסים לחסידים הראשונים התנגדות לנזירות. ובירושלמי רבי שמעון מתנגד לנזירות, ומאשים את החסידים על כך שהסתגפו.",
+   "en": "A clear expression of the ambivalence toward the Nazirite is found in the Babylonian Talmud. A dispute is cited there as to why the Nazirite brings a sin-offering—whether because he sinned by his very Naziriteship, or out of concern lest he became impure unwittingly: \"Samuel said: Whoever sits in a fast is called a sinner. He holds like this Tanna, as it was taught: R. Eleazar ha-Kappar Berabbi says: What does Scripture teach by saying, 'and make atonement for him, for that he sinned regarding the soul' [Num 6:11]? For against what soul did this one sin? Rather, because he afflicted himself [by abstaining] from wine... R. Eleazar says: He is called holy, as it is said, 'he shall be holy, he shall let the locks of the hair of his head grow long' [Num 6:5]...\"{fn 16: Ta'anit 11a; Nedarim 10a; Nazir 19a; Bava Kamma 91b.} In the Yerushalmi there is a similar dispute, and it is transmitted in the name of Tannaim: \"The Mishnah is of R. Judah, for it was taught in the name of R. Judah: The early pietists desired to bring a sin-offering, [but] the Omnipresent did not afford them an opportunity to sin, so they would vow to be a Nazirite in order to bring a sin-offering. R. Simeon says: They were sinners because they vowed to be a Nazirite, as it is said, 'and make atonement for him, for that he sinned regarding the soul'—this one sinned against his own soul because he withheld himself from wine\" (Nedarim 1:1, 36d). The Bavli broadens the opposition to asceticism not only to Naziriteship, but also to fasting. We should further note that the Yerushalmi formulates this differently from the Tosefta. In the Tosefta, opposition to Naziriteship is attributed to the early pietists. And in the Yerushalmi, R. Simeon opposes Naziriteship and blames the pietists for afflicting themselves.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 4:11",
+   "he": "אם כן בימי הבית השני לא מצאנו התנגדות לנזירות, ודומה שזו הייתה נערצת על הכול. בדברי תנאים מחלוקת על היחס לנזירות (והתנגדות כמעט מוחלטת לנדרי הבל), ובתקופת האמוראים הפן המתנגד שולט.",
+   "en": "Thus, in the Second Temple period we have not found opposition to Naziriteship, and it seems that it was admired by all. In the words of the Tannaim there is a dispute regarding the attitude toward Naziriteship (and almost total opposition to vows of vanity), and in the period of the Amoraim the opposing view prevails.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 4:12",
+   "he": "בשולי הדיון נעיר עוד שתי הערות. 1. מבחינת המקרא ספק אם החטאת באה רק על חטא. גם היולדת מביא קרבן חטאת. וגם שם מתלבטים חז\"ל מה הסיבה לקרבן (איזה חטא חטאה האישה בעצם הלידה){fn 17: ראו המבוא למסכת נידה.} 2. הדיון על הנזירות קשור ליחסם של חכמים לעצם הסיגופים. אורבך טען שיהדות חז\"ל התנגדה לסיגופים. פרדה טען כנגדו שההתנגדות לסיגופים איננה מוחלטת, ויש בהלכה חובת סיגופים, והערצתם. בנוסף לכך היו נוהגים עממיים ואישיים שראו בסיגופים דרך נאותה לעבודת ה'.{fn 18: אורבך, סיגופים, פרדה, סיגופים.} אכן הדוגמאות שהביא פרדה נכונות, אך השאלה היא מהי התמונה הכללית. לדעתנו חז\"ל אכן הסתייגו מריבוי סיגופים, אך לא שללו אותם מכל וכל. לעומת זאת בציבור היו לדרך חיים זו תומכים רבים יותר, והיו אישים שדגלו בדרך זו. עסקנו בכך מעט במבוא למסכת תענית. היחס לנזירות מדגים את היחס לסיגופים. ובמקרה זה חכמים המסתייגים מסיגופים מצאו עצמם במילכוד, הרי התורה מאשרת ואולי אף ממליצה על דרך זו.",
+   "en": "On the margins of the discussion we will make two further remarks. 1. From the perspective of Scripture, it is doubtful whether the sin-offering comes only for a sin. A woman who has given birth also brings a sin-offering. And there too the Sages deliberate over what the reason for the sacrifice is (what sin the woman committed by the very act of giving birth).{fn 17: See the introduction to Tractate Niddah.} 2. The discussion of Naziriteship is connected to the Sages' attitude toward asceticism (*sigufim*) itself. Urbach argued that rabbinic Judaism opposed asceticism. Fraade argued against him that the opposition to asceticism was not absolute, and that in halakhah there is an obligation of ascetic practices and an admiration for them. In addition to this, there were popular and personal customs that saw asceticism as a proper way to serve God.{fn 18: Urbach, \"Asceticism\"; Fraade, \"Asceticism.\"} Indeed, the examples that Fraade brought are correct, but the question is what the overall picture is. In our opinion, the Sages indeed had reservations about excessive asceticism, though they did not reject it altogether. Among the public, by contrast, this way of life had many more supporters, and there were figures who championed this path. We dealt with this briefly in the introduction to Tractate Ta'anit. The attitude toward Naziriteship illustrates the attitude toward asceticism. And in this case, the Sages who had reservations about asceticism found themselves in a bind, for the Torah approves of and perhaps even recommends this path.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 4:13",
+   "he": "כאמור, חכמים לא חידשו את מוסד הנזירות לאחר החורבן. הם אמנם לא ביטלו אותו, וניתן לנדור בנזיר גם היום. אך למעשה אין דרך לסיים את הנזירות, בגלל הצורך להביא קרבן. בפועל נוהג זה שרווח בימי בית שני, כמעט חוסל. דומה שבכך הביעו חכמים והחברה היהודית את עמדתם השלילית כלפי הנזירות.",
+   "en": "As stated, the Sages did not renew the institution of Naziriteship after the Destruction. True, they did not abolish it, and one can vow to be a Nazirite even today. Yet in practice there is no way to conclude the Naziriteship, because of the need to bring a sacrifice. In effect, this practice, which was widespread in the Second Temple period, was almost eliminated. It seems that through this the Sages and Jewish society expressed their negative stance toward Naziriteship.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 4:14",
+   "he": "כידוע, דיני טהרה המשיכו לשרור לאחר החורבן, והעובדה שאי אפשר להביא קרבנות לא הייתה צריכה לגרום להפסקת הנזירות. גם גר צריך להביא קרבן, וחכמים לא נמנעו מלגייר גרים וקבעו שהגר יפריש כסף תמורת קרבנו,{fn 19: ירושלמי שקלים פ\"ח ה\"ד, נא ע\"ב; בבלי ראש השנה לא ע\"ב; כריתות ל ע\"א.} ולפי מסורת חז\"ל אפילו תקנה זו בוטלה. היולדת צריכה להביא קרבן, ולא עלה על הדעת לאסור לידה. גם המצורע מביא קרבן, ודיני נגעים נהגו כנראה לאחר החורבן.{fn 20: על כך נדון, אם יזכנו החונן לאדם דעת, במבוא למסכת נגעים.} הוא הדין בכפרה. גם לכפרה הוצעו ונמצאו תחליפים להבאת הקרבן, ויהודי זוכה בכפרה עם חזרה בתשובה, צדקה, יום כיפור ושאר הדרכים המנויות בפרק האחרון ביומא (יומא פ\"ח מ\"ח). לעומת זאת דין סוטה בוטל אחרי החורבן, אך כנראה בוטל, או שהתנגדו לקיומו, כבר לפני החורבן.{fn 21: ראו המבוא למסכת סוטה.} אי־חידושה של מצוות נזיר מלמד שחכמים (החברה היהודית) הסתייגו מעט מנוהגי הנזירות, או אולי הם תפסו את עיקר הנזירות כהתחייבות להבאת קרבן, וממילא אי אפשר להביא קרבנות בזמן הזה.",
+   "en": "As is known, the laws of purity continued to prevail after the Destruction, and the fact that it is impossible to bring sacrifices did not have to cause the cessation of Naziriteship. A proselyte also needs to bring a sacrifice, yet the Sages did not refrain from converting proselytes and established that the proselyte should set aside money in lieu of his sacrifice,{fn 19: Yerushalmi Shekalim 8:4, 51b; Bavli Rosh Hashanah 31b; Keritot 30a ⚠1.} and according to the tradition of the Sages even this takkanah was abolished. A woman who has given birth needs to bring a sacrifice, and it never occurred to anyone to forbid childbirth. A *metzora* [leper] also brings a sacrifice, and the laws of *nega'im* [leprous affections] were apparently practiced after the Destruction.{fn 20: We shall discuss this, if the One who graces man with knowledge grants us the merit, in the introduction to Tractate Nega'im.} The same applies to atonement. For atonement too, substitutes for bringing the sacrifice were proposed and found, and a Jew merits atonement through repentance, charity, Yom Kippur, and the other ways enumerated in the last chapter of Yoma (Yoma 8:8). By contrast, the law of *sotah* [the suspected adulteress] was abolished after the Destruction, though it was apparently abolished, or its practice was opposed, already before the Destruction.{fn 21: See the introduction to Tractate Sotah.} The non-renewal of the mitzvah of the Nazirite teaches that the Sages (Jewish society) had some reservations about the practices of Naziriteship, or perhaps they conceived of the essence of Naziriteship as an obligation to bring a sacrifice, and consequently it is impossible to bring sacrifices in the present time.",
+   "notes": {
+    "1": {
+     "he": "כריתות ל ע\"א",
+     "note": "Bavli Keritot ends on 28b; the parallel baraita about the proselyte setting aside a nest of birds is on Keritot 9a."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 4:15",
+   "he": "אם כן, התנהגות החברה היהודית (או ההלכה) בפועל כלפי הנזירות מעידה על היעדר הערצה ועל התרחקות מדרך זו. עם זאת, מבחינת ההלכה, הנזירות לא נאסרה. רק פה ושם מצאנו בתולדות ישראל יחידים ומיוחדים שהגדירו עצמם כנזירים.",
+   "en": "Thus, the actual conduct of Jewish society (or of the halakhah) toward Naziriteship testifies to an absence of admiration and a distancing from this path. Nevertheless, from the standpoint of halakhah, Naziriteship was not forbidden. Only here and there in the history of Israel have we found unique individuals who defined themselves as Nazirites.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:1",
+   "he": "**לשאלת הזיכרון ההיסטורי של דיני נזיר **",
+   "en": "**On the Question of the Historical Memory of the Laws of the Nazirite**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:2",
+   "he": "שאלת הזיכרון ההיסטורי של חכמים, ומידת הרֵאליה של זיכרונותיהם, מעסיקה את המחקר ארוכות. חז\"ל מספרים רבות על המקדש, על הבאת קרבנות, על שרפת פרה אדומה ועל הנזירות. שיטת הלימוד המסורתית הניחה כמובן מאליו שחז\"ל משקפים את הרֵאליה של ימי בית שני ללא כחל ושרק, ללא סטייה וטעות. אמנם גם פרשנים קדומים היו ערים למחלוקות בין תנאים לבין עצמם ובין אמוראים לבין עצמם על סדרי המקדש. מחלוקות אלו פורשו ככשל מקומי ונקודתי שאיננו מעיד על התופעה כולה. גם משפט כמו \"...מערבית דרומית אמר רבי אליעזר בן יעקב שכחתי מה היתה משמשת. אבא שאול אומר שם היו נותנין יין ושמן, היא היתה נקראת לשכת בית שמניה\" (מידות פ\"ב מ\"ה) לא פגע באמינות המסורת של חז\"ל. הטעות נתפסה כמקרה יוצא דופן בלבד.",
+   "en": "The question of the historical memory of the Sages, and the degree of reality (*re'aliah*) in their memories, has occupied scholarship at length. The Sages relate much about the Temple, about the bringing of sacrifices, about the burning of the red heifer, and about Naziriteship. The traditional method of study took it for granted that the Sages reflect the reality of the Second Temple period unvarnished, without deviation or error. True, early commentators were also aware of disputes among Tannaim themselves and among Amoraim themselves regarding the arrangements of the Temple. These disputes were interpreted as a local and isolated lapse that does not testify to the phenomenon as a whole. Even a statement such as \"...Regarding the southwestern [chamber], R. Eliezer ben Jacob said: I forgot what it was used for. Abba Saul says: There they would put wine and oil; it was called the Chamber of the House of Oils\" (Middot 2:5) did not impair the reliability of the Sages' tradition. The lapse was perceived merely as an exceptional case.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:3",
+   "he": "במחקר המודרני הוטלו ספקות בכל השיטה, ורוב החוקרים מניחים שמסורת חז\"ל איננה מסורת קדומה אלא עיבוד מאוחר.{fn 22: סקירת הספרות עצמה עשויה לכלול כרך שלם. לסיכום ראו רגב, הצדוקים, עמ' 31-14.}",
+   "en": "In modern scholarship doubts have been cast upon the entire system, and most scholars assume that the tradition of the Sages is not an ancient tradition, but rather a late reworking.{fn 22: A survey of the literature itself could fill an entire volume. For a summary see Regev, *Ha-Ẓedukim* [The Sadducees], pp. 14–31.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:4",
+   "he": "אנו דנו בשאלה במבוא למסכת שקלים ואגב הדיון במשניות בודדות. לא כאן המקום לפרוש את היריעה בשלמותה, ונסתפק בכמה משפטי הערכה כלליים ובהסקת המסקנות מהקורפוס התנאי והאמוראי על הלכות נזיר. באופן כללי ודאי שמסורת חז\"ל איננה משקפת את כל אשר אירע בימי בית שני, ויש לדחות את הגישה הטוטלית המסורתית. עם זאת אנו מגלים שלעתים קרובות חז\"ל משמרים מסורות רֵאליות, או שגרעין המסורת הרֵאלית נשמר למרות לבושו האגדי. כך, למשל, נזכרים ניקנור עושה הדלתות ואריסטון מאפמיאה, וקבריהם התגלו בירושלים של בית שני (איורים 2 א-ד).",
+   "en": "We discussed this question in the introduction to Tractate Shekalim and in passing during the discussion of individual mishnayot. This is not the place to lay out the canvas in its entirety, and we shall suffice with a few general sentences of assessment and with drawing conclusions from the tannaitic and amoraic corpus regarding the laws of the Nazirite. In general, it is certain that the tradition of the Sages does not reflect everything that occurred in the Second Temple period, and the totalizing traditional approach must be rejected. At the same time, we discover that frequently the Sages preserve realistic traditions, or that the kernel of the realistic tradition is preserved despite its aggadic garb. Thus, for example, Nicanor the maker of the doors and Ariston from Apamea are mentioned, and their tombs were discovered in Second Temple Jerusalem (Figures 2a–d).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:5",
+   "he": "דוגמאות רבות נוספות נדונו בספרות המחקר. יחד עם זאת, לעתים ברור שמסורת חז\"ל \"שיפצה\" את הזיכרון ההיסטורי והתאימה אותו לתפיסות או להלכות מאוחרות. דוגמה לכך היא משנת שקלים פ\"ו מ\"ה המונה את השופרות (הקופות) שהיו במקדש. משנה אחרת (שקלים פ\"ז מ\"א) עוסקת במעות שנמצאו בין שופר השקלים ושופר הנדבה, ולפי הסדר שבמשנה שופר השקלים רחוק משופר הנדבה, על כן מסביר התלמוד שהקופות ניצבו במעין \"כוכלין\", כלומר בצורת ספירלה. ההסבר התלמודי שהקופות עמדו כספירלה בא לפתור בעיה הלכתית, וספק אם הוא מסורת היסטורית.",
+   "en": "Many further examples have been discussed in the scholarly literature. At the same time, it is sometimes clear that rabbinic tradition \"refurbished\" historical memory and adapted it to later conceptions or halakhot. An example of this is Mishnah Shekalim 6:5, which lists the *shofarot* (collection boxes) that were in the Temple. Another mishnah (Shekalim 7:1) deals with coins that were found between the *shofar* of the shekels and the *shofar* of freewill-offerings, and according to the order in the Mishnah the *shofar* of the shekels is far from the *shofar* of freewill-offerings; the Talmud therefore explains that the boxes stood in a kind of *kokhlin*, that is, in the shape of a spiral. The talmudic explanation that the boxes stood in a spiral comes to solve a halakhic problem, and it is doubtful whether it is a historical tradition.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:6",
+   "he": "הבעיה המרכזית היא שלְרוב המידע על ימי בית שני המשוקע בספרות חז\"ל אין מקבילות. יתר על כן, להלכות קרבנות או מנחות מעט מאוד מקבילות, והטענה שהן קדומות או שהן מאוחרות אין לה על מה שתסמוך. לפנינו מקרה של ספק שהטיל שיתוק מה במחקר, מאין יכולת לפתור את שאלת האמינות.",
+   "en": "The central problem is that for most of the information about the Second Temple period embedded in rabbinic literature there are no parallels. Moreover, for the halakhot of sacrifices or meal-offerings there are very few parallels, and the claim that they are early or that they are late has nothing on which to rely. Before us is a case of doubt that has cast a certain paralysis on scholarship, for lack of ability to resolve the question of reliability.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:7",
+   "he": "בסיום המבוא למסכת שקלים עמדנו על המרכיבים המרכזיים שבמסורת חז\"ל:",
+   "en": "At the end of the introduction to tractate Shekalim we noted the central components in rabbinic tradition:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:8",
+   "he": "א. דיונים דיאלקטיים תאורטיים המשקפים את הלימוד בבית המדרש בלבד.",
+   "en": "a. Theoretical dialectical discussions that reflect study in the beit midrash alone.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:9",
+   "he": "ב. מסורות רֵאליות שנמסרו כלשונן, או בעיבוד אגדי קל.",
+   "en": "b. Realistic traditions that were transmitted verbatim, or with slight aggadic reworking.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:10",
+   "he": "ג. מסורות שנשכחו במהלך הגלגול הספרותי, עוצבו בצורה סיפורית, ואפשר (או אי אפשר) לשחזר את מוצאן.",
+   "en": "c. Traditions that were forgotten in the course of literary transmission, were shaped in narrative form, and whose origin can (or cannot) be reconstructed.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:11",
+   "he": "ד. מסורות שעובדו בהתאם להשקפת עולמם והלכותיהם של תנאים לאחר החורבן, או למציאות שתנאים הכירו, ושיערו שכך היה גם במקדש. לעתים מסורות אלו כבר השתנו לבלי הכר, והן משקפות רק את ימי התנאים ולא את ימי הבית.",
+   "en": "d. Traditions that were reworked in accordance with the worldview and halakhot of Tannaim after the destruction, or with the reality with which Tannaim were familiar, and who conjectured that so it had also been in the Temple. At times these traditions have already changed beyond recognition, and they reflect only the days of the Tannaim and not the days of the Temple.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:12",
+   "he": "ה. תיאורים שבאו לעצב את הזיכרון ההיסטורי המגויס של העבר המפואר. תיאורים אלו עשויים להיות שייכים לסוג הראשון, השני, השלישי או הרביעי. אבל ניתוח המגמות המעצבות את הזיכרון ההיסטורי חשוב להבנת ספרות חז\"ל.",
+   "en": "e. Descriptions that came to shape the enlisted historical memory of the glorious past. These descriptions may belong to the first, second, third, or fourth type. However, analyzing the tendencies that shape historical memory is important for understanding rabbinic literature.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:13",
+   "he": "אי אפשר לצפות לכך שנוכל לקבוע על כל עדות ועדות לאיזו סוגה היא שייכת, ולפיכך גם אי אפשר לקבוע במדויק מה היחס הכמותי בין סוגי העדויות השונות.",
+   "en": "One cannot expect that we will be able to determine for each and every testimony to which genre it belongs, and therefore it is also impossible to determine precisely what the quantitative ratio is between the different types of testimonies.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:14",
+   "he": "דומה שהלכות נזיר מאפשרות להציץ מעט מעבר לפרגוד הספק. אין ספק שהלכות אלו נהגו בשלהי ימי הבית השני, לכך יש מספיק עדויות חוץ־תלמודיות. מצד שני, ככל העולה מספרות חז\"ל לא נהגה נזירות לאחר החורבן, לכל היותר נותרו נזירים שנשארו \"לכודים\" בסבך התחייבויות נזיריות שלא יכלו לממשן או להשתחרר מהן.",
+   "en": "It seems that the halakhot of the nazirite allow us to peer slightly beyond the curtain of doubt. There is no doubt that these halakhot were practiced at the end of the Second Temple period; for this there is sufficient extra-talmudic evidence. On the other hand, as far as emerges from rabbinic literature, naziriteship was not practiced after the destruction; at most there remained nazirites who stayed \"trapped\" in a tangle of nazirite obligations that they could neither fulfill nor be released from.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:15",
+   "he": "בספרות חז\"ל סדרה ארוכה יחסית של סיפורים רֵאליים על נזירים. קשה להניח שאלו אינם זיכרונות היסטוריים (סוגה ב ברשימה). בספרות חז\"ל שבעה מעשים, מהם ארבעה מיוחסים לגברים:",
+   "en": "In rabbinic literature there is a relatively long series of realistic stories about nazirites. It is difficult to assume that these are not historical memories (genre b in the list). In rabbinic literature there are seven incidents, of which four are attributed to men:",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:16",
+   "he": "1. פ\"א מ\"ז – \"אמר רבי יהודה מעשה היה כיוון{fn 23: “כיוון\" בעברית החדשה היא מילת סיבה, אבל בראשיתה משמעה, כנראה, מיד. כך מציעה הגמרא כדי שבצק לא יחמיץ: “יעשנה בדפוס ויקבענה כיון\" (פסחים לז ע\"א). כמעט כל המשניות מתפרשות יפה לפי פירוש זה, וכן משנתנו.} שהשלים מת\". נזיר אנונימי שנדר כמניין \"ימות החמה\".",
+   "en": "1. 1:7 – \"R. Judah said: There was an incident where as soon as{fn 23: *Keivan* in modern Hebrew is a causal conjunction, but originally its meaning was, apparently, 'immediately.' Thus the Gemara suggests, so that dough will not leaven: 'Let him make it in a mold and set it immediately [*keivan*]' (Pesaḥim 37a). Almost all the mishnayot are explained well according to this interpretation, and so too our mishnah.} he completed [his naziriteship], he died.\" An anonymous nazirite who vowed as the number of \"the days of the sun [solar year].\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:17",
+   "he": "2. פ\"ב מ\"ג – \"מעשה באשה אחת שהיתה שיכורת ומזגו לה את הכוס ואמרה שהריני נזירה ממנו\".",
+   "en": "2. 2:3 – \"An incident involving a certain woman who was intoxicated, and they mixed the cup for her, and she said, 'Behold, I am a nazirite from it.'\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:18",
+   "he": "3. פ\"ג מ\"ו – מעשה בהיליני המלכה שבסוף נזירותה באה לארץ.",
+   "en": "3. 3:6 – An incident involving Queen Helena, who at the end of her naziriteship came to Eretz [Yisrael].",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:19",
+   "he": "4. תוספתא נזיר פ\"ד ה\"ז – מעשה הנזיר מהדרום שבא לשמעון הצדיק: \"אמר שמעון הצדיק: מימיי לא אכלתי אשם נזיר חוץ מאחד בלבד. מעשה באחד שבא אלי מן הדרום, וראיתיו יפה עינים, וטוב רואי, וקווצותיו תלתלים. נמתי לו בני מה ראית לשחת שער זה נאה? נם לי רועה הייתי בעירי, ובאתי למלאות מן הנהר מים. ונסתכלתי בבבואה שלי, ופחז יצרי עלי, וביקש להעבירני מן העולם. נמתי לו רשע לא היה לך להתגרות אלא בדבר שאינו שלך, בדבר שעתיד לעשות עפר רמה ותולעה, הרי עלי לגלחך לשמים. המכתי את ראשו ונשקתיו, ואמרתי בני כמותך ירבו עושי רצון מקום בישראל. עליך נתקיים זה שנאמר 'איש או אשה כי יפליא לנדור נדר נזיר להזיר לה' ' \".",
+   "en": "4. Tosefta Nazir 4:7 – The incident of the nazirite from the south who came to Simeon the Just: \"Simeon the Just said: In all my days I never ate the guilt-offering of a nazirite except for one alone. There was an incident involving someone who came to me from the south, and I saw that he had beautiful eyes, and was handsome in appearance, and his locks were curled. I said to him: My son, what reason did you see to destroy this lovely hair? He said to me: I was a shepherd in my town, and I came to draw water from the river. And I looked at my reflection, and my [evil] inclination surged over me, and sought to drive me from the world. I said to it: Wicked one, did you have nothing in which to take pride except in something that is not yours, in something that is destined to become dust, maggot, and worm? Behold, it is incumbent upon me to shave you for the sake of Heaven. I bowed his head and kissed him, and I said: My son, may there be many like you who do the will of the Omnipresent in Israel. Through you is fulfilled that which is stated, 'When a man or a woman utters a nazirite vow, to set himself apart as a nazirite to the Lord' [Num 6:2].\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:20",
+   "he": "5. תוספתא נדה פ\"ה הט\"ו, מהד' צוקרמאנדל עמ' 646 – \"מעשה ברבי חנניה בן חנניה שהדירו אביו בנזיר, והביאו אביו לפני רבן גמליאל, והיה רבן גמליאל בודקו שמא בא לכלל סימנין. [רבי יוסי ברבי יהודה אמר שמא בא לעונות נדרים{fn 24: המשפט בסוגריים הוא תוספת הסבר של התנא המאוחר למעשה הקדום, ואיננו חלק מהסיפור עצמו. ייתכן שההסבר מתחיל כבר במילים “שמא בא לכלל סימנים\". ואכן במסורת התנאית שתי דעות, האחת שהגדרת בוגר לעניין נדרים תלויה בגיל, והאחרת שהוא תלוי בסימנים (ראו פירושנו לנדה פ\"ה מ\"ו, חגיגה פ\"א מ\"א, תרומות פ\"א מ\"א ועוד). הדעות שוות מבחינה מעשית, אבל שונות בתפיסה המשפטית שלהן. בדיוננו בחגיגה ובתרומות הראינו (בעקבות גילת) שההלכה הקדומה לא נזקקה לשתי ההגדרות הללו, והסתפקה בכך שהקטן מבין את הנדר ומבין את משמעות ההתחייבות. עורך התוספתא הבליע את המחלוקת בתוך הסיפור. אבל בסיפור עצמו ננקטה אחת הדעות, או שמא המספר הסתפק ב\"היה רבן גמליאל בודקו\", ודרך הבדיקה לא נמסרה משום שרבן גמליאל בדק את הבנת הילד, כדעה הרווחת בהלכה התנאית הקדומה.}] אמר לו למה אתה מצטער? אם ברשות אבא אני, הרי רשות אבא עלי והרני נזיר. ואם ברשות עצמי אני, הריני נזיר מעכשיו. עמד ונשקו על ראשו, אמר מובטח אני בזה שאין נפטר מן העולם עד שמורה הוראות. ולא נפטר מן העולם עד שהורה הוראות בישראל. אמר רבי אלעזר ברבי צדוק אני ראיתי שהיה מורה הוראות בישראל\".",
+   "en": "5. Tosefta Niddah 5:15, ed. Zuckermandel, p. 646 – \"An incident involving R. Ḥananiah ben Ḥananiah, whose father imposed a nazirite vow upon him, and his father brought him before Rabban Gamaliel, and Rabban Gamaliel was examining him [to see] whether he had reached the stage of signs [of puberty]. [R. Yose b. R. Judah said: Whether he had reached the age of vows.{fn 24: The sentence in brackets is an explanatory addition of the later Tanna to the early incident, and is not part of the story itself. It is possible that the explanation begins already with the words 'whether he had reached the stage of signs.' And indeed in the tannaitic tradition there are two opinions: one that the definition of an adult with regard to vows depends on age, and the other that it depends on signs [of puberty] (see our commentary on Niddah 5:6, Ḥagigah 1:1, Terumot 1:1, and more). The opinions are equal from a practical standpoint, but differ in their legal conception. In our discussion in Ḥagigah and Terumot we showed (following Gilat) that the early halakhah did not need these two definitions, and sufficed with the minor understanding the vow and understanding the meaning of the obligation. The redactor of the Tosefta embedded the dispute within the story. However, in the story itself one of the opinions was adopted, or perhaps the narrator sufficed with 'Rabban Gamaliel was examining him,' and the manner of the examination was not transmitted because Rabban Gamaliel examined the child's understanding, in accordance with the prevailing opinion in early tannaitic halakhah.}] He said to him: Why are you troubled? If I am under father's authority, behold, father's authority is upon me and behold, I am a nazirite. And if I am under my own authority, behold, I am a nazirite from now. He stood and kissed him on his head, [and] said: I am assured regarding this one that he will not depart from the world before he renders halakhic decisions. And he did not depart from the world before he rendered halakhic decisions in Israel. R. Eleazar b. R. Ẓadok said: I saw that he rendered halakhic decisions in Israel.\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:21",
+   "he": "6. פ\"ו מי\"א – \"מעשה במרים התדמורית שניזרק עליה אחד מן הדמים ובאו ואמרו לה על ביתה שהיא מסכנת והלכה ומצאתה שמיתה\".",
+   "en": "6. 6:11 – \"An incident involving Miriam of Tadmor [Palmyra], on whose behalf one of the bloods had been dashed, and they came and told her concerning her daughter that she was in danger [of dying], and she went and found that she had died.\"",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:22",
+   "he": "7. בראשית רבה פרשה צא ד-ה, מהד' תיאודור־אלבק עמ' 1115{fn 25: וכן ירושלמי פ\"ה ה\"ג, נד ע\"ב; קהלת רבה פרשה ז יא.}– \"שלש מאות נזירים עלו בימי שמעון בן שטח, ק\"נ (150) מצא להם פתח, וק\"נ לא מצא להן פתח, סלק לגבי ינאי מלכא אמר לו: שלש מאות נזירים עלו ובען תשע מאה קורבנין (עלו והם זקוקים לשלוש מאות קרבנות), הב להון את פלגא ואנה פלגא (תן להם אתה מחצה ואני מחצה), יהב להון יניי פלגא (נתן להם ינאי מחצית), אזל לישנה בישא אמרו: לא יהב שמעון כלום (יצאה לשון הרע ואמרו ששמעון לא נתן כלום), שמע וערק (שמע [שמעון] וברח)...\".",
+   "en": "7. Genesis Rabbah, Parashah 91:4–5, ed. Theodor-Albeck, p. 1115{fn 25: And likewise Yerushalmi 5:3, 54b; Ecclesiastes Rabbah, Parashah 7:11.} – \"Three hundred nazirites came up in the days of Simeon ben Shetaḥ; for 150 he found an opening [for release from their vows], and for 150 he did not find an opening. He went up to King Yannai [and] said to him: Three hundred nazirites have come up and they require nine hundred sacrifices (they have come up and they need three hundred⚠1 sacrifices); give them half yourself and I [will give] half (you give them half and I half). Yannai gave them half (Yannai gave them half). Evil talk went out [and] they said: Simeon gave nothing (evil talk went out and they said that Simeon gave nothing). He heard and fled ([Simeon] heard and fled)...\"",
+   "notes": {
+    "1": {
+     "he": "לשלוש מאות קרבנות",
+     "note": "The authors' Hebrew gloss translates the Aramaic 'תשע מאה קורבנין' (nine hundred sacrifices) as 'שלוש מאות קרבנות' (three hundred sacrifices), a slip for תשע מאות (nine hundred)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:23",
+   "he": "בנוסף לכך מצויים שלושה סיפורים רֵאליים על נזירים ממקורות לא רבניים: על ברניקי, אחותו של אגריפס (מלח', ב 314-313), על אחד מידידיו של פאולוס ועל יעקב הצדיק הנוצרי־יהודי, והבאנום לעיל.",
+   "en": "In addition to this, there are three realistic stories about nazirites from non-rabbinic sources: about Berenice, the sister of Agrippa (*Jewish War* 2.313–314), about one of Paul's friends, and about James the Just, the Jewish-Christian, and we have cited them above.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:24",
+   "he": "הסיפורים ממסורות חז\"ל משמרים מסורות רֵאליות, אם כי בעיבוד אגדי. כך, למשל, הסיפור על רבי חנינה בן חנינה (מס' 5). אין סיבה לפקפק בסיפור, אם כי לתוכו שולבה מחלוקת תנאית ממתי עונת נדרים, מגיל מסוים או מהשלמת סימני בגרות.",
+   "en": "The stories from rabbinic traditions preserve realistic traditions, albeit with aggadic reworking. Thus, for example, the story about R. Ḥanina ben Ḥanina (no. 5). There is no reason to doubt the story, although into it was integrated a tannaitic dispute as to from when the age of vows begins: from a certain age or from the completion of the signs of puberty.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:25",
+   "he": "דוגמה מעניינת היא הסיפור האגדי על שלוש מאות נזירים שלא היה להם כסף להביא את קרבנותיהם. מסורת האגדה מספרת ששמעון בן שטח הסתכסך עם ינאי על רקע תמיכה בנזירים. הסיפור בצורתו כמות שהוא לפנינו הוא אמוראי, ואגדי בטיבו. אך הבעיה של הקשיים לממן את קרבנות הנזיר היא בעיה רֵאלית־היסטורית (להלן פ\"ב מ\"ו ומ\"ז), ואפילו הפתרון של גילוח חצי נזיר נזכר במפורש במשנה כדרך לצמצם את הבעיה (להלן פ\"ב מ\"ו). כך גם עולה מסיפורו של פאולוס העולה לירושלים ומקבל עצה כיצד להוכיח את נאמנותו לתורת ישראל:{fn 26: פאולוס מנצל את תופעת הנזירות על מנת ליצור סביבו אווירת אמון. לפי תומנו למדנו שנזירים ניכרים בעיר ובולטים בה.}\"הנה ארבעה אנשים אתנו אשר נזירות עליהם, ואתה קח אותם והוצא עליהם את הוצאת התגלחת (δαπάνησον èπ’ αυτοίς) וידעו כלם...\".{fn 27: מעשי השליחים כא 24.} יוספוס מספר שאגריפס המלך סייע בידי נזירים להביא את קרבנות הנזירות שלהם,{fn 28: קד', יט 294. ראו עפרון, התקופה החשמונאית, עמ' 133; עמ' 176-175 הע' 31-17.} אם כן זהו סיפור בלבוש אגדי המשקף את ההיסטוריה החברתית של ירושלים במיטבה.",
+   "en": "An interesting example is the aggadic story about three hundred nazirites who had no money to bring their sacrifices. The aggadic tradition relates that Simeon ben Shetaḥ came into conflict with Yannai against the background of supporting nazirites. The story in its form as it is before us is amoraic, and aggadic in its nature. Yet the problem of the difficulties in funding the sacrifices of the nazirite is a realistic-historical problem (below, 2:6 and 2:7), and even the solution of shaving half a nazirite is explicitly mentioned in the Mishnah as a way to reduce the problem (below, 2:6). So too emerges from the story of Paul, who goes up to Jerusalem and receives advice on how to prove his loyalty to the Torah of Israel:{fn 26: Paul exploits the phenomenon of naziriteship in order to create an atmosphere of trust around himself. Incidentally we have learned that nazirites were recognizable in the city and prominent in it.} \"Behold, we have four men who have a nazirite vow upon them; take them and pay for them the expense of the shaving (δαπάνησον ἐπ’ αὐτοῖς) and all will know...\"{fn 27: Acts 21:24.} Josephus relates that King Agrippa assisted nazirites in bringing the sacrifices of their naziriteship;{fn 28: *Antiquities* 19.294. See Efron, *Ha-Tekufah ha-Ḥashmona'it* [The Hasmonean Period], p. 133; pp. 175–176 nn. 17–31.} if so, this is a story in aggadic garb that reflects the social history of Jerusalem at its best.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:26",
+   "he": "במשנה להלן (פ\"ד מ\"ו) מתוארת מעורבות הקרובים במימון הנדר ובהתרתו. כפי שראינו בפירושנו קרוב להניח שזו הלכה קדומה, מהתקופה שבה למשפחה המורחבת היה מקום וזכות אמירה בנושא, וגם זו הלכה שלא יכולה הייתה לצמוח במציאות החברתית שלאחר החורבן.",
+   "en": "In the Mishnah below (4:6), the involvement of relatives in funding the vow and in its annulment is described. As we saw in our commentary, it is likely to assume that this is an early halakhah, from the period in which the extended family had a place and a right to a say in the matter, and this too is a halakhah that could not have grown in the social reality after the destruction.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:27",
+   "he": "בסיפורי הנזירים משתקפת הערצה לנזירים הקדומים, וההסתייגויות של ימי התנאים כמעט ואינן עולות. רק בסיפור שמעון הצדיק יש רמז להסתייגות כללית, אך היא (ההסתייגות) מתוארת כמעשה צדיקות מיוחד ולא כביקורת על הנזירים. הווה אומר, הסיפורים משמרים את היחס הקדום לנזירים ולא את עמדותיהם של חכמים עצמם. לו היו אלו סיפורים מאוחרים היינו מוצאים לפחות סיפור אחד שיצדיק את רתיעתם של חכמים מנזירי שווא.",
+   "en": "In the stories of the nazirites, admiration for the early nazirites is reflected, and the reservations of the days of the Tannaim almost never surface. Only in the story of Simeon the Just is there a hint of a general reservation, yet it (the reservation) is described as an act of special piety and not as a criticism of the nazirites. That is to say, the stories preserve the early attitude toward nazirites and not the positions of the Sages themselves. Were these late stories, we would find at least one story that would justify the Sages' recoil from vain nazirites.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:28",
+   "he": "קשה לדבר על תוצאות סטטיסטיות הנובעות משבעה סיפורים, ברם ריבוי סיפורי הנזירוֹת בולט. מקומן של נשים בסיפורי חז\"ל בכלל מוצנע הרבה יותר. אמנם יש סיפורי צדקה וחסד גם עליהן, ועוד הרבה פחות סיפורי לימוד תורה,{fn 29: התמונה הכללית טרם זכתה לניתוח הוגן על רקע מלא של כלל הספרות הקדומה. ראו לעת עתה ולר, נשים.} אך ודאי שחלקן של הנשים במעשים הלכתיים איננו מתקרב אפילו לשליש. לעומת זאת סיפורי הנזירוֹת הם כמעט חצי מהסיפורים, והנשים הן נשים נכבדות המופיעות בשמן. יש להניח כי אילו היו סיפורי הנזירוֹת יצירה ספרותית בלבד הם היו משקפים את החברה היהודית ה\"רגילה\" שסיפורי גברים הם המרכיבים את תרבותה. ריבוי סיפורי הנשים מעיד על מסורת היסטורית אמינה מחד גיסא, ומאידך גיסא הם מהווים עדות לתופעה מיוחדת זו של ריבוי נשים שבחרו בדרך הנזירות כביטוי ליראת השמים שלהן, כאשר הדרכים המסורתיות של לימוד תורה ופעילות ציבורית לא היו פתוחות לפניהן.{fn 30: אבל ראו צ'יפי, נזירות, עמ' 185.}",
+   "en": "It is difficult to speak of statistical conclusions deriving from seven stories, yet the abundance of stories about female Nazirites stands out. The place of women in the stories of the Sages in general is much more understated. Granted, there are stories of charity and kindness about them as well, and far fewer stories of Torah study,{fn 29: The general picture has not yet received a fair analysis against the full background of the entirety of ancient literature. For the time being, see Valler, *Nashim* [Women].} yet it is certain that the share of women in halakhic case-stories does not approach even a third. By contrast, the stories of female Nazirites constitute almost half of the stories, and the women are prominent women who appear by name. One may assume that had the stories of female Nazirites been merely a literary creation, they would have reflected the \"normative\" Jewish society whose culture is composed of stories about men. The abundance of stories about women attests to a reliable historical tradition on the one hand, and on the other hand they constitute evidence of this special phenomenon of an abundance of women who chose the path of Naziriteship as an expression of their fear of Heaven, when the traditional paths of Torah study and public activity were not open before them.{fn 30: However, see Chepey, *Nazirites*, p. 185.}",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:29",
+   "he": "עוד מהראוי להעיר שאין לפנינו סיפורים על נזירים מבני שכבת החכמים, בניגוד לכל תחום סיפורי אחר שסיפורי חכמים על עצמם מהווים רוב מוחלט וטבעי בו. הנזירות משקפת את יראת השמים של מי שדרכים אחרות חסומות לפניו, ושוב לפנינו פן קדום ורֵאלי. במסכת גם מצינו שימוש בלשון ארכאית,{fn 31: ראו, למשל, דיוננו במונח “לסלסל\" בפ\"א מ\"א.} ואף זו מצטרפת לזיכרונות ההיסטוריים שבמסכת.",
+   "en": "It is also worth noting that we do not have before us stories about Nazirites from among the class of the Sages, in contrast to every other narrative sphere, in which stories of the Sages about themselves constitute an absolute and natural majority. Naziriteship reflects the fear of Heaven of one before whom other paths are blocked, and once again we have before us an ancient and realistic aspect. In the tractate we also find the use of archaic language,{fn 31: See, for example, our discussion of the term *lesalsel* in 1:1.} and this too joins the historical memories in the tractate.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:30",
+   "he": "איננו באים לטעון שכל הדיונים ההלכתיים במסכת משקפים דיונים הלכתיים קדומים, ואפילו לא שכולם ראשיתם ברֵאליה הלכתית היסטורית. כך, למשל, הדיון להלן (פ\"ו מ\"ח) על האפשרות לגלח את השׂער במדינה מעידה על היעדר מסורת רֵאלית. חז\"ל אפשרו לגלח במדינה בתנאים מסוימים, אבל גם מהמשנה משמע שבדרך כלל רצה הנזיר לגלח במקדש{fn 32: מידות פ\"ב מ\"ה, וראו דיוננו להלן פ\"ו מ\"ח.} ולהביא את קרבנותיו בעצמו (ולזכות ברגע התהילה שבהתייצבות בשער המזרח לפני כל הציבור).",
+   "en": "We do not mean to claim that all the halakhic discussions in the tractate reflect early halakhic discussions, nor even that all of them originated in a historical halakhic reality. Thus, for example, the discussion below (6:8) regarding the possibility of shaving the hair in the province [outside the Temple] attests to the absence of a realistic tradition. The Sages permitted shaving in the province under certain conditions, yet even from the Mishnah it is implied that ordinarily the Nazirite wished to shave in the Temple{fn 32: Middot 2:5, and see our discussion below, 6:8.} and to bring his sacrifices himself (and to merit the moment of glory in standing at the Eastern Gate before the entire public).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:31",
+   "he": "כינויי הנזיר הנמנים במשנה (פ\"א מ\"א) הם מן הסתם כינויים שצמחו בבית המדרש המאוחר, המנותק מהמציאות. כמוהם הכינויים שבמסכת נדרים (פ\"א מ\"א). אבל המינוח \"קרבן\" הנזכר במשנה (פ\"ב מ\"ג) הוא קדום, כפי שהראינו במבוא למסכת נדרים.",
+   "en": "The substitute expressions [*kinnuyim*] for Naziriteship enumerated in the Mishnah (1:1) are presumably expressions that grew out of the late beit midrash, detached from reality. Like them are the substitute expressions in tractate Nedarim (1:1). However, the term *korban* [sacrifice/oath] mentioned in the Mishnah (2:3)⚠1 is early, as we showed in the introduction to tractate Nedarim.",
+   "notes": {
+    "1": {
+     "he": "פ\"ב מ\"ג",
+     "note": "The term קרבן does not appear in Nazir 2:3; it appears in Nazir 2:1–2 (הרי עלי כקרבן) or Nedarim 1:2–3."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:32",
+   "he": "כנגד זה, בדיוננו להלן פ\"ו מ\"ט טענו ששינוי המגמה ביחס להנפת נזירה ולהעמדתה בפתח שער המזרח היא עדות לאמינות מסורת חז\"ל, ולכך שהיא משקפת זיכרון של לחצים חברתיים ממשיים, ולא דיון תאורטי של בית המדרש.",
+   "en": "Over against this, in our discussion below at 6:9⚠1 we argued that the change in tendency regarding waving [the offering of] a female Nazirite and standing her at the entrance of the Eastern Gate is evidence of the reliability of the tradition of the Sages, and that it reflects a memory of real social pressures, rather than a theoretical discussion of the beit midrash.",
+   "notes": {
+    "1": {
+     "he": "פ\"ו מ\"ט",
+     "note": "Waving the offering of a female Nazirite is discussed in Nazir 6:7 (and Sotah 3:8), not 6:9."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 5:33",
+   "he": "מסובכת יותר היא העדות הבאה, שנראה לנו לדחותה. אגב הדיון אנו שומעים בתלמוד הבבלי דיון מקיף בדינו של מי שבא לבקש היתר בידיים לא נקיות, לאחר שלא קיים את נדרו. בלשונו הנקייה של הבבלי: \"מי שנזר ועבר על נזירותו אין נזקקין לו, עד שינהוג בו איסור כימים שנהג בהן היתר, דברי רבי יהודה; אמר רבי יוסי: במה דברים אמורים – בנזירות מועטת, אבל בנזירות מרובה דיו שלשים יום\" (לב ע\"א; נדרים כ ע\"א). המשנה אינה מעלה היבט זה. המשנה דנה במי שנדר נדר מתחכם, שעונשים אותו ותו לא, ואילו הבבלי מרחיב זאת על מי שנהג שלא כהלכה בנדר נזירות. לכאורה דיון כזה עולה רק לאור מציאות שבה יש גם עבריינים. ברם, בתוספתא הנוסח הוא: \"נדר ועבר על נדרו, אין נשאלין לו עד שינהוג אסור כימים שנהג בהן היתר, דברי רבי מאיר. אמר רבי יוסה במי דברים אמורים בזמן שנדרו לזמן מרובה, אבל בזמן שנדרו לזמן מועט דיו שלשים יום\" (נדרים פ\"א ה\"ו), וכן מצטט את המימרה בעל אליהו זוטא.{fn 33: פט\"ז, עמ' 7. בנוסח זה רבי אלעזר במקום רבי מאיר.} לכאורה הבבלי מוסיף שאלה מעשית המתייחסת למצב של נזירות בימי התלמוד. אבל לפי הפרשנות שהצענו אזכור הנזירות הוא רק פרי גלגול ספרותי, ובמקורו דובר על נדר בלבד.",
+   "en": "More complicated is the following testimony, which it seems to us should be rejected. In the course of the discussion, we hear in the Babylonian Talmud a comprehensive discussion regarding the law of one who comes to request release [from a vow] with unclean hands, after not having fulfilled his vow. In the clean language of the Bavli: \"One who took a Nazirite vow and transgressed his Naziriteship, we do not attend to his case until he observes a prohibition in it for as many days as he practiced permission in them, the words of R. Judah; R. Yose said: In what case are these words said? In a short Naziriteship, but in a long Naziriteship, thirty days are sufficient for him\" (32a;⚠1 Nedarim 20a). The Mishnah does not raise this aspect. The Mishnah discusses one who took a clever vow, whom we punish and nothing more, whereas the Bavli expands this to one who acted improperly regarding a vow of Naziriteship. Ostensibly, such a discussion arises only in light of a reality in which there are also transgressors. However, in the Tosefta the wording is: \"If he took a vow and transgressed his vow, we do not entertain his request [for release] until he observes a prohibition for as many days as he practiced permission in them, the words of R. Meir. R. Yose said: In what case are these words said? When his vow is for a long time, but when his vow is for a short time,⚠2 thirty days are sufficient for him\" (Nedarim 1:6), and so the author of *Eliyahu Zuta* cites the statement.{fn 33: Chapter 16, p. 7. In this version, R. Eleazar appears instead of R. Meir.} Ostensibly, the Bavli adds a practical question relating to the state of Naziriteship in the days of the Talmud. However, according to the interpretation we have proposed, the mention of Naziriteship is merely the fruit of a literary evolution, and originally it spoke of a vow alone.",
+   "notes": {
+    "1": {
+     "he": "לב ע\"א",
+     "note": "In Bavli Nazir, this baraita does not appear on 32a (it is cited in Bavli Nedarim 20a and Yerushalmi Nazir 4:3, 53b)."
+    },
+    "2": {
+     "he": "בזמן שנדרו לזמן מרובה, אבל בזמן שנדרו לזמן מועט",
+     "note": "The authors reproduce the printed Tosefta's inverted reading ('long time ... short time'); standard editions and parallels read 'short time ... long time' (as in the Bavli quote above)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:1",
+   "he": "**תרומתה של תורה שבעל פה לתורת הנזיר**",
+   "en": "**The Contribution of the Oral Torah to the Doctrine of the Nazirite**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:2",
+   "he": "עיקריה של תורת הנזיר מופיעים בתורה. עם זאת, ספרות חז\"ל התנאית מעידה על עיסוק חי בנושא. \"עיסוק חי\" אין משמעו בהכרח עיסוק רֵאלי. לעתים אלו שאלות \"חיות\" העולות מהמציאות, ולעתים שאלות תאורטיות של בית המדרש. ההבחנה ביניהן קשה, ומבוססת בסופו של דבר על תחושתו הסובייקטיבית של הקורא. כך, למשל, נוסחה כמו \"הריני נזיר מלוא הקופה\" (פ\"א מ\"ה),{fn 34: כתוב “קפה\", וכתבנו בכתיב מלא למען ירוץ הקורא בו.} וסדרת שאלות העוסקת בנדרי \"שרשרת\": אחד נדר בנזיר וחברו אמר \"ועלי\", אך הנדר הראשון מעורער או מסופק (פ\"ב מ\"ד ועוד). סדרת שאלות כזאת, שעל כמותה עמדנו גם במבוא לנדרים, נראית כרֵאלית. שאלות על דינו של נזיר שנטמא בסוף נזירותו (פ\"ג מ\"ג ואילך) נראות בעינינו רֵאליות, אך שוב אי אפשר להוכיח תחושה זו. הוא הדין למי שנזכר והפריש קרבן ונגנבה הבהמה (פ\"ה מ\"ד ועוד). כבר עמדנו על כך שבנזירות הקרבת הקרבן מצטיירת כעיקר הנזירות, ואף כמטרתה. השאלות הללו משתלבות במציאות זאת, ולכן נראות רֵאליות. לעומת זאת הדיונים על נזירים שקרבנותיהם התערבו נראים תאורטיים לחלוטין (פ\"ח מ\"א). שאלות דומות על קרבנות שאלו בני אלכסנדריה את רבי יהושע (נגעים פי\"ד מי\"ג ומקבילות). לאחר החורבן שאלה כזאת היא תאורטית, ולפי אופייה זו שאלה \"מתחכמת\" הבאה ליצור בעיה מלאכותית הדורשת פתרון \"מבריק\".",
+   "en": "The fundamentals of the doctrine of the Nazirite appear in the Torah. Nevertheless, the Tannaitic literature of the Sages attests to a lively engagement with the subject. \"Lively engagement\" does not necessarily mean a realistic engagement. At times these are \"live\" questions arising from reality, and at times theoretical questions of the beit midrash. Distinguishing between them is difficult, and is ultimately based on the subjective impression of the reader. Thus, for example, a formula such as \"Behold, I am a Nazirite like the fullness of the basket [*kuppah*]\" (1:5),{fn 34: It is written קפה [defective], and we have written it in full spelling [*ketiv male*] so that the reader may read it fluently.} and a series of questions dealing with \"chain\" vows: one vowed to be a Nazirite and his fellow said \"And upon me,\" but the first vow is undermined or in doubt (2:4 and elsewhere)⚠1. Such a series of questions, the likes of which we also noted in the introduction to Nedarim, appears to be realistic. Questions regarding the law of a Nazirite who became impure at the end of his Naziriteship (3:3 ff.) appear realistic in our eyes, though again it is impossible to prove this impression. The same applies to one who vowed to be a Nazirite⚠2 and set aside a sacrifice and the animal was stolen (5:4 and elsewhere)⚠3. We have already noted that in Naziriteship the offering of the sacrifice is depicted as the essence of Naziriteship, and even as its goal. These questions fit into this reality, and therefore appear realistic. By contrast, the discussions about Nazirites whose sacrifices became mixed up appear entirely theoretical (8:1). Similar questions about sacrifices were asked by the people of Alexandria of R. Joshua (Nega'im 14:13 and parallels). After the destruction [of the Temple], such a question is theoretical, and by its nature this is a \"clever\" question meant to create an artificial problem that requires a \"brilliant\" solution.",
+   "notes": {
+    "1": {
+     "he": "פ\"ב מ\"ד ועוד",
+     "note": "\"Chain\" vows (\"And I\") where the first vow is annulled are discussed in Nazir 4:1–2, not 2:4."
+    },
+    "2": {
+     "he": "שנזכר",
+     "note": "Apparent typo in the Hebrew source: שנזכר ('who remembered') should read שנזר ('who vowed to be a Nazirite'); translated according to context."
+    },
+    "3": {
+     "he": "פ\"ה מ\"ד ועוד",
+     "note": "A stolen Nazirite sacrifice is discussed in Tosefta Nazir 4:2 and Bavli Nazir 24a (cf. Mishnah 4:4), whereas Mishnah 5:4 deals with Nazirites who set aside their animals and found the Temple destroyed."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:3",
+   "he": "במסכת נזיר מופיעה סדרת מחלוקות של בית שמאי ובית הלל (כגון פ\"ב מ\"א ומ\"ב; פ\"ה מ\"א-מ\"ג; פ\"ה מ\"ה, ועוד). הן אינן שונות באופיין ממחלוקות מאוחרות יותר. הווה אומר, דיוני בית המדרש המאוחרים דמו לקדומים, או אולי עדיף לנסח: לאחר העריכה התנאית המאוחרת כבר אין למחלוקות הקדומות אופי מיוחד.",
+   "en": "In tractate Nazir there appears a series of disputes between Beit Shammai and Beit Hillel (such as 2:1 and 2:2; 5:1–3; 5:5, and elsewhere). They do not differ in their character from later disputes. That is to say, the late discussions of the beit midrash resembled the early ones, or perhaps it is preferable to formulate it thus: after the late Tannaitic redaction, the early disputes no longer possess a distinct character.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:4",
+   "he": "במסכת נזיר ובמקבילותיה אזכורים רבים לנזירות חיה (מעשה באחד...), מכיוון שטענו שבימי תנאים ואמוראים, לאחר החורבן, לא נהגה נזירות, הרי שכל הסיפורים הם מסורות מימי עבר. איננו יכולים להוכיח שכל הדיונים ההלכתיים הם זכרונות עבר, אך לא מצאנו עדויות ברורות לדיונים ספרותיים. כגון אלו שרווחים במסכת סוטה, ובסדר קודשים.",
+   "en": "In tractate Nazir and its parallels there are many mentions of living Naziriteship (\"An incident involving a certain man...\"); since we have argued that in the days of the Tannaim and Amoraim, after the destruction [of the Temple], Naziriteship was not practiced, it follows that all the stories are traditions from days past. We cannot prove that all the halakhic discussions are memories of the past, yet we have not found clear evidence of literary discussions, such as those that are prevalent in tractate Sotah and in Seder Kodashim.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:5",
+   "he": "גם משניות שקלים ויומא מתארות את הווי המקדש שחלף עבר לו. עם זאת, מסכת נזיר שונה. בניגוד למשניות שקלים ויומא הכוללות בעיקר תיאורים ומעט דיונים הלכתיים, הרי שבמסכת נזיר כמעט אין תיאורים. מצד שני, מסכתות שקלים ויומא משקפות את התיאור הכללי ולא את המציאות המשתנה. כך, למשל, כמעט ואין במסכת יומא התייחסות לחבורת העוזרים סביב הכהן הגדול, למרות שברור שהיו כאלה, והמקורות רומזים לכך (\"הביאו לו, \"פרסו\" וכן הלאה - יומא פ\"ג מ\"ד, מ\"ו ועוד). כמעט ואין התייחסות למקרים של טעות, לכלוך או תקלות בלתי צפויות, אך רֵאליות. אין ספק שהיו שנים שבהן נקלעה קופת המקדש (מחצית השקל) למצוקה והשקלים לא הספיקו למטרותיהם, או מקרים שבהם נקלעו קבלני המקדש למצוקה. יש במשנת שקלים ביטוי למחלוקות כספיות בין המקדש לקבלני המשנה, אך התיאור סטראוטיפי וחוזר על עצמו (תוספתא יומא פ\"ב ה\"ו ומקבילות). ניכר שחכמים אינם משקפים את מה שהתחולל מאחורי הקלעים, ואולי נקודת מבטם היא של הצופים מרחוק ולא של השותפים לעבודה.",
+   "en": "The Mishnah tractates of Shekalim and Yoma likewise describe the way of life of the Temple that has passed and gone. Nevertheless, tractate Nazir is different. In contrast to the Mishnah tractates of Shekalim and Yoma, which include mainly descriptions and few halakhic discussions, in tractate Nazir there are almost no descriptions. On the other hand, tractates Shekalim and Yoma reflect the general description rather than the changing reality. Thus, for example, in tractate Yoma there is almost no reference to the group of assistants around the High Priest, even though it is clear that there were such, and the sources hint at this (\"they brought him,\" \"they spread\" and so forth—Yoma 3:4, 3:6 and elsewhere). There is almost no reference to cases of error, dirtiness, or unexpected yet realistic mishaps. There is no doubt that there were years in which the Temple treasury (the half-shekel) fell into distress and the shekels did not suffice for their purposes, or cases in which the Temple contractors fell into distress. There is in Mishnah Shekalim an expression of financial disputes between the Temple and the subcontractors, yet the description is stereotypical and repetitive (Tosefta Yoma 2:6 and parallels; [see Mishnah Shekalim 5:4]). It is evident that the Sages do not reflect what took place behind the scenes, and perhaps their point of view is that of observers from afar rather than of partners in the service.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:6",
+   "he": "במסכת נזיר, לעומת זאת, יש דיונים על תקלות ובעיות, ופחות דגש על \"חלון הראווה הנזירי\". דוגמה לכך היא הדיון בנזירים שעלו מהגולה ומצאו את המקדש חרב (פ\"ה מ\"ד). דוגמה נוספת לכך היא הדיווח על הסיבות שבגללן אדם נודר בנזיר. בתורה מוצגת הנזירות כהתנדבות אישית, ובדברי חכמים רמזים רֵאליים למי שנדר בנזיר כדי שיוולד לו בן (פ\"ב מ\"ז-מ\"י), או מצורע הנודר בנזיר (אולי נדר בנזיר כדי שיחלים ממחלתו? תוספתא פ\"ה ה\"ב), וכן הלני המלכה שנדרה בנזיר על מנת שיינצל בנה מהמלחמה (פ\"ג מ\"ו). יש להניח שחכמים הסתייגו מנזירות על תנאי (ראו פירושנו לפ\"ה מ\"ה), כשם שהתנגדו לנדרי תנאי (ראו המבוא לנדרים). אך בדבריהם הם מייצגים את המציאות כפי שזכרוה, שהיו מי שנדרו נזירות בתנאים אלו. כך גם מספר יוספוס: \"בריניקי אחותו של אגריפס, ששהתה בירושלים באותו הזמן, הופיעה יחפה לפני בית הדין והתחננה לפני פולורוס. היא ביקרה בירושלים כדי לקיים את חובות נדריה לשמים. שכך הוא המנהג לכל מי שסובל ממחלה או צרה אחרת{fn 35: וראו דיוננו לעיל, סיבות לנזירות.} להינזר מיין ולהימנע מלגלח שער\".{fn 36: מלח' ב, 314-313.}",
+   "en": "In tractate Nazir, by contrast, there are discussions of mishaps and problems, and less emphasis on the \"Nazirite showcase.\" An example of this is the discussion of Nazirites who came up from the Diaspora and found the Temple destroyed (5:4). Another example of this is the report regarding the reasons for which a person vows to be a Nazirite. In the Torah, Naziriteship is presented as a personal voluntary undertaking, whereas in the words of the Sages there are realistic hints of one who vowed to be a Nazirite so that a son would be born to him (2:7–10), or a *metzora* [scale-diseased person] who vows to be a Nazirite (perhaps he vowed to be a Nazirite so that he would recover from his illness? Tosefta 5:2),⚠1 as well as Queen Helena, who vowed to be a Nazirite so that her son would be saved from the war (3:6). One may assume that the Sages had reservations about conditional Naziriteship (see our commentary to 5:5),⚠2 just as they opposed conditional vows (see the introduction to Nedarim). Yet in their words they represent the reality as they remembered it, that there were those who vowed Naziriteship under these conditions. Thus Josephus also relates: \"Berenice, sister of Agrippa, who was staying in Jerusalem at that time, appeared barefoot before the tribunal and pleaded before Florus. She was visiting Jerusalem in order to fulfill the obligations of her vows to Heaven. For such is the custom for anyone suffering from an illness or other distress{fn 35: And see our discussion above, \"Reasons for Naziriteship.\"} to abstain from wine and to refrain from shaving the hair.\"{fn 36: *Jewish War* 2.313–314.}",
+   "notes": {
+    "1": {
+     "he": "תוספתא פ\"ה ה\"ב",
+     "note": "In standard editions of Tosefta Nazir (Lieberman, Zuckermandel), the metzora who vowed to be a Nazirite is discussed in 4:9–10 and 6:1, not 5:2."
+    },
+    "2": {
+     "he": "פ\"ה מ\"ה",
+     "note": "Conditional Naziriteship is discussed in Mishnah Nazir 2:7–10 (and conditional vows in 5:5 deal with doubtful conditions)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:7",
+   "he": "במסגרת דיוני נזיר נוסדו מושגים שטבעו יוצרי התורה שבעל פה, כמו המינוח \"סותר\", \"מגלח\", \"נזיר עולם\", \"נזיר שמשון\", נזיר שלושים\", \"נזיר חובה\", \"נזירות צוותא\" או שרשרת, שלא נקבע לה מינוח קדום. גם הרחבת מוסד התרת נדרים לתחום התרת נזירויות הוא חידוש של חכמים. כפי שהראינו במבוא למסכת נדרים. כל התרת נדרים איננה בתורה, ובני כתות מדבר יהודה התנגדו לה,{fn 37: ראו המבוא לנדרים.} גם פילון מזכיר אותה רק כבדרך אגב וכאילו איננה חלק אינטגרלי מתהליך הנדרים. חז\"ל מחילים אותה גם על נזירות (פ\"ב מ\"ד; פ\"ה מ\"ד), ובמקרה זה מדובר במסורת היסטורית קדומה ורֵאלית, כפי שנראה בפירושנו למשנה.",
+   "en": "Within the framework of the discussions of Naziritehood, concepts were established that were coined by the creators of the Oral Torah, such as the terminology *soter* [forfeits/voids the count], *megale'aḥ* [shaves], *nezir olam* [lifelong Nazirite], *nezir Shimshon* [Samsonite Nazirite], *nezir sheloshim* [thirty-day Nazirite], *nezir ḥovah* [obligatory Nazirite], and \"joint Naziritehood\" (*nezirut ẓavta*) or \"chain\" [Naziritehood], for which no early term was fixed. The expansion of the institution of therelease of vows (*hatarat nedarim*) to the realm of the release of Nazirite vows is also an innovation of the sages. As we showed in the Introduction to tractate Nedarim, the entire institution of the release of vows is not in the Torah, and the members of the Judean Desert sects opposed it;{fn 37: See the Introduction to Nedarim.} Philo too mentions it only in passing and as though it were not an integral part of the process of vows. The sages apply it also to Naziritehood (2:4; 5:4), and in this case what is involved is an early and realistic historical tradition, as we shall see in our commentary on the Mishnah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:8",
+   "he": "בתורה מדובר על הפרת נדרים שבין בעל ואשתו (אב ובתו); גם את עקרון ההפרה ופרטיו מעבירים חכמים ומחילים על נזירות נשים, והרי זה חידוש של תורה שבעל פה.",
+   "en": "In the Torah, the revocation of vows (*hafarat nedarim*) between a husband and his wife (or a father and his daughter) is discussed; the sages transfer the principle of revocation and its details as well and apply them to the Naziritehood of women, and this is an innovation of the Oral Torah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:9",
+   "he": "נדרים ונזירות הם נושאים דומים, ואכן בשתי המסכתות מתנהלים דיונים שונים באותם נושאים. דוגמה לכך היא הדיון בסיבות להיתר נדר - \"פותחין בנולד\", נזיר פ\"ה מ\"ד - שם מסופר על נזירים שנזרו ולאחר מכן חרב המקדש \"והתירן נחום המדי\" כלומר פתח בנולד, שהרי בזמן הנדר המקדש היה קיים, לעומת נדרים פ\"ט מ\"א-מ\"ט, אם כי במסכת נזיר לא נזכר המונח \"נולד\" כהגדרה לסוג זה של היתר), הוא הדין בנדר במרכיב הזמן בנדרי \"שרשרת\" (ראו הסברנו להלן, נזיר פ\"ד מ\"א; במקביל לנדרים פ\"ט מ\"ו). הפרת נדר אישה על ידי בעלה (נזיר פ\"ד מ\"א-מ\"ה – נדרים פי\"א מ\"א-מ\"ב); נזירות טעות (נזיר פ\"ה מ\"א-מ\"ג{fn 38: הדיון במסכת נזיר הוא בהקדש טעות, אך ממשנה ה וכנראה גם ממשנה ג ברור שהקדש כנזירות לעניין זה. נעסוק בכך בפירוש המשנה שם.}- נדרים פ\"ג מ\"א-מ\"ד), ועוד.",
+   "en": "Vows and Naziritehood are similar subjects, and indeed in both tractates various discussions take place on the same topics. An example of this is the discussion of the grounds for releasing a vow — \"making an opening by way of an unforeseen event\" (*poteḥin be-nolad*), Nazir 5:4 — where it is told of Nazirites who took a Nazirite vow and afterward the Temple was destroyed, \"and Naḥum the Mede released them,\" that is, he made an opening by way of an unforeseen event, since at the time of the vow the Temple was standing (compare Nedarim 9:1–9, although in tractate Nazir the term *nolad* [unforeseen event] is not mentioned as a definition for this type of release). The same applies to a vow regarding the time element in \"chain\" vows (see our explanation below, Nazir 4:1; in parallel to Nedarim 9:6⚠1); the revocation of a woman's vow by her husband (Nazir 4:1–5 — Nedarim 11:1–2); Naziritehood taken in error (Nazir 5:1–3{fn 38: The discussion in tractate Nazir deals with consecration in error (*hekdesh ta'ut*), but from mishnah 5 and apparently also from mishnah 3 it is clear that consecration is like Naziritehood in this regard. We shall deal with this in the commentary on the Mishnah there.} — Nedarim 3:1–4); and more.",
+   "notes": {
+    "1": {
+     "he": "נדרים פ\"ט מ\"ו",
+     "note": "In Mishnah Nedarim, the parallel to Nazir 4:1 ('vows within vows' / chain vows) is Nedarim 9:5 (or 9:7 in some numbering), whereas 9:6 deals with Shabbat and festivals; '9:6' here follows the numbering used by the authors."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:10",
+   "he": "בכל הדיונים הללו ניכר שהדיון בנדרים מפותח הרבה יותר, יש לו אופי משפטי יותר, וניכר שהחומר התנאי שבידינו הוא פרי דיונים, בירורים משפטיים ותהליכי עריכה ארוכים הרבה יותר. כך, למשל, משנתנו מניחה בפשטות שבעל רשאי להפר את נזירות אשתו, והדיון הוא רק בשאלה מה הדין בבהמה שהופרשה לצורך נזירות שהופרה (פ\"ד מ\"ד) או בשאלות מִשְנֶה נוספות (פ\"ד מ\"ג; פ\"ט מ\"א). ההגבלה של הפרה ביום \"שמע אישה\" איננה נזכרת לעניין נזיר, ונזכרת בנדרים (פ\"י מ\"ח),{fn 39: אדרבה מהמשנה פ\"ד מ\"ד משמע שהפרה יכולה להיות אחר זמן. מדובר בנזירה המביאה קרבן ורק אז הוא מֵפר לה. הבאת הקרבן לא יכולה להיות בעת הטלת נדר הנזירות. בדוחק ניתן להעמיד שרק אז שמע הבעל על הנזירות. זה אפשרי ברמה התאורטית אך לא ברמה המעשית. שכן, קשה להניח שהבעל לא חש שאשתו נזירה (לפחות מזה שלושים יום). על כל פנים היעדר אזכור למגבלת הזמן בכל מסכת נזיר, מחייב הסבר.} אם כי אין להסיק מכאן שחז\"ל סברו שניתן להפר נזירות ללא הגבלת זמן. במשנת נדרים מתנהל דיון משפטי בשאלה אילו נדרים הוא מפר לה: אלו שהם עינוי נפש שלו או אלו שהם עינוי שלה, כלומר האם ההפרה באה כדי להגן על זכויותיו כבעל או שהם באים בשם תפקידו כמגן על האישה, אלמנט שפילון מעדיף אותו בגלוי. בנזירות חסר דיון מקביל כזה. הוא הדין בדיון מה מעמדה של נשואה, מי מפר את נדריה, אביה או בעלה (נדרים פ\"י מ\"א-מ\"ה). דיון כזה יכול היה להופיע גם בנזיר, ואיננו. הוא הדין בשאלות מה מעמדה של שומרת יבם שנדרה (נדרים פ\"י מ\"ו), מה מעמדה של שומרת יבם שנדרה בנזיר ומי אחראי להבאת קרבנותיה.",
+   "en": "In all these discussions it is evident that the discussion in Nedarim is much more developed, has a more legal character, and it is clear that the tannaitic material in our possession is the fruit of much longer discussions, legal clarifications, and processes of redaction. Thus, for example, our Mishnah assumes simply that a husband may revoke his wife's Naziritehood, and the discussion is only over the question of what the law is regarding an animal that was set aside for a Naziritehood that was revoked (4:4), or over additional secondary questions (4:3; 9:1). The limitation of revocation to \"the day of her husband's hearing\" [Num 30:13] is not mentioned regarding a Nazirite, whereas it is mentioned in Nedarim (10:8),{fn 39: On the contrary, from the Mishnah in 4:4 it is implied that revocation can take place after some time. It speaks of a female Nazirite who brings a sacrifice and only then does he revoke it for her. The bringing of the sacrifice cannot be at the time of taking the Nazirite vow. With difficulty one could construe the case as being that only then did the husband hear about the Naziritehood. This is possible on the theoretical level, but not on the practical level, since it is hard to assume that the husband did not notice that his wife was a Nazirite (for at least thirty days). In any event, the absence of any mention of the time limit throughout tractate Nazir requires explanation.} although one should not conclude from here that the sages held that Naziritehood can be revoked without a time limit. In Mishnah Nedarim a legal discussion takes place on the question of which vows he revokes for her: those that are an affliction of the soul (*inui nefesh*) for him or those that are an affliction for her — that is, whether the revocation comes to protect his rights as a husband or whether it comes by virtue of his role as protector of the woman, an element that Philo openly prefers. In Naziritehood, a parallel discussion of this kind is lacking. The same applies to the discussion of what the status of a betrothed woman⚠1 is, and who revokes her vows, her father or her husband (Nedarim 10:1–5). Such a discussion could have appeared in Nazir as well, and it is not there. The same applies to the questions of what the status is of a woman awaiting levirate marriage (*shomeret yavam*) who took a vow (Nedarim 10:6), what the status is of a woman awaiting levirate marriage who took a Nazirite vow, and who is responsible for bringing her sacrifices.",
+   "notes": {
+    "1": {
+     "he": "נשואה",
+     "note": "The Hebrew reads נשואה ('a married woman'), but the question whether her father or her husband revokes her vows and the reference to Nedarim 10:1–5 concern a נערה המאורסה ('a betrothed young woman')."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:11",
+   "he": "ברמה ההלכתית אכן אין נחוץ להזכיר דינים אלו, שכן הם מצויים במסכת נדרים, וכל גדרי הנדר חלים גם על נזיר. ברם, עורך מסכת נזיר חזר על נושאים המצויים במסכת נדרים. הפתיחה על כינויי הנזיר זהה בתוכנה (ובמבנה הספרותי) לפתיחת מסכת נדרים על כינויי נדר. משנת נדרים עוסקת ב\"נדר שהותר מקצתו\". גם משנת נזיר מזכירה את העניין (פ\"ד מ\"א, ראו פירושנו לה). וכן נדר טעות (נדרים פ\"ט מ\"י ועוד, נזיר פ\"ה משניות א-ג כפי שנפרש אותן, שם נדון בכך שנזירות טעות דינה כהקדש טעות, בבבלי לב ע\"א מעין זאת).{fn 40: אמנם משניות א-ג מדברות בהקדש טעות, אך כפי שנפרש דין הקדש טעות כנדר טעות, ואכן משנה ד עוברת לדבר על נדר טעות.} באופן כללי, במסגרת נזיר הדיונים יותר מצומצמים ופחות מורכבים. הדיון בפרטי נזירות קצר ופשוט בהרבה מהדיון בנדרים. הדיון בנזירות כאילו הופסק, הוא נותר ברמה הראשונית שבה שאלת הנדר שהותר מקצתו כלל לא עלתה וברור היה שהוא מותר. גם המונח \"הותר מקצתו הותר כולו\" עדיין איננו מוכר במשנת נזיר, והוא ניסוח משפטי תנאי שנאמר לעניין נדרים בלבד.",
+   "en": "On the halakhic level there is indeed no need to mention these laws, since they are found in tractate Nedarim, and all the parameters of a vow apply also to a Nazirite. However, the redactor of tractate Nazir repeated topics found in tractate Nedarim. The opening on the substitute terms (*kinnuyim*) for a Nazirite vow is identical in its content (and literary structure) to the opening of tractate Nedarim on the substitute terms for a vow. Mishnah Nedarim deals with \"a vow part of which was released.\" Mishnah Nazir also mentions the matter (4:1; see our commentary on it). And likewise a vow made in error (*neder ta'ut*; Nedarim 9:10 and elsewhere; Nazir chapter 5, mishnayot 1–3 as we shall explain them, where we shall discuss the fact that Naziritehood in error has the same law as consecration in error; in Bavli [Nazir] 32a there is something similar).{fn 40: Although mishnayot 1–3 speak of consecration in error, as we shall explain, the law of consecration in error is like that of a vow in error, and indeed mishnah 4 moves on to speak of a vow in error.} In general, within the framework of Nazir the discussions are more limited and less complex. The discussion of the details of Naziritehood is much shorter and simpler than the discussion in Nedarim. The discussion of Naziritehood was as though cut short; it remained at the primary level, at which the question of a vow part of which was released did not arise at all and it was obvious that it was permitted. The term \"if part of it is released, all of it is released\" (*hutar mikẓato hutar kulo*) is also not yet known in Mishnah Nazir, and is a tannaitic legal formulation stated with regard to vows alone.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:12",
+   "he": "פרק ה במסכת נזיר עוסק ברובו בנדר טעות, בהתרת נזירות כל הדיונים שבהם נאמר שהנדר מבוטל קשורים ישירות לנושא התרת נדרים, בצורה זו או אחרת (ראו להלן בפירושנו).{fn 41: עסקנו בכך בהרחבה בפירושנו לנדרים פ\"ג מ\"א. הראינו שם שאכן כבר התלמודים מתחבטים האם נדר שגגה ודומיו בטלים מעצמם או שדרושה להם התרת חכם. לפי הפירוש השני השגגה היא עילה להתרה, אך נדרש מעמד של התרה.} באופן טבעי הדיון בפרק איחד את היחס להקדש, לנזירות ולנדרים. ואכן מבחינה משפטית זו דרך הלימוד המתבקשת, כך גם נהגו התלמודים, ותוך כדי זה הם הציעו גם הבחנות משנה בין התרה להפרה, בין נזר לנדר, ואנו הצענו בעקבותיהם הצעות משלנו. המחלוקת על הקדש טעות מועברת לנדרים. גם מי שסבור שטעות אינה עילה לביטול נדר מודה שזו עילה להתרת חכם. מחלוקת נוספת היא על \"נולד\". עם זאת, המושג \"הקדש טעות\" אינו דומה לנדר טעות. נדר טעות מבוסס על הנחות לא נכונות, והקדש טעות הוא סתירה בין מילות ההקדש או הנזירות, לבין הכוונה של הנודר. המונח \"נולד\" מצוי רק בהתרת נדרים. בנזירות מופיע העניין, אך לא המונח \"פותחין בנולד\". הדיון בנדרים הרבה יותר מפותח ומורכב, ומופיעים כללי מִשְנֶה כמו נדר שהותר מקצתו, דיון על הפרת נדרים של ארוס ושל בעל, על מעמד היבמה ושאלות דומות שמן הסתם דינן זהה בנזיר, אך מסכת נזיר אינה מעלה אותם. בנדרים מתנהל דיון על מועד ההפרה, דיון שאיננו בנזיר, והתחבטנו האם מגבלת \"בו ביום\" חלה על נזיר. בהפרת נדרים יש מחלוקת אילו נדרים יכול הבעל להפר, ומן הסתם הוא יכול להפר גם נזירות, אך הדיון על הסיבות לכך שבעצם מותר לו להפר נזירות אינן נידונות.",
+   "en": "Chapter 5 of tractate Nazir deals for the most part with a vow made in error and with the release of Naziritehood; all the discussions in which it is stated that the vow is canceled are directly connected to the topic of the release of vows, in one way or another (see below in our commentary).{fn 41: We dealt with this extensively in our commentary on Nedarim 3:1. We showed there that indeed the Talmuds already deliberate whether an unintentional vow and the like are void of themselves or require release by a sage (*hatarat ḥakham*). According to the second interpretation, the error is grounds for release, but a proceeding of release is required.} Naturally, the discussion in the chapter unified the treatment of consecration, Naziritehood, and vows. And indeed, from a legal standpoint this is the obvious method of study; so too did the Talmuds proceed, and in the course of doing so they also proposed secondary distinctions between release (*hatarah*) and revocation (*hafarah*), and between a Nazirite vow (*nezer*) and an ordinary vow (*neder*), and following them we have offered proposals of our own. The dispute over consecration in error is transferred to vows. Even one who holds that error is not grounds for the nullification of a vow concedes that it is grounds for release by a sage. Another dispute is over an \"unforeseen event\" (*nolad*). At the same time, the concept of \"consecration in error\" is not similar to a vow in error. A vow in error is based on incorrect assumptions, whereas consecration in error is a contradiction between the words of the consecration or the Naziritehood and the intention of the one who vows. The term *nolad* is found only in the release of vows. In Naziritehood the matter appears, but not the term \"making an opening by way of an unforeseen event\" (*poteḥin be-nolad*). The discussion in Nedarim is much more developed and complex, and secondary rules appear such as a vow part of which was released, a discussion of the revocation of vows by a betrothed man and by a husband, of the status of a woman awaiting levirate marriage (*yevamah*), and similar questions whose law is presumably identical in Nazir, yet tractate Nazir does not raise them. In Nedarim a discussion takes place on the time of revocation, a discussion that is not in Nazir, and we have deliberated whether the limitation of \"on that same day\" (*bo ba-yom*) applies to a Nazirite. Regarding the revocation of vows there is a dispute over which vows the husband can revoke, and presumably he can also revoke Naziritehood, yet the discussion of the reasons why he is in fact permitted to revoke Naziritehood is not taken up.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:13",
+   "he": "כללו של דבר, נדרים היה נושא חי שעסקו בו חכמים. כאן התעוררו שאלות מעשיות, והדיון היה מפותח מבחינה ספרותית ומתוחכם מבחינה משפטית. כנגד כל זאת היה נושא הנזירות נושא \"נשכח\", וממילא פחות מפותח. יש אמנם יצירה של תורה שבעל פה בנושא, אך זו פחותת כמות.",
+   "en": "In sum, vows were a living subject with which the sages engaged. Here practical questions arose, and the discussion was developed from a literary standpoint and sophisticated from a legal standpoint. Over against all this, the subject of Naziritehood was a \"forgotten\" subject, and consequently less developed. There is indeed creation of the Oral Torah on the subject, but it is smaller in quantity.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:14",
+   "he": "משנת נדרים מגדירה מבחינה משפטית מתי ניתן להתיר נדר, מתי נדרשת \"התרת חכם\" ומתי הנדר בטל מאליו. אף מצינו עדויות להתפתחות ההלכה ולכך שחכמים שואפים להרחיב את סמכותם במקום שבו תנאים לא תבעו את אישור החכם. כל זה איננו במשנת נזיר. היתר הנזירות נידון רק אגב שאלות מעשיות; אין כלל ניתוח משפטי מתי נדר דורש היתר ומתי הוא בטל מאליו, אין גם הדגשה על תפקיד החכם בהתרת הנדרים. חכמים מצטיירים כפרשני החוק בלבד (פ\"ב מ\"ג) ולא כמרכיב בטקס של התרת נדרים. במבוא למשנת נדרים בחנו את התהליך ואת יסודותיו החברתיים, ובנזיר אין כלל עדויות להתפתחות החברתית ולניעות סביב מרכזי הכוח בפרשה.",
+   "en": "Mishnah Nedarim defines from a legal standpoint when a vow can be released, when \"release by a sage\" (*hatarat ḥakham*) is required, and when the vow is void of itself. We have even found evidence for the development of the halakhah and for the fact that the sages aspired to expand their authority in places where Tannaim had not demanded the approval of a sage. All of this is absent from Mishnah Nazir. The release of Naziritehood is discussed only incidentally to practical questions; there is no legal analysis at all of when a vow requires release and when it is void of itself, nor is there any emphasis on the role of the sage in the release of vows. The sages are portrayed solely as interpreters of the law (2:3) and not as a component in the ceremony of the release of vows. In the Introduction to Mishnah Nedarim we examined the process and its social foundations, whereas in Nazir there is no evidence at all for the social development and the shifts around the centers of power in this matter.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:15",
+   "he": "הוא הדין במגמת הענישה על מי שהפר את הוראות חכמים. מגמה זו מצויה במשנת נדרים (פ\"ב מ\"ה), ובתוספתא שציטטנו לעיל, אך לא לעניין נזירות.",
+   "en": "The same applies to the tendency toward punishment of one who violated the instructions of the sages. This tendency is found in Mishnah Nedarim (2:5) and in the Tosefta that we quoted above, but not with regard to Naziritehood.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:16",
+   "he": "דומה שלפנינו עדות נדירה על טיבה של תורה שבעל פה. נדרים היה נושא חי בימי תנאים, ולכן עולות בו גם שאלות רֵאליות וגם שאלות תאורטיות \"בית מדרשיות\" רבות. העיסוק בנזיר היה לימוד תורה של ענף שאיננו מעשי עוד. יש בו עיסוק בשאלות רֵאליות שהן פרי הזיכרון ההיסטורי; יש בו גם דיונים תאורטיים, אבל מספרם של כלל הנושאים קטן הרבה יותר, ורמת הפיתוח המשפטי נמוכה בהרבה. ניכר ההבדל בין תחום שבו המשנה משקפת \"תורת חיים\" לבין תחום שהיא משקפת בו מציאות הלכתית שעברה ובטלה מן העולם. ניכר ההבדל בין דיון הבא מחיי ההלכה לבית המדרש לבין דיון שהוא פרי עיסוק מופשט.",
+   "en": "It seems that before us is rare testimony as to the nature of the Oral Torah. Vows were a living subject in the days of the Tannaim, and therefore both realistic questions and many theoretical \"beit midrash\" questions arise in it. Engagement with the Nazirite was the Torah study of a branch that was no longer practical. There is in it engagement with realistic questions that are the fruit of historical memory; there are in it also theoretical discussions, but the number of total topics is much smaller, and the level of legal development is much lower. The difference is evident between a field in which the Mishnah reflects a \"living Torah\" and a field in which it reflects a halakhic reality that has passed and vanished from the world. The difference is evident between a discussion that comes from the life of halakhah into the beit midrash and a discussion that is the fruit of abstract occupation.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:17",
+   "he": "הבחנה דומה עולה בעת הלימוד של מסכתות כערכין ונגעים. נושאי ערכין בטלו עם החורבן, ותחום הנגעים לא היה מופקד בידי חכמים. כתוצאה מכך התורה שבעל פה שבמסכתות אלו מעטה יחסית, ובמקביל יש במשניות יותר הדים לתורה שבכתב. הפיתוח המשפטי, עיצוב הכללים, המונחים המחודשים – כל אלו מועטים יחסית למשניות העוסקות בחיים לפי ההלכה.",
+   "en": "A similar distinction emerges when studying tractates such as Arakhin and Nega'im. The subjects of Arakhin ceased with the destruction [of the Temple], and the field of Nega'im was not entrusted to the hands of the sages. As a result, the Oral Torah in these tractates is relatively scant, and correspondingly there are more echoes of the Written Torah in the mishnayot. The legal development, the shaping of rules, the newly coined terms — all these are few relative to the mishnayot that deal with life according to the halakhah.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:18",
+   "he": "בספרות המחקר קיים זרם המפרש את כל המשניות כעיסוק תאורטי בית מדרשי. לדעתם היו חכמים קבוצה קטנה המנותקת מהציבור שדנה ועסקה בשאלות תאורטיות שלא העסיקו את החברה כולה. החלטותיהם היו החלטות של חבורה \"אוטיסטית\", עילית בעיני עצמה, אך ביזרית בציבור היהודי. לדעתם של חוקרים אלו יהדות התקופה איננה \"היהדות הרבנית\", והיהדות הרבנית היא קהילה מדומיינת בלבד. אחד הטיעונים המרכזיים במערכת זאת היא שחכמים עסקו בדיני המקדש החרב באותה אינטנסיביות שבה עסקו בדיני ממונות או אישות שאמורים היו להיות מעשיים. לפי שיטה זו לא רק שדברי חכמים מנותקים מהמציאות אלא גם שאי אפשר ללמוד מהם על חיי המעשה, שכן הציבור היהודי חי במישור שונה מזה של דברי חז\"ל.",
+   "en": "In the scholarly literature there is a stream that interprets all the mishnayot as theoretical, beit midrash activity. In their view, the Sages were a small group disconnected from the public, which discussed and engaged in theoretical questions that did not occupy society as a whole. Their decisions were the decisions of an \"autistic\" circle, an elite in its own eyes, yet bizarre within the Jewish public. According to these scholars, the Judaism of the period is not \"Rabbinic Judaism,\" and Rabbinic Judaism is merely an imagined community. One of the central arguments in this system is that the Sages engaged in the laws of the destroyed Temple with the same intensity with which they engaged in monetary or marital laws, which were supposed to be practical. According to this approach, not only are the words of the Sages disconnected from reality, but one cannot learn from them about practical life either, since the Jewish public lived on a plane different from that of the words of the Sages.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 6:19",
+   "he": "אנו מראים שאכן חז\"ל עסקו בשני התחומים, אך ניכר ההבדל ביניהם. האבחנה שאנו מעלים מוכיחה שיש תחומים שבהם המשנה משקפת תורת חיים, ויש גם תחומים שבהם היא משקפת מציאות הלכתית וירטואלית או מציאות היסטורית שבטלה. מי שבוחן את הנתונים מבפנים מבחין בקלות בהבדלים בין התחומים. הפרדה זו מוכיחה שהתחומים המעשיים נידונו בדרך שונה בבית המדרש, ומכאן שהם משקפים את חיי החברה היהודית ברובה. האבחנה שאנו מדגישים איננה חדשה. היא מוכרת לכל מי שלומד את כתבי תורה שבעל פה מבפנים. יתרוננו הוא רק בכך שכתוצאה מפירוש שיטתי אנו יכולים להשוות את רמת הפיתוח בתחומים הלכתיים שונים.",
+   "en": "We show that the Sages indeed engaged in both realms, yet the difference between them is evident. The distinction we raise proves that there are realms in which the Mishnah reflects a living Torah, and there are also realms in which it reflects a virtual halakhic reality or a historical reality that has ceased to exist. Anyone who examines the data from within easily discerns the differences between the realms. This separation proves that the practical realms were discussed differently in the beit midrash, and hence that they reflect the life of the majority of Jewish society. The distinction we emphasize is not new. It is familiar to anyone who studies the writings of the Oral Torah from within. Our advantage lies only in the fact that as a result of a systematic commentary, we are able to compare the level of development in different halakhic realms.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 7:1",
+   "he": "**להיות נזיר בשלהי ימי הבית השני**",
+   "en": "**Being a Nazirite at the End of the Second Temple Period**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 7:2",
+   "he": "הלכות נזירות הן חלק ממערכת רחבה יותר הכוללת נדרים, הקדש, שהוא נדר כסף למקדש, ערכין ונדרי קרבנות למקדש (פ\"א מ\"א; פ\"ב מ\"ד). לכל נושא הוקדשה מסכת נפרדת הדנה בפרטים המיוחדים לו. הנזירות מיוחדת בכך שהיא נדר שבמונח אחד נכללים בו שלושה נדרי פרישות (להלן) וקרבנות. הנזיר אסור בשתיית יין, אסור לו להיטמא ולא להתגלח (פ\"ו מ\"א, מ\"ה). חכמים נחלקו מה דינו של מי שנדר מאחד מאלה, האם התכוון לכלל הנזירות או רק לנדר מוגבל (פ\"ב מ\"ד). השאלה היא טכנית ותאורטית, שכן לאדם הנוזר ברור היה מה כוונתו ומה מגמתו.",
+   "en": "The laws of naziriteship are part of a broader system that includes vows, consecration (*hekdesh*), which is a vow of money to the Temple, valuations (*arakhin*), and vows of sacrifices to the Temple (1:1; 2:4). A separate tractate was dedicated to each subject, discussing the details particular to it. Naziriteship is unique in that it is a vow in which one term encompasses three vows of abstinence (below) and sacrifices. The nazirite is forbidden to drink wine, is forbidden to become ritually impure, and may not shave (6:1, 5). The Sages disagreed regarding the law of one who vowed [to abstain] from one of these: whether he intended the entirety of naziriteship or only a limited vow (2:4). The question is technical and theoretical, since to the person taking the nazirite vow his intention and purpose were clear.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 7:3",
+   "he": "מבחינה הלכתית הנזירות מתחילה בהצהרה של הנודר \"הריני נזיר\", או בשימוש באחד מכינויי הנזירות הנמנים בתחילת המסכת. לפחות חלק מלשונות הנזירות ומכינוייה משקפים מן הסתם את לשון הבריות שהשתמשו בכל מיני כינויים כדי שלא \"לחלל\" את השם הקדוש עצמו (ראו פירושנו להלן פ\"א מ\"א). יש להניח כי עצם ההעמדה שלפיה הנדר מתחיל בהצהרה פומבית, \"אמירה\" כלשהי, היא מלאכותית. הנזירות התחילה בראש ובראשונה בהחלטתו של פלוני לנהוג בעצמו בנזירות, להימנע מכל איסורי הנזיר. רק ניסוחם המשפטי של חכמים קושר את ההתחלה להצהרה מנוסחת בדווקא.",
+   "en": "From a halakhic standpoint, naziriteship begins with a declaration by the vower, \"I am hereby a nazirite,\" or with the use of one of the substitute expressions (*kinnuyim*) for naziriteship enumerated at the beginning of the tractate. At least some of the expressions of naziriteship and its substitute expressions presumably reflect the vernacular of the people, who used all sorts of substitute expressions so as not to \"profane\" the sacred term itself (see our commentary below on 1:1). It may be assumed that the very framing according to which the vow begins with a public declaration, some sort of \"utterance,\" is artificial. Naziriteship began first and foremost with an individual's decision to conduct himself in naziriteship, to abstain from all the prohibitions of a nazirite. Only the legal formulation of the Sages ties the beginning specifically to a formulated declaration.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 7:4",
+   "he": "ההחלטה להיות נזיר באה כאות תודה על הצלה, או כתפילה לרפואה או להצלה (לעיל), ומן הסתם גם כנדבת לב ללא סיבות לשם שמים. עוד אנו שומעים על חסידים שנזרו כדי להתחייב בקרבנות החובה של הנזיר (תוספתא נדרים פ\"א ה\"א). הנזירות ננדרת לעתים קרובות באופן סתמי, \"הריני נזיר\", ללא הגדרות ומגבלות, על כן נדרשו חכמים להחליט מהי קצובת הזמן הסתמית וקבעוה לשלושים יום. כבר התורה מדברת על קצובת זמן, \"עד מלֹאת הימִם אשר יזיר לה' \" (במדבר ו', ה), אבל ההחלטה שסתם נזירות היא שלושים יום היא תורה שבעל פה. אפשר שהקביעה מושפעת מהמגמה לקצר בנזירות. אמנם מי שרוצה רשאי להאריך, אך עליו להביע את רצונו במפורש, אחרת הנזירות היא קצרה בלבד.",
+   "en": "The decision to become a nazirite came as a token of thanksgiving for deliverance, or as a prayer for healing or deliverance (above), and presumably also as a freewill offering of the heart without [ulterior] motives, for the sake of Heaven. We also hear of pious men (*ḥasidim*) who took nazirite vows in order to become obligated in the obligatory sacrifices of the nazirite (Tosefta Nedarim 1:1). Naziriteship is frequently vowed in an unspecified manner, \"I am hereby a nazirite,\" without definitions or limitations; therefore, the Sages were required to decide what the unspecified period of time is, and they set it at thirty days. The Torah already speaks of a set period of time, \"Until the completion of the days that he tách separates himself as a nazirite to the Lord\" (Num 6:5), but the decision that unspecified naziriteship is thirty days belongs to the Oral Torah. It is possible that this determination is influenced by a tendency to keep naziriteship brief. Indeed, whoever wishes is permitted to extend it, but he must express his wish explicitly; otherwise, the naziriteship is brief only.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 7:5",
+   "he": "לפי דברי חכמים את הנזירות רשאי להתיר חכם (פ\"ה מ\"ד; פ\"ד מ\"א, אמנם באזכור זה לא נאמר מיהו המתיר), ויש גם מקרים ולשונות שאינם תופסים כלל ואינם מחייבים אפילו היתר. אך כל אלו פתרונות נדירים, ובדרך כלל על אדם לממש את נדרו. עם זאת, לא נקבע תוך כמה זמן עליו לממש את התחייבותו. חז\"ל מעמידים את השאלה כשאלה משפטית, וכאילו יש מי שיכול לתבוע את מימוש הנדר. ברם, יש להניח כי גם הפעם זו העמדה משפטית בלבד. בפועל הייתה ההחלטה אישית, וגם מימוש הנזירות הוא אישי. עם זאת הבעל רשאי כמובן להפר את נדרה של אשתו, ומשנה אחת אף מעניקה את הזכות להפר נדר שמטיל האב על הקטן לקרובים (פ\"ד מ\"ו).",
+   "en": "According to the words of the Sages, a sage is permitted to annul naziriteship (5:4; 4:1, although in this mention it is not stated who the one who annuls is), and there are also cases and expressions that do not take effect at all and do not even require annulment. Yet all these are rare solutions, and ordinarily a person must fulfill his vow. Nevertheless, it was not established within how much time he must fulfill his obligation. The Sages frame the question as a legal question, and as though there is someone who can demand the fulfillment of the vow. However, it may be assumed that this time too, this is merely a legal framing. In practice, the decision was personal, and the fulfillment of the naziriteship is personal as well. Even so, the husband is of course permitted to revoke his wife's vow, and one mishnah even grants the relatives the right to revoke a vow that a father imposes upon a minor (4:6).",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 7:6",
+   "he": "כאמור, לפי דעת חז\"ל רשאי הבעל להפר את נזירות אשתו, אך אם לא הפר לה הוא חייב להשתתף בקרבנות. אמנם המשנה מדברת גם על מקרים שבהם היא מביאה את הקרבנות מרכושה (ראו פירושנו לפ\"ד מ\"ד), אך אם אין לה הרי שהבעל מתחייב בהם, או שיפר את הנזירות במועד המתאים. מכל מקום, ההחלטה על נזירות נחשבה להחלטה חשובה ובעלת משמעות שיש להחליט עליה בכובד ראש, מתוך כוונת אמת (פ\"ב מ\"ג כפי שנפרשה להלן). וכן משמע מדברי רבי טרפון כפי שנפרשם \"לא ניתנה נזירות אלא להפלאה\" (פ\"ד מ\"א) כפי שנפרש יתר התנאים מסכימים לעיקרון אך חולקים בדין המעשי. בעקבות זאת מתעוררת מחלוקת תנאית קדומה בין בית שמאי ובית הלל בדבר נזירות שנידרה בתנאי של הבל, או בטעות (פ\"ג מ\"א; ומ\"ה ואילך כפי שנפרשם). והארכנו בכך במקומו.",
+   "en": "As stated, according to the view of the Sages, the husband is permitted to revoke his wife's naziriteship, but if he did not revoke it for her, he is obligated to participate in the sacrifices. Although the Mishnah also speaks of cases in which she brings the sacrifices from her own property (see our commentary on 4:4), if she has none, then the husband becomes obligated in them, or he will revoke the naziriteship at the appropriate time. In any event, the decision regarding naziriteship was considered an important and meaningful decision that must be made with gravity and out of true intention (2:3, as we shall explain it below). And so it is implied by the words of R. Tarfon as we shall explain them: \"Naziriteship was given only for a clear utterance (*hafla'ah*)\" (4:1)⚠1; as we shall explain, the rest of the Tannaim agree with the principle, though they disagree regarding the practical law. Following this, an early Tannaitic dispute arises between Beit Shammai and Beit Hillel concerning naziriteship that was vowed under a vain condition, or in error (3:1; and 5⚠2 and onwards, as we shall explain them). And we have elaborated on this in its place.",
+   "notes": {
+    "1": {
+     "he": "פ\"ד מ\"א",
+     "note": "The source reads 4:1, but the statement of R. Tarfon ('לא ניתנה נזירות אלא להפלאה') is in Tosefta Nazir 3:19 (and Bavli Nazir 34a, 62a), corresponding to Mishnah Nazir 5:5."
+    },
+    "2": {
+     "he": "פ\"ג מ\"א; ומ\"ה ואילך",
+     "note": "The disputes between Beit Shammai and Beit Hillel regarding vows made under a condition or in error appear in Mishnah Nazir 3:6–7 and 5:1–5 (not 3:1 and 3:5)."
+    }
+   }
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 7:7",
+   "he": "חז\"ל עוסקים רבות, בעקבות התורה, במצב שהנזיר נאלץ להפסיק את נדרו, אם משום ששתה יין בטעות ואם משום שנטמא. בתורה כתובות הנחיות מפורשות מה חייב הנזיר, ולמעשה ההלכה התנאית עוקבת אחר הנחיות המקרא.",
+   "en": "The Sages deal extensively, following the Torah, with the situation in which the nazirite is forced to interrupt his vow, whether because he drank wine in error or because he became ritually impure. In the Torah, explicit instructions are written regarding what the nazirite is obligated to do, and in practice Tannaitic halakhah follows the instructions of Scripture.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 7:8",
+   "he": "גילוח הנזיר הוא המינוח לסיום התקני של חובת הנזירות. כבר התורה מתארת מעמד ציבורי הכולל תגלחת חגיגית של השׂער ושרפתו, והקרבת קרבנות. פילון רואה בשרפת השׂערות מעין קרבן לה' (לעיל). לאחר מכן מכין הנזיר את קרבנו (פ\"ו מ\"ט) במעמד חגיגי למחצה בחצר המקדש (כנראה בלשכת הנזירים), ומביא את קרבנותיו. כאמור, המשנה מתארת שבמקדש שכנה לשכת הנזירים: \"דרומית מזרחית – היא היתה לשכת הנזירים. ששם הנזירין מבשלין את שלמיהן ומגלחין את שערן ומשלחים תחת הדוד\" (מדות פ\"ב מ\"ה). תיאור זה מתאים ללשון המקרא ויוצר טקס ממושך המתחיל בגילוח, שרפת השֵער, הכנת הקרבן וההקרבה עצמה. הנזיר מסיים את מפעל הנזירות בהוד והדר ובפומבי. כל באי המקדש מלווים בהערצה את הגיבור המסיים את חובות הנזירות, מעין מלח שסיים בהצטיינות את מסע ההפלגה.",
+   "en": "The shaving of the nazirite is the terminology for the standard conclusion of the obligation of naziriteship. The Torah already describes a public ceremony that includes a festive shaving of the hair and its burning, and the offering of sacrifices. Philo sees the burning of the hair as a sort of sacrifice to the Lord (above). Afterward, the nazirite prepares his sacrifice (6:9) in a semi-festive ceremony in the Temple courtyard (apparently in the Chamber of the Nazirites), and brings his sacrifices. As stated, the Mishnah describes that in the Temple there was the Chamber of the Nazirites: \"The southeastern [chamber] – that was the Chamber of the Nazirites, for there the nazirites cook their peace-offerings, shave their hair, and cast it under the pot\" (Middot 2:5). This description fits the language of Scripture and creates a prolonged ritual beginning with the shaving, the burning of the hair, the preparation of the sacrifice, and the offering itself. The nazirite concludes the enterprise of naziriteship in splendor and majesty and in public. All who come to the Temple accompany with admiration the hero who concludes the obligations of naziriteship, like a sailor who has completed a voyage with distinction.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 7:9",
+   "he": "תיאור חז\"ל וההלכה מגמדים מעט את המעמד. את הגילוח ניתן לעשות גם במדינה (פ\"ו מ\"ח), ואין רמז לכך שהשׂערות הן קרבן, אדרבה, ראינו שבספרות התנאית, לפחות בספרות מלאחר החורבן, יש גם נימות של הסתייגות מהנזירות. אם הגילוח איננו במקדש הרי שאין טעם שהנזיר יכין את מנחותיו במקדש אלא הוא מביא אותן מוכנות, או קונה אותן במקדש.{fn 42: מנחת נזיר אינה מנויה בין המנחות שניתן לקנות במקדש (שקלים פ\"ה מ\"ג).} הבאת הקרבן היא כמובן מעמד חגיגי, והנזיר או הנזירה עומדים בפתח המקדש ומניפים את הקרבן להוד ותפארת, אך המעמד נקצץ וקוצר בהרבה.",
+   "en": "The description of the Sages and the halakhah diminish the ceremony somewhat. The shaving can also be performed in the provinces [outside the Temple] (6:8), and there is no hint that the hair is a sacrifice; on the contrary, we have seen that in Tannaitic literature, at least in the literature from after the Destruction, there are also tones of reservation toward naziriteship. If the shaving is not in the Temple, then there is no reason for the nazirite to prepare his meal-offerings in the Temple; rather, he brings them ready-made, or buys them in the Temple.{fn 42: The meal-offering of a nazirite is not enumerated among the meal-offerings that can be bought in the Temple (Shekalim 5:3).} The bringing of the sacrifice is of course a festive ceremony, and the male or female nazirite stands at the entrance of the Temple and waves the sacrifice in splendor and glory, yet the ceremony has been curtailed and shortened considerably.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 7:10",
+   "he": "כפי שאמרנו לעיל היה גילוח הנזיר עול כלכלי כבד, ומן הסתם עשירי העיר תמכו בנזירי הקודש ומימנו עבורם את הגילוח וזהו אולי הרקע למעשה על אודות שמעון בן שטח (בראשית רבה פרשה צא ד-ה, מהד' תיאודור־אלבק עמ' 1115 וכן פ\"ב מ\"ה). דוגמה לכך מצויה בחיבור לא יהודי. שם מציעים זקני העדה לפאולוס להראות את זיקתו ליהדות (ולהטעות בכך את ההמון היהודי). הדוגמה להפגנה כזאת של נאמנות למורשת האבות היא לממן את קרבנותיהם של ארבעה נזירים.{fn 43: מעשי השליחים כא 24.} התנדבות זה הפכה למצווה בפני עצמה ואפשרה לעילית הכלכלית להיות שותפה במצוות ובכבוד החברתי הנלווה אליה.",
+   "en": "As we stated above, the shaving of the nazirite was a heavy economic burden, and presumably the wealthy of the city supported the holy nazirites and funded the shaving for them; and this is perhaps the background to the incident concerning Simeon ben Shetaḥ (Genesis Rabbah 91:4–5, ed. Theodor-Albeck, p. 1115, and see also 2:5). An example of this is found in a non-Jewish composition. There, the elders of the community propose to Paul that he demonstrate his attachment to Judaism (and thereby mislead the Jewish multitude). The example of such a demonstration of loyalty to the heritage of the fathers is to fund the sacrifices of four nazirites.{fn 43: Acts 21:24.} This voluntary contribution became a mitzvah in its own right and enabled the economic elite to be partners in the mitzvot and in the social honor accompanying them.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 8:1",
+   "he": "**סדר המשנה**",
+   "en": "**The Order of the Mishnah**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 8:2",
+   "he": "המסכת מתמקדת בדיני נזיר, והסטיות מעניין זה מועטות. המשנה מתחילה בקבלת הנזירות וכמו מסכת נדרים מונה כינויים שונים תאורטיים, לשון הבריות לנזירות, וכן קבלת נזירות על תנאי או באמצעות מילות קוד אישיות או מילים חילופיות (פ\"א מ\"א-פ\"ב עד הסוף). אחת הבעיות בלשונות נזירות היא התנאי הנלווה אליהן, \"הריני נזיר כשיהא לי בן\". כאן מתערבת שאלת ההגדרה באורך הנזירות, ובכך עוסקת יחידת המִשְנֶה בסוף פרק ב (מ\"ז-מ\"ט). הנושא הכללי הוא נדר על תנאי (אהיה נזיר אם כך וכך יקרה), אך זו יחידת משנה של שלוש משניות שבהן התנאי הוא הולדת בן. היחידה הבאה (עד סוף פרק ג) עוסקת במי שבסופו של דבר, מסיבות שונות, צריך להיות נזיר פעמיים, או שנזר שתי נזירויות (פ\"ג מ\"ב), או שנטמא (מ\"א מ\"ג ועוד). זו גם ההזדמנות לעסוק בנזירות בחוץ לארץ, שהיא כעין שתי נזירויות, חלקה בחו\"ל וחלקה בארץ. מעמדה של נזירות חוץ לארץ שנוי במחלוקת, יש הפוסלים אותה מכול וכול ויש המאפשרים אותה. משנתנו נוקטת עמדת ביניים, ומקומו של הנושא בעריכת המשנה נובע מעמדת ביניים זו הרואה בכל נזירות חו\"ל מעין שתי נזירויות. מבחינה משפטית מערבת יחידה זו סיבות שונות, לכך שתיווצר נזירות שנייה.",
+   "en": "The tractate focuses on the laws of the nazirite, and digressions from this subject are few. The Mishnah begins with the acceptance of naziriteship and, like tractate Nedarim, enumerates various theoretical substitute expressions, the vernacular of the people for naziriteship, as well as the acceptance of naziriteship conditionally or by means of personal code words or alternative words (1:1–2:end). One of the problems with expressions of naziriteship is the condition accompanying them, \"I am hereby a nazirite when I shall have a son.\" Here the question of defining the length of the naziriteship intervenes, and the sub-unit at the end of Chapter 2 (2:7–9) deals with this. The general subject is a conditional vow (I shall be a nazirite if such-and-such happens), but this is a sub-unit of three mishnayot in which the condition is the birth of a son. The next unit (until the end of Chapter 3) deals with one who ultimately, for various reasons, must be a nazirite twice: either because he vowed two terms of naziriteship (3:2), or because he became ritually impure (3:1, 3, and more). This is also the opportunity to deal with naziriteship outside of Eretz Yisrael, which is akin to two terms of naziriteship, part of it abroad and part of it in Eretz Yisrael. The status of naziriteship outside of Eretz Yisrael is subject to dispute: some invalidate it entirely and some permit it. Our Mishnah takes an intermediate position, and the place of this subject in the redaction of the Mishnah stems from this intermediate position, which views every naziriteship abroad as akin to two terms of naziriteship. From a legal standpoint, this unit combines various reasons for how a second term of naziriteship comes to be created.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 8:3",
+   "he": "פרק ד עוסק בנזירות אישה ובן, וממילא גם בהפרתם והבאת קרבנותיהם. פרק ה עוסק בנזירות של טעות או של תנאי. אחד מסוגי הנדרים שמהם הסתייגו חז\"ל הוא נדרי צוותא, ואלה נתפסים כמעין תנאי המסייג את רצון הנזירות. כל הפרקים עד עתה עסקו בקבלת הנזירות ובבעיות המסתעפות ממנה. רק בפרק ו חוזרת המשנה להגדיר מהם חובות הנזיר בעת נזירותו, ובעת סיום הנזירות. בכך מסתיימת למעשה מסכת נזיר. יתר המסכת עוסק בבעיות משניות לגוף הנזירות. פרק ז עוסק בטהרת הנזיר, שהיא זהה לטהרה רגילה. פרק זה מפורט רק מעט והעיסוק בו מועט, כשם שהעיסוק של תורה שבעל פה בדיני טהרה איננו רב, ונעמוד על כך במבוא לסדר טהרות. פרק ח עוסק במקרים של ספק, ושוב דיני ספק נזיר הם כדיני ספק קרבנות בכלל.",
+   "en": "Chapter 4 deals with the naziriteship of a woman and a son, and consequently also with their annulment and the bringing of their sacrifices. Chapter 5 deals with naziriteship taken in error or on condition. One of the types of vows toward which the Sages had reservations is vows of association, and these are perceived as a kind of condition that qualifies the intention for naziriteship. All the chapters up to this point have dealt with the acceptance of naziriteship and the problems branching out from it. Only in Chapter 6 does the Mishnah return to defining what the obligations of the nazirite are during his naziriteship and at the conclusion of the naziriteship. With this, Tractate Nazir effectively concludes. The rest of the tractate deals with problems secondary to the essence of naziriteship. Chapter 7 deals with the purity of the nazirite, which is identical to regular purity. This chapter is detailed only slightly and the engagement with it is minimal, just as the engagement of the Oral Torah with the laws of purity is not extensive, and we shall elaborate on this in the introduction to Seder Tahorot. Chapter 8 deals with cases of doubt, and again the laws of a nazirite in doubt are like the laws of sacrifices in doubt in general.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 8:4",
+   "he": "פרק ט מסיים את המסכת בשלל שאלות שאינן מסודרות עד הסוף. הוא פותח בנזירות נשים (מ\"א) וממשיך בחטיבה מיוחדת (מ\"ב-מ\"ד) שהביטוי המשרשר אותה הוא \"רגלים לדבר\". השאלה הקשורה לענייננו היא שאלה של ספק, הקשורה לפרק הקודם. למעשה משנה ב וסוף הפרק הקודם קשורים לאותו נושא (ספק רגיל, וספק כש\"רגלים לדבר\"). משנה א מפסיקה בנושא אחר, אולי כדי להדגיש שלפנינו יחידה חדשה, ממקור חדש, שראשיתה בעניין ספק והמשכה בעניין אחר.",
+   "en": "Chapter 9 concludes the tractate with an array of questions that are not arranged to the very end. It opens with the naziriteship of women (9:1) and continues with a special unit (9:2–4) whose linking expression is \"there is a basis for the matter\" (*raglayim la-davar*). The question connected to our subject is a question of doubt, which is connected to the previous chapter. In fact, mishnah 2 and the end of the previous chapter are connected to the same topic (an ordinary doubt, and a doubt when \"there is a basis for the matter\"). Mishnah 1 interrupts with another topic, perhaps in order to emphasize that before us is a new unit, from a new source, whose beginning is on a matter of doubt and whose continuation is on another matter.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 8:5",
+   "he": "המשנה מסיימת ביחידה האגדית הקשורה לדיני נזיר (\"נזיר היה שמואל\"). כפי שראינו היה הנושא שנוי במחלוקת כיתתית. הסיום הוא בדברי אגדה, כרגיל במשנה (כגון ברכות, יומא, תענית, נדרים ועוד). עורך המשנה ראה, אפוא, את תפקידו להוציא תחת ידו יצירה שלמה שיש לה כללים ספרותיים מוכרים. מסכת נזיר לכידה, כמעט כולה מתמקדת בעסקי נזיר, למרות ה\"פיתוי\" לחרוג לתחומים קרובים. רק הפרקים האחרונים עוסקים בנושאים שאינם נזיריים מובהקים, אבל הם מהבעיות שנזיר נתקל בהם.",
+   "en": "The Mishnah concludes with the aggadic unit connected to the laws of a nazirite (\"Samuel was a nazirite\"). As we have seen, the subject was a matter of sectarian dispute. The conclusion is with words of aggadah, as is customary in the Mishnah (such as Berakhot, Yoma, Ta'anit, Nedarim, and others). The redactor of the Mishnah thus saw it as his role to produce a complete work that has recognized literary rules. Tractate Nazir is cohesive; almost all of it focuses on the affairs of a nazirite, despite the \"temptation\" to digress into adjacent fields. Only the final chapters deal with subjects that are not distinctively nazirite, though they are among the problems that a nazirite encounters.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 8:6",
+   "he": "מסכת נזיר נערכה בסוף ימי התנאים. מופיעים בה תנאים מכל התקופות. יש בה, באופן טבעי, הרבה חומר קדום וזיכרונות היסטוריים, אבל עריכתה מאוחרת. הפרקים האחרונים, למשל, מבטאים את מצב התורה שבעל פה ודרכי בית המדרש התנאי המאוחר, כמו רוב יתר פרקי המשנה במסכתות אחרות.",
+   "en": "Tractate Nazir was redacted at the end of the era of the Tannaim. Tannaim from all periods appear in it. It naturally contains much early material and historical memories, but its redaction is late. The final chapters, for example, express the state of the Oral Torah and the ways of the late Tannaitic beit midrash, like most of the other chapters of the Mishnah in other tractates.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 9:1",
+   "he": "**עדי הנוסח **",
+   "en": "**The Textual Witnesses**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 9:2",
+   "he": "מכון הש\"ס השלם טרם העמיד לרשותנו מהדורה מסודרת של נוסח התלמוד למסכת נזיר, על כן השתמשנו בחומר הגלם הבסיסי שאספו וסידרו אנשי המכון. תודתנו לרב הוטנר ז\"ל שאירחנו במכון והעמיד לרשותנו את החומר שנאסף בעין יפה ונפש מבינה. הקיצורים של עדי הנוסח הם הקיצורים הנהוגים במכון.",
+   "en": "The Institute for the Complete Israeli Talmud (*Makhon ha-Shas ha-Shalem*) has not yet placed at our disposal an organized edition of the text of the Talmud for Tractate Nazir; therefore, we used the basic raw material collected and arranged by the staff of the Institute. Our thanks to Rabbi Hutner, of blessed memory, who hosted us at the Institute and placed the collected material at our disposal generously and with an understanding spirit. The abbreviations of the textual witnesses are the abbreviations customary at the Institute.",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:1",
+   "he": "**משנה**",
+   "en": "**Mishnah**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:2",
+   "he": "ל – קיימברידג'",
+   "en": "ל – Cambridge",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:3",
+   "he": "פ – פארמה",
+   "en": "פ – Parma",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:4",
+   "he": "ק – קופמן",
+   "en": "ק – Kaufmann",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:5",
+   "he": "מג – משנה מקטעי גניזה",
+   "en": "מג – Mishnah from Genizah fragments",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:6",
+   "he": "כ – פריס 329-328 [ישן: 146-145] עם פיהמ\"ש לרמב\"ם בעברית",
+   "en": "כ – Paris 328–329 [old: 145–146] with Maimonides' Commentary on the Mishnah in Hebrew",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:7",
+   "he": "אוקספורד 2661",
+   "en": "Oxford 2661",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:8",
+   "he": "אוקספורד 2851",
+   "en": "Oxford 2851",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:9",
+   "he": "קיימברידג' T-S E1",
+   "en": "Cambridge T-S E1",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:10",
+   "he": "קיימברידג' T-S E2",
+   "en": "Cambridge T-S E2",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:11",
+   "he": "מדלנ – דפוס לא נודע (יערי, ק\"ס כב)",
+   "en": "מדלנ – Unknown printed edition (Yaari, *Kiryat Sefer* 22)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:12",
+   "he": "מרפ – פארמה 3174 (משנה עם פיה\"מ בערבית)",
+   "en": "מרפ – Parma 3174 (Mishnah with Commentary on the Mishnah in Arabic)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:13",
+   "he": "מרב – ברלין 567ב (משנה עם פיה\"מ בערבית)",
+   "en": "מרב – Berlin 567b (Mishnah with Commentary on the Mishnah in Arabic)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:14",
+   "he": "מרש – כ\"י ששון 73 פיה\"מ בערבית",
+   "en": "מרש – MS Sassoon 73, Commentary on the Mishnah in Arabic",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:15",
+   "he": "מרא – אוקספורד 403 עם פיה\"מ בערבית",
+   "en": "מרא – Oxford 403 with Commentary on the Mishnah in Arabic",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:16",
+   "he": "מג פיל' – פילדלפיה, דרופסי קולג' הלפר 76",
+   "en": "מג פיל' – Philadelphia, Dropsie College, Halper 76",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:17",
+   "he": "מכיח – פריס כי\"ח 5859 III משנה עם פיה\"מ בערבית",
+   "en": "מכיח – Paris, Alliance Israélite Universelle (AIU) 5859 III, Mishnah with Commentary on the Mishnah in Arabic",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:18",
+   "he": "מרג – קיימברידג' T-S 47 (משנה עם פיה\"מ בערבית מן הגניזה)",
+   "en": "מרג – Cambridge T-S 47 (Mishnah with Commentary on the Mishnah in Arabic from the Genizah)",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:19",
+   "he": "מת – משנה כ\"י תימני עם פיה\"מ [נראה כמועתק מהדפוס]",
+   "en": "מת – Yemenite MS of the Mishnah with Commentary on the Mishnah [appears to be copied from the printed edition]",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 10:20",
+   "he": "מפ - כתב יד פארמה 138",
+   "en": "מפ – MS Parma 138",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 11:1",
+   "he": "**בבלי**",
+   "en": "**Bavli**",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 11:2",
+   "he": "מ – מינכן 95",
+   "en": "מ – Munich 95",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 11:3",
+   "he": "ר – וטיקן 110",
+   "en": "ר – Vatican 110",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 11:4",
+   "he": "דו – דפוס ונציה",
+   "en": "דו – Venice printed edition",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 11:5",
+   "he": "א – מוסקבה-גינזבורג 153 [הגהות ירושלמיות לגמ', רש\"י ותוס']",
+   "en": "א – Moscow-Guenzburg 153 [Jerusalemite glosses to the Gemara, Rashi, and Tosafot]",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 11:6",
+   "he": "לא – בריטיש מוזאום 406 [אגדות המסכת]",
+   "en": "לא – British Museum 406 [Aggadot of the tractate]",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 11:7",
+   "he": "פא – פארמה 3010",
+   "en": "פא – Parma 3010",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 11:8",
+   "he": "גניזה מינכן 153 – כט:-לא.",
+   "en": "Genizah Munich 153 – 29b–31a",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 11:9",
+   "he": "ג27 – גניזה פאנו",
+   "en": "ג27 – Genizah Fano",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 11:10",
+   "he": "קאיט – קרימונה אימולא 17",
+   "en": "קאיט – Cremona Imola 17",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 11:11",
+   "he": "עי - עין יעקב, דפוס שאלוניקי",
+   "en": "עי – *Ein Yaakov*, Salonika printed edition",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 11:12",
+   "he": "מיל - כתב יד ליידן לירושלמי",
+   "en": "מיל – MS Leiden of the Yerushalmi",
+   "notes": {}
+  },
+  {
+   "ref": "Mishnat Eretz Yisrael on Mishnah Nazir, Preface 11:13",
+   "he": "מדלק - כתב יד ניו יורק זולצבכר",
+   "en": "מדלק – MS New York Sulzberger",
+   "notes": {}
+  }
+ ]
+}
