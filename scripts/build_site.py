@@ -116,7 +116,8 @@ def split_fn(text: str):
 USED: set = set()  # ⚠ anchors already placed on the current page
 # The forewords are mostly thanks and the history of the project. Keep only those that also discuss the
 # tractate (reviewed 04-Dec-2026); the others are left out of the reader.
-KEEP_FOREWORD = {"demai", "maasrot", "ketubot", "niddah"}
+KEEP_FOREWORD: set = set()  # owner, 04-Dec-2026: even the forewords of Demai, Ma'aserot, Ketubot and Niddah
+# are mostly acknowledgments, so none is given
 
 
 def strip_calls(t: str) -> str:
@@ -398,9 +399,8 @@ Ze'ev Safrai, later joined by Chana Safrai, published volume by volume from 2008
 history, society, economy and material culture of the Land of Israel in the Second Temple and Talmudic periods, and
 against the textual witnesses of the Mishnah. Each volume opens with the authors' foreword and a long introduction to
 the tractate: its subject, its place in the history of halakhah, the sages named in it, its order and its manuscripts.
-This edition gives those introductions in Hebrew and English. Most forewords give only thanks and the history of the
-project, and are left out; the forewords of Demai, Ma'aserot, Ketubot and Niddah, which also discuss the tractate, are
-given in full. The general Preface (Alon Shevut, 2023), by Ze'ev Safrai, is a book-length essay on how the Mishnah
+This edition gives those introductions in Hebrew and English. The forewords, which are mostly thanks and the history
+of the project, are left out. The general Preface (Alon Shevut, 2023), by Ze'ev Safrai, is a book-length essay on how the Mishnah
 was formed, edited and studied, and on the method of the commentary; it is given in its 13 sections.</p>
 
 <h2>Method</h2>

@@ -12,8 +12,8 @@ Safrai), *Mishnat Eretz Yisrael*, a commentary on the Mishnah. Read it at
   in `data/RUN_LOG.md` and `data/ledger.jsonl` (343 calls, $26.95, 04-Dec-2026).
 - **Notes.** ⚠ marks a doubtful rendering or a reference in the Hebrew that looks wrong. The Hebrew is never corrected
   silently.
-- **Forewords.** Only the forewords of Demai, Ma'aserot, Ketubot and Niddah are given; the others hold only thanks
-  and the history of the project.
+- **Forewords.** The authors' forewords to the volumes are left out: they are mostly thanks and the history of the
+  project. (Section 1 of the general Preface is part of that essay and is given.)
 - **State.** Complete: all 24 tractate introductions of the CC BY volumes and the 13 sections of the general
   Preface (2023). The commentary on the mishnayot themselves is not translated.
 
