@@ -10,7 +10,6 @@ row at the end of the section, ⚠n -> link to the note (renumbered per page). O
 import html
 import json
 import re
-import subprocess
 import sys
 from pathlib import Path
 
@@ -59,21 +58,9 @@ PREFACE = [
     ("general-preface-13-the-method-of-mishnat-eretz-yisrael-commentary",
      "The Method of the Commentary of Mishnat Eretz Yisrael"),
 ]
-HEAD = """<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title}</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/reader.css">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="/assets/os.css">
-<script src="/assets/os.js" defer></script>
-</head>
-<body>
-"""
+sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
+import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+HEAD = oslib.HEAD_OWN_CSS
 CREDIT = ("Translation by Gemini 4 Argon (Google), from a brief written by Claude (Anthropic), with the checks by "
           "Claude; directed by Ezra Brand.")
 
@@ -339,8 +326,7 @@ def main():
     index_page(pages, stats, nrows, nnotes, plist, pstats)
     work_json(pages, stats, plist, pstats)
     print(f"{len(pages)} tractate pages, {len(plist)} preface pages, {nrows} rows, {nnotes} notes")
-    tool = ROOT.parent / "openseforim-site" / "tools" / "postbuild.py"
-    subprocess.run([sys.executable, str(tool), SLUG, str(DOCS)], check=True)
+    oslib.postbuild(SLUG, DOCS)
 
 
 def full(st, kind):
@@ -448,7 +434,7 @@ def work_json(pages, stats, plist, pstats):
          "url": f"https://openseforim.org/{SLUG}/", "repo": f"https://github.com/openseforim/{SLUG}",
          "source_lang": "he",
          "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
-    (DOCS / "work.json").write_text(json.dumps(w, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    oslib.work_json(DOCS, w)
 
 
 if __name__ == "__main__":
