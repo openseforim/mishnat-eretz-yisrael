@@ -1,17 +1,17 @@
 cff-version: 1.2.0
 message: "If you use this edition, please cite it as below."
-title: "Mishnat Eretz Yisrael, the tractate introductions: Hebrew text with English translation"
+title: "Mishnat Eretz Yisrael, the Tractate Introductions: reading edition with English translation"
 type: dataset
 authors:
   - family-names: Brand
     given-names: Ezra
-abstract: "The tractate introductions of Shmuel and Ze'ev Safrai's Mishnat Eretz Yisrael, a commentary on the Mishnah, with an English translation paragraph by paragraph. The Hebrew is the CC BY Sefaria text; the authors' footnotes are kept; doubtful references are marked."
+abstract: "The tractate introductions and the general Preface of a modern commentary that reads the Mishnah against the history and realia of the Land of Israel, with an English translation paragraph by paragraph. Paragraph-aligned Hebrew and English; the authors' footnotes kept; doubtful references marked."
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/mishnat-eretz-yisrael/"
 repository-code: "https://github.com/openseforim/mishnat-eretz-yisrael"
 keywords:
   - "Judaica"
   - "Hebrew"
-  - "Mishnah"
   - "digital humanities"
   - "translation"
+  - "digital edition"
