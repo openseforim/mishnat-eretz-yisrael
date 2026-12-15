@@ -58,8 +58,7 @@ PREFACE = [
     ("general-preface-13-the-method-of-mishnat-eretz-yisrael-commentary",
      "The Method of the Commentary of Mishnat Eretz Yisrael"),
 ]
-sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+from oskit import oslib  # noqa: E402  # the shared build kit (openseforim/kit, module oskit.oslib)
 HEAD = oslib.HEAD_OWN_CSS
 CREDIT = ("Translation by Gemini 4 Argon (Google), from a brief written by Claude (Anthropic), with the checks by "
           "Claude; directed by Ezra Brand.")
@@ -335,8 +334,7 @@ def full(st, kind):
 
 
 def index_page(pages, stats, nrows, nnotes, plist, pstats):
-    sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-    import toc
+    from oskit import toc  # the shared build kit (openseforim/kit, module oskit.toc)
     have = {p[0] for p in pages}
     groups, missing = [], []
     if plist:
