@@ -1,3 +1,7 @@
 blog/
 __pycache__/
 .claude/
+
+# built by GitHub Actions (.github/workflows/build.yml), not committed
+docs/*.html
+docs/work.json

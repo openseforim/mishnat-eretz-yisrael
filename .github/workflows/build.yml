@@ -1,9 +1,13 @@
-# Build this reader on GitHub Actions with the shared build kit (openseforim/kit).
-# Check mode: the run builds the pages and compares them with the pages in git; it does not publish.
+# Build this reader on GitHub Actions with the shared build kit (openseforim/kit) and publish it to GitHub Pages.
+# The built pages (docs/*.html, docs/work.json) are not in git: a push of the sources builds them. The daily run
+# picks up new download files of the site repo (the footer's download links and the chapter pager).
+# Local preview: py -3.13 scripts/build_site.py (writes docs/ as before).
 name: build
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "17 3 * * *"
   workflow_dispatch:
 jobs:
   build:
@@ -11,7 +15,9 @@ jobs:
     with:
       slug: mishnat-eretz-yisrael
       kit-ref: v0.2.2
-      deploy: false
-      compare: true
+      deploy: true
+      compare: false
     permissions:
       contents: read
+      pages: write
+      id-token: write

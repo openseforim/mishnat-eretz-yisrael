@@ -1,5 +1,10 @@
 # Mishnat Eretz Yisrael: the tractate introductions
 
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared
+build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not
+committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit:
+`py -3.13 -m pip install -e ../openseforim-kit`).
+
 Hebrew and English, paragraph by paragraph: the introductions of Shmuel Safrai and Ze'ev Safrai (with Chana
 Safrai), *Mishnat Eretz Yisrael*, a commentary on the Mishnah. Read it at
 <https://openseforim.org/mishnat-eretz-yisrael/>.
