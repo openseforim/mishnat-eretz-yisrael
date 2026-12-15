@@ -9,14 +9,20 @@ on:
   schedule:
     - cron: "17 3 * * *"
   workflow_dispatch:
+    inputs:
+      allow-shrink:
+        description: "allow pages to vanish or lose text (a change that is meant)"
+        type: boolean
+        default: false
 jobs:
   build:
-    uses: openseforim/kit/.github/workflows/build-reader.yml@v0.2.2
+    uses: openseforim/kit/.github/workflows/build-reader.yml@v0.4.0
     with:
       slug: mishnat-eretz-yisrael
-      kit-ref: v0.2.2
+      kit-ref: v0.4.0
       deploy: true
       compare: false
+      allow-shrink: ${{ inputs.allow-shrink == true }}
     permissions:
       contents: read
       pages: write
