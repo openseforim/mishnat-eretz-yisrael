@@ -1,13 +1,16 @@
 # Mishnat Eretz Yisrael: the tractate introductions
 
-The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared
-build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not
-committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit:
-`py -3.13 -m pip install -e ../openseforim-kit`).
-
 Hebrew and English, paragraph by paragraph: the introductions of Shmuel Safrai and Ze'ev Safrai (with Chana
 Safrai), *Mishnat Eretz Yisrael*, a commentary on the Mishnah. Read it at
 <https://openseforim.org/mishnat-eretz-yisrael/>.
+
+<!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
+**[Read it at openseforim.org/mishnat-eretz-yisrael](https://openseforim.org/mishnat-eretz-yisrael/)**
+
+- **Status:** Complete · 24 tractate introductions and the general Preface
+- **Cite:** Shmuel Safrai and Ze'ev Safrai, *Mishnat Eretz Yisrael*: the tractate introductions, Hebrew text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/mishnat-eretz-yisrael/>.
+- **Found a mistake?** [Open an issue](https://github.com/openseforim/mishnat-eretz-yisrael/issues) on this repository.
+<!-- end of top block -->
 
 - **Hebrew.** The Sefaria text, only the versions that Sefaria publishes under CC BY (Seder Zeraim, most of Moed and
   Nashim, Niddah, Tamid-Middot, the general Preface of 2023). The versionTitle and licence of each unit are in
@@ -37,3 +40,10 @@ run itself was made in a separate working folder (`..\mishnat-eretz-yisrael-mt`)
 
 The English translation and the code: CC BY-SA 4.0 (`LICENSE`). The Hebrew text: CC BY, by Shmuel Safrai, Ze'ev
 Safrai and Chana Safrai, via Sefaria.
+
+## For developers
+
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared
+build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not
+committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit:
+`py -3.13 -m pip install -e ../openseforim-kit`).
