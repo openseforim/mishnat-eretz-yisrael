@@ -1,0 +1,17 @@
+# Build this reader on GitHub Actions with the shared build kit (openseforim/kit).
+# Check mode: the run builds the pages and compares them with the pages in git; it does not publish.
+name: build
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  build:
+    uses: openseforim/kit/.github/workflows/build-reader.yml@v0.2.2
+    with:
+      slug: mishnat-eretz-yisrael
+      kit-ref: v0.2.2
+      deploy: false
+      compare: true
+    permissions:
+      contents: read
