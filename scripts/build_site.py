@@ -218,7 +218,7 @@ def tractate_page(key, name, he_name, seder, order_list, pos):
         stats[kind] = (done, total)
         parts.append(h)
     note_rows = "\n".join(
-        f'<li id="n{n}"><a href="#r{n}">⚠{n}</a> <span lang="he" dir="rtl" class="he-inline">{e(strip_calls(v.get("he", "")))}</span>'
+        f'<li id="n{n}"><a href="#r{n}">⚠{n}</a> <span lang="he" dir="rtl" class="he-inline">{e(strip_calls(v.get("he", "")).replace("**", ""))}</span>'
         f' — {inline(v.get("note", ""), {}, "x", set())}</li>' for n, v in enumerate(notes, 1))
     prev = f'<a href="{order_list[pos - 1][0]}.html" rel="prev">← {e(order_list[pos - 1][1])}</a>' if pos > 0 else ""
     nxt = (f'<a href="{order_list[pos + 1][0]}.html" rel="next">{e(order_list[pos + 1][1])} →</a>'
@@ -263,7 +263,7 @@ def preface_page(i: int, plist: list) -> tuple:
     h, done, total = section_html(s, t, "pf", "Section", notes, rowno)
     h = h.replace('<span>Section</span>', f'<span>{e(title)}</span>', 1)
     note_rows = "\n".join(
-        f'<li id="n{n}"><a href="#r{n}">⚠{n}</a> <span lang="he" dir="rtl" class="he-inline">{e(strip_calls(v.get("he", "")))}</span>'
+        f'<li id="n{n}"><a href="#r{n}">⚠{n}</a> <span lang="he" dir="rtl" class="he-inline">{e(strip_calls(v.get("he", "")).replace("**", ""))}</span>'
         f' — {inline(v.get("note", ""), {}, "x", set())}</li>' for n, v in enumerate(notes, 1))
     prev = f'<a href="{plist[i - 1][0]}.html" rel="prev">← {e(plist[i - 1][2])}</a>' if i > 0 else ""
     nxt = f'<a href="{plist[i + 1][0]}.html" rel="next">{e(plist[i + 1][2])} →</a>' if i < len(plist) - 1 else ""
