@@ -16,10 +16,10 @@ on:
         default: false
 jobs:
   build:
-    uses: openseforim/kit/.github/workflows/build-reader.yml@v0.6.0
+    uses: openseforim/kit/.github/workflows/build-reader.yml@v0.8.0
     with:
       slug: mishnat-eretz-yisrael
-      kit-ref: v0.6.0
+      kit-ref: v0.8.0
       deploy: true
       compare: false
       allow-shrink: ${{ inputs.allow-shrink == true }}
