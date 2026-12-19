@@ -429,7 +429,7 @@ def work_json(pages, stats, plist, pstats):
                           "scan_url": "https://www.sefaria.org/texts/Mishnah/Modern%20Commentary%20on%20Mishnah/Mishnat%20Eretz%20Yisrael"},
          "method": "Paragraph-aligned Hebrew and English; the authors' footnotes kept; doubtful references marked.",
          "cite": "Shmuel Safrai and Ze'ev Safrai, *Mishnat Eretz Yisrael*: the tractate introductions, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
-         "url": f"https://openseforim.org/{SLUG}/", "repo": f"https://github.com/openseforim/{SLUG}",
+         "url": f"https://openseforim.org/{SLUG}/", "repo": f"https://github.com/openseforim/{SLUG}", "doi": "10.5281/zenodo.25419380",
          "source_lang": "he",
          "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
     oslib.work_json(DOCS, w)
