@@ -2,7 +2,7 @@
   "title": "Mishnat Eretz Yisrael, the Tractate Introductions: reading edition with English translation",
   "upload_type": "publication",
   "publication_type": "book",
-  "description": "<p>The tractate introductions and the general Preface of a modern commentary that reads the Mishnah against the history and realia of the Land of Israel, with an English translation paragraph by paragraph.</p><p>Paragraph-aligned Hebrew and English; the authors' footnotes kept; doubtful references marked.</p><p>Read online: <a href=\"https://openseforim.org/mishnat-eretz-yisrael/\">https://openseforim.org/mishnat-eretz-yisrael/</a></p>",
+  "description": "<p>The tractate introductions and the general Preface of a modern commentary that reads the Mishnah against the history and realia of the Land of Israel, with an English translation paragraph by paragraph.</p><p>Paragraph-aligned Hebrew and English; the authors' footnotes kept; doubtful references marked.</p><p>Language: Hebrew text with an English translation (ISO 639-3: heb, eng).</p><p>Read online: <a href=\"https://openseforim.org/mishnat-eretz-yisrael/\">https://openseforim.org/mishnat-eretz-yisrael/</a></p>",
   "creators": [
     {
       "name": "Brand, Ezra"
@@ -15,7 +15,13 @@
     "Hebrew",
     "digital humanities",
     "translation",
-    "digital edition"
+    "digital edition",
+    "Mishnah",
+    "Land of Israel",
+    "realia",
+    "Mishnah commentary",
+    "Shmuel Safrai",
+    "Ze'ev Safrai"
   ],
   "language": "eng",
   "related_identifiers": [

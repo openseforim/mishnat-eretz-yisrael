@@ -9,10 +9,19 @@ abstract: "The tractate introductions and the general Preface of a modern commen
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/mishnat-eretz-yisrael/"
 repository-code: "https://github.com/openseforim/mishnat-eretz-yisrael"
+languages:
+  - eng
+  - heb
 keywords:
   - "Judaica"
   - "Hebrew"
   - "digital humanities"
   - "translation"
   - "digital edition"
+  - "Mishnah"
+  - "Land of Israel"
+  - "realia"
+  - "Mishnah commentary"
+  - "Shmuel Safrai"
+  - "Ze'ev Safrai"
 doi: "10.5281/zenodo.25419380"
